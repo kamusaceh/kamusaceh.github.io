@@ -1,0 +1,26 @@
+[
+ {
+  "setting_key": "app_name",
+  "setting_value": "Kamus Aceh–Indonesia",
+  "description": "Nama aplikasi web.",
+  "updated_at": "2026-12-04T17:08:00+07:00"
+ },
+ {
+  "setting_key": "mode",
+  "setting_value": "demo",
+  "description": "Website saat ini hanya demo tampilan.",
+  "updated_at": "2026-12-04T17:08:00+07:00"
+ },
+ {
+  "setting_key": "auth_mode",
+  "setting_value": "demo_ui",
+  "description": "Login belum menjadi autentikasi produksi.",
+  "updated_at": "2026-12-04T17:08:00+07:00"
+ },
+ {
+  "setting_key": "source_spreadsheet",
+  "setting_value": "1PXB5AlycbRM9THsgnNKFURAAwOgwUb7d3NxGkjeJbHU",
+  "description": "Database utama.",
+  "updated_at": "2026-12-04T17:08:00+07:00"
+ }
+]

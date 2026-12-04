@@ -1,0 +1,37 @@
+[
+ {
+  "role_id": "visitor",
+  "role_name": "Pengunjung",
+  "description": "Membaca kamus dan melihat profil.",
+  "can_edit": "false",
+  "can_review": "false"
+ },
+ {
+  "role_id": "contributor",
+  "role_name": "Kontributor",
+  "description": "Mengajukan usulan perubahan dan contoh.",
+  "can_edit": "true",
+  "can_review": "false"
+ },
+ {
+  "role_id": "reviewer",
+  "role_name": "Reviewer",
+  "description": "Memeriksa usulan berdasarkan sumber.",
+  "can_edit": "true",
+  "can_review": "true"
+ },
+ {
+  "role_id": "editor",
+  "role_name": "Editor",
+  "description": "Mengelola data, batch, dan status penerbitan.",
+  "can_edit": "true",
+  "can_review": "true"
+ },
+ {
+  "role_id": "admin",
+  "role_name": "Admin",
+  "description": "Mengelola akun dan pengaturan web.",
+  "can_edit": "true",
+  "can_review": "true"
+ }
+]
