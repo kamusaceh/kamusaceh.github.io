@@ -141,7 +141,7 @@ function entry_(row, headers) {
   var d = {
     id: value_(row, headers, ['id', 'kode', 'code', 'nomor']) || word,
     w: word,
-    H: value_(row, headers, ['huruf', 'abjad', 'letter']) || word.charAt(0).toUpperCase(),
+    H: value_(row, headers, ['huruf', 'abjad', 'letter']) || norm_(word).replace(/_/g, '').charAt(0).toUpperCase(),
     j: value_(row, headers, ['jenis_entri', 'jenis', 'entry_type', 'type']) || 'kata',
     c: value_(row, headers, ['tipe_kata', 'kelas', 'kelas_kata', 'part_of_speech', 'pos']),
     d: value_(row, headers, ['arti_indonesia', 'arti', 'makna', 'terjemahan', 'indonesia']),
