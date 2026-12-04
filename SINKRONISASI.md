@@ -21,6 +21,7 @@ Setiap kata dapat memiliki riwayat perubahan sendiri. Tautan riwayat ditampilkan
 ## Kebijakan tampilan publik
 
 Halaman publik menampilkan informasi yang membantu pembaca: kata, kelas kata, arti, contoh penggunaan, dan riwayat perubahan. Detail operasional pengelolaan data disimpan dalam dokumentasi dan tidak ditampilkan sebagai keterangan teknis pada halaman entri.
+Catatan sumber dan detail internal pada halaman entri hanya ditampilkan setelah pengguna masuk ke akun demo.
 
 ## Sinkronisasi terakhir
 
