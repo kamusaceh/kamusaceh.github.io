@@ -28,10 +28,13 @@
 <script>
 (function(){
   const entries={
-    'blèk':{pos:'a',kind:'adjektiva',pron:'/ blɛk /',meaning:'kali, masa',description:'Digunakan untuk menyatakan hitungan atau suatu waktu/masa tertentu.',example:'si- nyoe — kali ini',id:'J1-E-B98-0239'},
-    'bakoh':{pos:'a',kind:'adjektiva',pron:'/ bakoh /',meaning:'kuat, tangguh; keras hati',description:'Menunjukkan keadaan yang kuat, tangguh, atau tidak mudah menyerah.',example:'uroe nyan geutanyoe bakoh — hari itu kami kuat',id:'DEMO-B-0001'},
-    'beurujuek':{pos:'v',kind:'verba',pron:'/ beurujuek /',meaning:'berkunjung, mendatangi',description:'Datang ke suatu tempat atau rumah untuk berkunjung.',example:'geutanyoe beurujuek ke rumoh — kita berkunjung ke rumah',id:'DEMO-B-0002'},
-    'tutok':{pos:'v',kind:'verba',pron:'/ tutok /',meaning:'memukul; mengetuk',description:'Memukul atau mengetuk sesuatu dengan tangan atau alat.',example:'tutok pintô — ketuk pintu',id:'DEMO-T-0001'}
+	    'blèk':{pos:'a',kind:'adjektiva',pron:'/ blɛk /',meaning:'kali, masa',description:'Digunakan untuk menyatakan hitungan atau suatu waktu/masa tertentu.',example:'si- nyoe — kali ini',id:'J1-E-B98-0239'},
+	    'bakoh':{pos:'a',kind:'adjektiva',pron:'/ bakoh /',meaning:'kuat, tangguh; keras hati',description:'Menunjukkan keadaan yang kuat, tangguh, atau tidak mudah menyerah.',example:'uroe nyan geutanyoe bakoh — hari itu kami kuat',id:'DEMO-B-0001'},
+	    'beurujuek':{pos:'v',kind:'verba',pron:'/ beurujuek /',meaning:'berkunjung, mendatangi',description:'Datang ke suatu tempat atau rumah untuk berkunjung.',example:'geutanyoe beurujuek ke rumoh — kita berkunjung ke rumah',id:'DEMO-B-0002'},
+	    'gampông':{pos:'n',kind:'nomina',pron:'/ gampông /',meaning:'desa; kampung',description:'Permukiman atau wilayah tempat masyarakat tinggal.',example:'gampông — desa; kampung',id:'DEMO-G-0001'},
+	    'meurunô':{pos:'a',kind:'adjektiva',pron:'/ meurunô /',meaning:'berkilau; bersinar',description:'Menggambarkan sesuatu yang memancarkan cahaya atau tampak berkilau.',example:'meurunô — berkilau; bersinar',id:'DEMO-M-0001'},
+	    'peumulia':{pos:'v',kind:'verba',pron:'/ peumulia /',meaning:'memuliakan; menghormati',description:'Melakukan tindakan memuliakan atau menunjukkan rasa hormat.',example:'peumulia — memuliakan; menghormati',id:'DEMO-P-0001'},
+	    'tutok':{pos:'v',kind:'verba',pron:'/ tutok /',meaning:'memukul; mengetuk',description:'Memukul atau mengetuk sesuatu dengan tangan atau alat.',example:'tutok pintô — ketuk pintu',id:'DEMO-T-0001'}
   };
   const params=new URLSearchParams(location.search), requested=(params.get('word')||'').trim().toLowerCase();
   const key=Object.keys(entries).find(k=>k.toLowerCase()===requested)||'blèk', entry=entries[key];
