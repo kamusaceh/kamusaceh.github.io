@@ -12,7 +12,7 @@ Prototype pembangun kota 3D berbasis browser untuk GitHub Pages.
 
 ## Menjalankan
 Buka:
-`https://kamusaceh.github.io/city-builder-3d/`
+`https://kamusaceh.github.io/proyek-lain/city-builder-3d/`
 
 Three.js dan OrbitControls dimuat dari jsDelivr, jadi koneksi internet diperlukan.
 

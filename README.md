@@ -26,6 +26,7 @@ Proyek ini dipublikasikan melalui GitHub Pages dan dirancang sebagai situs stati
 - `docs/` — dokumen pendukung
 - `db/` dan `backup/` — data pendukung dan cadangan
 - `alat/`, `pdf/`, `profil/`, `riwayat/` — modul pendukung proyek
+- `proyek-lain/` — prototipe atau proyek yang tidak menjadi bagian inti kamus
 
 ## Teknologi
 
