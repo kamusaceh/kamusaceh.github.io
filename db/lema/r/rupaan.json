@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B204-0006",
+ "berkas": "r/rupaan.json",
+ "volume_id": "J2",
+ "section_id": "B204",
+ "headword_original": "rupaan",
+ "headword_verified": "rupaan",
+ "search_form": "rupaan",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 273, baris 5; unit 271-280; kutipan mentah: rupaan a rupawan, cantik, indah,            berjalan, ji- di keue-keue gob, Ia Visual check PDF halaman 273: lema \"rupaan\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "روڤاان",
+ "halaman": {
+  "mulai": 273.0,
+  "selesai": 273.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "rupaan a rupawan, cantik, indah,            berjalan, ji- di keue-keue gob, Ia",
+   "confidence": "low"
+  }
+ ]
+}

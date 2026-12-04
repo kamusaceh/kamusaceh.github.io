@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B169-0009",
+ "berkas": "e/eumpeuek.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "eumpeuek",
+ "headword_verified": "eumpeuek",
+ "search_form": "eumpeuek",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 222, baris 4; kutipan mentah: eumpeuek a meu —, bertepuk-tepuk J1 PDF layout verification (layout_exact_or_normalized); source page 222.",
+ "jawi": "يومڤيويک",
+ "halaman": {
+  "mulai": 222.0,
+  "selesai": 222.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "eumpeuek a meu —, bertepuk-tepuk",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

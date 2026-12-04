@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B172-0133",
+ "berkas": "k/kase.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "kase",
+ "headword_verified": "kase",
+ "search_form": "kase",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 406, baris 36; kutipan mentah: kase zz sj ikan kecil, agak berjanggut,      kasok zz sj pedang panjang, bermata J1 PDF layout verification (layout_exact_or_normalized); source page 406.",
+ "jawi": "کاسي",
+ "halaman": {
+  "mulai": 406.0,
+  "selesai": 406.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kase zz sj ikan kecil, agak berjanggut,      kasok zz sj pedang panjang, bermata",
+   "confidence": "low"
+  }
+ ]
+}

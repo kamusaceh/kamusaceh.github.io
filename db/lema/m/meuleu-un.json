@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B180-0032",
+ "berkas": "m/meuleu-un.json",
+ "volume_id": "J2",
+ "section_id": "B180",
+ "headword_original": "meuleu'un",
+ "headword_verified": "meuleu'un",
+ "search_form": "meuleu'un",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 39, baris 29; unit 31-40; kutipan mentah: meuleu'un a mal'um, terkutuk; -> la'     hiasan rambut;mubungong~~, me- Visual check PDF halaman 39: lema \"meuleu'un\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ميوليوعون",
+ "halaman": {
+  "mulai": 39.0,
+  "selesai": 39.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "meuleu'un a mal'um, terkutuk; -> la'     hiasan rambut;mubungong~~, me-",
+   "confidence": "low"
+  }
+ ]
+}

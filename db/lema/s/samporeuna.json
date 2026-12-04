@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B205-0049",
+ "berkas": "s/samporeuna.json",
+ "volume_id": "J2",
+ "section_id": "B205",
+ "headword_original": "sampôreuna",
+ "headword_verified": "sampôreuna",
+ "search_form": "sampôreuna",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 287, baris 27; unit 281-290; kutipan mentah: sampôreuna a sempurna, tak kurang          sanak v meminta dng kekerasan, Visual check PDF halaman 287: lema \"sampôreuna\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سامڤوريونا",
+ "halaman": {
+  "mulai": 287.0,
+  "selesai": 287.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sampôreuna a sempurna, tak kurang          sanak v meminta dng kekerasan,",
+   "confidence": "low"
+  }
+ ]
+}

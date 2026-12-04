@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B170-0035",
+ "berkas": "g/guba-gage.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "guba-gage",
+ "headword_verified": "guba-gage",
+ "search_form": "guba-gage",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 282, baris 23; kutipan mentah: guba-gage a berubah-ubah, tidak da-          dai emas ketika membentuk ge- J1 PDF layout verification (layout_exact_or_normalized); source page 282.",
+ "jawi": "گوبا-گاگي",
+ "halaman": {
+  "mulai": 282.0,
+  "selesai": 282.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "guba-gage a berubah-ubah, tidak da-          dai emas ketika membentuk ge-",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B219-0010",
+ "berkas": "t/thu.json",
+ "volume_id": "J2",
+ "section_id": "B219",
+ "headword_original": "thu",
+ "headword_verified": "thu",
+ "search_form": "thu",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 425, baris 6; unit 421-430; kutipan mentah: thu n urat besar pd betis yg menurun        meu - - , berkali-kali bunyi tib, Visual check PDF halaman 425: lema \"thu\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تو",
+ "halaman": {
+  "mulai": 425.0,
+  "selesai": 425.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "thu n urat besar pd betis yg menurun        meu - - , berkali-kali bunyi tib,",
+   "confidence": "low"
+  }
+ ]
+}

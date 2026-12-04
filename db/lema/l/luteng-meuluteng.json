@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B176-0061",
+ "berkas": "l/luteng-meuluteng.json",
+ "volume_id": "J1",
+ "section_id": "B176",
+ "headword_original": "luteng, meuluteng",
+ "headword_verified": "luteng, meuluteng",
+ "search_form": "luteng, meuluteng",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 585, baris 42; kutipan mentah: luteng, meuluteng a bercelemoh, ko-         Zz'azz eZc meung tapajdh srawa J1 PDF layout verification (layout_exact_or_normalized); source page 585.",
+ "jawi": "لوتيڠ, ميولوتيڠ",
+ "halaman": {
+  "mulai": 585.0,
+  "selesai": 585.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "luteng, meuluteng a bercelemoh, ko-         Zz'azz eZc meung tapajdh srawa",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

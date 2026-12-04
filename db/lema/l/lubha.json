@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B176-0026",
+ "berkas": "l/lubha.json",
+ "volume_id": "J1",
+ "section_id": "B176",
+ "headword_original": "lubha",
+ "headword_verified": "lubha",
+ "search_form": "lubha",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 578, baris 49; kutipan mentah: lubha a loba, tamak, serakah, rakus:         rung J1 PDF layout verification (layout_exact_or_normalized); source page 578.",
+ "jawi": "لوبها",
+ "halaman": {
+  "mulai": 578.0,
+  "selesai": 578.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lubha a loba, tamak, serakah, rakus:         rung",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

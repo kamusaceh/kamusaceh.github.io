@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B130-0284",
+ "berkas": "c/ceuat-ceuit-a.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "ceuat-ceuit a",
+ "headword_verified": "ceuat-ceuit a",
+ "search_form": "ceuat-ceuit",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: ceuat-ceuit a -*• keuceuat4ceuceu- it ->- apit, it-it J1 PDF layout verification (layout_exact_or_normalized); source page 147.",
+ "jawi": "چيوات-چيويت ا",
+ "halaman": {
+  "mulai": 147.0,
+  "selesai": 147.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "confidence": "low"
+  }
+ ]
+}

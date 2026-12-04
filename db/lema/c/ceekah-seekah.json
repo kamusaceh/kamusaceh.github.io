@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B130-0250",
+ "berkas": "c/ceekah-seekah.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "ceekah, seekah",
+ "headword_verified": "ceekah, seekah",
+ "search_form": "ceekah seekah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: ceekah, seekah Ar zz kekuasaan, ke- wibawaan, kekuatan: POS artifact removed: original part_of_speech=Ar retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 146.",
+ "jawi": "چييکاه, سييکاه",
+ "halaman": {
+  "mulai": "146",
+  "selesai": "146"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "kekuasaan, kewibawaan, kekuatan: peukumah ~ deungon peukasa, memperlihatkan kekuasaan dan keberanian; mew ~ , berkekuasaan",
+   "confidence": "low"
+  }
+ ]
+}

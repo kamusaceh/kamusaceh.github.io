@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-A-0400",
+ "berkas": "a/ayah.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "ayah",
+ "headword_verified": "ayah",
+ "search_form": "ayah",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 66.",
+ "jawi": "اياه",
+ "halaman": {
+  "mulai": "66",
+  "selesai": "66"
+ },
+ "makna": [
+  {
+   "definition_raw": "ayah, bapak, orang tua laki-laki: - bunda, ayah bunda; - wa, - bang, - ngah, paman (abang ayah atau ibu); - cut, - dek, - muda, paman atau pakcik (adik ayah atau ibu); - nek, nenek laki-laki; - panglima, gelar utk Panglima Polem dalam ‘Hikayat Prang Gompeuni’ karangan Do Karim",
+   "confidence": "high"
+  }
+ ]
+}

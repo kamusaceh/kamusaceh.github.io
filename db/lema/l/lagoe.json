@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B174-0128",
+ "berkas": "l/lagoe.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "lagoe",
+ "headword_verified": "lagoe",
+ "search_form": "lagoe",
+ "part_of_speech": "adv",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 508, baris 38; kutipan mentah: lagoe adv bam saja, bukankah, se- 1lah a laih menyesali diri: - droe, J1 PDF layout verification (layout_exact_or_normalized); source page 508.",
+ "jawi": "لاگوي",
+ "halaman": {
+  "mulai": 508.0,
+  "selesai": 508.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lagoe adv bam saja, bukankah, se- 1lah a laih menyesali diri: - droe,",
+   "label": "adv",
+   "confidence": "low"
+  }
+ ]
+}

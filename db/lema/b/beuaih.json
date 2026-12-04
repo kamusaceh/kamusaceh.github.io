@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B-0170",
+ "berkas": "b/beuaih.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "beuaih",
+ "headword_verified": "beuaih",
+ "search_form": "beuaih",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Candidate otomatis dari raw OCR; belum dipisahkan sempurna dari kolom; perlu visual check; tidak final. J1 PDF layout verification (layout_exact_or_normalized); source page 93.",
+ "jawi": "بيوايه",
+ "halaman": {
+  "mulai": "93",
+  "selesai": "93"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "beuaih a tidak menaruh perhatian,",
+   "definition_verified": "beuaih a tidak menaruh perhatian,",
+   "confidence": "low"
+  }
+ ]
+}

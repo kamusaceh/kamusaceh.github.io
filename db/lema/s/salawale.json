@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B205-0015",
+ "berkas": "s/salawale.json",
+ "volume_id": "J2",
+ "section_id": "B205",
+ "headword_original": "salawale",
+ "headword_verified": "salawale",
+ "search_form": "salawale",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 282, baris 36; unit 281-290; kutipan mentah: salawale n salo'ale', ucapan yg diseru-          mengganti pakaian, ta - lam ta- Visual check PDF halaman 282: lema \"salawale\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سالاوالي",
+ "halaman": {
+  "mulai": 282.0,
+  "selesai": 282.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "salawale n salo'ale', ucapan yg diseru-          mengganti pakaian, ta - lam ta-",
+   "confidence": "low"
+  }
+ ]
+}

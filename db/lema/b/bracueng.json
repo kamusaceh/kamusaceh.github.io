@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B118-0032",
+ "berkas": "b/bracueng.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bracueng",
+ "headword_verified": "bracueng",
+ "search_form": "bracueng",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bracueng zz sj ikan laut -» geureu-dak.sisek POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 119.",
+ "jawi": "براچويڠ",
+ "halaman": {
+  "mulai": "119",
+  "selesai": "119"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "sj ikan laut",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B183-0037",
+ "berkas": "m/musama.json",
+ "volume_id": "J2",
+ "section_id": "B183",
+ "headword_original": "musama",
+ "headword_verified": "musama",
+ "search_form": "musama",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 67, baris 6; unit 61-70; kutipan mentah: musama n musama, ayam panggang               marau, - ujeuen, musim peng- Visual check PDF halaman 67: lema \"musama\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "موساما",
+ "halaman": {
+  "mulai": 67.0,
+  "selesai": 67.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "musama n musama, ayam panggang               marau, - ujeuen, musim peng-",
+   "confidence": "low"
+  }
+ ]
+}

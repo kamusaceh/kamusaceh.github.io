@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0187",
+ "berkas": "d/dapat.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "dapat",
+ "headword_verified": "dapat",
+ "search_form": "dapat",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: dapat, peudapat v (dl hik) menya- lahkan perbuatan seseorang, me- nunjukkan keburukan atau ke- alpaan seseorang: azzewzV kknat nyan jipeu ~ zza ngon kuji, Anak laknat itu menunjukkan keburuk- an-keburukan ibu-bapanya ->>tim- plak J1 PDF layout verification (layout_exact_or_normalized); source page 182.",
+ "jawi": "داڤات",
+ "halaman": {
+  "mulai": "182",
+  "selesai": "182"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "(dl hik) menyalahkan perbuatan seseorang, menunjukkan keburukan atau kealpaan seseorang",
+   "confidence": "low"
+  }
+ ]
+}

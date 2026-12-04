@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B170-0061",
+ "berkas": "g/gunjak.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "gunjak",
+ "headword_verified": "gunjak",
+ "search_form": "gunjak",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 288, baris 14; kutipan mentah: gunjak a bersemangat: - that ratib          —), tergunting, digunting; bek J1 PDF layout verification (layout_exact_or_normalized); source page 288.",
+ "jawi": "گونجاک",
+ "halaman": {
+  "mulai": 288.0,
+  "selesai": 288.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "gunjak a bersemangat: - that ratib          —), tergunting, digunting; bek",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

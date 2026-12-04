@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B203-0026",
+ "berkas": "r/rambeuet.json",
+ "volume_id": "J2",
+ "section_id": "B203",
+ "headword_original": "rambeuet",
+ "headword_verified": "rambeuet",
+ "search_form": "rambeuet",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 268, baris 12; unit 261-270; kutipan mentah: rambeuet n jambul, malai (tt topi,        rumah kuning; aneuk -, aneuk Visual check PDF halaman 268: lema \"rambeuet\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "رامبيويت",
+ "halaman": {
+  "mulai": 268.0,
+  "selesai": 268.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "rambeuet n jambul, malai (tt topi,        rumah kuning; aneuk -, aneuk",
+   "confidence": "low"
+  }
+ ]
+}

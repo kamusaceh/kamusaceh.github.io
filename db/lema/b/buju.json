@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B118-0173",
+ "berkas": "b/buju.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "buju",
+ "headword_verified": "buju",
+ "search_form": "buju",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: buju a bujur, panjang, rantai pd alat tenun J1 PDF layout verification (layout_exact_or_normalized); source page 127.",
+ "jawi": "بوجو",
+ "halaman": {
+  "mulai": 127.0,
+  "selesai": 127.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "bujur, panjang, rantai pd alat tenun: bara -, balok atas rumah yg membujur: muka -, muka lonjong spt telur; - akng, agak membujur; rakyat jiplueng - linteueng, rakyat lari litang pu-kang, mw - , membujur; pw - , reuhung,ruhok",
+   "confidence": "low"
+  }
+ ]
+}

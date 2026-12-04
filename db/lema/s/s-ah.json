@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B204-0042",
+ "berkas": "s/s-ah.json",
+ "volume_id": "J2",
+ "section_id": "B204",
+ "headword_original": "s'ah",
+ "headword_verified": "s'ah",
+ "search_form": "s'ah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 279, baris 19; unit 271-280; kutipan mentah: s'ah —> s'aih Visual check PDF halaman 279: lema \"s'ah\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سعاه",
+ "halaman": {
+  "mulai": 279.0,
+  "selesai": 279.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "s'ah —> s'aih",
+   "confidence": "low"
+  }
+ ]
+}

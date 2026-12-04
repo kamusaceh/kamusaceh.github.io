@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0479",
+ "berkas": "e/ekeutieue-ekheutieue.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "ekeutieue, ekheutieue",
+ "headword_verified": "ekeutieue, ekheutieue",
+ "search_form": "ekeutieue",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: ekeutieue, ekheutieue v ikhtiar utk memperoleh sesuatu J1 PDF layout verification (layout_exact_or_normalized); source page 216.",
+ "jawi": "يکيوتييوي, يخيوتييوي",
+ "halaman": {
+  "mulai": "216",
+  "selesai": "216"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ikhtiar utk memperoleh sesuatu",
+   "confidence": "low"
+  }
+ ]
+}

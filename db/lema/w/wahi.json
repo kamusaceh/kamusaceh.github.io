@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B227-0006",
+ "berkas": "w/wahi.json",
+ "volume_id": "J2",
+ "section_id": "B227",
+ "headword_original": "wahi",
+ "headword_verified": "wahi",
+ "search_form": "wahi",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 505, baris 21; unit 501-510; kutipan mentah: wahi n wahyu; umu nabi yoh goh ne       menyuruh saya supaya menikah- Visual check PDF halaman 505: lema \"wahi\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "واهي",
+ "halaman": {
+  "mulai": 505.0,
+  "selesai": 505.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "wahi n wahyu; umu nabi yoh goh ne       menyuruh saya supaya menikah-",
+   "confidence": "low"
+  }
+ ]
+}

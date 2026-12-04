@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B172-0100",
+ "berkas": "k/kance.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "kance'",
+ "headword_verified": "kance'",
+ "search_form": "kance'",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 395, baris 29; kutipan mentah: kance' zz kancil, (ki) nakal. cerdik, je-       oleh penyakit mencret) J1 PDF layout verification (layout_exact_or_normalized); source page 395.",
+ "jawi": "کانچيع",
+ "halaman": {
+  "mulai": 395.0,
+  "selesai": 395.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kance' zz kancil, (ki) nakal. cerdik, je-       oleh penyakit mencret)",
+   "confidence": "low"
+  }
+ ]
+}

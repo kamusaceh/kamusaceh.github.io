@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B169-0154",
+ "berkas": "g/geusong.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "geusong",
+ "headword_verified": "geusong",
+ "search_form": "geusong",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 259, baris 35; kutipan mentah: geusong n walang sangit J1 PDF layout verification (layout_exact_or_normalized); source page 259.",
+ "jawi": "گيوسوڠ",
+ "halaman": {
+  "mulai": 259.0,
+  "selesai": 259.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "geusong n walang sangit",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "id": "J1-E-B-0064",
+ "berkas": "b/bajeueng.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bajeueng",
+ "headword_verified": "bajeueng",
+ "search_form": "bajeueng",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Complete adjective entry on PDF72 page 49; six examples/frases retained, with printed arrow reference jalang kept unresolved. Staging. J1 PDF layout verification (layout_exact_or_normalized); source page 72.",
+ "jawi": "باجيويڠ",
+ "halaman": {
+  "mulai": "72",
+  "selesai": "72"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sundal, jahat",
+   "confidence": "high",
+   "contoh": [
+    {
+     "example_id": "J1-EX-B-0129",
+     "example_raw": "aneuek —",
+     "translation_raw": "anak sundal",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0130",
+     "example_raw": "boh —",
+     "translation_raw": "putik buah yg gugur sebelum sempurna pembentukannya",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0131",
+     "example_raw": "si nyan — that akai",
+     "translation_raw": "Orang itu jahat sekali perangainya.",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0132",
+     "example_raw": "mu —",
+     "translation_raw": "menyerupai bajeueng",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0133",
+     "example_raw": "buet si nyan mu — that",
+     "translation_raw": "perbuatan orang itu jahat sekali",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0134",
+     "example_raw": "pu —",
+     "translation_raw": "memaki dng menyebut bajeueng",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    }
+   ]
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P072-017",
+   "target_text": "jalang",
+   "relation": "see_also",
+   "resolution_status": "unresolved_target",
+   "notes": "Printed arrow reference retained; target not yet matched to a verified entry."
+  }
+ ]
+}

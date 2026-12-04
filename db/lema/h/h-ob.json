@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B170-0153",
+ "berkas": "h/h-ob.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "h'ob",
+ "headword_verified": "h'ob",
+ "search_form": "h'ob",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 318, baris 19; kutipan mentah: h'ob zz marah, murka: ik - (teuka —,    kemenyan;     zzew - , cara atau hash J1 PDF layout verification (layout_exact_or_normalized); source page 318.",
+ "jawi": "هعوب",
+ "halaman": {
+  "mulai": 318.0,
+  "selesai": 318.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "h'ob zz marah, murka: ik - (teuka —,    kemenyan;     zzew - , cara atau hash",
+   "confidence": "low"
+  }
+ ]
+}

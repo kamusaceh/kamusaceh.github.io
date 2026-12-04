@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B207-0026",
+ "berkas": "s/seuladang.json",
+ "volume_id": "J2",
+ "section_id": "B207",
+ "headword_original": "seuladang",
+ "headword_verified": "seuladang",
+ "search_form": "seuladang",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 303, baris 30; unit 301-310; kutipan mentah: seuladang n emper, sengkuap, kapa- Visual check PDF halaman 303: lema \"seuladang\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيولاداڠ",
+ "halaman": {
+  "mulai": 303.0,
+  "selesai": 303.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "seuladang n emper, sengkuap, kapa-",
+   "confidence": "low"
+  }
+ ]
+}

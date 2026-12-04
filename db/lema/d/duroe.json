@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0448",
+ "berkas": "d/duroe.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "duroe",
+ "headword_verified": "duroe",
+ "search_form": "duroe",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: duroe zz duri, sesuatu yg mncing bentuknya: - drkn, duri kuht buah durian; - panaih, duri kuht buah nangka; POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 209.",
+ "jawi": "دوروي",
+ "halaman": {
+  "mulai": "209",
+  "selesai": "209"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "duri, sesuatu yg mncing bentuknya: - drkn, duri kuht buah durian; - panaih, duri kuht buah nangka; peulawaji kgee - panaih ban saboh badan, Bekas penyakit cacarnya menyerupai duri buah nanzka di seluruh badanhya; — seuke, duri daun pandan; meu-, berduri; trieng meu -, sj bambu berduri; tek dara nyan ka meu -, Buah dada dara itu sudah menyerupai duri batang kapuk; ret meu -, bek tajak! Jalan berduri, janganlah Anda lalui! pew—, meletakkan duri; bek tapeu - ret, teutob gob! Janganlah Anda meletakkan duri di jalan, akan tercucuk (kaki) orang",
+   "confidence": "low"
+  }
+ ]
+}

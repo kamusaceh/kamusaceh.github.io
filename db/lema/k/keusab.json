@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B173-0072",
+ "berkas": "k/keusab.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "keusab",
+ "headword_verified": "keusab",
+ "search_form": "keusab",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 439, baris 15; kutipan mentah: keusab zz sj mmput berdaun bundar:        2 J1 PDF layout verification (layout_exact_or_normalized); source page 439.",
+ "jawi": "کيوساب",
+ "halaman": {
+  "mulai": 439.0,
+  "selesai": 439.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "keusab zz sj mmput berdaun bundar:        2",
+   "confidence": "low"
+  }
+ ]
+}

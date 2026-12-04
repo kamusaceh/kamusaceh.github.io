@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B98-0060",
+ "berkas": "b/beuruang-2.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "beuruang",
+ "headword_verified": "beuruang",
+ "search_form": "beuruang",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: beuruang n beruang hitam —• ca- gee J1 PDF layout verification (layout_exact_or_normalized); source page 101.",
+ "jawi": "بيورواڠ",
+ "halaman": {
+  "mulai": 101.0,
+  "selesai": 101.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "beruang hitam",
+   "confidence": "low"
+  }
+ ]
+}

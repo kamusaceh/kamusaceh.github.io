@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B170-0074",
+ "berkas": "g/gusa.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "gusa",
+ "headword_verified": "gusa",
+ "search_form": "gusa",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 291, baris 10; kutipan mentah: gusa n tongkat besi berkait utk me-        tu di kepala; pingkom — ceh —, J1 PDF layout verification (layout_exact_or_normalized); source page 291.",
+ "jawi": "گوسا",
+ "halaman": {
+  "mulai": 291.0,
+  "selesai": 291.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "gusa n tongkat besi berkait utk me-        tu di kepala; pingkom — ceh —,",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

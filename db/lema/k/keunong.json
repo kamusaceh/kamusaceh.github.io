@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B173-0046",
+ "berkas": "k/keunong.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "keunong",
+ "headword_verified": "keunong",
+ "search_form": "keunong",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 430, baris 7; kutipan mentah: keunong v kena, terkena, mengena,          ra bulan Mei) (musim ribut di laut J1 PDF layout verification (layout_exact_or_normalized); source page 430.",
+ "jawi": "کيونوڠ",
+ "halaman": {
+  "mulai": 430.0,
+  "selesai": 430.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "keunong v kena, terkena, mengena,          ra bulan Mei) (musim ribut di laut",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B215-0002",
+ "berkas": "t/tangga.json",
+ "volume_id": "J2",
+ "section_id": "B215",
+ "headword_original": "tangga",
+ "headword_verified": "tangga",
+ "search_form": "tangga",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 381, baris 12; unit 381-390; kutipan mentah: tangga n tangga rumah, rumah, anak      tanggoe     n sesuatu yg ditempatkan Visual check PDF halaman 381: lema \"tangga\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تاڠگا",
+ "halaman": {
+  "mulai": 381.0,
+  "selesai": 381.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tangga n tangga rumah, rumah, anak      tanggoe     n sesuatu yg ditempatkan",
+   "confidence": "low"
+  }
+ ]
+}

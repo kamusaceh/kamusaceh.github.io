@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B194-0006",
+ "berkas": "p/piro-piro-piro.json",
+ "volume_id": "J2",
+ "section_id": "B194",
+ "headword_original": "piro, piro-piro",
+ "headword_verified": "piro, piro-piro",
+ "search_form": "piro, piro-piro",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 172, baris 16; unit 171-180; kutipan mentah: piro, piro-piro a berperai-perai. mu- Visual check PDF halaman 172: lema \"piro, piro-piro\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤيرو, ڤيرو-ڤيرو",
+ "halaman": {
+  "mulai": 172.0,
+  "selesai": 172.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "piro, piro-piro a berperai-perai. mu-",
+   "confidence": "low"
+  }
+ ]
+}

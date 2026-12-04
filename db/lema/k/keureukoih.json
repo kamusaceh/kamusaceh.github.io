@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B173-0063",
+ "berkas": "k/keureukoih.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "keureukoih",
+ "headword_verified": "keureukoih",
+ "search_form": "keureukoih",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 436, baris 6; kutipan mentah: keureukoih zz serigala (karena cerdik,      mata): mew - sidom dum bak sa- J1 PDF layout verification (layout_exact_or_normalized); source page 436.",
+ "jawi": "کيوريوکويه",
+ "halaman": {
+  "mulai": 436.0,
+  "selesai": 436.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "keureukoih zz serigala (karena cerdik,      mata): mew - sidom dum bak sa-",
+   "confidence": "low"
+  }
+ ]
+}

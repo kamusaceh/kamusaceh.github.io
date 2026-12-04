@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0181",
+ "berkas": "d/daniet.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "daniet",
+ "headword_verified": "daniet",
+ "search_form": "daniet",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: daniet zz sj kumbang berwarna ke- labu yg kadangJcadang berwarna kuning J1 PDF layout verification (layout_exact_or_normalized); source page 182.",
+ "jawi": "دانييت",
+ "halaman": {
+  "mulai": "182",
+  "selesai": "182"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sj kumbang berwarna kelabu yg kadangJcadang berwarna kuning",
+   "confidence": "low"
+  }
+ ]
+}

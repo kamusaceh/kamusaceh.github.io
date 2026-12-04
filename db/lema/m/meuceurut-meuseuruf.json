@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B180-0012",
+ "berkas": "m/meuceurut-meuseuruf.json",
+ "volume_id": "J2",
+ "section_id": "B180",
+ "headword_original": "meuceurut, meuseuruf",
+ "headword_verified": "meuceurut, meuseuruf",
+ "search_form": "meuceurut, meuseuruf",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 34, baris 31; unit 31-40; kutipan mentah: meuceurut, meuseuruf v yg terikat meudeuhab n mazhab: - Capi 'i, Ha- Visual check PDF halaman 34: lema \"meuceurut, meuseuruf\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ميوچيوروت, ميوسيوروف",
+ "halaman": {
+  "mulai": 34.0,
+  "selesai": 34.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "meuceurut, meuseuruf v yg terikat meudeuhab n mazhab: - Capi 'i, Ha-",
+   "confidence": "low"
+  }
+ ]
+}

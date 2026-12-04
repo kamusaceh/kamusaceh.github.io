@@ -1,0 +1,17 @@
+{
+ "id": "J1-STG-G-W011",
+ "berkas": "g/geumpa-2.json",
+ "volume_id": "J1",
+ "section_id": "G",
+ "headword_original": "geumpa",
+ "headword_verified": "geumpa",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Lema terbaca pada render visual halaman PDF 252; definisi/segmentasi lengkap dan normalisasi belum final. J1 PDF layout verification (layout_global_match); source page 229.",
+ "jawi": "گيومڤا",
+ "halaman": {
+  "mulai": "229",
+  "selesai": "229"
+ }
+}

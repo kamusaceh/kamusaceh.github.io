@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B98-0207",
+ "berkas": "b/bisoe.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bisoe",
+ "headword_verified": "bisoe",
+ "search_form": "bisoe",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bisoe a buruk (tt watak atau kelaku- an seseorang), jahat, licik, bang- sat J1 PDF layout verification (layout_exact_or_normalized); source page 111.",
+ "jawi": "بيسوي",
+ "halaman": {
+  "mulai": 111.0,
+  "selesai": 111.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "buruk (tt watak atau kelaku- an seseorang), jahat, licik, bang- sat",
+   "confidence": "low"
+  }
+ ]
+}

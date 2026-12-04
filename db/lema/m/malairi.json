@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B178-0039",
+ "berkas": "m/malairi.json",
+ "volume_id": "J2",
+ "section_id": "B178",
+ "headword_original": "malairi",
+ "headword_verified": "malairi",
+ "search_form": "malairi",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 15, baris 31; batch evaluasi 10 halaman; kutipan mentah: malairi -> maloeri. Visual check PDF halaman 15: lema \"malairi\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "مالايري",
+ "halaman": {
+  "mulai": 15.0,
+  "selesai": 15.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "malairi -> maloeri.",
+   "confidence": "low"
+  }
+ ]
+}

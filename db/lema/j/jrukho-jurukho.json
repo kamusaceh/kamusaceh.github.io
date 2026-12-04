@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B172-0011",
+ "berkas": "j/jrukho-jurukho.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "jrukho, jurukho",
+ "headword_verified": "jrukho, jurukho",
+ "search_form": "jrukho, jurukho",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 373, baris 33; kutipan mentah: jrukho, jurukho zz penutup kelopak             spt harimau Daya. pew - , mem- J1 PDF layout verification (layout_exact_or_normalized); source page 373.",
+ "jawi": "جروخو, جوروخو",
+ "halaman": {
+  "mulai": 373.0,
+  "selesai": 373.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "jrukho, jurukho zz penutup kelopak             spt harimau Daya. pew - , mem-",
+   "confidence": "low"
+  }
+ ]
+}

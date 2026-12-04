@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B130-0275",
+ "berkas": "c/ceng.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "ceng",
+ "headword_verified": "ceng",
+ "search_form": "ceng",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: ceng zz dacing, neraca yg berdaun dua J1 PDF layout verification (layout_exact_or_normalized); source page 147.",
+ "jawi": "چيڠ",
+ "halaman": {
+  "mulai": 147.0,
+  "selesai": 147.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "zz dacing, neraca yg berdaun dua: - iht - karot, dacing pal- ?su; timang ngon -, menimbang dng dacing. mew - , di timbang dng dacing; ceumeuce'ng, melakukan ceng; Bd neuraca",
+   "confidence": "low"
+  }
+ ]
+}

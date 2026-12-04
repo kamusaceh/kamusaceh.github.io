@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B216-0005",
+ "berkas": "t/tawaih.json",
+ "volume_id": "J2",
+ "section_id": "B216",
+ "headword_original": "tawaih",
+ "headword_verified": "tawaih",
+ "search_form": "tawaih",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 393, baris 5; unit 391-400; kutipan mentah: tawaih n tawas, bahan kimia yg Visual check PDF halaman 393: lema \"tawaih\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تاوايه",
+ "halaman": {
+  "mulai": 393.0,
+  "selesai": 393.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tawaih n tawas, bahan kimia yg",
+   "confidence": "low"
+  }
+ ]
+}

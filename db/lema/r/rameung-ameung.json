@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B198-0033",
+ "berkas": "r/rameung-ameung.json",
+ "volume_id": "J2",
+ "section_id": "B198",
+ "headword_original": "rameung, ameung",
+ "headword_verified": "rameung, ameung",
+ "search_form": "rameung, ameung",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 217, baris 29; unit 211-220; kutipan mentah: rameung, ameung a remang-remang,             (jeuneurob), cerocok, bendungan, Visual check PDF halaman 217: lema \"rameung, ameung\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "راميوڠ, اميوڠ",
+ "halaman": {
+  "mulai": 217.0,
+  "selesai": 217.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "rameung, ameung a remang-remang,             (jeuneurob), cerocok, bendungan,",
+   "confidence": "low"
+  }
+ ]
+}

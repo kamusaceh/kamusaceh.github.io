@@ -1,0 +1,97 @@
+{
+ "id": "J1-E-B-0014",
+ "berkas": "b/bacut.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bacut",
+ "headword_verified": "bacut",
+ "search_form": "bacut",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "The scan reads the related-form list as “dit, geutut, kitut, mit, dit”; duplicate final dit is retained. OCR “khut” was corrected to visually read kitut. J1 PDF layout verification (layout_exact_or_normalized); source page 69.",
+ "jawi": "باچوت",
+ "halaman": {
+  "mulai": "69",
+  "selesai": "69"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sedikit;",
+   "confidence": "high",
+   "contoh": [
+    {
+     "example_id": "J1-EX-B-0030",
+     "example_raw": "tabri —",
+     "translation_raw": "berikanlah sedikit.",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0031",
+     "example_raw": "— tèk, — t’ieng",
+     "translation_raw": "sedikit sekali",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "true"
+    },
+    {
+     "example_id": "J1-EX-B-0032",
+     "example_raw": "pu —",
+     "translation_raw": "membuat menjadi sedikit",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0033",
+     "example_raw": "pakon h’an neupu — mantong?",
+     "translation_raw": "mengapa tidak Anda perbuat menjadi sedikit saja?",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "true"
+    }
+   ]
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P069-005",
+   "target_text": "dit",
+   "relation": "see_also",
+   "resolution_status": "unresolved_target",
+   "notes": "Source arrow/list preserved from the visually checked scan; target has not yet been matched to a verified entry."
+  },
+  {
+   "reference_id": "J1-REF-P069-006",
+   "target_text": "geutut",
+   "relation": "see_also",
+   "resolution_status": "unresolved_target",
+   "notes": "Source arrow/list preserved from the visually checked scan; target has not yet been matched to a verified entry."
+  },
+  {
+   "reference_id": "J1-REF-P069-007",
+   "target_text": "kitut",
+   "relation": "see_also",
+   "resolution_status": "unresolved_target",
+   "notes": "Source arrow/list preserved from the visually checked scan; target has not yet been matched to a verified entry."
+  },
+  {
+   "reference_id": "J1-REF-P069-008",
+   "target_text": "mit",
+   "relation": "see_also",
+   "resolution_status": "unresolved_target",
+   "notes": "Source arrow/list preserved from the visually checked scan; target has not yet been matched to a verified entry."
+  },
+  {
+   "reference_id": "J1-REF-P069-009",
+   "target_text": "dit",
+   "relation": "see_also",
+   "resolution_status": "unresolved_target",
+   "notes": "Source arrow/list preserved from the visually checked scan; target has not yet been matched to a verified entry."
+  }
+ ]
+}

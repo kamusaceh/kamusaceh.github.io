@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-A-0195",
+ "berkas": "a/amba.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "amba",
+ "headword_verified": "amba",
+ "search_form": "amba",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 44.",
+ "jawi": "امبا",
+ "halaman": {
+  "mulai": "44",
+  "selesai": "44"
+ },
+ "makna": [
+  {
+   "definition_raw": "ambar",
+   "confidence": "high"
+  }
+ ]
+}

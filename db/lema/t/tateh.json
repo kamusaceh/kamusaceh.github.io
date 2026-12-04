@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B216-0004",
+ "berkas": "t/tateh.json",
+ "volume_id": "J2",
+ "section_id": "B216",
+ "headword_original": "tateh",
+ "headword_verified": "tateh",
+ "search_form": "tateh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 393, baris 2; unit 391-400; kutipan mentah: tateh v menatih, mengajar berjalan            sekali. -   peunawa, bd tabeue, Visual check PDF halaman 393: lema \"tateh\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تاتيه",
+ "halaman": {
+  "mulai": 393.0,
+  "selesai": 393.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tateh v menatih, mengajar berjalan            sekali. -   peunawa, bd tabeue,",
+   "confidence": "low"
+  }
+ ]
+}

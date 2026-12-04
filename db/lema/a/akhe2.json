@@ -1,0 +1,36 @@
+{
+ "id": "J1-E-A-0122",
+ "berkas": "a/akhe2.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "akhe²",
+ "headword_verified": "akhe²",
+ "search_form": "akhe",
+ "homonym_no": "2",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (manual_layout_review); source page 36.",
+ "jawi": "اخي2",
+ "halaman": {
+  "mulai": "36",
+  "selesai": "36"
+ },
+ "makna": [
+  {
+   "definition_raw": "akhir, pengujung, penutup, penghabisan, terakhir",
+   "confidence": "high",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0056",
+     "example_raw": "- buleuen; - leuho; - jameun; awai -; dum jipeugah awai -; moklok -; pakon - that tateuka?",
+     "translation_raw": "akhir bulan; pengujung waktu lohor; akhir zaman; permulaan dan penghabisan, dari awal sampai akhir; bulan Jumadilawal; mengapa terlambat sekali Anda datang?",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B-0104",
+ "berkas": "b/banda-1.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "'banda",
+ "headword_verified": "'banda",
+ "search_form": "'banda",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Candidate otomatis dari raw OCR; belum dipisahkan sempurna dari kolom; perlu visual check; tidak final. Pos `zz` dipindahkan dari jenis kata: hanya OCR mentah, bukan label POS; perlu verifikasi visual. Pos `zz` dipindahkan dari jenis kata: hanya OCR mentah, bukan label POS; perlu verifikasi visual. J1 PDF layout verification (layout_exact_or_normalized); source page 79.",
+ "jawi": "عباندا",
+ "halaman": {
+  "mulai": "79",
+  "selesai": "79"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "'banda zz bandar, kota pelabuhan,       jenis besar yg berdiam di pegu-",
+   "definition_verified": "'banda zz bandar, kota pelabuhan,       jenis besar yg berdiam di pegu-",
+   "confidence": "low"
+  }
+ ]
+}

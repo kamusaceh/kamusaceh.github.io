@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B169-0174",
+ "berkas": "g/ghon-geuhon-gon.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "ghon, geuhon, gon",
+ "headword_verified": "ghon, geuhon, gon",
+ "search_form": "ghon, geuhon, gon",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 263, baris 6; kutipan mentah: ghon, geuhon, gon zz berat: h'an ek    mew - , few - terinjak, diinjak; J1 PDF layout verification (layout_exact_or_normalized); source page 263.",
+ "jawi": "غون, گيوهون, گون",
+ "halaman": {
+  "mulai": 263.0,
+  "selesai": 263.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ghon, geuhon, gon zz berat: h'an ek    mew - , few - terinjak, diinjak;",
+   "confidence": "low"
+  }
+ ]
+}

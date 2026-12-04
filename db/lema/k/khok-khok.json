@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B173-0119",
+ "berkas": "k/khok-khok.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "khok-khok",
+ "headword_verified": "khok-khok",
+ "search_form": "khok-khok",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 450, baris 33; kutipan mentah: khok-khok n suara orang batuk: mew           khuk; y khak-kliuk J1 PDF layout verification (layout_exact_or_normalized); source page 450.",
+ "jawi": "خوک-خوک",
+ "halaman": {
+  "mulai": 450.0,
+  "selesai": 450.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "khok-khok n suara orang batuk: mew           khuk; y khak-kliuk",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B196-0040",
+ "berkas": "p/puprangan.json",
+ "volume_id": "J2",
+ "section_id": "B196",
+ "headword_original": "puprangan",
+ "headword_verified": "puprangan",
+ "search_form": "puprangan",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 200, baris 4; unit 191-200; kutipan mentah: puprangan -> prang Visual check PDF halaman 200: lema \"puprangan\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤوڤراڠان",
+ "halaman": {
+  "mulai": 200.0,
+  "selesai": 200.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "puprangan -> prang",
+   "confidence": "low"
+  }
+ ]
+}

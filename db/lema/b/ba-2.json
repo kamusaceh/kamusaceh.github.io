@@ -1,0 +1,69 @@
+{
+ "id": "J1-E-B-0002",
+ "berkas": "b/ba-2.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "2ba",
+ "headword_verified": "2ba",
+ "search_form": "ba",
+ "homonym_no": "2",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Definition runs from the lower left column to the top of the right column on the same page; joined at “pemba-waan”. J1 PDF layout verification (layout_exact_or_normalized); source page 68.",
+ "jawi": "2با",
+ "halaman": {
+  "mulai": "68",
+  "selesai": "68"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "membawa, membaca; — plueng, melarikan; — teu —, terbawa; pu —, membawakan; neu —, pembawaan",
+   "confidence": "medium",
+   "contoh": [
+    {
+     "example_id": "J1-EX-B-0003",
+     "example_raw": "ta — surat nyoe bak teungku",
+     "translation_raw": "Anda bawakan surat ini kepada teungku",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "true"
+    },
+    {
+     "example_id": "J1-EX-B-0004",
+     "example_raw": "gubnyan teungoh geu — hikayat bak ureueng meukawen",
+     "translation_raw": "ia sedang membaca hikayat di tempat orang kawin",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "true"
+    },
+    {
+     "example_id": "J1-EX-B-0005",
+     "example_raw": "kitab nyan ka roh teu — sajan lôn",
+     "translation_raw": "kitab telah turut terbawa bersama saya",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "true"
+    },
+    {
+     "example_id": "J1-EX-B-0006",
+     "example_raw": "Iheueh di peukan jihue u gampông, ureueng meuladang nyang jak pu —",
+     "translation_raw": "setelah ke pasar ia menyeretnya ke kampung, peladang-pelandanglah yang telah membawanya",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "true"
+    },
+    {
+     "example_id": "J1-EX-B-0007",
+     "example_raw": "neu — lintô barô ka geupeuleumah bak wareh kawôm",
+     "translation_raw": "pembawaan pengantin laki-laki sudah diperlihatkan kepada ahli famili",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "true"
+    }
+   ]
+  }
+ ]
+}

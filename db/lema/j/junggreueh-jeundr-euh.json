@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B172-0032",
+ "berkas": "j/junggreueh-jeundr-euh.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "junggreueh, jeundr'euh",
+ "headword_verified": "junggreueh, jeundr'euh",
+ "search_form": "junggreueh, jeundr'euh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 378, baris 13; kutipan mentah: junggreueh, jeundr'euh zz tangkai-           bangkit-bangkit hal-hal yg telah J1 PDF layout verification (layout_exact_or_normalized); source page 378.",
+ "jawi": "جوڠگريويه, جيوندرعيوه",
+ "halaman": {
+  "mulai": 378.0,
+  "selesai": 378.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "junggreueh, jeundr'euh zz tangkai-           bangkit-bangkit hal-hal yg telah",
+   "confidence": "low"
+  }
+ ]
+}

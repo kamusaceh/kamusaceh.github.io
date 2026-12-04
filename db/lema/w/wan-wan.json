@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B227-0016",
+ "berkas": "w/wan-wan.json",
+ "volume_id": "J2",
+ "section_id": "B227",
+ "headword_original": "wan-wan",
+ "headword_verified": "wan-wan",
+ "search_form": "wan-wan",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 508, baris 22; unit 501-510; kutipan mentah: wan-wan v tekan, jepit, ki mende- Visual check PDF halaman 508: lema \"wan-wan\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "وان-وان",
+ "halaman": {
+  "mulai": 508.0,
+  "selesai": 508.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "wan-wan v tekan, jepit, ki mende-",
+   "confidence": "low"
+  }
+ ]
+}

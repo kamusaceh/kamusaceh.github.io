@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B200-0030",
+ "berkas": "r/reuhang.json",
+ "volume_id": "J2",
+ "section_id": "B200",
+ "headword_original": "reuhang",
+ "headword_verified": "reuhang",
+ "search_form": "reuhang",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 238, baris 38; unit 231-240; kutipan mentah: reuhang a sepat, kelat, pahit getir:        le tikoih, Empang padi sudah di- Visual check PDF halaman 238: lema \"reuhang\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ريوهاڠ",
+ "halaman": {
+  "mulai": 238.0,
+  "selesai": 238.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "reuhang a sepat, kelat, pahit getir:        le tikoih, Empang padi sudah di-",
+   "confidence": "low"
+  }
+ ]
+}

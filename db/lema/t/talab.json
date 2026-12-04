@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B213-0038",
+ "berkas": "t/talab.json",
+ "volume_id": "J2",
+ "section_id": "B213",
+ "headword_original": "talab",
+ "headword_verified": "talab",
+ "search_form": "talab",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 370, baris 8; unit 361-370; kutipan mentah: talab n pencarian, penyelidikan; men-           wan: - narit, menjawab per- Visual check PDF halaman 370: lema \"talab\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تالاب",
+ "halaman": {
+  "mulai": 370.0,
+  "selesai": 370.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "talab n pencarian, penyelidikan; men-           wan: - narit, menjawab per-",
+   "confidence": "low"
+  }
+ ]
+}

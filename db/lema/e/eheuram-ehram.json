@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0467",
+ "berkas": "e/eheuram-ehram.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "eheuram, ehram",
+ "headword_verified": "eheuram, ehram",
+ "search_form": "eheuram, ehram",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: eheuram, ehram n ihram: ija —, pakaian ihram yg dipergunakan oleh para jemaah haji J1 PDF layout verification (layout_exact_or_normalized); source page 213.",
+ "jawi": "يهيورام, يهرام",
+ "halaman": {
+  "mulai": "213",
+  "selesai": "213"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ihram: ija —, pakaian ihram yg dipergunakan oleh para jemaah haji; geu —, Mereka memakai pakaian ihram",
+   "confidence": "low"
+  }
+ ]
+}

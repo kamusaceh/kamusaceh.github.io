@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B169-0078",
+ "berkas": "g/gapu.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "gapu",
+ "headword_verified": "gapu",
+ "search_form": "gapu",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 241, baris 8; kutipan mentah: gapu zz kapur: - mew (n)tah, kapur         zzgozz duroe trieng, Tangan saya J1 PDF layout verification (layout_exact_or_normalized); source page 241.",
+ "jawi": "گاڤو",
+ "halaman": {
+  "mulai": 241.0,
+  "selesai": 241.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "gapu zz kapur: - mew (n)tah, kapur         zzgozz duroe trieng, Tangan saya",
+   "confidence": "low"
+  }
+ ]
+}

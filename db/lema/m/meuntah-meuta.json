@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B181-0008",
+ "berkas": "m/meuntah-meuta.json",
+ "volume_id": "J2",
+ "section_id": "B181",
+ "headword_original": "meuntah, meuta",
+ "headword_verified": "meuntah, meuta",
+ "search_form": "meuntah, meuta",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 43, baris 7; unit 41-50; kutipan mentah: meuntah, meuta a mentah, tidak ma-         meunyeuk       minyeuk Visual check PDF halaman 43: lema \"meuntah, meuta\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ميونتاه, ميوتا",
+ "halaman": {
+  "mulai": 43.0,
+  "selesai": 43.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "meuntah, meuta a mentah, tidak ma-         meunyeuk       minyeuk",
+   "confidence": "low"
+  }
+ ]
+}

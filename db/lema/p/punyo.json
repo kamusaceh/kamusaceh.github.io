@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B196-0036",
+ "berkas": "p/punyo.json",
+ "volume_id": "J2",
+ "section_id": "B196",
+ "headword_original": "punyo",
+ "headword_verified": "punyo",
+ "search_form": "punyo",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 199, baris 5; unit 191-200; kutipan mentah: punyo v mengumalkan, mengusut-          batu nisan kepala pusara orang Visual check PDF halaman 199: lema \"punyo\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤوڽو",
+ "halaman": {
+  "mulai": 199.0,
+  "selesai": 199.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "punyo v mengumalkan, mengusut-          batu nisan kepala pusara orang",
+   "confidence": "low"
+  }
+ ]
+}

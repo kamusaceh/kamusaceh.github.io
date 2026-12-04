@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B219-0019",
+ "berkas": "t/tika-tingka-ingka-eungka.json",
+ "volume_id": "J2",
+ "section_id": "B219",
+ "headword_original": "tika, tingka, ingka, eungka",
+ "headword_verified": "tika, tingka, ingka, eungka",
+ "search_form": "tika, tingka, ingka, eungka",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 428, baris 19; unit 421-430; kutipan mentah: tika, tingka, ingka, eungka n tikar;           tilam tempat duduk atau balai- Visual check PDF halaman 428: lema \"tika, tingka, ingka, eungka\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تيکا, تيڠکا, يڠکا, يوڠکا",
+ "halaman": {
+  "mulai": 428.0,
+  "selesai": 428.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tika, tingka, ingka, eungka n tikar;           tilam tempat duduk atau balai-",
+   "confidence": "low"
+  }
+ ]
+}

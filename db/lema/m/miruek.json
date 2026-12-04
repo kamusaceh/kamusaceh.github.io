@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B182-0015",
+ "berkas": "m/miruek.json",
+ "volume_id": "J2",
+ "section_id": "B182",
+ "headword_original": "miruek",
+ "headword_verified": "miruek",
+ "search_form": "miruek",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 53, baris 36; unit 51-60; kutipan mentah: miruek n sj tanaman panjat, daunnya     khe; meureubông-, mulai tumbuh Visual check PDF halaman 53: lema \"miruek\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ميرويک",
+ "halaman": {
+  "mulai": 53.0,
+  "selesai": 53.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "miruek n sj tanaman panjat, daunnya     khe; meureubông-, mulai tumbuh",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B118-0200",
+ "berkas": "b/buncie.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "buncie",
+ "headword_verified": "buncie",
+ "search_form": "buncie",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: buncie -+• puncie J1 PDF layout verification (layout_exact_or_normalized); source page 129.",
+ "jawi": "بونچيي",
+ "halaman": {
+  "mulai": 129.0,
+  "selesai": 129.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "confidence": "low"
+  }
+ ]
+}

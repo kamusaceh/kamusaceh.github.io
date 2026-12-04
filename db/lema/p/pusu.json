@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B197-0009",
+ "berkas": "p/pusu.json",
+ "volume_id": "J2",
+ "section_id": "B197",
+ "headword_original": "pusu",
+ "headword_verified": "pusu",
+ "search_form": "pusu",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 203, baris 14; unit 201-210; kutipan mentah: pusu n busut, sarang semut di ta-       terputar; bakông teu-, tembakau Visual check PDF halaman 203: lema \"pusu\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤوسو",
+ "halaman": {
+  "mulai": 203.0,
+  "selesai": 203.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pusu n busut, sarang semut di ta-       terputar; bakông teu-, tembakau",
+   "confidence": "low"
+  }
+ ]
+}

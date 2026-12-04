@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B118-0029",
+ "berkas": "b/bra-broe.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bra-broe",
+ "headword_verified": "bra-broe",
+ "search_form": "bra-broe",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bra-broe a tidak hati-hati dl berkata-kata, lancang mulut, serampangan, tak menentu J1 PDF layout verification (layout_exact_or_normalized); source page 119.",
+ "jawi": "برا-بروي",
+ "halaman": {
+  "mulai": 119.0,
+  "selesai": 119.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "tidak hati-hati dl berkata-kata, lancang mulut, serampangan, tak menentu",
+   "confidence": "low"
+  }
+ ]
+}

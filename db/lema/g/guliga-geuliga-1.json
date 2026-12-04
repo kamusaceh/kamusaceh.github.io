@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B170-0046",
+ "berkas": "g/guliga-geuliga-1.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "guliga, geuliga",
+ "headword_verified": "guliga, geuliga",
+ "search_form": "guliga, geuliga",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 284, baris 27; kutipan mentah: guliga, geuliga v berusaha mencapai J1 PDF layout verification (layout_exact_or_normalized); source page 284.",
+ "jawi": "گوليگا, گيوليگا",
+ "halaman": {
+  "mulai": 284.0,
+  "selesai": 284.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "guliga, geuliga v berusaha mencapai",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

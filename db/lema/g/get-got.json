@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B169-0097",
+ "berkas": "g/get-got.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "get, got",
+ "headword_verified": "get, got",
+ "search_form": "get, got",
+ "part_of_speech": "adv",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 247, baris 8; kutipan mentah: get, got adv baik, bagus, baiklah:       mew — (seumeugot), melakukan J1 PDF layout verification (layout_exact_or_normalized); source page 247.",
+ "jawi": "گيت, گوت",
+ "halaman": {
+  "mulai": 247.0,
+  "selesai": 247.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "get, got adv baik, bagus, baiklah:       mew — (seumeugot), melakukan",
+   "label": "adv",
+   "confidence": "low"
+  }
+ ]
+}

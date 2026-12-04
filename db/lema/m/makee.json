@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B178-0026",
+ "berkas": "m/makee.json",
+ "volume_id": "J2",
+ "section_id": "B178",
+ "headword_original": "makee",
+ "headword_verified": "makee",
+ "search_form": "makee",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 13, baris 41; batch evaluasi 10 halaman; kutipan mentah: makee -> mako. Visual check PDF halaman 13: lema \"makee\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ماکيي",
+ "halaman": {
+  "mulai": 13.0,
+  "selesai": 13.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "makee -> mako.",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B193-0021",
+ "berkas": "p/pileue.json",
+ "volume_id": "J2",
+ "section_id": "B193",
+ "headword_original": "pileue",
+ "headword_verified": "pileue",
+ "search_form": "pileue",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 167, baris 15; unit 161-170; kutipan mentah: pileue a merana kembali (ump orang        suatu; mu-,         dipegang sambil Visual check PDF halaman 167: lema \"pileue\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤيليوي",
+ "halaman": {
+  "mulai": 167.0,
+  "selesai": 167.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pileue a merana kembali (ump orang        suatu; mu-,         dipegang sambil",
+   "confidence": "low"
+  }
+ ]
+}

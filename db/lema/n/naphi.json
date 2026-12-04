@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B184-0023",
+ "berkas": "n/naphi.json",
+ "volume_id": "J2",
+ "section_id": "B184",
+ "headword_original": "naphi",
+ "headword_verified": "naphi",
+ "search_form": "naphi",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 75, baris 32; unit 71-80; kutipan mentah: naphi n nafi, napi, penidakan, pe-             sekali perilaku orang itu Visual check PDF halaman 75: lema \"naphi\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "نافي",
+ "halaman": {
+  "mulai": 75.0,
+  "selesai": 75.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "naphi n nafi, napi, penidakan, pe-             sekali perilaku orang itu",
+   "confidence": "low"
+  }
+ ]
+}

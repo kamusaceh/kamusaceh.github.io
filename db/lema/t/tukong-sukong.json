@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B222-0010",
+ "berkas": "t/tukong-sukong.json",
+ "volume_id": "J2",
+ "section_id": "B222",
+ "headword_original": "tukong, sukong",
+ "headword_verified": "tukong, sukong",
+ "search_form": "tukong, sukong",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 453, baris 26; unit 451-460; kutipan mentah: tukong, sukong n sukong, penyokong            sar di kapal Malem Dagang; - mu- Visual check PDF halaman 453: lema \"tukong, sukong\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "توکوڠ, سوکوڠ",
+ "halaman": {
+  "mulai": 453.0,
+  "selesai": 453.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tukong, sukong n sukong, penyokong            sar di kapal Malem Dagang; - mu-",
+   "confidence": "low"
+  }
+ ]
+}

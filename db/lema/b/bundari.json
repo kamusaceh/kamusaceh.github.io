@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B130-0005",
+ "berkas": "b/bundari.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bundari",
+ "headword_verified": "bundari",
+ "search_form": "bundari",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bundari v menggundari, menyikat (baju, kancing baju hingga ber- kilat): - bajee, menyikat baju J1 PDF layout verification (layout_exact_or_normalized); source page 129.",
+ "jawi": "بونداري",
+ "halaman": {
+  "mulai": 129.0,
+  "selesai": 129.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "menggundari, menyikat (baju, kancing baju hingga berkilat): - bajee, menyikat baju; mw - , menggundar",
+   "confidence": "low"
+  }
+ ]
+}

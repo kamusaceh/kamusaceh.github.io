@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B207-0002",
+ "berkas": "s/seue.json",
+ "volume_id": "J2",
+ "section_id": "B207",
+ "headword_original": "seuè",
+ "headword_verified": "seuè",
+ "search_form": "seuè",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 301, baris 4; unit 301-310; kutipan mentah: seuè    a meuseue banyak sekali: le Visual check PDF halaman 301: lema \"seuè\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيوي",
+ "halaman": {
+  "mulai": 301.0,
+  "selesai": 301.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "seuè    a meuseue banyak sekali: le",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B210-0049",
+ "berkas": "s/soidi.json",
+ "volume_id": "J2",
+ "section_id": "B210",
+ "headword_original": "soidi",
+ "headword_verified": "soidi",
+ "search_form": "soidi",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 339, baris 4; unit 331-340; kutipan mentah: soidi n tuan, majikan * soida, soi-        pu tông takue ngon pha, Ia men- Visual check PDF halaman 339: lema \"soidi\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سويدي",
+ "halaman": {
+  "mulai": 339.0,
+  "selesai": 339.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "soidi n tuan, majikan * soida, soi-        pu tông takue ngon pha, Ia men-",
+   "confidence": "low"
+  }
+ ]
+}

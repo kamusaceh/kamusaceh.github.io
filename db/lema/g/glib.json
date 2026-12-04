@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B169-0199",
+ "berkas": "g/glib.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "glib",
+ "headword_verified": "glib",
+ "search_form": "glib",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 270, baris 8; kutipan mentah: glib v mengamat-amati, memandang,                yg berwarna lebih keruh dp yg J1 PDF layout verification (layout_exact_or_normalized); source page 270.",
+ "jawi": "گليب",
+ "halaman": {
+  "mulai": 270.0,
+  "selesai": 270.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "glib v mengamat-amati, memandang,                yg berwarna lebih keruh dp yg",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

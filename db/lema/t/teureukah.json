@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B218-0024",
+ "berkas": "t/teureukah.json",
+ "volume_id": "J2",
+ "section_id": "B218",
+ "headword_original": "teureukah",
+ "headword_verified": "teureukah",
+ "search_form": "teureukah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 418, baris 39; unit 411-420; kutipan mentah: teureukah -> teureukaih                 teureutib (Ar tartib) a tertib; ke- Visual check PDF halaman 418: lema \"teureukah\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تيوريوکاه",
+ "halaman": {
+  "mulai": 418.0,
+  "selesai": 418.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "teureukah -> teureukaih                 teureutib (Ar tartib) a tertib; ke-",
+   "confidence": "low"
+  }
+ ]
+}

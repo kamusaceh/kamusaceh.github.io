@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B170-0039",
+ "berkas": "g/gudang.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "gudang",
+ "headword_verified": "gudang",
+ "search_form": "gudang",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 283, baris 14; kutipan mentah: gudang zz gudang: - w, pineung, gu-            utk keperluan memandikan jena- J1 PDF layout verification (layout_exact_or_normalized); source page 283.",
+ "jawi": "گوداڠ",
+ "halaman": {
+  "mulai": 283.0,
+  "selesai": 283.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "gudang zz gudang: - w, pineung, gu-            utk keperluan memandikan jena-",
+   "confidence": "low"
+  }
+ ]
+}

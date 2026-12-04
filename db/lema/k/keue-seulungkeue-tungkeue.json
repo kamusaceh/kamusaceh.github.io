@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B218-0005",
+ "berkas": "k/keue-seulungkeue-tungkeue.json",
+ "volume_id": "J2",
+ "section_id": "B218",
+ "headword_original": "keue, seulungkeue, tungkeue",
+ "headword_verified": "keue, seulungkeue, tungkeue",
+ "search_form": "keue, seulungkeue, tungkeue",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 412, baris 45; unit 411-420; kutipan mentah: keue, seulungkeue, tungkeue -> Visual check PDF halaman 412: lema \"keue, seulungkeue, tungkeue\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "کيوي, سيولوڠکيوي, توڠکيوي",
+ "halaman": {
+  "mulai": 412.0,
+  "selesai": 412.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "keue, seulungkeue, tungkeue ->",
+   "confidence": "low"
+  }
+ ]
+}

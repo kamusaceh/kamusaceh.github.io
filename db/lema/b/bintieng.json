@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B98-0179",
+ "berkas": "b/bintieng.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bintieng",
+ "headword_verified": "bintieng",
+ "search_form": "bintieng",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; Evidence: bintieng, zz uleue -, sj ular yg tidak berbisa POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 110.",
+ "jawi": "بينتييڠ",
+ "halaman": {
+  "mulai": "110",
+  "selesai": "110"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "uleue -, sj ular yg tidak berbisa",
+   "confidence": "medium"
+  }
+ ]
+}

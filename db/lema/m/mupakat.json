@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B183-0025",
+ "berkas": "m/mupakat.json",
+ "volume_id": "J2",
+ "section_id": "B183",
+ "headword_original": "mupakat",
+ "headword_verified": "mupakat",
+ "search_form": "mupakat",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 65, baris 6; unit 61-70; kutipan mentah: mupakat -> pakat Visual check PDF halaman 65: lema \"mupakat\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "موڤاکات",
+ "halaman": {
+  "mulai": 65.0,
+  "selesai": 65.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "mupakat -> pakat",
+   "confidence": "low"
+  }
+ ]
+}

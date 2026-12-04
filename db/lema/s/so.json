@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B210-0042",
+ "berkas": "s/so.json",
+ "volume_id": "J2",
+ "section_id": "B210",
+ "headword_original": "so",
+ "headword_verified": "so",
+ "search_form": "so",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 337, baris 35; unit 331-340; kutipan mentah: so v - , bergerak atau menyusup               nya. - mok, menaruh berbagai Visual check PDF halaman 337: lema \"so\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سو",
+ "halaman": {
+  "mulai": 337.0,
+  "selesai": 337.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "so v - , bergerak atau menyusup               nya. - mok, menaruh berbagai",
+   "confidence": "low"
+  }
+ ]
+}

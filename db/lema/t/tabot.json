@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B213-0009",
+ "berkas": "t/tabot.json",
+ "volume_id": "J2",
+ "section_id": "B213",
+ "headword_original": "tabot",
+ "headword_verified": "tabot",
+ "search_form": "tabot",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 362, baris 22; unit 361-370; kutipan mentah: tabot n, tabut, peti, peti jenazah,         kan tangan utk menerima se- Visual check PDF halaman 362: lema \"tabot\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تابوت",
+ "halaman": {
+  "mulai": 362.0,
+  "selesai": 362.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tabot n, tabut, peti, peti jenazah,         kan tangan utk menerima se-",
+   "confidence": "low"
+  }
+ ]
+}

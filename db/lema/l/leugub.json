@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B175-0083",
+ "berkas": "l/leugub.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "leugub",
+ "headword_verified": "leugub",
+ "search_form": "leugub",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 543, baris 9; kutipan mentah: leugub zz bunyi pukulan mendebup: J1 PDF layout verification (layout_exact_or_normalized); source page 543.",
+ "jawi": "ليوگوب",
+ "halaman": {
+  "mulai": 543.0,
+  "selesai": 543.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "leugub zz bunyi pukulan mendebup:",
+   "confidence": "low"
+  }
+ ]
+}

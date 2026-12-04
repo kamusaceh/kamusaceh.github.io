@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B182-0037",
+ "berkas": "m/moseulihat-meuseulihat.json",
+ "volume_id": "J2",
+ "section_id": "B182",
+ "headword_original": "moseulihat, meuseulihat",
+ "headword_verified": "moseulihat, meuseulihat",
+ "search_form": "moseulihat, meuseulihat",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 57, baris 16; unit 51-60; kutipan mentah: moseulihat, meuseulihat n muslihat,        metrum rajaz di sastra Aceh; Visual check PDF halaman 57: lema \"moseulihat, meuseulihat\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "موسيوليهات, ميوسيوليهات",
+ "halaman": {
+  "mulai": 57.0,
+  "selesai": 57.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "moseulihat, meuseulihat n muslihat,        metrum rajaz di sastra Aceh;",
+   "confidence": "low"
+  }
+ ]
+}

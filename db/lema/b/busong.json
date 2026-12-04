@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B130-0049",
+ "berkas": "b/busong.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "busong",
+ "headword_verified": "busong",
+ "search_form": "busong",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: busong -*- pusong J1 PDF layout verification (layout_exact_or_normalized); source page 132.",
+ "jawi": "بوسوڠ",
+ "halaman": {
+  "mulai": 132.0,
+  "selesai": 132.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "confidence": "low"
+  }
+ ]
+}

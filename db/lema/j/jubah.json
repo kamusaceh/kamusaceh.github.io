@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B172-0014",
+ "berkas": "j/jubah.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "jubah",
+ "headword_verified": "jubah",
+ "search_form": "jubah",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 374, baris 13; kutipan mentah: jubah n kuta Jedah: cicem -, sj bu-        tumbuh beguk di leher! sabab J1 PDF layout verification (layout_exact_or_normalized); source page 374.",
+ "jawi": "جوباه",
+ "halaman": {
+  "mulai": 374.0,
+  "selesai": 374.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "jubah n kuta Jedah: cicem -, sj bu-        tumbuh beguk di leher! sabab",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

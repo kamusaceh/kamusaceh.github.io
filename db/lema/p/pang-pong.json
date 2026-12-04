@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B188-0019",
+ "berkas": "p/pang-pong.json",
+ "volume_id": "J2",
+ "section_id": "B188",
+ "headword_original": "pang-pong",
+ "headword_verified": "pang-pong",
+ "search_form": "pang-pong",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 115, baris 32; unit 111-120; kutipan mentah: pang-pong n tiruan bunyi pukulan;        (oleh raja): teu -, terpanggil, di- Visual check PDF halaman 115: lema \"pang-pong\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤاڠ-ڤوڠ",
+ "halaman": {
+  "mulai": 115.0,
+  "selesai": 115.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pang-pong n tiruan bunyi pukulan;        (oleh raja): teu -, terpanggil, di-",
+   "confidence": "low"
+  }
+ ]
+}

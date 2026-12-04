@@ -1,0 +1,34 @@
+{
+ "id": "J1-E-A-0347",
+ "berkas": "a/arong.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "Arong",
+ "headword_verified": "Arong",
+ "search_form": "arong",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Definisi aron halaman 58 berlanjut di paling atas kolom kiri halaman ini: ‘arang tempurung dan arang cemara, semakin lama semakin keras nyalanya ...’; kelanjutan itu merupakan akhir contoh aron, bukan headword baru. J1 PDF layout verification (layout_exact_or_normalized); source page 59.",
+ "jawi": "اروڠ",
+ "halaman": {
+  "mulai": "59",
+  "selesai": "59"
+ },
+ "makna": [
+  {
+   "definition_raw": "mengarungi, melintasi, melewati, menyeberangi: meunyo tajak bak gunong nyan payah ta arong krueng, kalau kita pergi ke gunung itu kita harus menyeberangi sungai; soe keumeung arong uteuen rimba nyan? siapa yg akan melintasi hutan rimba itu? lon arong nyawong lon jak tueng gata, saya mempertaruhkan nyawa menjemput Anda.",
+   "confidence": "medium"
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P059-001",
+   "target_text": "jeumeurang",
+   "relation": "see_also",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 59; target belum dicocokkan."
+  }
+ ]
+}

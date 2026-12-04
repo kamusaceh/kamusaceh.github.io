@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B171-0109",
+ "berkas": "j/jaromudi.json",
+ "volume_id": "J1",
+ "section_id": "B171",
+ "headword_original": "jaromudi",
+ "headword_verified": "jaromudi",
+ "search_form": "jaromudi",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 357, baris 7; kutipan mentah: jaromudi zz jummudi, -*- jeuragan,             itu ash (bukan bastaran), fz'mw, J1 PDF layout verification (layout_exact_or_normalized); source page 357.",
+ "jawi": "جارومودي",
+ "halaman": {
+  "mulai": 357.0,
+  "selesai": 357.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "jaromudi zz jummudi, -*- jeuragan,             itu ash (bukan bastaran), fz'mw,",
+   "confidence": "low"
+  }
+ ]
+}

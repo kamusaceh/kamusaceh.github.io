@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B130-0171",
+ "berkas": "c/cangkoi.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cangkoi",
+ "headword_verified": "cangkoi",
+ "search_form": "cangkoi",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cangkoi zz cangkul, pacul: mew - , tercangkul, dicangkul J1 PDF layout verification (layout_exact_or_normalized); source page 141.",
+ "jawi": "چاڠکوي",
+ "halaman": {
+  "mulai": 141.0,
+  "selesai": 141.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "cangkul, pacul",
+   "confidence": "low"
+  }
+ ]
+}

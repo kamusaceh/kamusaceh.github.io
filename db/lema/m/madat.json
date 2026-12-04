@@ -1,0 +1,27 @@
+{
+ "id": "J2-E-B177-0007",
+ "berkas": "m/madat.json",
+ "volume_id": "J2",
+ "section_id": "B177",
+ "headword_original": "madat",
+ "headword_verified": "madat",
+ "search_form": "madat",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat hasil evaluasi OCR dua kolom halaman 10, baris 25; kutipan mentah: maca Allah, masya Allah apa yg dike-  madat n madat, candu yg dicampur Visual check PDF halaman 10: lema madat, kelas kata n, definisi, dan contoh terbaca jelas; batas entri tepat sebelum macam.",
+ "jawi": "مادات",
+ "halaman": {
+  "mulai": 10.0,
+  "selesai": 10.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "maca Allah, masya Allah apa yg dike-  madat  n madat, candu yg dicampur",
+   "label": "n",
+   "confidence": "medium"
+  }
+ ]
+}

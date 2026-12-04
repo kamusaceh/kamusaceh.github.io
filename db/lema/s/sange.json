@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B205-0057",
+ "berkas": "s/sange.json",
+ "volume_id": "J2",
+ "section_id": "B205",
+ "headword_original": "sange",
+ "headword_verified": "sange",
+ "search_form": "sange",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 288, baris 41; unit 281-290; kutipan mentah: sange n sj tudung saji utk menutup Visual check PDF halaman 288: lema \"sange\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ساڠي",
+ "halaman": {
+  "mulai": 288.0,
+  "selesai": 288.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sange n sj tudung saji utk menutup",
+   "confidence": "low"
+  }
+ ]
+}

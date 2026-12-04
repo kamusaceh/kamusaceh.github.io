@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B220-0024",
+ "berkas": "t/toe.json",
+ "volume_id": "J2",
+ "section_id": "B220",
+ "headword_original": "toe",
+ "headword_verified": "toe",
+ "search_form": "toe",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 438, baris 19; unit 431-440; kutipan mentah: toe a dekat, hampir, rapat, sekeluar-      ayah gata? Yg manakah ayah Visual check PDF halaman 438: lema \"toe\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "توي",
+ "halaman": {
+  "mulai": 438.0,
+  "selesai": 438.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "toe a dekat, hampir, rapat, sekeluar-      ayah gata? Yg manakah ayah",
+   "confidence": "low"
+  }
+ ]
+}

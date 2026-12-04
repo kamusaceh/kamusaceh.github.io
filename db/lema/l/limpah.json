@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B175-0183",
+ "berkas": "l/limpah.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "limpah",
+ "headword_verified": "limpah",
+ "search_form": "limpah",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 568, baris 16; kutipan mentah: limpah v melimpah, meluap, kermah-           buang air, terpercik ke atas orang. J1 PDF layout verification (layout_exact_or_normalized); source page 568.",
+ "jawi": "ليمڤاه",
+ "halaman": {
+  "mulai": 568.0,
+  "selesai": 568.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "limpah v melimpah, meluap, kermah-           buang air, terpercik ke atas orang.",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

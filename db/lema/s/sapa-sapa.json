@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B206-0017",
+ "berkas": "s/sapa-sapa.json",
+ "volume_id": "J2",
+ "section_id": "B206",
+ "headword_original": "sapa-sapa",
+ "headword_verified": "sapa-sapa",
+ "search_form": "sapa-sapa",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 292, baris 47; unit 291-300; kutipan mentah: sapa-sapa —> saphan-sapha Visual check PDF halaman 292: lema \"sapa-sapa\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ساڤا-ساڤا",
+ "halaman": {
+  "mulai": 292.0,
+  "selesai": 292.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sapa-sapa —> saphan-sapha",
+   "confidence": "low"
+  }
+ ]
+}

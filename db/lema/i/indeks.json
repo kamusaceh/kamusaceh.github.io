@@ -1,0 +1,504 @@
+[
+ {
+  "id": "J2-E-B211-0017",
+  "kata": "i",
+  "berkas": "i.json"
+ },
+ {
+  "id": "J1-E-B174-0152",
+  "kata": "Iamat",
+  "berkas": "iamat.json"
+ },
+ {
+  "id": "J1-E-B175-0025",
+  "kata": "Iaraih",
+  "berkas": "iaraih.json",
+  "jenis": "n"
+ },
+ {
+  "id": "J1-E-B171-0007",
+  "kata": "ib-ib, meuib-ib",
+  "berkas": "ib-ib-meuib-ib.json",
+  "jenis": "v"
+ },
+ {
+  "id": "J1-E-B171-0008",
+  "kata": "ibadat, 'ibadat",
+  "berkas": "ibadat-ibadat.json",
+  "jenis": "n"
+ },
+ {
+  "id": "J1-E-B171-0010",
+  "kata": "ibarat, 'ibarat",
+  "berkas": "ibarat-ibarat.json",
+  "jenis": "n"
+ },
+ {
+  "id": "J1-E-B171-0009",
+  "kata": "iboih",
+  "berkas": "iboih.json",
+  "jenis": "n"
+ },
+ {
+  "id": "J1-E-B171-0011",
+  "kata": "ibu",
+  "berkas": "ibu.json"
+ },
+ {
+  "id": "J1-E-B171-0012",
+  "kata": "icarah",
+  "berkas": "icarah.json"
+ },
+ {
+  "id": "J1-E-B171-0013",
+  "kata": "icarat, icarah, isarat",
+  "berkas": "icarat-icarah-isarat.json",
+  "jenis": "n"
+ },
+ {
+  "id": "J1-E-B171-0014",
+  "kata": "'icha",
+  "berkas": "icha.json",
+  "jenis": "n"
+ },
+ {
+  "id": "J1-E-B176-0010",
+  "kata": "Id",
+  "berkas": "id.json",
+  "jenis": "a"
+ },
+ {
+  "id": "J1-E-B171-0015",
+  "kata": "'idah",
+  "berkas": "idah.json"
+ },
+ {
+  "id": "J1-E-B171-0016",
+  "kata": "idaidan",
+  "berkas": "idaidan.json"
+ },
+ {
+  "id": "J1-E-B171-0017",
+  "kata": "idan-idan",
+  "berkas": "idan-idan.json",
+  "jenis": "a"
+ },
+ {
+  "id": "J1-E-B171-0018",
+  "kata": "idin",
+  "berkas": "idin.json"
+ },
+ {
+  "id": "J1-E-B176-0015",
+  "kata": "Idl6mat",
+  "berkas": "idl6mat.json"
+ },
+ {
+  "id": "J1-E-B171-0019",
+  "kata": "'ie-'ie",
+  "berkas": "ie-ie.json"
+ },
+ {
+  "id": "J1-E-B171-0020",
+  "kata": "ierupa",
+  "berkas": "ierupa.json",
+  "jenis": "n"
+ },
+ {
+  "id": "J1-E-B171-0022",
+  "kata": "iet",
+  "berkas": "iet-1.json",
+  "jenis": "n",
+  "homonim": 1
+ },
+ {
+  "id": "J1-E-B171-0023",
+  "kata": "'iet",
+  "berkas": "iet-2.json",
+  "jenis": "n",
+  "homonim": 2
+ },
+ {
+  "id": "J1-E-B169-0100",
+  "kata": "Igeudong",
+  "berkas": "igeudong.json"
+ },
+ {
+  "id": "J1-E-B171-0025",
+  "kata": "igiek-igien",
+  "berkas": "igiek-igien.json"
+ },
+ {
+  "id": "J1-E-B171-0026",
+  "kata": "igien",
+  "berkas": "igien.json",
+  "jenis": "a"
+ },
+ {
+  "id": "J1-E-B170-0038",
+  "kata": "Iguci",
+  "berkas": "iguci.json",
+  "jenis": "n"
+ },
+ {
+  "id": "J1-E-B170-0149",
+  "kata": "Ihisab",
+  "berkas": "ihisab.json",
+  "jenis": "v"
+ },
+ {
+  "id": "J1-STG-G-W084",
+  "kata": "ija",
+  "berkas": "ija-1.json",
+  "homonim": 1
+ },
+ {
+  "id": "J1-STG-G-W127",
+  "kata": "ija",
+  "berkas": "ija-2.json",
+  "homonim": 2
+ },
+ {
+  "id": "J1-E-B171-0027",
+  "kata": "ijo, hijo",
+  "berkas": "ijo-hijo.json",
+  "jenis": "n"
+ },
+ {
+  "id": "J1-E-B171-0028",
+  "kata": "ikai",
+  "berkas": "ikai.json",
+  "jenis": "n"
+ },
+ {
+  "id": "J1-STG-G-W139",
+  "kata": "ikan",
+  "berkas": "ikan.json"
+ },
+ {
+  "id": "J1-E-B171-0031",
+  "kata": "ikot",
+  "berkas": "ikot.json",
+  "jenis": "v"
+ },
+ {
+  "id": "J1-E-B171-0032",
+  "kata": "iku",
+  "berkas": "iku.json"
+ },
+ {
+  "id": "J1-E-B171-0029",
+  "kata": "ila, hfla",
+  "berkas": "ila-hfla.json",
+  "jenis": "v"
+ },
+ {
+  "id": "J1-E-B171-0030",
+  "kata": "ileh",
+  "berkas": "ileh.json"
+ },
+ {
+  "id": "J2-E-B177-0006",
+  "kata": "inadang",
+  "berkas": "inadang.json",
+  "jenis": "n"
+ },
+ {
+  "id": "J1-E-B171-0034",
+  "kata": "inanya, anianya",
+  "berkas": "inanya-anianya.json"
+ },
+ {
+  "id": "J1-E-B171-0035",
+  "kata": "indra",
+  "berkas": "indra.json"
+ },
+ {
+  "id": "J1-E-B171-0036",
+  "kata": "inga-inga",
+  "berkas": "inga-inga.json",
+  "jenis": "a"
+ },
+ {
+  "id": "J1-E-B171-0037",
+  "kata": "ingat",
+  "berkas": "ingat.json",
+  "jenis": "v"
+ },
+ {
+  "id": "J1-E-B171-0038",
+  "kata": "ingkhoe",
+  "berkas": "ingkhoe.json"
+ },
+ {
+  "id": "J1-E-B171-0039",
+  "kata": "ingoih",
+  "berkas": "ingoih.json"
+ },
+ {
+  "id": "J1-E-B171-0040",
+  "kata": "iniem",
+  "berkas": "iniem.json"
+ },
+ {
+  "id": "J1-E-B171-0041",
+  "kata": "inong",
+  "berkas": "inong.json"
+ },
+ {
+  "id": "J1-E-B171-0045",
+  "kata": "ip'ok",
+  "berkas": "ip-ok.json"
+ },
+ {
+  "id": "J1-E-B171-0043",
+  "kata": "ipek",
+  "berkas": "ipek.json"
+ },
+ {
+  "id": "J2-E-B192-0049",
+  "kata": "Ipeutua",
+  "berkas": "ipeutua.json"
+ },
+ {
+  "id": "J2-E-B194-0035",
+  "kata": "Ipo",
+  "berkas": "ipo.json"
+ },
+ {
+  "id": "J1-E-B171-0046",
+  "kata": "ipoh",
+  "berkas": "ipoh.json",
+  "jenis": "n"
+ },
+ {
+  "id": "J1-E-B171-0044",
+  "kata": "ipok",
+  "berkas": "ipok.json"
+ },
+ {
+  "id": "J2-E-B198-0020",
+  "kata": "ïramah, ramaili",
+  "berkas": "iramah-ramaili.json"
+ },
+ {
+  "id": "J2-E-B199-0003",
+  "kata": "Iranggong",
+  "berkas": "iranggong.json"
+ },
+ {
+  "id": "J2-E-B199-0019",
+  "kata": "Irasa",
+  "berkas": "irasa.json"
+ },
+ {
+  "id": "J1-E-B171-0051",
+  "kata": "ireng",
+  "berkas": "ireng.json",
+  "jenis": "v"
+ },
+ {
+  "id": "J2-E-B200-0016",
+  "kata": "Ireuban",
+  "berkas": "ireuban.json"
+ },
+ {
+  "id": "J1-E-B171-0053",
+  "kata": "ireuen",
+  "berkas": "ireuen.json"
+ },
+ {
+  "id": "J1-E-B171-0054",
+  "kata": "ireuen, ireuen-ieuen",
+  "berkas": "ireuen-ireuen-ieuen.json",
+  "jenis": "v"
+ },
+ {
+  "id": "J2-E-B201-0030",
+  "kata": "Ireuyeue, rieue",
+  "berkas": "ireuyeue-rieue.json"
+ },
+ {
+  "id": "J2-E-B202-0013",
+  "kata": "ïrimbaih",
+  "berkas": "irimbaih.json"
+ },
+ {
+  "id": "J2-E-B202-0038",
+  "kata": "ïroe",
+  "berkas": "iroe.json"
+ },
+ {
+  "id": "J2-E-B203-0001",
+  "kata": "Irom",
+  "berkas": "irom.json"
+ },
+ {
+  "id": "J2-E-B203-0033",
+  "kata": "Irumpet",
+  "berkas": "irumpet.json"
+ },
+ {
+  "id": "J1-E-B171-0055",
+  "kata": "is'et, is'ot, is'euet",
+  "berkas": "is-et-is-ot-is-euet.json",
+  "jenis": "v"
+ },
+ {
+  "id": "J2-E-B209-0026",
+  "kata": "Is'ie",
+  "berkas": "is-ie.json"
+ },
+ {
+  "id": "J2-E-B204-0046",
+  "kata": "Isa'i",
+  "berkas": "isa-i.json"
+ },
+ {
+  "id": "J2-E-B204-0025",
+  "kata": "Isabo",
+  "berkas": "isabo.json"
+ },
+ {
+  "id": "J2-E-B204-0028",
+  "kata": "Isabong",
+  "berkas": "isabong.json"
+ },
+ {
+  "id": "J1-E-B171-0052",
+  "kata": "isak",
+  "berkas": "isak.json"
+ },
+ {
+  "id": "J2-E-B205-0008",
+  "kata": "Isalang",
+  "berkas": "isalang.json"
+ },
+ {
+  "id": "J2-E-B206-0013",
+  "kata": "Isapha",
+  "berkas": "isapha.json"
+ },
+ {
+  "id": "J2-E-B206-0032",
+  "kata": "Isari",
+  "berkas": "isari.json"
+ },
+ {
+  "id": "J2-E-B206-0048",
+  "kata": "Isawo",
+  "berkas": "isawo.json"
+ },
+ {
+  "id": "J2-E-B206-0061",
+  "kata": "Iseu",
+  "berkas": "iseu.json"
+ },
+ {
+  "id": "J2-E-B207-0004",
+  "kata": "Iseudoe",
+  "berkas": "iseudoe.json"
+ },
+ {
+  "id": "J2-E-B207-0008",
+  "kata": "Iseueh",
+  "berkas": "iseueh.json"
+ },
+ {
+  "id": "J1-E-B171-0057",
+  "kata": "iseueng",
+  "berkas": "iseueng.json"
+ },
+ {
+  "id": "J2-E-B207-0036",
+  "kata": "Iseulasa",
+  "berkas": "iseulasa.json"
+ },
+ {
+  "id": "J2-E-B208-0013",
+  "kata": "Iseungka",
+  "berkas": "iseungka.json"
+ },
+ {
+  "id": "J2-E-B208-0054",
+  "kata": "Iseurukan",
+  "berkas": "iseurukan.json"
+ },
+ {
+  "id": "J2-E-B208-0058",
+  "kata": "Iseurune",
+  "berkas": "iseurune.json"
+ },
+ {
+  "id": "J2-E-B209-0002",
+  "kata": "Isi",
+  "berkas": "isi.json"
+ },
+ {
+  "id": "J2-E-B209-0004",
+  "kata": "Isia",
+  "berkas": "isia.json"
+ },
+ {
+  "id": "J1-E-B171-0056",
+  "kata": "isib",
+  "berkas": "isib.json",
+  "jenis": "adv"
+ },
+ {
+  "id": "J2-E-B209-0057",
+  "kata": "Isila",
+  "berkas": "isila.json"
+ },
+ {
+  "id": "J2-E-B209-0071",
+  "kata": "Isilo",
+  "berkas": "isilo.json"
+ },
+ {
+  "id": "J2-E-B209-0080",
+  "kata": "Isimpè",
+  "berkas": "isimpe.json"
+ },
+ {
+  "id": "J2-E-B210-0053",
+  "kata": "Isom",
+  "berkas": "isom.json"
+ },
+ {
+  "id": "J2-E-B211-0014",
+  "kata": "Isri",
+  "berkas": "isri.json"
+ },
+ {
+  "id": "J2-E-B211-0022",
+  "kata": "Isroh",
+  "berkas": "isroh.json"
+ },
+ {
+  "id": "J2-E-B211-0025",
+  "kata": "Isu",
+  "berkas": "isu.json"
+ },
+ {
+  "id": "J2-E-B212-0044",
+  "kata": "Isusot",
+  "berkas": "isusot.json"
+ },
+ {
+  "id": "J2-E-B213-0013",
+  "kata": "Itago",
+  "berkas": "itago.json"
+ },
+ {
+  "id": "J1-E-B171-0058",
+  "kata": "itam, hitam",
+  "berkas": "itam-hitam.json",
+  "jenis": "a"
+ },
+ {
+  "id": "J2-E-B214-0008",
+  "kata": "Itaman",
+  "berkas": "itaman.json"
+ }
+]

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0268",
+ "berkas": "d/deue-1.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "deue",
+ "headword_verified": "deue",
+ "search_form": "deue",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: deue ... bercampur dedak; hda nyoe meu —, h'an lon bbe J1 PDF layout verification (layout_exact_or_normalized); source page 189.",
+ "jawi": "ديوي",
+ "halaman": {
+  "mulai": "189",
+  "selesai": "189"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "bercampur dedak; hda nyoe meu —, h'an lon bbe, lada ini bercampur dng buah yg belum masak, saya tidak mau membelinya",
+   "confidence": "low"
+  }
+ ]
+}

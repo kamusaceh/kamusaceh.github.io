@@ -1,0 +1,34 @@
+{
+ "id": "J1-E-A-0382",
+ "berkas": "a/atoran.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "atoran",
+ "headword_verified": "atoran",
+ "search_form": "atoran",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 63.",
+ "jawi": "اتوران",
+ "halaman": {
+  "mulai": "63",
+  "selesai": "63"
+ },
+ "makna": [
+  {
+   "definition_raw": "aturan, susunan, ketertiban, peraturan: — geutupeue, ret geutupat, ia mengetahui peraturan dan mengetahui jalannya. meu —, teratur, tersusun, tertib",
+   "confidence": "high",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0142",
+     "example_raw": "— geutupeue, ret geutupat",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    }
+   ]
+  }
+ ]
+}

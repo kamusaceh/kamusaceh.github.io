@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B169-0133",
+ "berkas": "g/geuneu-keunue.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "geuneu, keunue",
+ "headword_verified": "geuneu, keunue",
+ "search_form": "geuneu, keunue",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 255, baris 7; kutipan mentah: geuneu, keunue zz tumit (hanya pd      geupai v kepal: ji - bu, Ia mengepal J1 PDF layout verification (layout_exact_or_normalized); source page 255.",
+ "jawi": "گيونيو, کيونوي",
+ "halaman": {
+  "mulai": 255.0,
+  "selesai": 255.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "geuneu, keunue zz tumit (hanya pd      geupai v kepal: ji - bu, Ia mengepal",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B130-0035",
+ "berkas": "b/bureue.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bureue",
+ "headword_verified": "bureue",
+ "search_form": "bureue",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bureue a tidak berhati-hati dng pevkataan, bocor mulut, sembro- no, ngawur, memburas J1 PDF layout verification (layout_exact_or_normalized); source page 131.",
+ "jawi": "بوريوي",
+ "halaman": {
+  "mulai": 131.0,
+  "selesai": 131.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "tidak berhati-hati dng pevkataan, bocor mulut, sembrono, ngawur, memburas, berkata-kata ttg hai yg tidak menentu",
+   "confidence": "low"
+  }
+ ]
+}

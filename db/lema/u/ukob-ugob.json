@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B224-0028",
+ "berkas": "u/ukob-ugob.json",
+ "volume_id": "J2",
+ "section_id": "B224",
+ "headword_original": "ukob, ugob",
+ "headword_verified": "ukob, ugob",
+ "search_form": "ukob, ugob",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 478, baris 27; unit 471-480; kutipan mentah: ukob, ugob v mengasapi dng keme-           Ion si -, berilah seulas jeruk kpd Visual check PDF halaman 478: lema \"ukob, ugob\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "وکوب, وگوب",
+ "halaman": {
+  "mulai": 478.0,
+  "selesai": 478.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ukob, ugob v mengasapi dng keme-           Ion si -, berilah seulas jeruk kpd",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "id": "J1-E-B-0026",
+ "berkas": "b/badom-1.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "1badom",
+ "headword_verified": "1badom",
+ "search_form": "badom",
+ "homonym_no": "1",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Homonim 1; angka superskrip sumber dinormalisasi sebagai 1 pada field headword/homonim. Rujukan target belum dicocokkan. J1 PDF layout verification (manual_layout_review); source page 70.",
+ "jawi": "1بادوم",
+ "halaman": {
+  "mulai": "70",
+  "selesai": "70"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sj penyakit busung ringan atau bisul-bisul kecil berwarna merah",
+   "confidence": "high"
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P070-005",
+   "target_text": "basô",
+   "relation": "see_also",
+   "resolution_status": "unresolved_target",
+   "notes": "Source reference preserved from scan; target not yet matched to a verified entry."
+  },
+  {
+   "reference_id": "J1-REF-P070-006",
+   "target_text": "barueh",
+   "relation": "see_also",
+   "resolution_status": "unresolved_target",
+   "notes": "Source reference preserved from scan; target not yet matched to a verified entry."
+  },
+  {
+   "reference_id": "J1-REF-P070-007",
+   "target_text": "biri-biri",
+   "relation": "see_also",
+   "resolution_status": "unresolved_target",
+   "notes": "Source reference preserved from scan; target not yet matched to a verified entry."
+  }
+ ]
+}

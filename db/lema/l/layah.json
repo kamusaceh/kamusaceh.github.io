@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B175-0044",
+ "berkas": "l/layah.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "layah",
+ "headword_verified": "layah",
+ "search_form": "layah",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 533, baris 34; kutipan mentah: layah a miring: zzyeo - that, Anyam-         ga, roti): - boh mancang, menya- J1 PDF layout verification (layout_exact_or_normalized); source page 533.",
+ "jawi": "لاياه",
+ "halaman": {
+  "mulai": 533.0,
+  "selesai": 533.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "layah a miring: zzyeo - that, Anyam-         ga, roti): - boh mancang, menya-",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B204-0055",
+ "berkas": "s/sak-dak-sakdak-sadak.json",
+ "volume_id": "J2",
+ "section_id": "B204",
+ "headword_original": "sak-dak, sakdak, sadak",
+ "headword_verified": "sak-dak, sakdak, sadak",
+ "search_form": "sak-dak, sakdak, sadak",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 280, baris 37; unit 271-280; kutipan mentah: sak-dak, sakdak, sadak a tercepit, di         atas  hamzah     dng baris dua ber- Visual check PDF halaman 280: lema \"sak-dak, sakdak, sadak\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ساک-داک, ساکداک, ساداک",
+ "halaman": {
+  "mulai": 280.0,
+  "selesai": 280.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sak-dak, sakdak, sadak a tercepit, di         atas  hamzah     dng baris dua ber-",
+   "confidence": "low"
+  }
+ ]
+}

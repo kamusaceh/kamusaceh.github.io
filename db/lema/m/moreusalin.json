@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B182-0036",
+ "berkas": "m/moreusalin.json",
+ "volume_id": "J2",
+ "section_id": "B182",
+ "headword_original": "moreusalin",
+ "headword_verified": "moreusalin",
+ "search_form": "moreusalin",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 57, baris 14; unit 51-60; kutipan mentah: moreusalin n mursalin, rasul-rasul,        secara teratur membentuk baha- Visual check PDF halaman 57: lema \"moreusalin\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "موريوسالين",
+ "halaman": {
+  "mulai": 57.0,
+  "selesai": 57.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "moreusalin n mursalin, rasul-rasul,        secara teratur membentuk baha-",
+   "confidence": "low"
+  }
+ ]
+}

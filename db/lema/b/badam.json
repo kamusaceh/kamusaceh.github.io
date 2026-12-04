@@ -1,0 +1,68 @@
+{
+ "id": "J1-E-B-0019",
+ "berkas": "b/badam.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "badam",
+ "headword_verified": "badam",
+ "search_form": "badam",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "PDF 70 kolom kiri. Running head badam dan baris “atan ini” milik sambungan badai dikecualikan. Frasa dan contoh dipisahkan; scan dikonfirmasi parent. J1 PDF layout verification (layout_exact_or_normalized); source page 70.",
+ "jawi": "بادام",
+ "halaman": {
+  "mulai": "70",
+  "selesai": "70"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lamban, lambat, malas",
+   "confidence": "medium",
+   "contoh": [
+    {
+     "example_id": "J1-EX-B-0039",
+     "example_raw": "— la-goena tamubuet gata!",
+     "translation_raw": "Anda bekerja lambat sekali",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0040",
+     "example_raw": "bek tapoh meurua, — jaroeteuh,",
+     "translation_raw": "jangan Anda memukul biawak, tangan Anda akan lambar karenanya.",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0041",
+     "example_raw": "meu —,",
+     "translation_raw": "dl keadaan lamban",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0042",
+     "example_raw": "pu —,",
+     "translation_raw": "membuat menjadi lamban",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0043",
+     "example_raw": "bek tapu — droe,",
+     "translation_raw": "jangan Anda melambankan diri",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "false"
+    }
+   ]
+  }
+ ]
+}

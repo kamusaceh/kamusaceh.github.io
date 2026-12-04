@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B171-0042",
+ "berkas": "g/grupheueng.json",
+ "volume_id": "J1",
+ "section_id": "B171",
+ "headword_original": "grupheueng",
+ "headword_verified": "grupheueng",
+ "search_form": "grupheueng",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 336, baris 26; kutipan mentah: grupheueng —>gropheueng; ga-                - mangat leumah lumpoe, Mari J1 PDF layout verification (layout_exact_or_normalized); source page 336.",
+ "jawi": "گروفيويڠ",
+ "halaman": {
+  "mulai": 336.0,
+  "selesai": 336.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "grupheueng —>gropheueng; ga-                - mangat leumah lumpoe, Mari",
+   "confidence": "low"
+  }
+ ]
+}

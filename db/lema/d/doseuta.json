@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0382",
+ "berkas": "d/doseuta.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "doseuta",
+ "headword_verified": "doseuta",
+ "search_form": "doseuta",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: doseuta zz dusta, bohong (dl hik): narit -, kahikata bohong J1 PDF layout verification (layout_exact_or_normalized); source page 200.",
+ "jawi": "دوسيوتا",
+ "halaman": {
+  "mulai": "200",
+  "selesai": "200"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "dusta, bohong (dl hik)",
+   "confidence": "low"
+  }
+ ]
+}

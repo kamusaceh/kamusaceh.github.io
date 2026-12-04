@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B172-0083",
+ "berkas": "k/kalok.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "kalok",
+ "headword_verified": "kalok",
+ "search_form": "kalok",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 392, baris 26; kutipan mentah: kalok a bersengkarut, bersehmpat,            ramai sekali orang menonton (per- J1 PDF layout verification (layout_exact_or_normalized); source page 392.",
+ "jawi": "کالوک",
+ "halaman": {
+  "mulai": 392.0,
+  "selesai": 392.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kalok a bersengkarut, bersehmpat,            ramai sekali orang menonton (per-",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B173-0040",
+ "berkas": "k/koih.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "koih",
+ "headword_verified": "koih",
+ "search_form": "koih",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 428, baris 34; kutipan mentah: koih zz kawista, juga kuista sj po- J1 PDF layout verification (layout_exact_or_normalized); source page 428.",
+ "jawi": "کويه",
+ "halaman": {
+  "mulai": 428.0,
+  "selesai": 428.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "koih zz kawista, juga kuista sj po-",
+   "confidence": "low"
+  }
+ ]
+}

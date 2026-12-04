@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B202-0040",
+ "berkas": "r/roh-meuroh.json",
+ "volume_id": "J2",
+ "section_id": "B202",
+ "headword_original": "roh, meuroh",
+ "headword_verified": "roh, meuroh",
+ "search_form": "roh, meuroh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 259, baris 38; unit 251-260; kutipan mentah: roh, meuroh a seiampangan, tidak Visual check PDF halaman 259: lema \"roh, meuroh\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "روه, ميوروه",
+ "halaman": {
+  "mulai": 259.0,
+  "selesai": 259.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "roh, meuroh a seiampangan, tidak",
+   "confidence": "low"
+  }
+ ]
+}

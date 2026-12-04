@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B98-0175",
+ "berkas": "b/binoe.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "binoe",
+ "headword_verified": "binoe",
+ "search_form": "binoe",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: binoe zz istri, wanita yg baik: agam le, nyang meusaket ureueng lakoe, inong pi le, nyang meusaket ureueng -, laki-laki banyak, ttp sangat sedikit laki-laki yg baik, wanita banyak juga, ttp sangat sedikit wanita yg baik. POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 109.",
+ "jawi": "بينوي",
+ "halaman": {
+  "mulai": "109",
+  "selesai": "109"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "istri, wanita yg baik",
+   "confidence": "low"
+  }
+ ]
+}

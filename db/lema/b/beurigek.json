@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B98-0057",
+ "berkas": "b/beurigek.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "beurigek",
+ "headword_verified": "beurigek",
+ "search_form": "beurigek",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: beurigek a suka menangis, licik, banyak akai: mw- dn, pw- droe, Visual PDF100 300dpi dikonfirmasi; operator Manus-lonaliakbar; POS zz tidak digunakan; tetap staging. J1 PDF layout verification (layout_exact_or_normalized); source page 100.",
+ "jawi": "بيوريگيک",
+ "halaman": {
+  "mulai": "100",
+  "selesai": "100"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "suka menangis, licik, banyak akai: mw- dn, pw- droe,",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B192-0034",
+ "berkas": "p/peusa-peuneusa.json",
+ "volume_id": "J2",
+ "section_id": "B192",
+ "headword_original": "peusa, peuneusa",
+ "headword_verified": "peusa, peuneusa",
+ "search_form": "peusa, peuneusa",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 156, baris 19; unit 151-160; kutipan mentah: peusa, peuneusa, n bahagian alat pe- Visual check PDF halaman 156: lema \"peusa, peuneusa\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤيوسا, ڤيونيوسا",
+ "halaman": {
+  "mulai": 156.0,
+  "selesai": 156.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "peusa, peuneusa, n bahagian alat pe-",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B181-0032",
+ "berkas": "m/meuruah.json",
+ "volume_id": "J2",
+ "section_id": "B181",
+ "headword_original": "meuruah",
+ "headword_verified": "meuruah",
+ "search_form": "meuruah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 47, baris 38; unit 41-50; kutipan mentah: meuruah n marwah, kehormatan, meuseng -> mise Visual check PDF halaman 47: lema \"meuruah\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ميورواه",
+ "halaman": {
+  "mulai": 47.0,
+  "selesai": 47.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "meuruah n marwah, kehormatan, meuseng -> mise",
+   "confidence": "low"
+  }
+ ]
+}

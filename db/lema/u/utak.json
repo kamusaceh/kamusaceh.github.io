@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B226-0025",
+ "berkas": "u/utak.json",
+ "volume_id": "J2",
+ "section_id": "B226",
+ "headword_original": "utak",
+ "headword_verified": "utak",
+ "search_form": "utak",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 500, baris 30; unit 491-500; kutipan mentah: utak n otak, (dianggap bukan saja           utangnya, rumoh tiroh, aneuk Visual check PDF halaman 500: lema \"utak\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "وتاک",
+ "halaman": {
+  "mulai": 500.0,
+  "selesai": 500.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "utak n otak, (dianggap bukan saja           utangnya, rumoh tiroh, aneuk",
+   "confidence": "low"
+  }
+ ]
+}

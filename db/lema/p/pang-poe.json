@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B188-0018",
+ "berkas": "p/pang-poe.json",
+ "volume_id": "J2",
+ "section_id": "B188",
+ "headword_original": "pang-poe",
+ "headword_verified": "pang-poe",
+ "search_form": "pang-poe",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 115, baris 23; unit 111-120; kutipan mentah: pang-poe v berjalan ke sana ke mari       keadaan dipanggang; rot cong u Visual check PDF halaman 115: lema \"pang-poe\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤاڠ-ڤوي",
+ "halaman": {
+  "mulai": 115.0,
+  "selesai": 115.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pang-poe v berjalan ke sana ke mari       keadaan dipanggang; rot cong u",
+   "confidence": "low"
+  }
+ ]
+}

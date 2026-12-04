@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-A-0086",
+ "berkas": "a/ahali.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "ahali",
+ "headword_verified": "ahali",
+ "search_form": "ahali",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 33.",
+ "jawi": "اهالي",
+ "halaman": {
+  "mulai": "33",
+  "selesai": "33"
+ },
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P033-004",
+   "target_text": "ahli",
+   "relation": "see",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 33; target belum dicocokkan."
+  }
+ ]
+}

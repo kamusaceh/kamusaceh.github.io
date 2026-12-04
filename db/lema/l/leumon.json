@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B175-0111",
+ "berkas": "l/leumon.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "leumon",
+ "headword_verified": "leumon",
+ "search_form": "leumon",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 548, baris 13; kutipan mentah: leumon a lembek, lembut, lemah                kan uang ke muka saya. ji— droe J1 PDF layout verification (layout_exact_or_normalized); source page 548.",
+ "jawi": "ليومون",
+ "halaman": {
+  "mulai": 548.0,
+  "selesai": 548.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "leumon a lembek, lembut, lemah                kan uang ke muka saya. ji— droe",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

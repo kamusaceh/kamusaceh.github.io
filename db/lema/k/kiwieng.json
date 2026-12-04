@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B173-0154",
+ "berkas": "k/kiwieng.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "kiwieng",
+ "headword_verified": "kiwieng",
+ "search_form": "kiwieng",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 459, baris 22; kutipan mentah: kiwieng a bengkok, bungkuk, (ki) J1 PDF layout verification (layout_exact_or_normalized); source page 459.",
+ "jawi": "کيوييڠ",
+ "halaman": {
+  "mulai": 459.0,
+  "selesai": 459.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kiwieng a bengkok, bungkuk, (ki)",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

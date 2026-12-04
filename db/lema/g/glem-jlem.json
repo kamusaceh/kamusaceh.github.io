@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B169-0195",
+ "berkas": "g/glem-jlem.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "glem, jlem",
+ "headword_verified": "glem, jlem",
+ "search_form": "glem, jlem",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 269, baris 23; kutipan mentah: glem, jlem zz boh glem biji enjelai:       diisi batu4>atu kecil sehingga ber- J1 PDF layout verification (layout_exact_or_normalized); source page 269.",
+ "jawi": "گليم, جليم",
+ "halaman": {
+  "mulai": 269.0,
+  "selesai": 269.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "glem, jlem zz boh glem biji enjelai:       diisi batu4>atu kecil sehingga ber-",
+   "confidence": "low"
+  }
+ ]
+}

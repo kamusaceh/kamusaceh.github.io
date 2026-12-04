@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B173-0146",
+ "berkas": "k/kire.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "kire",
+ "headword_verified": "kire",
+ "search_form": "kire",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 456, baris 32; kutipan mentah: kire zz belut: eungkot -, ikan belut; J1 PDF layout verification (layout_exact_or_normalized); source page 456.",
+ "jawi": "کيري",
+ "halaman": {
+  "mulai": 456.0,
+  "selesai": 456.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kire zz belut: eungkot -, ikan belut;",
+   "confidence": "low"
+  }
+ ]
+}

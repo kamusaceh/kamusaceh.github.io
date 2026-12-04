@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B175-0073",
+ "berkas": "l/leub-um.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "leub'um",
+ "headword_verified": "leub'um",
+ "search_form": "leub'um",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 541, baris 38; kutipan mentah: leub'um n debum, bunyi benda berat            dapat di mana-mana; pineueng J1 PDF layout verification (layout_exact_or_normalized); source page 541.",
+ "jawi": "ليوبعوم",
+ "halaman": {
+  "mulai": 541.0,
+  "selesai": 541.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "leub'um n debum, bunyi benda berat            dapat di mana-mana; pineueng",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

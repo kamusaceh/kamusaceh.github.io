@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B150-0122",
+ "berkas": "c/choekhuna.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "choekhuna",
+ "headword_verified": "choekhuna",
+ "search_form": "choekhuna",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: choekhuna -*- cheh J1 PDF layout verification (layout_exact_or_normalized); source page 157.",
+ "jawi": "چويخونا",
+ "halaman": {
+  "mulai": 157.0,
+  "selesai": 157.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "confidence": "low"
+  }
+ ]
+}

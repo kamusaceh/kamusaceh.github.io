@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B188-0006",
+ "berkas": "p/pancapeureusada.json",
+ "volume_id": "J2",
+ "section_id": "B188",
+ "headword_original": "pancapeureusada",
+ "headword_verified": "pancapeureusada",
+ "search_form": "pancapeureusada",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 113, baris 4; unit 111-120; kutipan mentah: pancapeureusada n pancapersada, ru-      —, Mukanya menyerupai muka Visual check PDF halaman 113: lema \"pancapeureusada\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤانچاڤيوريوسادا",
+ "halaman": {
+  "mulai": 113.0,
+  "selesai": 113.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pancapeureusada n pancapersada, ru-      —, Mukanya menyerupai muka",
+   "confidence": "low"
+  }
+ ]
+}

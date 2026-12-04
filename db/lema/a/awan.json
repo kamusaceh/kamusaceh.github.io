@@ -1,0 +1,34 @@
+{
+ "id": "J1-E-A-0389",
+ "berkas": "a/awan.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "awan",
+ "headword_verified": "awan",
+ "search_form": "awan",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 64.",
+ "jawi": "اوان",
+ "halaman": {
+  "mulai": "64",
+  "selesai": "64"
+ },
+ "makna": [
+  {
+   "definition_raw": "awan: — meuarak-arak, awan berarak; buleuen ka jitob le —, bulan telah ditutupi awan. — bungong, ikai",
+   "confidence": "high",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0148",
+     "example_raw": "— meuarak-arak",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    }
+   ]
+  }
+ ]
+}

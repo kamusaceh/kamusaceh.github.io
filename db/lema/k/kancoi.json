@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B172-0101",
+ "berkas": "k/kancoi.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "kancoi",
+ "headword_verified": "kancoi",
+ "search_form": "kancoi",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 395, baris 33; kutipan mentah: kancoi a bergelora, ribut, sem (ump             ca berminyak kelapa yg digantung J1 PDF layout verification (layout_exact_or_normalized); source page 395.",
+ "jawi": "کانچوي",
+ "halaman": {
+  "mulai": 395.0,
+  "selesai": 395.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kancoi a bergelora, ribut, sem (ump             ca berminyak kelapa yg digantung",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

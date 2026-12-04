@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-A-0243",
+ "berkas": "a/angen-si.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "angen si-",
+ "headword_verified": "angen si-",
+ "search_form": "angen",
+ "homonym_no": "2",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 51.",
+ "jawi": "اڠين سي-",
+ "halaman": {
+  "mulai": "51",
+  "selesai": "51"
+ },
+ "makna": [
+  {
+   "definition_raw": "1/100 atau 1/10 abueh (- abuih)",
+   "confidence": "medium"
+  }
+ ]
+}

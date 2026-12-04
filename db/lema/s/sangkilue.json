@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B205-0076",
+ "berkas": "s/sangkilue.json",
+ "volume_id": "J2",
+ "section_id": "B205",
+ "headword_original": "sangkilue",
+ "headword_verified": "sangkilue",
+ "search_form": "sangkilue",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 290, baris 38; unit 281-290; kutipan mentah: sangkilue n anak ikan gabus Visual check PDF halaman 290: lema \"sangkilue\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ساڠکيلوي",
+ "halaman": {
+  "mulai": 290.0,
+  "selesai": 290.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sangkilue n anak ikan gabus",
+   "confidence": "low"
+  }
+ ]
+}

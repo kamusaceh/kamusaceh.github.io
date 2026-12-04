@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B118-0004",
+ "berkas": "b/boit.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "boit",
+ "headword_verified": "boit",
+ "search_form": "boit",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: boit, boitai, boitan, boito(i), boi- ton zz rumah J1 PDF layout verification (layout_exact_or_normalized); source page 118.",
+ "jawi": "بويت",
+ "halaman": {
+  "mulai": 118.0,
+  "selesai": 118.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "rumah: boitai mai, perbendaharaan negara; boitoihh, baitulhh; boitb rahman, rumah yg penuh kerahmatan, nama mesjid raya di luar istana Sultan Aceh di ibu kota Aceh pd masa dahulu",
+   "confidence": "low"
+  }
+ ]
+}

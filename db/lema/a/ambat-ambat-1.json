@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-A-0198",
+ "berkas": "a/ambat-ambat-1.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "ambat-ambat",
+ "headword_verified": "ambat-ambat",
+ "search_form": "ambat-ambat",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 45.",
+ "jawi": "امبات-امبات",
+ "halaman": {
+  "mulai": "45",
+  "selesai": "45"
+ },
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P045-001",
+   "target_text": "lambat",
+   "relation": "see",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 45; target belum dicocokkan."
+  }
+ ]
+}

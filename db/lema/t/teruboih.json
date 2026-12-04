@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B218-0026",
+ "berkas": "t/teruboih.json",
+ "volume_id": "J2",
+ "section_id": "B218",
+ "headword_original": "teruboih",
+ "headword_verified": "teruboih",
+ "search_form": "teruboih",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 419, baris 13; unit 411-420; kutipan mentah: teruboih -> teureuboih Visual check PDF halaman 419: lema \"teruboih\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تيروبويه",
+ "halaman": {
+  "mulai": 419.0,
+  "selesai": 419.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "teruboih -> teureuboih",
+   "confidence": "low"
+  }
+ ]
+}

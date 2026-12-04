@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B98-0031",
+ "berkas": "b/beureuat-2.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "beureuat",
+ "headword_verified": "beureuat",
+ "search_form": "beureuat",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; Evidence: beureuat zz malam -, malam pertengahan bulan Syakban J1 PDF layout verification (layout_exact_or_normalized); source page 99.",
+ "jawi": "بيوريوات",
+ "halaman": {
+  "mulai": 99.0,
+  "selesai": 99.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "malam -, malam pertengahan bulan Syakban",
+   "confidence": "medium"
+  }
+ ]
+}

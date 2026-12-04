@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B174-0079",
+ "berkas": "k/kumeundan.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "kumeundan",
+ "headword_verified": "kumeundan",
+ "search_form": "kumeundan",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 492, baris 26; kutipan mentah: kumeundan ->           keumeumdan         suatu (juga dng sesuatu benda se- J1 PDF layout verification (layout_exact_or_normalized); source page 492.",
+ "jawi": "کوميوندان",
+ "halaman": {
+  "mulai": 492.0,
+  "selesai": 492.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kumeundan ->           keumeumdan         suatu (juga dng sesuatu benda se-",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B176-0058",
+ "berkas": "m/mut.json",
+ "volume_id": "J1",
+ "section_id": "B176",
+ "headword_original": "Mut",
+ "headword_verified": "Mut",
+ "search_form": "mut",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 585, baris 16; kutipan mentah: Mut v makan, dapat dilukai' e'Zc - J1 PDF layout verification (layout_exact_or_normalized); source page 585.",
+ "jawi": "موت",
+ "halaman": {
+  "mulai": 585.0,
+  "selesai": 585.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "Mut v makan, dapat dilukai' e'Zc -",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

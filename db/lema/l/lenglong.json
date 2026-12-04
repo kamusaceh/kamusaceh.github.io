@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B175-0059",
+ "berkas": "l/lenglong.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "lenglong",
+ "headword_verified": "lenglong",
+ "search_form": "lenglong",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 537, baris 46; kutipan mentah: lenglong zz seseorang yg sudah bang-         sudah sesak sekah, berikanlah J1 PDF layout verification (layout_exact_or_normalized); source page 537.",
+ "jawi": "ليڠلوڠ",
+ "halaman": {
+  "mulai": 537.0,
+  "selesai": 537.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lenglong zz seseorang yg sudah bang-         sudah sesak sekah, berikanlah",
+   "confidence": "low"
+  }
+ ]
+}

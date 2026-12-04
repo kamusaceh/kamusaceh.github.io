@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B98-0127",
+ "berkas": "b/biek.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "biek",
+ "headword_verified": "biek",
+ "search_form": "biek",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: biek zz ketumnan, asal usul, kaum, jenis: - Aceh, keturunan Aceh J1 PDF layout verification (layout_exact_or_normalized); source page 105.",
+ "jawi": "بييک",
+ "halaman": {
+  "mulai": 105.0,
+  "selesai": 105.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "ketumnan, asal usul, kaum, jenis",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B223-0008",
+ "berkas": "t/tunoe.json",
+ "volume_id": "J2",
+ "section_id": "B223",
+ "headword_original": "tunoe",
+ "headword_verified": "tunoe",
+ "search_form": "tunoe",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 463, baris 17; unit 461-470; kutipan mentah: tunoe a tunai, membayar dng uang          that rupaji, tapi jih aneuk banda, Visual check PDF halaman 463: lema \"tunoe\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تونوي",
+ "halaman": {
+  "mulai": 463.0,
+  "selesai": 463.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tunoe a tunai, membayar dng uang          that rupaji, tapi jih aneuk banda,",
+   "confidence": "low"
+  }
+ ]
+}

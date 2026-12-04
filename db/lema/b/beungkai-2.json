@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B98-0002",
+ "berkas": "b/beungkai-2.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "beungkai",
+ "headword_verified": "beungkai",
+ "search_form": "beungkai",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: beungkai a mengkal, setengah masak: J1 PDF layout verification (layout_exact_or_normalized); source page 98.",
+ "jawi": "بيوڠکاي",
+ "halaman": {
+  "mulai": 98.0,
+  "selesai": 98.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "mengkal, setengah masak",
+   "confidence": "low"
+  }
+ ]
+}

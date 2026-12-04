@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B196-0042",
+ "berkas": "p/pupsh.json",
+ "volume_id": "J2",
+ "section_id": "B196",
+ "headword_original": "pupSh",
+ "headword_verified": "pupSh",
+ "search_form": "pupsh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 200, baris 20; unit 191-200; kutipan mentah: pupSh a kuat, kokoh, besar, berat        berbuat seolah-olah saya seorang Visual check PDF halaman 200: lema \"pupSh\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤوڤسه",
+ "halaman": {
+  "mulai": 200.0,
+  "selesai": 200.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pupSh a kuat, kokoh, besar, berat        berbuat seolah-olah saya seorang",
+   "confidence": "low"
+  }
+ ]
+}

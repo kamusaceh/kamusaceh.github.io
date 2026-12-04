@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B187-0020",
+ "berkas": "p/pakeh.json",
+ "volume_id": "J2",
+ "section_id": "B187",
+ "headword_original": "pakeh",
+ "headword_verified": "pakeh",
+ "search_form": "pakeh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 107, baris 17; unit 101-110; kutipan mentah: pakeh n pakih, ahli hukum agama           yang melarat Visual check PDF halaman 107: lema \"pakeh\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤاکيه",
+ "halaman": {
+  "mulai": 107.0,
+  "selesai": 107.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pakeh n pakih, ahli hukum agama           yang melarat",
+   "confidence": "low"
+  }
+ ]
+}

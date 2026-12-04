@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B174-0074",
+ "berkas": "k/kumbanz.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "kumbanz",
+ "headword_verified": "kumbanz",
+ "search_form": "kumbanz",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 491, baris 8; kutipan mentah: kumbanz zz kumbang (berwarna ge-         si gembung pipi (nama julukan, dl J1 PDF layout verification (layout_exact_or_normalized); source page 491.",
+ "jawi": "کومبانز",
+ "halaman": {
+  "mulai": 491.0,
+  "selesai": 491.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kumbanz zz kumbang (berwarna ge-         si gembung pipi (nama julukan, dl",
+   "confidence": "low"
+  }
+ ]
+}

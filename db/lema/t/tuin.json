@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B222-0006",
+ "berkas": "t/tuin.json",
+ "volume_id": "J2",
+ "section_id": "B222",
+ "headword_original": "tuin",
+ "headword_verified": "tuin",
+ "search_form": "tuin",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 452, baris 19; unit 451-460; kutipan mentah: tuin n (bhs anak-anak:) lintah.               yg telah ditukar Visual check PDF halaman 452: lema \"tuin\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "توين",
+ "halaman": {
+  "mulai": 452.0,
+  "selesai": 452.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tuin n (bhs anak-anak:) lintah.               yg telah ditukar",
+   "confidence": "low"
+  }
+ ]
+}

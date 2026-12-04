@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B175-0052",
+ "berkas": "l/le-le.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "le-le",
+ "headword_verified": "le-le",
+ "search_form": "le-le",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 536, baris 16; kutipan mentah: le-le -> len-loh J1 PDF layout verification (layout_exact_or_normalized); source page 536.",
+ "jawi": "لي-لي",
+ "halaman": {
+  "mulai": 536.0,
+  "selesai": 536.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "le-le -> len-loh",
+   "confidence": "low"
+  }
+ ]
+}

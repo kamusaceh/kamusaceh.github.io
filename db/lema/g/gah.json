@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B169-0043",
+ "berkas": "g/gah.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "gah",
+ "headword_verified": "gah",
+ "search_form": "gah",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 231, baris 5; kutipan mentah: gah a gagah, megah, masyhur, ter-          derai;   bek   sagai tapumeu — meu J1 PDF layout verification (layout_exact_or_normalized); source page 231.",
+ "jawi": "گاه",
+ "halaman": {
+  "mulai": 231.0,
+  "selesai": 231.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "gah a gagah, megah, masyhur, ter-          derai;   bek   sagai tapumeu — meu",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

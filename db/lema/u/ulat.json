@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B224-0034",
+ "berkas": "u/ulat.json",
+ "volume_id": "J2",
+ "section_id": "B224",
+ "headword_original": "ulat",
+ "headword_verified": "ulat",
+ "search_form": "ulat",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 480, baris 3; unit 471-480; kutipan mentah: ulat n ulat: - mubulèe, ulat berbulu;       ule v memuntahkan: bek ta - ubat Visual check PDF halaman 480: lema \"ulat\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ولات",
+ "halaman": {
+  "mulai": 480.0,
+  "selesai": 480.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ulat n ulat: - mubulèe, ulat berbulu;       ule v memuntahkan: bek ta - ubat",
+   "confidence": "low"
+  }
+ ]
+}

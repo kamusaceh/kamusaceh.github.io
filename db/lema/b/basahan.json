@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B-0141",
+ "berkas": "b/basahan.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "basahan",
+ "headword_verified": "basahan",
+ "search_form": "basahan",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Candidate otomatis dari raw OCR; belum dipisahkan sempurna dari kolom; perlu visual check; tidak final. Pos `zz` dipindahkan dari jenis kata: hanya OCR mentah, bukan label POS; perlu verifikasi visual. Pos `zz` dipindahkan dari jenis kata: hanya OCR mentah, bukan label POS; perlu verifikasi visual. J1 PDF layout verification (layout_exact_or_normalized); source page 86.",
+ "jawi": "باساهان",
+ "halaman": {
+  "mulai": "86",
+  "selesai": "86"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "basahan zz basahan; ija —, kain ba-            baso a subur, segar bugar (pertum-",
+   "definition_verified": "basahan zz basahan; ija —, kain ba-            baso a subur, segar bugar (pertum-",
+   "confidence": "low"
+  }
+ ]
+}

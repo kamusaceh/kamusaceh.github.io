@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B210-0045",
+ "berkas": "s/sobeuhat.json",
+ "volume_id": "J2",
+ "section_id": "B210",
+ "headword_original": "sôbeuhat",
+ "headword_verified": "sôbeuhat",
+ "search_form": "sôbeuhat",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 338, baris 17; unit 331-340; kutipan mentah: sôbeuhat —> cubeuhat Visual check PDF halaman 338: lema \"sôbeuhat\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سوبيوهات",
+ "halaman": {
+  "mulai": 338.0,
+  "selesai": 338.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sôbeuhat —> cubeuhat",
+   "confidence": "low"
+  }
+ ]
+}

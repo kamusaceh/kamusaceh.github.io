@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B190-0001",
+ "berkas": "p/patra.json",
+ "volume_id": "J2",
+ "section_id": "B190",
+ "headword_original": "patra",
+ "headword_verified": "patra",
+ "search_form": "patra",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 131, baris 5; unit 131-140; kutipan mentah: patra n gurdi logam. Visual check PDF halaman 131: lema \"patra\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤاترا",
+ "halaman": {
+  "mulai": 131.0,
+  "selesai": 131.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "patra n gurdi logam.",
+   "confidence": "low"
+  }
+ ]
+}

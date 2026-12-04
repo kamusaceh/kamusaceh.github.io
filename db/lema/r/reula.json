@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B202-0020",
+ "berkas": "r/reula.json",
+ "volume_id": "J2",
+ "section_id": "B202",
+ "headword_original": "reula",
+ "headword_verified": "reula",
+ "search_form": "reula",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 254, baris 6; unit 251-260; kutipan mentah: reula a terseret di tanah, sampai di      bahagian yg tidak diperlukan: Visual check PDF halaman 254: lema \"reula\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ريولا",
+ "halaman": {
+  "mulai": 254.0,
+  "selesai": 254.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "reula a terseret di tanah, sampai di      bahagian yg tidak diperlukan:",
+   "confidence": "low"
+  }
+ ]
+}

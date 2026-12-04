@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B169-0039",
+ "berkas": "g/gada-gada.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "gada-gada",
+ "headword_verified": "gada-gada",
+ "search_form": "gada-gada",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 229, baris 12; kutipan mentah: gada-gada n ular-ular pd bendera,pe-       Ihee  geuleueng jaroe, samporeuna J1 PDF layout verification (layout_exact_or_normalized); source page 229.",
+ "jawi": "گادا-گادا",
+ "halaman": {
+  "mulai": 229.0,
+  "selesai": 229.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "gada-gada n ular-ular pd bendera,pe-       Ihee  geuleueng jaroe, samporeuna",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

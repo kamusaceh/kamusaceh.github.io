@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B200-0006",
+ "berkas": "r/rek.json",
+ "volume_id": "J2",
+ "section_id": "B200",
+ "headword_original": "rek",
+ "headword_verified": "rek",
+ "search_form": "rek",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 233, baris 29; unit 231-240; kutipan mentah: rek a buruk (tt wajah, kelakuan, Visual check PDF halaman 233: lema \"rek\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ريک",
+ "halaman": {
+  "mulai": 233.0,
+  "selesai": 233.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "rek a buruk (tt wajah, kelakuan,",
+   "confidence": "low"
+  }
+ ]
+}

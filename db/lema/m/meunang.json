@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B180-0035",
+ "berkas": "m/meunang.json",
+ "volume_id": "J2",
+ "section_id": "B180",
+ "headword_original": "meunang",
+ "headword_verified": "meunang",
+ "search_form": "meunang",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 40, baris 16; unit 31-40; kutipan mentah: meunang a menang: meung Ion -,           nya Visual check PDF halaman 40: lema \"meunang\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ميوناڠ",
+ "halaman": {
+  "mulai": 40.0,
+  "selesai": 40.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "meunang a menang: meung Ion -,           nya",
+   "confidence": "low"
+  }
+ ]
+}

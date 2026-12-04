@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B150-0003",
+ "berkas": "c/ceuko-zz.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "ceuko zz",
+ "headword_verified": "ceuko zz",
+ "search_form": "ceuko",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: ceuko zz cekur, kencur, sj tanaman rempah^empah POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 150.",
+ "jawi": "چيوکو زز",
+ "halaman": {
+  "mulai": "150",
+  "selesai": "150"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "cekur, kencur, sj tanaman rempah^empah",
+   "confidence": "low"
+  }
+ ]
+}

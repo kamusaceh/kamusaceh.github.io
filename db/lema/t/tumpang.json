@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B222-0022",
+ "berkas": "t/tumpang.json",
+ "volume_id": "J2",
+ "section_id": "B222",
+ "headword_original": "tumpang",
+ "headword_verified": "tumpang",
+ "search_form": "tumpang",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 458, baris 11; unit 451-460; kutipan mentah: tumpang n tabung bambu tempat                 meu-, ketan kuning bersama tum- Visual check PDF halaman 458: lema \"tumpang\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تومڤاڠ",
+ "halaman": {
+  "mulai": 458.0,
+  "selesai": 458.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tumpang n tabung bambu tempat                 meu-, ketan kuning bersama tum-",
+   "confidence": "low"
+  }
+ ]
+}

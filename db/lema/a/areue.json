@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-A-0334",
+ "berkas": "a/areue.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "areue",
+ "headword_verified": "areue",
+ "search_form": "areue",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 58.",
+ "jawi": "اريوي",
+ "halaman": {
+  "mulai": "58",
+  "selesai": "58"
+ },
+ "makna": [
+  {
+   "definition_raw": "aral, halangan, kesukaran: hana lon jak, na areue bacut, saya tidak datang, ada halangan sedikit. lon areue that uroe nyoe, neupeuntang peng sireutbh rupiah, hari ini saya kesukaran sekali, pinjamkanlah saya seratus rupiah. meu-, berhalangan; lon baroe meu- that; kemarin saya berhalangan sekali. Peu-, membuat berhalangan; nyang peu- lon baroe sabab na ureueng mate di gampong, yg menghalangi saya kemarin (adalah) krn ada orang meninggal di kampung; peu- droe, menyusahkan diri",
+   "confidence": "medium"
+  }
+ ]
+}

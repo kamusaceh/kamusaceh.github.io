@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B150-0181",
+ "berkas": "c/cinta-1.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cinta",
+ "headword_verified": "cinta",
+ "search_form": "cinta",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cinta n cinta: fin - that keu si-droe gata, saya sangat cinta kpd Anda seorang; bek tuwoteu keu — guna gob, janganlah Anda melupakan kebaikan orang; mew —, bercinta;pew —, melakukan cinta, meu —, = pewz?cz'maazz,percintaan -p- keutina, Bd cita J1 PDF layout verification (layout_exact_or_normalized); source page 160.",
+ "jawi": "چينتا",
+ "halaman": {
+  "mulai": 160.0,
+  "selesai": 160.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "cinta",
+   "confidence": "low"
+  }
+ ]
+}

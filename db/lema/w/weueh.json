@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B228-0010",
+ "berkas": "w/weueh.json",
+ "volume_id": "J2",
+ "section_id": "B228",
+ "headword_original": "weueh",
+ "headword_verified": "weueh",
+ "search_form": "weueh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 513, baris 11; unit 511-520; kutipan mentah: weueh a sayang, iba, menyayang-         ri Anda! -» uneun Visual check PDF halaman 513: lema \"weueh\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ويويه",
+ "halaman": {
+  "mulai": 513.0,
+  "selesai": 513.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "weueh a sayang, iba, menyayang-         ri Anda! -» uneun",
+   "confidence": "low"
+  }
+ ]
+}

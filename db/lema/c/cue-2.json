@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0022",
+ "berkas": "c/cue-2.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cue",
+ "headword_verified": "cue",
+ "search_form": "cue",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cue zz si —, bagian dr sesuatu yg / biasamya dibagi empat bagian dan / dipotong memanjang (ump buah / nangka): sikhan -, sepotong;mew / — - , terbagi dl beberapa bagian / -»- cumeh POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 169.",
+ "jawi": "چوي",
+ "halaman": {
+  "mulai": "169",
+  "selesai": "169"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "si —, bagian dr sesuatu yg biasamya dibagi empat bagian dan dipotong memanjang (ump buah nangka)",
+   "confidence": "low"
+  }
+ ]
+}

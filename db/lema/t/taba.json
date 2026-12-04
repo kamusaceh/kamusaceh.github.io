@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B213-0002",
+ "berkas": "t/taba.json",
+ "volume_id": "J2",
+ "section_id": "B213",
+ "headword_original": "taba",
+ "headword_verified": "taba",
+ "search_form": "taba",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 361, baris 9; unit 361-370; kutipan mentah: taba v menawarkan, merasa takut:              memberi hormat dan berjabatan Visual check PDF halaman 361: lema \"taba\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تابا",
+ "halaman": {
+  "mulai": 361.0,
+  "selesai": 361.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "taba v menawarkan, merasa takut:              memberi hormat dan berjabatan",
+   "confidence": "low"
+  }
+ ]
+}

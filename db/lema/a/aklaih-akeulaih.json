@@ -1,0 +1,43 @@
+{
+ "id": "J1-E-A-0131",
+ "berkas": "a/aklaih-akeulaih.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "aklaih, akeulaih",
+ "headword_verified": "aklaih, akeulaih",
+ "search_form": "aklaih",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 37.",
+ "jawi": "اکلايه, اکيولايه",
+ "halaman": {
+  "mulai": "37",
+  "selesai": "37"
+ },
+ "makna": [
+  {
+   "definition_raw": "satin, sutera bermutu tinggi yg dihiasi bunga-bunga kasab dipergunakan utk kain selandang",
+   "confidence": "high",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0060",
+     "example_raw": "- mirah; - ijo",
+     "translation_raw": "berwarna merah; berwarna hijau",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    }
+   ]
+  }
+ ],
+ "varian": [
+  {
+   "variant_id": "J1-VAR-A-0016",
+   "variant_original": "akeulaih",
+   "variant_type": "orthographic_variant",
+   "confidence": "high"
+  }
+ ]
+}

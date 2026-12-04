@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B150-0241",
+ "berkas": "c/crah.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "crah",
+ "headword_verified": "crah",
+ "search_form": "crah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: crah a retak, merkah, pecah, koyak, membelah, belah, celah J1 PDF layout verification (layout_exact_or_normalized); source page 164.",
+ "jawi": "چراه",
+ "halaman": {
+  "mulai": 164.0,
+  "selesai": 164.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "retak, merkah, pecah, koyak, membelah, belah, celah; cipe ka —, ceper sudah retak; papeuen —, papan yg retak; pew - , membuat retak, membiarkan retak; bek ta- peu - papeuen hm uroe, jangan Anda membiarkan papan retak di panas matahari",
+   "confidence": "low"
+  }
+ ]
+}

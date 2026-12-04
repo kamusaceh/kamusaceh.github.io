@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B174-0047",
+ "berkas": "k/kucueb.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "kucueb",
+ "headword_verified": "kucueb",
+ "search_form": "kucueb",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 483, baris 13; kutipan mentah: kucueb v (sbg tanda penghormatan,          kut atau di belakang kepala. J1 PDF layout verification (layout_exact_or_normalized); source page 483.",
+ "jawi": "کوچويب",
+ "halaman": {
+  "mulai": 483.0,
+  "selesai": 483.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kucueb v (sbg tanda penghormatan,          kut atau di belakang kepala.",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

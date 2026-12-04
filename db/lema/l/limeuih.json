@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B175-0180",
+ "berkas": "l/limeuih.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "limeuih",
+ "headword_verified": "limeuih",
+ "search_form": "limeuih",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 567, baris 31; kutipan mentah: limeuih v korok, gali: mon peunoh J1 PDF layout verification (layout_exact_or_normalized); source page 567.",
+ "jawi": "ليميويه",
+ "halaman": {
+  "mulai": 567.0,
+  "selesai": 567.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "limeuih v korok, gali: mon peunoh",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B170-0081",
+ "berkas": "h/hadat-1.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "hadat",
+ "headword_verified": "hadat",
+ "search_form": "hadat",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 296, baris 9; kutipan mentah: hadat zz singkatan nama seorang sayid       mulut Anda sebentar! —, tertawa J1 PDF layout verification (layout_exact_or_normalized); source page 296.",
+ "jawi": "هادات",
+ "halaman": {
+  "mulai": 296.0,
+  "selesai": 296.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "hadat zz singkatan nama seorang sayid       mulut Anda sebentar! —, tertawa",
+   "confidence": "low"
+  }
+ ]
+}

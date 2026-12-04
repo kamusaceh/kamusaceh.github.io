@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B226-0010",
+ "berkas": "u/upeuti-upati-mupeuti.json",
+ "volume_id": "J2",
+ "section_id": "B226",
+ "headword_original": "upeuti, upati, mupeuti",
+ "headword_verified": "upeuti, upati, mupeuti",
+ "search_form": "upeuti, upati, mupeuti",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 493, baris 13; unit 491-500; kutipan mentah: upeuti, upati, mupeuti n upeti, peng-       um that, h'an ek Ion theun lé, Be- Visual check PDF halaman 493: lema \"upeuti, upati, mupeuti\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "وڤيوتي, وڤاتي, موڤيوتي",
+ "halaman": {
+  "mulai": 493.0,
+  "selesai": 493.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "upeuti, upati, mupeuti n upeti, peng-       um that, h'an ek Ion theun lé, Be-",
+   "confidence": "low"
+  }
+ ]
+}

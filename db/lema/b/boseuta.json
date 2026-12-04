@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B118-0021",
+ "berkas": "b/boseuta.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "boseuta",
+ "headword_verified": "boseuta",
+ "search_form": "boseuta",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: boseuta, bota zz ij—, sj kain tenunan yg berasal dr kota surate J1 PDF layout verification (layout_exact_or_normalized); source page 118.",
+ "jawi": "بوسيوتا",
+ "halaman": {
+  "mulai": 118.0,
+  "selesai": 118.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "bota zz ij—, sj kain tenunan yg berasal dr kota surate di India",
+   "confidence": "low"
+  }
+ ]
+}

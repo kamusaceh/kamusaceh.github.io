@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B205-0060",
+ "berkas": "s/sangga.json",
+ "volume_id": "J2",
+ "section_id": "B205",
+ "headword_original": "sangga",
+ "headword_verified": "sangga",
+ "search_form": "sangga",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 289, baris 23; unit 281-290; kutipan mentah: sangga v menyangga, menopang, me-            ureueng ban saboh nanggroe, Ia Visual check PDF halaman 289: lema \"sangga\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ساڠگا",
+ "halaman": {
+  "mulai": 289.0,
+  "selesai": 289.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sangga v menyangga, menopang, me-            ureueng ban saboh nanggroe, Ia",
+   "confidence": "low"
+  }
+ ]
+}

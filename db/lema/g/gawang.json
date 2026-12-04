@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B169-0093",
+ "berkas": "g/gawang.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "gawang",
+ "headword_verified": "gawang",
+ "search_form": "gawang",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 245, baris 36; kutipan mentah: gawang v menggoyang-goyangkan se-          diaduk; peu - = -; tapeu - bak J1 PDF layout verification (layout_exact_or_normalized); source page 245.",
+ "jawi": "گاواڠ",
+ "halaman": {
+  "mulai": 245.0,
+  "selesai": 245.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "gawang v menggoyang-goyangkan se-          diaduk; peu - = -; tapeu - bak",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

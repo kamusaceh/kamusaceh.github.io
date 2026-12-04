@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B218-0034",
+ "berkas": "t/teutap.json",
+ "volume_id": "J2",
+ "section_id": "B218",
+ "headword_original": "teutap",
+ "headword_verified": "teutap",
+ "search_form": "teutap",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 420, baris 36; unit 411-420; kutipan mentah: teutap a tetap, tidak bergerak; pas-         tubuh yg sakit; peu - , menyuruh Visual check PDF halaman 420: lema \"teutap\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تيوتاڤ",
+ "halaman": {
+  "mulai": 420.0,
+  "selesai": 420.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "teutap a tetap, tidak bergerak; pas-         tubuh yg sakit; peu - , menyuruh",
+   "confidence": "low"
+  }
+ ]
+}

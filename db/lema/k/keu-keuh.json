@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B174-0051",
+ "berkas": "k/keu-keuh.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "keu, keuh",
+ "headword_verified": "keu, keuh",
+ "search_form": "keu, keuh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 484, baris 32; kutipan mentah: keu, keuh zz kui, tempat melebur lo- J1 PDF layout verification (layout_exact_or_normalized); source page 484.",
+ "jawi": "کيو, کيوه",
+ "halaman": {
+  "mulai": 484.0,
+  "selesai": 484.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "keu, keuh zz kui, tempat melebur lo-",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B173-0138",
+ "berkas": "k/kiloe.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "kiloe",
+ "headword_verified": "kiloe",
+ "search_form": "kiloe",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 454, baris 39; kutipan mentah: kiloe v memukul sekeras-kerasnya,            duk mjak; Zca Zozz - ban saboh J1 PDF layout verification (layout_exact_or_normalized); source page 454.",
+ "jawi": "کيلوي",
+ "halaman": {
+  "mulai": 454.0,
+  "selesai": 454.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kiloe v memukul sekeras-kerasnya,            duk mjak; Zca Zozz - ban saboh",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

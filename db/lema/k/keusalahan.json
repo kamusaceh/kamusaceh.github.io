@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B173-0073",
+ "berkas": "k/keusalahan.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "keusalahan",
+ "headword_verified": "keusalahan",
+ "search_form": "keusalahan",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 439, baris 21; kutipan mentah: keusalahan -> salah J1 PDF layout verification (layout_exact_or_normalized); source page 439.",
+ "jawi": "کيوسالاهان",
+ "halaman": {
+  "mulai": 439.0,
+  "selesai": 439.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "keusalahan -> salah",
+   "confidence": "low"
+  }
+ ]
+}

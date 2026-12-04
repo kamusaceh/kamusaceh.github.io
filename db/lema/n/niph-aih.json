@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B185-0023",
+ "berkas": "n/niph-aih.json",
+ "volume_id": "J2",
+ "section_id": "B185",
+ "headword_original": "niph'aih",
+ "headword_verified": "niph'aih",
+ "search_form": "niph'aih",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 86, baris 8; unit 81-90; kutipan mentah: niph'aih n nifas, pendarahan sesudah           nya; Tahun ini saya hams menge- Visual check PDF halaman 86: lema \"niph'aih\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "نيفعايه",
+ "halaman": {
+  "mulai": 86.0,
+  "selesai": 86.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "niph'aih n nifas, pendarahan sesudah           nya; Tahun ini saya hams menge-",
+   "confidence": "low"
+  }
+ ]
+}

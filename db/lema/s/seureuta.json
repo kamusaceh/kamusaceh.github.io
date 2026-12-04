@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B208-0049",
+ "berkas": "s/seureuta.json",
+ "volume_id": "J2",
+ "section_id": "B208",
+ "headword_original": "seureuta",
+ "headword_verified": "seureuta",
+ "search_form": "seureuta",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 318, baris 19; unit 311-320; kutipan mentah: seureuta p serta, bersama, serentak,        jiseupet boh pade muda. Burung Visual check PDF halaman 318: lema \"seureuta\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيوريوتا",
+ "halaman": {
+  "mulai": 318.0,
+  "selesai": 318.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "seureuta p serta, bersama, serentak,        jiseupet boh pade muda. Burung",
+   "confidence": "low"
+  }
+ ]
+}

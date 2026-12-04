@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B182-0033",
+ "berkas": "m/moseulimin.json",
+ "volume_id": "J2",
+ "section_id": "B182",
+ "headword_original": "moseulimin",
+ "headword_verified": "moseulimin",
+ "search_form": "moseulimin",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 57, baris 4; unit 51-60; kutipan mentah: moseulimin n muslim, laki-laki Islam; Visual check PDF halaman 57: lema \"moseulimin\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "موسيوليمين",
+ "halaman": {
+  "mulai": 57.0,
+  "selesai": 57.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "moseulimin n muslim, laki-laki Islam;",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B193-0027",
+ "berkas": "p/pindek.json",
+ "volume_id": "J2",
+ "section_id": "B193",
+ "headword_original": "pindèk",
+ "headword_verified": "pindèk",
+ "search_form": "pindèk",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 168, baris 46; unit 161-170; kutipan mentah: pindèk a pendek, pandak, kecil: Visual check PDF halaman 168: lema \"pindèk\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤينديک",
+ "halaman": {
+  "mulai": 168.0,
+  "selesai": 168.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pindèk a pendek, pandak, kecil:",
+   "confidence": "low"
+  }
+ ]
+}

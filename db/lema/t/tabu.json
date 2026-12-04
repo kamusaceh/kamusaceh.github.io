@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B213-0011",
+ "berkas": "t/tabu.json",
+ "volume_id": "J2",
+ "section_id": "B213",
+ "headword_original": "tabu-",
+ "headword_verified": "tabu-",
+ "search_form": "tabu-",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 362, baris 32; unit 361-370; kutipan mentah: tabu- v, menabur, menyebar: - tadi v memukul (dng gada dsb), Visual check PDF halaman 362: lema \"tabu-\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تابو-",
+ "halaman": {
+  "mulai": 362.0,
+  "selesai": 362.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tabu- v, menabur, menyebar: - tadi v memukul (dng gada dsb),",
+   "confidence": "low"
+  }
+ ]
+}

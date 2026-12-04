@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B170-0009",
+ "berkas": "g/go-g6-gs.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "go-g6, gS",
+ "headword_verified": "go-g6, gS",
+ "search_form": "go-g6, gs",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 273, baris 27; kutipan mentah: go-g6, gS zz gumh; - di hnget, bu          punyai uang; meunankeu di-, be- J1 PDF layout verification (layout_exact_or_normalized); source page 273.",
+ "jawi": "گو-گ6, گس",
+ "halaman": {
+  "mulai": 273.0,
+  "selesai": 273.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "go-g6, gS zz gumh; - di hnget, bu          punyai uang; meunankeu di-, be-",
+   "confidence": "low"
+  }
+ ]
+}

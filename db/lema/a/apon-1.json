@@ -1,0 +1,34 @@
+{
+ "id": "J1-E-A-0295",
+ "berkas": "a/apon-1.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "apon",
+ "headword_verified": "apon",
+ "search_form": "apon",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 55.",
+ "jawi": "اڤون",
+ "halaman": {
+  "mulai": "55",
+  "selesai": "55"
+ },
+ "makna": [
+  {
+   "definition_raw": "mengharapkan sesuatu dng sia-sia, merindukan sesuatu yg tidak akan kunjung tiba, menyesali sesuatu yg diharapkan: lon-keu ranub, saya dng sia-sia mengharapkan sekapus sirih, Alhh,— lon that hanameuteumee peukawen lon, teungoh jroh-jroh ka mate, saya menyesal sekali tidak dapat mengawinkan anak saya krn selagi masih remaja ia sudah meninggal, ureueng gasien mate—, ureueng kaya mate asa,- (pb) orang miskin mati krn tidak terpenuhi keinginannya, orang kaya mati krn tidak terpenuhi pengharapannya - jaroe, menyesal krn tidak memperoleh sesuatu yg diharapkan peu-, membiarkan apon: pakon tapeu-goh? mengapa Anda mengecewakan orang? Bd asa",
+   "confidence": "medium"
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P055-001",
+   "target_text": "asa",
+   "relation": "see_also",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 55; target belum dicocokkan."
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B174-0032",
+ "berkas": "k/kroh.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "kroh",
+ "headword_verified": "kroh",
+ "search_form": "kroh",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 479, baris 9; kutipan mentah: kroh a kemh, kotor (ump air), den- krot4creuet a merasa tidak enak ba- J1 PDF layout verification (layout_exact_or_normalized); source page 479.",
+ "jawi": "کروه",
+ "halaman": {
+  "mulai": 479.0,
+  "selesai": 479.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kroh a kemh, kotor (ump air), den- krot4creuet a merasa tidak enak ba-",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

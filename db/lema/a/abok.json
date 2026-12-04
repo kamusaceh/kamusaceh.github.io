@@ -1,0 +1,43 @@
+{
+ "id": "J1-E-A-0017",
+ "berkas": "a/abok.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "abok",
+ "headword_verified": "abok",
+ "search_form": "abok",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "definisi berlanjut di bagian atas kolom kanan halaman yang sama",
+ "jawi": "ابوک",
+ "halaman": {
+  "mulai": "26",
+  "selesai": "26"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "abuk; pada ikan kayu (keumamaih), kayu lapuk, bambu atau gandum-ganduman; serbuk (kurang lazim)",
+   "definition_verified": "abuk; pada ikan kayu (keumamaih), kayu lapuk, bambu atau gandum-ganduman; serbuk (kurang lazim)",
+   "confidence": "high"
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P026-009",
+   "target_text": "rabok",
+   "relation": "see_also",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan tercetak pada PDF 26; target belum dicocokkan dengan entri lain."
+  },
+  {
+   "reference_id": "J1-REF-P026-010",
+   "target_text": "sue",
+   "relation": "see_also",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan tercetak pada PDF 26; target belum dicocokkan dengan entri lain."
+  }
+ ]
+}

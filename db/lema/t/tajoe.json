@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B213-0023",
+ "berkas": "t/tajoe.json",
+ "volume_id": "J2",
+ "section_id": "B213",
+ "headword_original": "tajoe",
+ "headword_verified": "tajoe",
+ "search_form": "tajoe",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 365, baris 28; unit 361-370; kutipan mentah: tajoe n taji, tempat menyabung              pade teunajok, padi yg ditajuk, Visual check PDF halaman 365: lema \"tajoe\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تاجوي",
+ "halaman": {
+  "mulai": 365.0,
+  "selesai": 365.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tajoe n taji, tempat menyabung              pade teunajok, padi yg ditajuk,",
+   "confidence": "low"
+  }
+ ]
+}

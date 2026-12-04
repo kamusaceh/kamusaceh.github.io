@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B98-0122",
+ "berkas": "b/bide-ng.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bide'ng",
+ "headword_verified": "bide'ng",
+ "search_form": "bide'ng",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bide'ng zz kupasan atau bekas sa- yatan penyiangan pd jenis-jenis tanaman kumpai J1 PDF layout verification (layout_exact_or_normalized); source page 105.",
+ "jawi": "بيديعڠ",
+ "halaman": {
+  "mulai": 105.0,
+  "selesai": 105.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "kupasan atau bekas sayatan penyiangan pd jenis-jenis tanaman kumpai; yg tidak dipergunakan dapat dibuang, sedangkan kumpainya dipergunakan utk menganyam tikar; ranting-ranting kecil pd daun kelor yg sudah diambil daunnya utk sayur",
+   "confidence": "low"
+  }
+ ]
+}

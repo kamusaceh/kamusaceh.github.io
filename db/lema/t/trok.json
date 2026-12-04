@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B221-0011",
+ "berkas": "t/trok.json",
+ "volume_id": "J2",
+ "section_id": "B221",
+ "headword_original": "trok",
+ "headword_verified": "trok",
+ "search_form": "trok",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 445, baris 31; unit 441-450; kutipan mentah: trok a teruk, lemah sekali (akibat be-         angin    barat,     kita tidak dpt berdiri Visual check PDF halaman 445: lema \"trok\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تروک",
+ "halaman": {
+  "mulai": 445.0,
+  "selesai": 445.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "trok a teruk, lemah sekali (akibat be-         angin    barat,     kita tidak dpt berdiri",
+   "confidence": "low"
+  }
+ ]
+}

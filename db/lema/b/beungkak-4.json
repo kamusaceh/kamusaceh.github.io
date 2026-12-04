@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B98-0003",
+ "berkas": "b/beungkak-4.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "beungkak",
+ "headword_verified": "beungkak",
+ "search_form": "beungkak",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: beungkak a tuli, pekak, berat pen- / dengaran: J1 PDF layout verification (layout_exact_or_normalized); source page 98.",
+ "jawi": "بيوڠکاک",
+ "halaman": {
+  "mulai": 98.0,
+  "selesai": 98.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "tuli, pekak, berat pendengaran",
+   "confidence": "low"
+  }
+ ]
+}

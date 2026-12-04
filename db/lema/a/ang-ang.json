@@ -1,0 +1,34 @@
+{
+ "id": "J1-E-A-0238",
+ "berkas": "a/ang-ang.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "ang-ang",
+ "headword_verified": "ang-ang",
+ "search_form": "ang-ang",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 50.",
+ "jawi": "اڠ-اڠ",
+ "halaman": {
+  "mulai": "50",
+  "selesai": "50"
+ },
+ "makna": [
+  {
+   "definition_raw": "tiruan bunyi teriakan binatang buas — ang-ong",
+   "confidence": "high"
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P050-001",
+   "target_text": "ang-ong",
+   "relation": "see_also",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 50; target belum dicocokkan."
+  }
+ ]
+}

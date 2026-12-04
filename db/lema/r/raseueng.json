@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B199-0017",
+ "berkas": "r/raseueng.json",
+ "volume_id": "J2",
+ "section_id": "B199",
+ "headword_original": "raseueng",
+ "headword_verified": "raseueng",
+ "search_form": "raseueng",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 226, baris 15; unit 221-230; kutipan mentah: raseueng a berukuran sedang tetap Visual check PDF halaman 226: lema \"raseueng\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "راسيويڠ",
+ "halaman": {
+  "mulai": 226.0,
+  "selesai": 226.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "raseueng a berukuran sedang tetap",
+   "confidence": "low"
+  }
+ ]
+}

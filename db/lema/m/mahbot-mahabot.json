@@ -1,0 +1,27 @@
+{
+ "id": "J2-E-B178-0001",
+ "berkas": "m/mahbot-mahabot.json",
+ "volume_id": "J2",
+ "section_id": "B178",
+ "headword_original": "mahbot, mahabôt",
+ "headword_verified": "mahbot, mahabôt",
+ "search_form": "mahbot, mahabôt",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 11, baris 9; kutipan mentah: mahbot, mahabôt n kekasih, sahabat. Visual check PDF halaman 11: dua bentuk lema, kelas kata n, dan definisi terbaca jelas; batas entri tepat sebelum mah'è.",
+ "jawi": "ماهبوت, ماهابوت",
+ "halaman": {
+  "mulai": 11.0,
+  "selesai": 11.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "mahbot, mahabôt n kekasih, sahabat.",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

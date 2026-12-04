@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B189-0014",
+ "berkas": "p/pasak.json",
+ "volume_id": "J2",
+ "section_id": "B189",
+ "headword_original": "pasak",
+ "headword_verified": "pasak",
+ "search_form": "pasak",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 125, baris 27; unit 121-130; kutipan mentah: pasak n pasak, paku, baji besi atau        jibeuet - that, Ia sangat pasih Visual check PDF halaman 125: lema \"pasak\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤاساک",
+ "halaman": {
+  "mulai": 125.0,
+  "selesai": 125.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pasak n pasak, paku, baji besi atau        jibeuet - that, Ia sangat pasih",
+   "confidence": "low"
+  }
+ ]
+}

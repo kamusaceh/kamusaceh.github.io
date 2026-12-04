@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B170-0088",
+ "berkas": "h/halaman.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "halaman",
+ "headword_verified": "halaman",
+ "search_form": "halaman",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 299, baris 4; kutipan mentah: halaman zz (dl hik) halaman: - mew- J1 PDF layout verification (layout_exact_or_normalized); source page 299.",
+ "jawi": "هالامان",
+ "halaman": {
+  "mulai": 299.0,
+  "selesai": 299.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "halaman zz (dl hik) halaman: - mew-",
+   "confidence": "low"
+  }
+ ]
+}

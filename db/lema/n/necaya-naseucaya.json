@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B184-0033",
+ "berkas": "n/necaya-naseucaya.json",
+ "volume_id": "J2",
+ "section_id": "B184",
+ "headword_original": "nècaya, naseucaya",
+ "headword_verified": "nècaya, naseucaya",
+ "search_form": "nècaya, naseucaya",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 77, baris 44; unit 71-80; kutipan mentah: nècaya, naseucaya adv niscaya, tentu Visual check PDF halaman 77: lema \"nècaya, naseucaya\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "نيچايا, ناسيوچايا",
+ "halaman": {
+  "mulai": 77.0,
+  "selesai": 77.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "nècaya, naseucaya adv niscaya, tentu",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B173-0112",
+ "berkas": "k/khob.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "khob",
+ "headword_verified": "khob",
+ "search_form": "khob",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 449, baris 31; kutipan mentah: khob v membahkkan, menelungkup-              suara berdekap-dekap J1 PDF layout verification (layout_exact_or_normalized); source page 449.",
+ "jawi": "خوب",
+ "halaman": {
+  "mulai": 449.0,
+  "selesai": 449.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "khob v membahkkan, menelungkup-              suara berdekap-dekap",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

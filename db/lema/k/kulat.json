@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B174-0065",
+ "berkas": "k/kulat.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "kulat",
+ "headword_verified": "kulat",
+ "search_form": "kulat",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 488, baris 23; kutipan mentah: kulat zz kulat, cendawan, lapuk, ja-      - ceunot, cinot, cendawan bia- J1 PDF layout verification (layout_exact_or_normalized); source page 488.",
+ "jawi": "کولات",
+ "halaman": {
+  "mulai": 488.0,
+  "selesai": 488.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kulat zz kulat, cendawan, lapuk, ja-      - ceunot, cinot, cendawan bia-",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B172-0043",
+ "berkas": "k/kabeh.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "kabeh",
+ "headword_verified": "kabeh",
+ "search_form": "kabeh",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 383, baris 39; kutipan mentah: kabeh a rendah, keji, hina buet - , J1 PDF layout verification (layout_exact_or_normalized); source page 383.",
+ "jawi": "کابيه",
+ "halaman": {
+  "mulai": 383.0,
+  "selesai": 383.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kabeh a rendah, keji, hina buet - ,",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

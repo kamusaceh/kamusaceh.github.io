@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B175-0154",
+ "berkas": "l/lho.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "lho",
+ "headword_verified": "lho",
+ "search_form": "lho",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 560, baris 16; kutipan mentah: lho v injak (dng kaki), memperkosa;         menangkap ikan ditambak. J1 PDF layout verification (layout_exact_or_normalized); source page 560.",
+ "jawi": "لهو",
+ "halaman": {
+  "mulai": 560.0,
+  "selesai": 560.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lho v injak (dng kaki), memperkosa;         menangkap ikan ditambak.",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0463",
+ "berkas": "e/eerat.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "'eerat",
+ "headword_verified": "'eerat",
+ "search_form": "'eerat",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: 'eerat zz aurat, bagian tubuh yg hams ditutupi sewaktu bersembahyang; teuhah -, terbuka aurat J1 PDF layout verification (layout_exact_or_normalized); source page 213.",
+ "jawi": "عييرات",
+ "halaman": {
+  "mulai": "213",
+  "selesai": "213"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "zz aurat, bagian tubuh yg hams ditutupi sewaktu bersembahyang; teuhah -, terbuka aurat",
+   "confidence": "low"
+  }
+ ]
+}

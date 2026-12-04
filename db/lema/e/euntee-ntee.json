@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B169-0026",
+ "berkas": "e/euntee-ntee.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "euntee, ntee",
+ "headword_verified": "euntee, ntee",
+ "search_form": "euntee, ntee",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 225, baris 19; kutipan mentah: euntee, ntee zz sisa, jejak, bekas: — J1 PDF layout verification (layout_exact_or_normalized); source page 225.",
+ "jawi": "يونتيي, نتيي",
+ "halaman": {
+  "mulai": 225.0,
+  "selesai": 225.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "euntee, ntee zz sisa, jejak, bekas: —",
+   "confidence": "low"
+  }
+ ]
+}

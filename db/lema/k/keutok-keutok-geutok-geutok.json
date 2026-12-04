@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B173-0089",
+ "berkas": "k/keutok-keutok-geutok-geutok.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "keutok-keutok, geutok-geutok",
+ "headword_verified": "keutok-keutok, geutok-geutok",
+ "search_form": "keutok-keutok, geutok-geutok",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 443, baris 10; kutipan mentah: keutok-keutok, geutok-geutok zz bu-       termasuk dl kelompok aweueh J1 PDF layout verification (layout_exact_or_normalized); source page 443.",
+ "jawi": "کيوتوک-کيوتوک, گيوتوک-گيوتوک",
+ "halaman": {
+  "mulai": 443.0,
+  "selesai": 443.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "keutok-keutok, geutok-geutok zz bu-       termasuk dl kelompok aweueh",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B98-0113",
+ "berkas": "b/bibi-2.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bibi",
+ "headword_verified": "bibi",
+ "search_form": "bibi",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bibi zz bibir: J1 PDF layout verification (layout_exact_or_normalized); source page 104.",
+ "jawi": "بيبي",
+ "halaman": {
+  "mulai": 104.0,
+  "selesai": 104.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "bibir: - cumeh, - sum- beng, bibir yg sumbing; - mata, pinggir mata, tepi mata; eungkot teubai -, sj ikan sungai berduri yg panjang ship belakangnya; mw-, berbibir; pw-, membubuhi bibir",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B220-0014",
+ "berkas": "t/tiong.json",
+ "volume_id": "J2",
+ "section_id": "B220",
+ "headword_original": "tiong",
+ "headword_verified": "tiong",
+ "search_form": "tiong",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 434, baris 31; unit 431-440; kutipan mentah: tiong n burung tiung; (jenis-jenis- Visual check PDF halaman 434: lema \"tiong\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تيوڠ",
+ "halaman": {
+  "mulai": 434.0,
+  "selesai": 434.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tiong n burung tiung; (jenis-jenis-",
+   "confidence": "low"
+  }
+ ]
+}

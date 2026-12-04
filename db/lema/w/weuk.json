@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B228-0012",
+ "berkas": "w/weuk.json",
+ "volume_id": "J2",
+ "section_id": "B228",
+ "headword_original": "weuk",
+ "headword_verified": "weuk",
+ "search_form": "weuk",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 513, baris 38; unit 511-520; kutipan mentah: weuk n sj kera bertangan panjang:         teri (walaupun isteri itu tinggal Visual check PDF halaman 513: lema \"weuk\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ويوک",
+ "halaman": {
+  "mulai": 513.0,
+  "selesai": 513.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "weuk n sj kera bertangan panjang:         teri (walaupun isteri itu tinggal",
+   "confidence": "low"
+  }
+ ]
+}

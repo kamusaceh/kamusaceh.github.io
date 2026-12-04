@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B181-0056",
+ "berkas": "m/mie-minyie.json",
+ "volume_id": "J2",
+ "section_id": "B181",
+ "headword_original": "mie, minyie",
+ "headword_verified": "mie, minyie",
+ "search_form": "mie, minyie",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 50, baris 3; unit 41-50; kutipan mentah: mie, minyie n kucing, - kiwieng           berkepala besar (istilah kelakar Visual check PDF halaman 50: lema \"mie, minyie\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ميي, ميڽيي",
+ "halaman": {
+  "mulai": 50.0,
+  "selesai": 50.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "mie, minyie n kucing, - kiwieng           berkepala besar (istilah kelakar",
+   "confidence": "low"
+  }
+ ]
+}

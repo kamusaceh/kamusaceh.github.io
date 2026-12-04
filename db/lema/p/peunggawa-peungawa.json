@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B191-0048",
+ "berkas": "p/peunggawa-peungawa.json",
+ "volume_id": "J2",
+ "section_id": "B191",
+ "headword_original": "peunggawa, peungawa",
+ "headword_verified": "peunggawa, peungawa",
+ "search_form": "peunggawa, peungawa",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 148, baris 25; unit 141-150; kutipan mentah: peunggawa, peungawa n penggawa,            - cicern, serupa utk memung- Visual check PDF halaman 148: lema \"peunggawa, peungawa\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤيوڠگاوا, ڤيوڠاوا",
+ "halaman": {
+  "mulai": 148.0,
+  "selesai": 148.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "peunggawa, peungawa n penggawa,            - cicern, serupa utk memung-",
+   "confidence": "low"
+  }
+ ]
+}

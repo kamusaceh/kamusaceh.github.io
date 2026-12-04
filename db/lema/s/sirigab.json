@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B210-0027",
+ "berkas": "s/sirigab.json",
+ "volume_id": "J2",
+ "section_id": "B210",
+ "headword_original": "sirigab",
+ "headword_verified": "sirigab",
+ "search_form": "sirigab",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 335, baris 19; unit 331-340; kutipan mentah: sirigab —>- seurigab Visual check PDF halaman 335: lema \"sirigab\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيريگاب",
+ "halaman": {
+  "mulai": 335.0,
+  "selesai": 335.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sirigab —>- seurigab",
+   "confidence": "low"
+  }
+ ]
+}

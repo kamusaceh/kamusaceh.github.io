@@ -1,0 +1,27 @@
+{
+ "id": "J2-E-B178-0071",
+ "berkas": "m/mangkubumi.json",
+ "volume_id": "J2",
+ "section_id": "B178",
+ "headword_original": "mangkubumi",
+ "headword_verified": "mangkubumi",
+ "search_form": "mangkubumi",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 20, baris 37; batch evaluasi 10 halaman; kutipan mentah: mangkubumi n mangkubumi, perda-            memanjakan anak. Jika besar, ia Visual check PDF halaman 20: lema \"mangkubumi\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ماڠکوبومي",
+ "halaman": {
+  "mulai": 20.0,
+  "selesai": 20.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "mangkubumi n mangkubumi, perda-            memanjakan anak. Jika besar, ia",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

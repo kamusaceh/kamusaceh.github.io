@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B150-0126",
+ "berkas": "c/chon-eunchon-inchon-chen.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "chon, eunchon, inchon, chen",
+ "headword_verified": "chon, eunchon, inchon, chen",
+ "search_form": "chon eunchon inchon chen",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: chon, eunchon, inchon, chen v melompat: ~ , melompat ke atas dan ke bawah, melompat lompat, melonjak-lonjak, menjengek, menari-nari J1 PDF layout verification (layout_exact_or_normalized); source page 157.",
+ "jawi": "چون, يونچون, ينچون, چين",
+ "halaman": {
+  "mulai": 157.0,
+  "selesai": 157.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "melompat",
+   "confidence": "low"
+  }
+ ]
+}

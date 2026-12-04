@@ -1,0 +1,36 @@
+{
+ "id": "J1-E-A-0406",
+ "berkas": "a/aye-1.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "aye",
+ "headword_verified": "aye",
+ "search_form": "aye",
+ "homonym_no": "1",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 66.",
+ "jawi": "ايي",
+ "halaman": {
+  "mulai": "66",
+  "selesai": "66"
+ },
+ "makna": [
+  {
+   "definition_raw": "memfitnah, berkata jahat di belakang seseorang: hana patot ji - l$n jipeugah myang kon-kon; tidak sepantasnya ia memfitnah saya dng berkata yg bukan-bukan",
+   "confidence": "medium",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0162",
+     "example_raw": "hana patot ji - lon jipeugah nyang kon-kon",
+     "translation_raw": "tidak sepantasnya ia memfitnah saya dng berkata yg bukan-bukan",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "true"
+    }
+   ]
+  }
+ ]
+}

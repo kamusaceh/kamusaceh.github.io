@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B211-0052",
+ "berkas": "s/suep.json",
+ "volume_id": "J2",
+ "section_id": "B211",
+ "headword_original": "suep",
+ "headword_verified": "suep",
+ "search_form": "suep",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 348, baris 50; unit 341-350; kutipan mentah: suep v suap, ki menyogok: si -, se-          bokong -, tembakau utk sugi; Visual check PDF halaman 348: lema \"suep\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سويڤ",
+ "halaman": {
+  "mulai": 348.0,
+  "selesai": 348.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "suep v suap, ki menyogok: si -, se-          bokong -, tembakau utk sugi;",
+   "confidence": "low"
+  }
+ ]
+}

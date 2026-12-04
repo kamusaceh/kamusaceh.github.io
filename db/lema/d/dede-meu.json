@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0239",
+ "berkas": "d/dede-meu.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "dede, meu —",
+ "headword_verified": "dede, meu —",
+ "search_form": "dede",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: dede, meu — v berjalan perlahan-\n lahan, pergi ke mana-mana, ber-\n kelana: siuroe suntbk hana teu- J1 PDF layout verification (layout_exact_or_normalized); source page 186.",
+ "jawi": "ديدي, ميو —",
+ "halaman": {
+  "mulai": "186",
+  "selesai": "186"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "berjalan perlahan-lahan, pergi ke mana-mana, berkelana",
+   "confidence": "low"
+  }
+ ]
+}

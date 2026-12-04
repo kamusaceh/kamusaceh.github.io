@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B208-0015",
+ "berkas": "s/seungkak.json",
+ "volume_id": "J2",
+ "section_id": "B208",
+ "headword_original": "seungkak",
+ "headword_verified": "seungkak",
+ "search_form": "seungkak",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 312, baris 33; unit 311-320; kutipan mentah: seungkak a bengkak, gembung, ter-           dari keramaian, tidak riuh: - that Visual check PDF halaman 312: lema \"seungkak\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيوڠکاک",
+ "halaman": {
+  "mulai": 312.0,
+  "selesai": 312.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "seungkak a bengkak, gembung, ter-           dari keramaian, tidak riuh: - that",
+   "confidence": "low"
+  }
+ ]
+}

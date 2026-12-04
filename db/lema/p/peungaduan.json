@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B191-0035",
+ "berkas": "p/peungaduan.json",
+ "volume_id": "J2",
+ "section_id": "B191",
+ "headword_original": "peungaduan",
+ "headword_verified": "peungaduan",
+ "search_form": "peungaduan",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 146, baris 30; unit 141-150; kutipan mentah: peungaduan n pengaduan, tuntutan:     nita muda yg menjadi teman pe- Visual check PDF halaman 146: lema \"peungaduan\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤيوڠادوان",
+ "halaman": {
+  "mulai": 146.0,
+  "selesai": 146.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "peungaduan n pengaduan, tuntutan:     nita muda yg menjadi teman pe-",
+   "confidence": "low"
+  }
+ ]
+}

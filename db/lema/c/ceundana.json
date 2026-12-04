@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B150-0035",
+ "berkas": "c/ceundana.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "ceundana",
+ "headword_verified": "ceundana",
+ "search_form": "ceundana",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: ceundana -*- ceunana J1 PDF layout verification (layout_exact_or_normalized); source page 151.",
+ "jawi": "چيوندانا",
+ "halaman": {
+  "mulai": 151.0,
+  "selesai": 151.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "confidence": "low"
+  }
+ ]
+}

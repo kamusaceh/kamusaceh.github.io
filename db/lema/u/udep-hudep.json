@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B224-0012",
+ "berkas": "u/udep-hudep.json",
+ "volume_id": "J2",
+ "section_id": "B224",
+ "headword_original": "udep, hudep",
+ "headword_verified": "udep, hudep",
+ "search_form": "udep, hudep",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 473, baris 16; unit 471-480; kutipan mentah: udep, hudep n kurang lazim, hidup,           di sungai dan alur-alur berair Visual check PDF halaman 473: lema \"udep, hudep\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "وديڤ, هوديڤ",
+ "halaman": {
+  "mulai": 473.0,
+  "selesai": 473.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "udep, hudep n kurang lazim, hidup,           di sungai dan alur-alur berair",
+   "confidence": "low"
+  }
+ ]
+}

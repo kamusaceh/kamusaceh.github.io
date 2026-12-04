@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B222-0032",
+ "berkas": "t/tunggara-tungara.json",
+ "volume_id": "J2",
+ "section_id": "B222",
+ "headword_original": "tunggara, tungara",
+ "headword_verified": "tunggara, tungara",
+ "search_form": "tunggara, tungara",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 460, baris 30; unit 451-460; kutipan mentah: tunggara, tungara n tenggara, angin Visual check PDF halaman 460: lema \"tunggara, tungara\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "توڠگارا, توڠارا",
+ "halaman": {
+  "mulai": 460.0,
+  "selesai": 460.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tunggara, tungara n tenggara, angin",
+   "confidence": "low"
+  }
+ ]
+}

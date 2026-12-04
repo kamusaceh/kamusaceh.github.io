@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B198-0034",
+ "berkas": "d/deuen-damideuen.json",
+ "volume_id": "J2",
+ "section_id": "B198",
+ "headword_original": "deuen, damideuen",
+ "headword_verified": "deuen, damideuen",
+ "search_form": "deuen, damideuen",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 217, baris 38; unit 211-220; kutipan mentah: deuen, damideuen n labah-labah:          burung; meu-, dgn kacip pinang, Visual check PDF halaman 217: lema \"deuen, damideuen\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ديوين, داميديوين",
+ "halaman": {
+  "mulai": 217.0,
+  "selesai": 217.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "deuen, damideuen n labah-labah:          burung; meu-, dgn kacip pinang,",
+   "confidence": "low"
+  }
+ ]
+}

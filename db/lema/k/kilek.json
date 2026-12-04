@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B173-0135",
+ "berkas": "k/kilek.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "kilek",
+ "headword_verified": "kilek",
+ "search_form": "kilek",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 454, baris 15; kutipan mentah: kilek v menggendong sesuatu (ump           lan atau sungai yg berbelok-belok; J1 PDF layout verification (layout_exact_or_normalized); source page 454.",
+ "jawi": "کيليک",
+ "halaman": {
+  "mulai": 454.0,
+  "selesai": 454.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kilek v menggendong sesuatu (ump           lan atau sungai yg berbelok-belok;",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

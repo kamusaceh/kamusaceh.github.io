@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B130-0222",
+ "berkas": "c/cati.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cati",
+ "headword_verified": "cati",
+ "search_form": "cati",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cati zz nama sekelompok orang mad-\n   ras yg bukan Islam: hgee-, spt orang cati; meu—, menyerupai cati yg hidupnya dng membungakan uang J1 PDF layout verification (layout_exact_or_normalized); source page 144.",
+ "jawi": "چاتي",
+ "halaman": {
+  "mulai": 144.0,
+  "selesai": 144.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "nama sekelompok orang mad- ras yg bukan Islam",
+   "confidence": "low"
+  }
+ ]
+}

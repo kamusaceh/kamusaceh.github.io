@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B173-0170",
+ "berkas": "k/klo.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "klo",
+ "headword_verified": "klo",
+ "search_form": "klo",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 464, baris 4; kutipan mentah: klo a bisu, kelu, tidak dapat bersuara      kuku atau cakar), merusakan se- J1 PDF layout verification (layout_exact_or_normalized); source page 464.",
+ "jawi": "کلو",
+ "halaman": {
+  "mulai": 464.0,
+  "selesai": 464.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "klo a bisu, kelu, tidak dapat bersuara      kuku atau cakar), merusakan se-",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

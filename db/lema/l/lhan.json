@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B175-0150",
+ "berkas": "l/lhan.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "lhan",
+ "headword_verified": "lhan",
+ "search_form": "lhan",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 557, baris 33; kutipan mentah: lhan zz ular sawah yg suka makan                peue jiteumeung jicang lanja, J1 PDF layout verification (layout_exact_or_normalized); source page 557.",
+ "jawi": "لهان",
+ "halaman": {
+  "mulai": 557.0,
+  "selesai": 557.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lhan zz ular sawah yg suka makan                peue jiteumeung jicang lanja,",
+   "confidence": "low"
+  }
+ ]
+}

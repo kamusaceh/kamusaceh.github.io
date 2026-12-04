@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B205-0054",
+ "berkas": "s/sandang.json",
+ "volume_id": "J2",
+ "section_id": "B205",
+ "headword_original": "sandang",
+ "headword_verified": "sandang",
+ "search_form": "sandang",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 288, baris 15; unit 281-290; kutipan mentah: sandang n alat utk memikul sesuatu             kayee   nyan meu -, Kayu itu di- Visual check PDF halaman 288: lema \"sandang\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سانداڠ",
+ "halaman": {
+  "mulai": 288.0,
+  "selesai": 288.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sandang n alat utk memikul sesuatu             kayee   nyan meu -, Kayu itu di-",
+   "confidence": "low"
+  }
+ ]
+}

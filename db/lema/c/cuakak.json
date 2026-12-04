@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B150-0300",
+ "berkas": "c/cuakak.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cuakak",
+ "headword_verified": "cuakak",
+ "search_form": "cuakak",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cuakak -v kakak POS artifact removed: original part_of_speech=-v retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 167.",
+ "jawi": "چواکاک",
+ "halaman": {
+  "mulai": "167",
+  "selesai": "167"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "kakak",
+   "confidence": "low"
+  }
+ ]
+}

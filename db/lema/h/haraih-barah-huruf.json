@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B170-0111",
+ "berkas": "h/haraih-barah-huruf.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "haraih, barah, huruf",
+ "headword_verified": "haraih, barah, huruf",
+ "search_form": "haraih, barah, huruf",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 304, baris 17; kutipan mentah: haraih, barah, huruf zz humf abjad, J1 PDF layout verification (layout_exact_or_normalized); source page 304.",
+ "jawi": "هارايه, باراه, هوروف",
+ "halaman": {
+  "mulai": 304.0,
+  "selesai": 304.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "haraih, barah, huruf zz humf abjad,",
+   "confidence": "low"
+  }
+ ]
+}

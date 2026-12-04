@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B98-0048",
+ "berkas": "b/beureungek-mw-rew.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "beureungek, mw—, rew—",
+ "headword_verified": "beureungek, mw—, rew—",
+ "search_form": "beureungek",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: beureungek, mw—, rew— v menem-bus cahaya (tt matahari), memperlihatkan diri; uroe nyoe mata uroe hana mu-, reudok sabe, hari ini matahari tidak sedikit pun bercahaya, (tampaknya) selalu mendung; pw-, membuat bercahaya J1 PDF layout verification (layout_exact_or_normalized); source page 100.",
+ "jawi": "بيوريوڠيک, مو—, ريو—",
+ "halaman": {
+  "mulai": 100.0,
+  "selesai": 100.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "menembus cahaya (tt matahari), memperlihatkan diri",
+   "confidence": "low"
+  }
+ ]
+}

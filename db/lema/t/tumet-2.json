@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B222-0019",
+ "berkas": "t/tumet-2.json",
+ "volume_id": "J2",
+ "section_id": "B222",
+ "headword_original": "tumet",
+ "headword_verified": "tumet",
+ "search_form": "tumet",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 457, baris 12; unit 451-460; kutipan mentah: tumet n tumit kaki, ujung yg terba-         sang itu, ia hampir tumbang. - gu- Visual check PDF halaman 457: lema \"tumet\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "توميت",
+ "halaman": {
+  "mulai": 457.0,
+  "selesai": 457.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tumet n tumit kaki, ujung yg terba-         sang itu, ia hampir tumbang. - gu-",
+   "confidence": "low"
+  }
+ ]
+}

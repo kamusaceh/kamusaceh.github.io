@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B173-0094",
+ "berkas": "k/keutuyong-kutuyong-geutuyong.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "keutuyong, kutuyong, geutuyong",
+ "headword_verified": "keutuyong, kutuyong, geutuyong",
+ "search_form": "keutuyong, kutuyong, geutuyong",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 444, baris 30; kutipan mentah: keutuyong, kutuyong, geutuyong zz          bangkai onta. J1 PDF layout verification (layout_exact_or_normalized); source page 444.",
+ "jawi": "کيوتويوڠ, کوتويوڠ, گيوتويوڠ",
+ "halaman": {
+  "mulai": 444.0,
+  "selesai": 444.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "keutuyong, kutuyong, geutuyong zz          bangkai onta.",
+   "confidence": "low"
+  }
+ ]
+}

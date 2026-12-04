@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B225-0027",
+ "berkas": "u/untie-untieng.json",
+ "volume_id": "J2",
+ "section_id": "B225",
+ "headword_original": "untie, untieng",
+ "headword_verified": "untie, untieng",
+ "search_form": "untie, untieng",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 490, baris 22; unit 481-490; kutipan mentah: untie, untieng n gencel, pintal (be- Visual check PDF halaman 490: lema \"untie, untieng\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ونتيي, ونتييڠ",
+ "halaman": {
+  "mulai": 490.0,
+  "selesai": 490.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "untie, untieng n gencel, pintal (be-",
+   "confidence": "low"
+  }
+ ]
+}

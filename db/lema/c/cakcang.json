@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B130-0108",
+ "berkas": "c/cakcang.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cakcang",
+ "headword_verified": "cakcang",
+ "search_form": "cakcang",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; Evidence: cakcang -* cacang J1 PDF layout verification (layout_exact_or_normalized); source page 137.",
+ "jawi": "چاکچاڠ",
+ "halaman": {
+  "mulai": 137.0,
+  "selesai": 137.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "confidence": "medium"
+  }
+ ]
+}

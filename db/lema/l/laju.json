@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B174-0132",
+ "berkas": "l/laju.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "laju",
+ "headword_verified": "laju",
+ "search_form": "laju",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 510, baris 3; kutipan mentah: laju a laju, terns, cepat, tangkas: jak         lan nyan, Orang (laksana) menga- J1 PDF layout verification (layout_exact_or_normalized); source page 510.",
+ "jawi": "لاجو",
+ "halaman": {
+  "mulai": 510.0,
+  "selesai": 510.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "laju a laju, terns, cepat, tangkas: jak         lan nyan, Orang (laksana) menga-",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

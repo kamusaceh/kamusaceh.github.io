@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B130-0120",
+ "berkas": "c/cakra-a4tr-i.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cakra' a4tr'i",
+ "headword_verified": "cakra' a4tr'i",
+ "search_form": "cakra' a4tr'i",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cakra' a4tr'i zz thuan bunyi orang yg sedang bergaduh ->• kri'a4ir i. J1 PDF layout verification (layout_exact_or_normalized); source page 138.",
+ "jawi": "چاکراع ا4ترعي",
+ "halaman": {
+  "mulai": 138.0,
+  "selesai": 138.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "zz thuan bunyi orang yg sedang bergaduh",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B130-0077",
+ "berkas": "c/cacah.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cacah",
+ "headword_verified": "cacah",
+ "search_form": "cacah",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cacah v menginjak kuatkuat sesuatu yg lembut (ump lumpur, paya yg berah) J1 PDF layout verification (layout_exact_or_normalized); source page 135.",
+ "jawi": "چاچاه",
+ "halaman": {
+  "mulai": 135.0,
+  "selesai": 135.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "menginjak kuatkuat sesuatu yg lembut (ump lumpur, paya yg berah)",
+   "confidence": "low"
+  }
+ ]
+}

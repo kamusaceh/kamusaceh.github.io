@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B174-0031",
+ "berkas": "k/kroh4iroh.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "kroh4iroh",
+ "headword_verified": "kroh4iroh",
+ "search_form": "kroh4iroh",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 479, baris 6; kutipan mentah: kroh4iroh n timan bunyi gemersik           berkemt-kemt; jipeu - dhoe, Ia J1 PDF layout verification (layout_exact_or_normalized); source page 479.",
+ "jawi": "کروه4يروه",
+ "halaman": {
+  "mulai": 479.0,
+  "selesai": 479.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kroh4iroh n timan bunyi gemersik           berkemt-kemt; jipeu - dhoe, Ia",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

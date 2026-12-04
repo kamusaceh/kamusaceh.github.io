@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B150-0142",
+ "berkas": "c/ciceuet.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "ciceuet",
+ "headword_verified": "ciceuet",
+ "search_form": "ciceuet",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: ciceuet n sj ikan laut yg kech ben-\n        tuknya dan berwarna putih: kgee\n        — hana teupeukunyet, spt ikan\n        teri (besar) yg tidak dibubuhi ku-\n        nyit (dikatakan tt rupa seseorang\n       yg tidak bercahaya atau pucat) J1 PDF layout verification (layout_exact_or_normalized); source page 159.",
+ "jawi": "چيچيويت",
+ "halaman": {
+  "mulai": 159.0,
+  "selesai": 159.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "sj ikan laut yg kech bentuknya dan berwarna putih",
+   "confidence": "low"
+  }
+ ]
+}

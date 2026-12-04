@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B218-0009",
+ "berkas": "t/teupakho-teupako.json",
+ "volume_id": "J2",
+ "section_id": "B218",
+ "headword_original": "teupakho, teupako",
+ "headword_verified": "teupakho, teupako",
+ "search_form": "teupakho, teupako",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 414, baris 18; unit 411-420; kutipan mentah: teupakho, teupako n tafakur atau         jak udeh tameu        , Marilah kita Visual check PDF halaman 414: lema \"teupakho, teupako\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تيوڤاخو, تيوڤاکو",
+ "halaman": {
+  "mulai": 414.0,
+  "selesai": 414.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "teupakho, teupako n tafakur atau         jak udeh tameu        , Marilah kita",
+   "confidence": "low"
+  }
+ ]
+}

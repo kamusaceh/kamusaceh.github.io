@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B174-0066",
+ "berkas": "k/kulet-kilet.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "kulet, kilet",
+ "headword_verified": "kulet, kilet",
+ "search_form": "kulet, kilet",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 489, baris 17; kutipan mentah: kulet, kilet zz kuht: - kayee, kuht             babah? Mengapa Anda terkulum - J1 PDF layout verification (layout_exact_or_normalized); source page 489.",
+ "jawi": "کوليت, کيليت",
+ "halaman": {
+  "mulai": 489.0,
+  "selesai": 489.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kulet, kilet zz kuht: - kayee, kuht             babah? Mengapa Anda terkulum -",
+   "confidence": "low"
+  }
+ ]
+}

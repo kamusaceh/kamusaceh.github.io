@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B98-0171",
+ "berkas": "b/bingkeng.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bingkeng",
+ "headword_verified": "bingkeng",
+ "search_form": "bingkeng",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bingkeng a pemarah, pemanas hati, mudah menjadi marah, mudah tersinggung: - that aneuk nyan, sabe jimupake ngon aneuk gob, anak itu sangat pemarang, ia selalu berkelahi dng anak orang. —• ceuken, cur'ien J1 PDF layout verification (layout_exact_or_normalized); source page 109.",
+ "jawi": "بيڠکيڠ",
+ "halaman": {
+  "mulai": 109.0,
+  "selesai": 109.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "pemarah, pemanas hati, mudah menjadi marah, mudah tersinggung",
+   "confidence": "low"
+  }
+ ]
+}

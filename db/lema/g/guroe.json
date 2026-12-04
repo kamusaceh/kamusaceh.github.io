@@ -1,0 +1,19 @@
+{
+ "id": "J1-RECON-G-0003",
+ "berkas": "g/guroe.json",
+ "volume_id": "J1",
+ "section_id": "G",
+ "headword_original": "guroe",
+ "headword_verified": "guroe",
+ "search_form": "guroe",
+ "part_of_speech": "zz",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Rekonsiliasi independen PDF J1, halaman 290; lema terbaca eksplisit pada layout PDF dan tidak ditemukan pada DB sebelum penambahan. Jawi adalah transliterasi heuristik otomatis, bukan validasi ahli.",
+ "jawi": "ڬورو",
+ "halaman": {
+  "mulai": "290",
+  "selesai": "290"
+ }
+}

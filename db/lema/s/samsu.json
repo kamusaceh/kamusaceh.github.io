@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B205-0045",
+ "berkas": "s/samsu.json",
+ "volume_id": "J2",
+ "section_id": "B205",
+ "headword_original": "samsu",
+ "headword_verified": "samsu",
+ "search_form": "samsu",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 287, baris 9; unit 281-290; kutipan mentah: samsu n samsu, arak Cina Visual check PDF halaman 287: lema \"samsu\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سامسو",
+ "halaman": {
+  "mulai": 287.0,
+  "selesai": 287.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "samsu n samsu, arak Cina",
+   "confidence": "low"
+  }
+ ]
+}

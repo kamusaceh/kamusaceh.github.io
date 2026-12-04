@@ -1,0 +1,46 @@
+{
+ "id": "J1-E-B-0009",
+ "berkas": "b/baca-2.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "2baca",
+ "headword_verified": "2baca",
+ "search_form": "baca",
+ "homonym_no": "2",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Complete on PDF 69; example ends with arrow reference to beeut. J1 PDF layout verification (layout_exact_or_normalized); source page 69.",
+ "jawi": "2باچا",
+ "halaman": {
+  "mulai": "69",
+  "selesai": "69"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "membaca;",
+   "confidence": "high",
+   "contoh": [
+    {
+     "example_id": "J1-EX-B-0024",
+     "example_raw": "gobnyan teungoh geu — kitab",
+     "translation_raw": "ia sedang membaca buku",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    }
+   ]
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P069-002",
+   "target_text": "beeut",
+   "relation": "see_also",
+   "resolution_status": "unresolved_target",
+   "notes": "Source arrow/list preserved from the visually checked scan; target has not yet been matched to a verified entry."
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B183-0034",
+ "berkas": "m/muroe.json",
+ "volume_id": "J2",
+ "section_id": "B183",
+ "headword_original": "muroe",
+ "headword_verified": "muroe",
+ "search_form": "muroe",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 66, baris 27; unit 61-70; kutipan mentah: muroe adv km, sebab (muré): -            memanjang serta tajam dagunya) Visual check PDF halaman 66: lema \"muroe\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "موروي",
+ "halaman": {
+  "mulai": 66.0,
+  "selesai": 66.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "muroe adv km, sebab (muré): -            memanjang serta tajam dagunya)",
+   "confidence": "low"
+  }
+ ]
+}

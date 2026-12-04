@@ -1,0 +1,28 @@
+{
+ "id": "J1-E-B-0256",
+ "berkas": "b/beuuet-2.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "2beuuet",
+ "headword_verified": "2beuuet",
+ "search_form": "2beuuet",
+ "homonym_no": "2",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Visual scan 300 dpi dikonfirmasi; tetap staging. J1 PDF layout verification (layout_exact_or_normalized); source page 99.",
+ "jawi": "2بيوويت",
+ "halaman": {
+  "mulai": "99",
+  "selesai": "99"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sj ikan air tawar yang kecil bentuknya",
+   "definition_verified": "sj ikan air tawar yang kecil bentuknya",
+   "confidence": "high"
+  }
+ ]
+}

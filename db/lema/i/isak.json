@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B171-0052",
+ "berkas": "i/isak.json",
+ "volume_id": "J1",
+ "section_id": "B171",
+ "headword_original": "isak",
+ "headword_verified": "isak",
+ "search_form": "isak",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 338, baris 19; kutipan mentah: isak zz penyakit bengek: pew - , J1 PDF layout verification (layout_exact_or_normalized); source page 338.",
+ "jawi": "يساک",
+ "halaman": {
+  "mulai": 338.0,
+  "selesai": 338.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "isak zz penyakit bengek: pew - ,",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B-0235",
+ "berkas": "b/biat-1.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "biat",
+ "headword_verified": "biat",
+ "search_form": "biat",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Candidate otomatis dari raw OCR; belum dipisahkan sempurna dari kolom; perlu visual check; tidak final. J1 PDF layout verification (layout_exact_or_normalized); source page 103.",
+ "jawi": "بيات",
+ "halaman": {
+  "mulai": "103",
+  "selesai": "103"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "biat v melantik, menobatkan, nasi-",
+   "definition_verified": "biat v melantik, menobatkan, nasi-",
+   "confidence": "low"
+  }
+ ]
+}

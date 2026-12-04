@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B172-0008",
+ "berkas": "j/jrok.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "jrok",
+ "headword_verified": "jrok",
+ "search_form": "jrok",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 373, baris 14; kutipan mentah: jrok zz sj tumbuh-tumbuhan yg kayu-         ju v mendidih (utk cairan, gelom- J1 PDF layout verification (layout_exact_or_normalized); source page 373.",
+ "jawi": "جروک",
+ "halaman": {
+  "mulai": 373.0,
+  "selesai": 373.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "jrok zz sj tumbuh-tumbuhan yg kayu-         ju v mendidih (utk cairan, gelom-",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "id": "J1-STG-G-W071",
+ "berkas": "g/geumeupai.json",
+ "volume_id": "J1",
+ "section_id": "G",
+ "headword_original": "geumeupai",
+ "headword_verified": "geumeupai",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat kata/varian terpetik dari halaman PDF 255; belum dipastikan sebagai lema mandiri dan tidak boleh diperlakukan sebagai transkripsi final. J1 PDF layout verification (layout_global_match); source page 232.",
+ "jawi": "گيوميوڤاي",
+ "halaman": {
+  "mulai": "232",
+  "selesai": "232"
+ }
+}

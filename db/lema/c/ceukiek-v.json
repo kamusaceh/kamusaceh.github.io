@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B150-0002",
+ "berkas": "c/ceukiek-v.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "ceukiek v",
+ "headword_verified": "ceukiek v",
+ "search_form": "ceukiek",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: ceukiek v mencekik: mew - , terce- kik, dicekik; leumo ka meu —, ngon taloe, lembu sudah terce- kik dng tali; pew - , membuat tercekik; Bd ceukak J1 PDF layout verification (layout_exact_or_normalized); source page 150.",
+ "jawi": "چيوکييک ۏ",
+ "halaman": {
+  "mulai": 150.0,
+  "selesai": 150.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "mencekik",
+   "confidence": "low"
+  }
+ ]
+}

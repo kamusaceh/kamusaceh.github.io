@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B210-0036",
+ "berkas": "u/uiwaih.json",
+ "volume_id": "J2",
+ "section_id": "B210",
+ "headword_original": "Uiwaih",
+ "headword_verified": "Uiwaih",
+ "search_form": "uiwaih",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 336, baris 31; unit 331-340; kutipan mentah: Uiwaih n sj keris; meu -, mempu- Visual check PDF halaman 336: lema \"Uiwaih\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ويوايه",
+ "halaman": {
+  "mulai": 336.0,
+  "selesai": 336.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "Uiwaih n sj keris; meu -, mempu-",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B172-0092",
+ "berkas": "k/kambuek.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "kambuek",
+ "headword_verified": "kambuek",
+ "search_form": "kambuek",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 394, baris 8; kutipan mentah: kambuek zz sj pohon yang bunganya         ri; - randdk, landdk, kambing yg J1 PDF layout verification (layout_exact_or_normalized); source page 394.",
+ "jawi": "کامبويک",
+ "halaman": {
+  "mulai": 394.0,
+  "selesai": 394.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kambuek zz sj pohon yang bunganya         ri; - randdk, landdk, kambing yg",
+   "confidence": "low"
+  }
+ ]
+}

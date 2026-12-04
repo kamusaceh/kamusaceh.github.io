@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B222-0008",
+ "berkas": "t/tukoi.json",
+ "volume_id": "J2",
+ "section_id": "B222",
+ "headword_original": "tukoi",
+ "headword_verified": "tukoi",
+ "search_form": "tukoi",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 453, baris 4; unit 451-460; kutipan mentah: tukoi n sj cangkul kecil utk merum-           ma ayah saya adalah Nyak Amat, Visual check PDF halaman 453: lema \"tukoi\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "توکوي",
+ "halaman": {
+  "mulai": 453.0,
+  "selesai": 453.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tukoi n sj cangkul kecil utk merum-           ma ayah saya adalah Nyak Amat,",
+   "confidence": "low"
+  }
+ ]
+}

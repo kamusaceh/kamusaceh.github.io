@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B170-0003",
+ "berkas": "g/glong.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "glong",
+ "headword_verified": "glong",
+ "search_form": "glong",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 271, baris 13; kutipan mentah: glong zz bhai lepas berbentuk bulat           mehcinkan, membiarkan hcin; bek J1 PDF layout verification (layout_exact_or_normalized); source page 271.",
+ "jawi": "گلوڠ",
+ "halaman": {
+  "mulai": 271.0,
+  "selesai": 271.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "glong zz bhai lepas berbentuk bulat           mehcinkan, membiarkan hcin; bek",
+   "confidence": "low"
+  }
+ ]
+}

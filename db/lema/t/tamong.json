@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B214-0016",
+ "berkas": "t/tamong.json",
+ "volume_id": "J2",
+ "section_id": "B214",
+ "headword_original": "tamong",
+ "headword_verified": "tamong",
+ "search_form": "tamong",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 375, baris 42; unit 371-380; kutipan mentah: tamong v masuk ke di, ki melangkah           koyak,   tolonglah   tambal sebentar! Visual check PDF halaman 375: lema \"tamong\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تاموڠ",
+ "halaman": {
+  "mulai": 375.0,
+  "selesai": 375.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tamong v masuk ke di, ki melangkah           koyak,   tolonglah   tambal sebentar!",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B130-0202",
+ "berkas": "c/careh-sare-h.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "careh, sare'h",
+ "headword_verified": "careh, sare'h",
+ "search_form": "careh sare'h",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: careh, sare'h zz gelar utk keturunan laki-laki Nabi Muhammad -*• su-lutan POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 142.",
+ "jawi": "چاريه, ساريعه",
+ "halaman": {
+  "mulai": "142",
+  "selesai": "142"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "gelar utk keturunan laki-laki Nabi Muhammad",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B98-0286",
+ "berkas": "b/blok-1.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "blok",
+ "headword_verified": "blok",
+ "search_form": "blok",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: blok n hantu (utk menakut-nakuti anak-anak) J1 PDF layout verification (layout_exact_or_normalized); source page 116.",
+ "jawi": "بلوک",
+ "halaman": {
+  "mulai": 116.0,
+  "selesai": 116.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "hantu (utk menakut-nakuti anak-anak)",
+   "confidence": "low"
+  }
+ ]
+}

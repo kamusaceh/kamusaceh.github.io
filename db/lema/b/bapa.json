@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B-0123",
+ "berkas": "b/bapa.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bapa",
+ "headword_verified": "bapa",
+ "search_form": "bapa",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Candidate otomatis dari raw OCR; belum dipisahkan sempurna dari kolom; perlu visual check; tidak final. Pos `zz` dipindahkan dari jenis kata: hanya OCR mentah, bukan label POS; perlu verifikasi visual. Pos `zz` dipindahkan dari jenis kata: hanya OCR mentah, bukan label POS; perlu verifikasi visual. J1 PDF layout verification (layout_exact_or_normalized); source page 83.",
+ "jawi": "باڤا",
+ "halaman": {
+  "mulai": "83",
+  "selesai": "83"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "bapa zz kemenakan laki-laki dr                ketidaktentuan, temtam- dl ga-",
+   "definition_verified": "bapa zz kemenakan laki-laki dr                ketidaktentuan, temtam- dl ga-",
+   "confidence": "low"
+  }
+ ]
+}

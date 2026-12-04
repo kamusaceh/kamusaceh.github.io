@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B176-0032",
+ "berkas": "l/luka.json",
+ "volume_id": "J1",
+ "section_id": "B176",
+ "headword_original": "luka",
+ "headword_verified": "luka",
+ "search_form": "luka",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 580, baris 30; kutipan mentah: luka zz luka, memperoleh luka: -         luldh y luloh J1 PDF layout verification (layout_exact_or_normalized); source page 580.",
+ "jawi": "لوکا",
+ "halaman": {
+  "mulai": 580.0,
+  "selesai": 580.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "luka zz luka, memperoleh luka: -         luldh y luloh",
+   "confidence": "low"
+  }
+ ]
+}

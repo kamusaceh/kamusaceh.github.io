@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B98-0102",
+ "berkas": "b/bhu-2.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bhu",
+ "headword_verified": "bhu",
+ "search_form": "bhu",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bhu zz tiruan bunyi sayap kawanan burung yg terbang dng tiba-tiba. POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 103.",
+ "jawi": "بهو",
+ "halaman": {
+  "mulai": "103",
+  "selesai": "103"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "tiruan bunyi sayap kawanan burung yg terbang dng tiba-tiba.",
+   "confidence": "low"
+  }
+ ]
+}

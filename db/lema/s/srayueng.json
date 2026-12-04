@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B211-0007",
+ "berkas": "s/srayueng.json",
+ "volume_id": "J2",
+ "section_id": "B211",
+ "headword_original": "srayueng",
+ "headword_verified": "srayueng",
+ "search_form": "srayueng",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 342, baris 11; unit 341-350; kutipan mentah: srayueng, n seurayueng batas air me- sreue, n rheue, reue serai: meu -, Visual check PDF halaman 342: lema \"srayueng\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سرايويڠ",
+ "halaman": {
+  "mulai": 342.0,
+  "selesai": 342.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "srayueng, n seurayueng batas air me- sreue, n rheue, reue serai: meu -,",
+   "confidence": "low"
+  }
+ ]
+}

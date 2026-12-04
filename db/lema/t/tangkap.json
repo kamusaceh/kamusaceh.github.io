@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B215-0007",
+ "berkas": "t/tangkap.json",
+ "volume_id": "J2",
+ "section_id": "B215",
+ "headword_original": "tangkap",
+ "headword_verified": "tangkap",
+ "search_form": "tangkap",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 383, baris 24; unit 381-390; kutipan mentah: tangkap v menangkap (dl hik)                 tangkeh inong nyan galak teu- Visual check PDF halaman 383: lema \"tangkap\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تاڠکاڤ",
+ "halaman": {
+  "mulai": 383.0,
+  "selesai": 383.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tangkap v menangkap (dl hik)                 tangkeh inong nyan galak teu-",
+   "confidence": "low"
+  }
+ ]
+}

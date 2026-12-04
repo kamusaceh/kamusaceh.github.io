@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B184-0036",
+ "berkas": "n/nenek.json",
+ "volume_id": "J2",
+ "section_id": "B184",
+ "headword_original": "nenek",
+ "headword_verified": "nenek",
+ "search_form": "nenek",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 78, baris 43; unit 71-80; kutipan mentah: nenek -> nek Visual check PDF halaman 78: lema \"nenek\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "نينيک",
+ "halaman": {
+  "mulai": 78.0,
+  "selesai": 78.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "nenek -> nek",
+   "confidence": "low"
+  }
+ ]
+}

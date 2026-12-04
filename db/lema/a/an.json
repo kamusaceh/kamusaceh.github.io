@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B171-0108",
+ "berkas": "a/an.json",
+ "volume_id": "J1",
+ "section_id": "B171",
+ "headword_original": "an",
+ "headword_verified": "an",
+ "search_form": "an",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 356, baris 22; kutipan mentah: an ->- asoe; owef - , pekerjaan ta-      pedoman (1/64 dr bulatan pe- J1 PDF layout verification (layout_exact_or_normalized); source page 356.",
+ "jawi": "ان",
+ "halaman": {
+  "mulai": 356.0,
+  "selesai": 356.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "an ->- asoe; owef - , pekerjaan ta-      pedoman (1/64 dr bulatan pe-",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B183-0035",
+ "berkas": "r/rnurok.json",
+ "volume_id": "J2",
+ "section_id": "B183",
+ "headword_original": "rnurok",
+ "headword_verified": "rnurok",
+ "search_form": "rnurok",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 66, baris 39; unit 61-70; kutipan mentah: rnurok a putus asa, lekas marah: ék       kah tilawatil Qur-an tingkat nasio Visual check PDF halaman 66: lema \"rnurok\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "رنوروک",
+ "halaman": {
+  "mulai": 66.0,
+  "selesai": 66.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "rnurok a putus asa, lekas marah: ék       kah tilawatil Qur-an tingkat nasio",
+   "confidence": "low"
+  }
+ ]
+}

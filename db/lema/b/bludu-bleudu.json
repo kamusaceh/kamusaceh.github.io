@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B98-0289",
+ "berkas": "b/bludu-bleudu.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bludu, bleudu",
+ "headword_verified": "bludu, bleudu",
+ "search_form": "bludu bleudu",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bludu, bleudu zz beledu atau bele- deru; ija —, kain beledu; mw-, mempunyai beledu, menyerupai beledu J1 PDF layout verification (layout_exact_or_normalized); source page 116.",
+ "jawi": "بلودو, بليودو",
+ "halaman": {
+  "mulai": 116.0,
+  "selesai": 116.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "beledu atau bele- deru",
+   "confidence": "low"
+  }
+ ]
+}

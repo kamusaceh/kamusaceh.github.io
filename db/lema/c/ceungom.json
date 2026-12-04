@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B150-0052",
+ "berkas": "c/ceungom.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "ceungom",
+ "headword_verified": "ceungom",
+ "search_form": "ceungom",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: ceungom a tidak mau berkatakata dng orang lain krn tidak menyukainya, tidak mempardulikan, menganggap enteng seseorang, tidak mau menjawab pertanyaan seseorang, marah secara diam-di-am, merajuk: ka padum uroe ji J1 PDF layout verification (layout_exact_or_normalized); source page 152.",
+ "jawi": "چيوڠوم",
+ "halaman": {
+  "mulai": 152.0,
+  "selesai": 152.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "tidak mau berkatakata dng orang lain krn tidak menyukainya, tidak mempardulikan, menganggap enteng seseorang, tidak mau menjawab pertanyaan seseorang, marah secara diam-di-am, merajuk",
+   "confidence": "low"
+  }
+ ]
+}

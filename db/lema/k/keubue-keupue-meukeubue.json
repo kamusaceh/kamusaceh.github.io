@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B172-0159",
+ "berkas": "k/keubue-keupue-meukeubue.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "keubue, keupue, meukeubue",
+ "headword_verified": "keubue, keupue, meukeubue",
+ "search_form": "keubue, keupue, meukeubue",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 416, baris 38; kutipan mentah: keubue, keupue, meukeubue a rapat,         dur besi: memperdengarkan bunyi J1 PDF layout verification (layout_exact_or_normalized); source page 416.",
+ "jawi": "کيوبوي, کيوڤوي, ميوکيوبوي",
+ "halaman": {
+  "mulai": 416.0,
+  "selesai": 416.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "keubue, keupue, meukeubue a rapat,         dur besi: memperdengarkan bunyi",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

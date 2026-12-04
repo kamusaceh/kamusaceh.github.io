@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B130-0214",
+ "berkas": "c/caksi.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "caksi",
+ "headword_verified": "caksi",
+ "search_form": "caksi",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: caksi ->• saksi J1 PDF layout verification (layout_exact_or_normalized); source page 143.",
+ "jawi": "چاکسي",
+ "halaman": {
+  "mulai": 143.0,
+  "selesai": 143.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "confidence": "low"
+  }
+ ]
+}

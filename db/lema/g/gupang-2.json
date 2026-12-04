@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B170-0067",
+ "berkas": "g/gupang-2.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "gupang",
+ "headword_verified": "gupang",
+ "search_form": "gupang",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 289, baris 21; kutipan mentah: gupang n kupang, sj kerang ecil ber-     sa J1 PDF layout verification (layout_exact_or_normalized); source page 289.",
+ "jawi": "گوڤاڠ",
+ "halaman": {
+  "mulai": 289.0,
+  "selesai": 289.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "gupang n kupang, sj kerang ecil ber-     sa",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

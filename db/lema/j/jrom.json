@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B172-0013",
+ "berkas": "j/jrom.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "jrom",
+ "headword_verified": "jrom",
+ "search_form": "jrom",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 373, baris 36; kutipan mentah: jrom v berkerumun (ump burung, in-             hati ayam kering ke sarangnya. J1 PDF layout verification (layout_exact_or_normalized); source page 373.",
+ "jawi": "جروم",
+ "halaman": {
+  "mulai": 373.0,
+  "selesai": 373.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "jrom v berkerumun (ump burung, in-             hati ayam kering ke sarangnya.",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B169-0035",
+ "berkas": "g/gabuek.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "gabuek",
+ "headword_verified": "gabuek",
+ "search_form": "gabuek",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 228, baris 11; kutipan mentah: gabuek zz kesibukan yg membuat               tong dgn kacip;(ta -) tapeu -pi- J1 PDF layout verification (layout_exact_or_normalized); source page 228.",
+ "jawi": "گابويک",
+ "halaman": {
+  "mulai": 228.0,
+  "selesai": 228.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "gabuek zz kesibukan yg membuat               tong dgn kacip;(ta -) tapeu -pi-",
+   "confidence": "low"
+  }
+ ]
+}

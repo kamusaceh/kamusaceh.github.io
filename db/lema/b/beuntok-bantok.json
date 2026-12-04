@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B98-0014",
+ "berkas": "b/beuntok-bantok.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "beuntok, bantok",
+ "headword_verified": "beuntok, bantok",
+ "search_form": "beuntok bantok",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: beuntok, bantok v membengkok, / melentur, melengkung (tt dahi J1 PDF layout verification (layout_exact_or_normalized); source page 98.",
+ "jawi": "بيونتوک, بانتوک",
+ "halaman": {
+  "mulai": 98.0,
+  "selesai": 98.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "membengkok, melentur, melengkung (tt dahi atau alis seseorang).",
+   "confidence": "low"
+  }
+ ]
+}

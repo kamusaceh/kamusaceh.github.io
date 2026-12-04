@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B130-0185",
+ "berkas": "c/capai-2.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "capai",
+ "headword_verified": "capai",
+ "search_form": "capai",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; Evidence: capai a ringan tangan, suka memu- kul: - that jaroejih, Ia seorang yg suka memukul J1 PDF layout verification (layout_exact_or_normalized); source page 141.",
+ "jawi": "چاڤاي",
+ "halaman": {
+  "mulai": 141.0,
+  "selesai": 141.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "ringan tangan, suka memukul",
+   "confidence": "medium"
+  }
+ ]
+}

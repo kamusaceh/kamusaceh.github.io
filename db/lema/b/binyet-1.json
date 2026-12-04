@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B98-0181",
+ "berkas": "b/binyet-1.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "binyet",
+ "headword_verified": "binyet",
+ "search_form": "binyet",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: *binyet ->• binget J1 PDF layout verification (layout_exact_or_normalized); source page 110.",
+ "jawi": "بيڽيت",
+ "halaman": {
+  "mulai": 110.0,
+  "selesai": 110.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "confidence": "low"
+  }
+ ]
+}

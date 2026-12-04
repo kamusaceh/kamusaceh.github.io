@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B185-0007",
+ "berkas": "n/nggeu.json",
+ "volume_id": "J2",
+ "section_id": "B185",
+ "headword_original": "nggeu",
+ "headword_verified": "nggeu",
+ "search_form": "nggeu",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 82, baris 11; unit 81-90; kutipan mentah: nggeu n air Visual check PDF halaman 82: lema \"nggeu\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڠگيو",
+ "halaman": {
+  "mulai": 82.0,
+  "selesai": 82.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "nggeu n air",
+   "confidence": "low"
+  }
+ ]
+}

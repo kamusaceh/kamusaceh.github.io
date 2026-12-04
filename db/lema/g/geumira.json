@@ -1,0 +1,17 @@
+{
+ "id": "J1-STG-G-W010",
+ "berkas": "g/geumira.json",
+ "volume_id": "J1",
+ "section_id": "G",
+ "headword_original": "geumira",
+ "headword_verified": "geumira",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Lema terbaca pada render visual halaman PDF 252; definisi/segmentasi lengkap dan normalisasi belum final. J1 PDF layout verification (layout_global_match); source page 229.",
+ "jawi": "گيوميرا",
+ "halaman": {
+  "mulai": "229",
+  "selesai": "229"
+ }
+}

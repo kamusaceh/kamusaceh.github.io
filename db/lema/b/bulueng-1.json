@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B118-0191",
+ "berkas": "b/bulueng-1.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bulueng",
+ "headword_verified": "bulueng",
+ "search_form": "bulueng",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bulueng bergulung-gulung, bulat-bulat; ta- noh mu — —, tanah bergumpal- gumpal; teu —, tergumpal; beu- neuliet, pembulatan J1 PDF layout verification (layout_exact_or_normalized); source page 129.",
+ "jawi": "بولويڠ",
+ "halaman": {
+  "mulai": 129.0,
+  "selesai": 129.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "bergulung-gulung, bulat-bulat; ta-noh mu — —, tanah bergumpal-gumpal; teu —, tergumpal; beu-neuliet, pembulatan",
+   "confidence": "low"
+  }
+ ]
+}

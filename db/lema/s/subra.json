@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B211-0038",
+ "berkas": "s/subra.json",
+ "volume_id": "J2",
+ "section_id": "B211",
+ "headword_original": "subra",
+ "headword_verified": "subra",
+ "search_form": "subra",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 347, baris 21; unit 341-350; kutipan mentah: subra a ribut, sibuk, riuh: meu -,     sudeuen     n  ubi  kelapa sj tanaman ubi Visual check PDF halaman 347: lema \"subra\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سوبرا",
+ "halaman": {
+  "mulai": 347.0,
+  "selesai": 347.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "subra a ribut, sibuk, riuh: meu -,     sudeuen     n  ubi  kelapa sj tanaman ubi",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B173-0175",
+ "berkas": "k/kon.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "kon",
+ "headword_verified": "kon",
+ "search_form": "kon",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 468, baris 4; kutipan mentah: kon zz sebab, alasan, permulaan,           dimaksudkan) tidak berguna;Zz'azz J1 PDF layout verification (layout_exact_or_normalized); source page 468.",
+ "jawi": "کون",
+ "halaman": {
+  "mulai": 468.0,
+  "selesai": 468.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kon zz sebab, alasan, permulaan,           dimaksudkan) tidak berguna;Zz'azz",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B206-0054",
+ "berkas": "s/s-en.json",
+ "volume_id": "J2",
+ "section_id": "B206",
+ "headword_original": "s'èn",
+ "headword_verified": "s'èn",
+ "search_form": "s'èn",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 298, baris 4; unit 291-300; kutipan mentah: s'èn n s'èm, s'éng seng: bubong - , Visual check PDF halaman 298: lema \"s'èn\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سعين",
+ "halaman": {
+  "mulai": 298.0,
+  "selesai": 298.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "s'èn n s'èm, s'éng seng: bubong - ,",
+   "confidence": "low"
+  }
+ ]
+}

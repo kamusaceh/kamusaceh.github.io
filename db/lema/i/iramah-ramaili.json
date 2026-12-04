@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B198-0020",
+ "berkas": "i/iramah-ramaili.json",
+ "volume_id": "J2",
+ "section_id": "B198",
+ "headword_original": "ïramah, ramaili",
+ "headword_verified": "ïramah, ramaili",
+ "search_form": "ïramah, ramaili",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 215, baris 8; unit 211-220; kutipan mentah: ïramah, ramaili a ramah, ramah-            kasa disertai burung-burung girek Visual check PDF halaman 215: lema \"ïramah, ramaili\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "يراماه, رامايلي",
+ "halaman": {
+  "mulai": 215.0,
+  "selesai": 215.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ïramah, ramaili a ramah, ramah-            kasa disertai burung-burung girek",
+   "confidence": "low"
+  }
+ ]
+}

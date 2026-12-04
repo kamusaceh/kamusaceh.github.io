@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B130-0298",
+ "berkas": "c/ceudue.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "ceudue",
+ "headword_verified": "ceudue",
+ "search_form": "ceudue",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: ceudue zz tunggul, bagian tanaman yg tersisa setelah dipotong: bek tajak keu nan ret, le that — kayee di sinan, jangan Anda pergi ke jalan itu, banyak tunggul kayu dc situ; mew - , bertunggul POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 148.",
+ "jawi": "چيودوي",
+ "halaman": {
+  "mulai": "148",
+  "selesai": "148"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "tunggul, bagian tanaman yg tersisa setelah dipotong:",
+   "confidence": "low"
+  }
+ ]
+}

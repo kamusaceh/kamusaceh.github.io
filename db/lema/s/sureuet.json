@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B212-0037",
+ "berkas": "s/sureuet.json",
+ "volume_id": "J2",
+ "section_id": "B212",
+ "headword_original": "sureuet",
+ "headword_verified": "sureuet",
+ "search_form": "sureuet",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 357, baris 32; unit 351-360; kutipan mentah: sureuet v berjalan atau terdorong            nya, hati saya masygul; - muroi Visual check PDF halaman 357: lema \"sureuet\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سوريويت",
+ "halaman": {
+  "mulai": 357.0,
+  "selesai": 357.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sureuet v berjalan atau terdorong            nya, hati saya masygul; - muroi",
+   "confidence": "low"
+  }
+ ]
+}

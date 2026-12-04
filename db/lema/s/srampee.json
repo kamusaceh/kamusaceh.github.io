@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B211-0006",
+ "berkas": "s/srampee.json",
+ "volume_id": "J2",
+ "section_id": "B211",
+ "headword_original": "srampèe",
+ "headword_verified": "srampèe",
+ "search_form": "srampèe",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 341, baris 34; unit 341-350; kutipan mentah: srampèe, n seurampee serempu, lunas        srat, v rhat, rat menyirat, merajut: Visual check PDF halaman 341: lema \"srampèe\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سرامڤيي",
+ "halaman": {
+  "mulai": 341.0,
+  "selesai": 341.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "srampèe, n seurampee serempu, lunas        srat, v rhat, rat menyirat, merajut:",
+   "confidence": "low"
+  }
+ ]
+}

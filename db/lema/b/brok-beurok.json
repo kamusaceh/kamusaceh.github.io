@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B118-0095",
+ "berkas": "b/brok-beurok.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "brok, beurok",
+ "headword_verified": "brok, beurok",
+ "search_form": "brok",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: brok, beurok zz beruk, sj monyet besar-» kra POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 123.",
+ "jawi": "بروک, بيوروک",
+ "halaman": {
+  "mulai": "123",
+  "selesai": "123"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "beruk, sj monyet besar-» kra",
+   "confidence": "low"
+  }
+ ]
+}

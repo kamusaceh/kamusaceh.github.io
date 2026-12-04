@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B202-0016",
+ "berkas": "r/rimbat.json",
+ "volume_id": "J2",
+ "section_id": "B202",
+ "headword_original": "rimbat",
+ "headword_verified": "rimbat",
+ "search_form": "rimbat",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 253, baris 4; unit 251-260; kutipan mentah: rimbat n papan-papan yg ditempat-            kumis harimau; biniet -, perang- Visual check PDF halaman 253: lema \"rimbat\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ريمبات",
+ "halaman": {
+  "mulai": 253.0,
+  "selesai": 253.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "rimbat n papan-papan yg ditempat-            kumis harimau; biniet -, perang-",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B204-0024",
+ "berkas": "s/saban.json",
+ "volume_id": "J2",
+ "section_id": "B204",
+ "headword_original": "saban",
+ "headword_verified": "saban",
+ "search_form": "saban",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 276, baris 36; unit 271-280; kutipan mentah: saban —> ban, sa: boh — , kelenjar       sabilillah —» sabi Visual check PDF halaman 276: lema \"saban\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سابان",
+ "halaman": {
+  "mulai": 276.0,
+  "selesai": 276.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "saban —> ban, sa: boh — , kelenjar       sabilillah —» sabi",
+   "confidence": "low"
+  }
+ ]
+}

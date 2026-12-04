@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B170-0095",
+ "berkas": "h/haleumab.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "haleumab",
+ "headword_verified": "haleumab",
+ "search_form": "haleumab",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 300, baris 13; kutipan mentah: haleumab a rakus: ureueng nyan -              lebih baik Anda memndingkan J1 PDF layout verification (layout_exact_or_normalized); source page 300.",
+ "jawi": "هاليوماب",
+ "halaman": {
+  "mulai": 300.0,
+  "selesai": 300.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "haleumab a rakus: ureueng nyan -              lebih baik Anda memndingkan",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

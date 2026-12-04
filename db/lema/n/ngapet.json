@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B190-0022",
+ "berkas": "n/ngapet.json",
+ "volume_id": "J2",
+ "section_id": "B190",
+ "headword_original": "ngapet",
+ "headword_verified": "ngapet",
+ "search_form": "ngapet",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 137, baris 34; unit 131-140; kutipan mentah: ngapet -> apét; peunyampoh,             memburuk-burukkan nama sese- Visual check PDF halaman 137: lema \"ngapet\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڠاڤيت",
+ "halaman": {
+  "mulai": 137.0,
+  "selesai": 137.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ngapet -> apét; peunyampoh,             memburuk-burukkan nama sese-",
+   "confidence": "low"
+  }
+ ]
+}

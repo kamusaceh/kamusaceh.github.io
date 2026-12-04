@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B171-0104",
+ "berkas": "j/japang-jeupang.json",
+ "volume_id": "J1",
+ "section_id": "B171",
+ "headword_original": "japang, jeupang",
+ "headword_verified": "japang, jeupang",
+ "search_form": "japang, jeupang",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 354, baris 32; kutipan mentah: japang, jeupang -> ceupun J1 PDF layout verification (layout_exact_or_normalized); source page 354.",
+ "jawi": "جاڤاڠ, جيوڤاڠ",
+ "halaman": {
+  "mulai": 354.0,
+  "selesai": 354.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "japang, jeupang -> ceupun",
+   "confidence": "low"
+  }
+ ]
+}

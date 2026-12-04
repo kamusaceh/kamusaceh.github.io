@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B170-0026",
+ "berkas": "g/groh.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "groh",
+ "headword_verified": "groh",
+ "search_form": "groh",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 280, baris 17; kutipan mentah: groh a muda sekah (utk buah-buahan       grubak zz gerobak, kereta barang be- J1 PDF layout verification (layout_exact_or_normalized); source page 280.",
+ "jawi": "گروه",
+ "halaman": {
+  "mulai": 280.0,
+  "selesai": 280.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "groh a muda sekah (utk buah-buahan       grubak zz gerobak, kereta barang be-",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

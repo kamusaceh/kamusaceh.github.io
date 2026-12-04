@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-A-0292",
+ "berkas": "a/appe.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "appe",
+ "headword_verified": "appe",
+ "search_form": "appe",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 54.",
+ "jawi": "اڤڤي",
+ "halaman": {
+  "mulai": "54",
+  "selesai": "54"
+ },
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P054-014",
+   "target_text": "apo",
+   "relation": "redirect",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 54; target belum dicocokkan."
+  }
+ ]
+}

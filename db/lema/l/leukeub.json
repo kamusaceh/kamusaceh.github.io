@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B175-0096",
+ "berkas": "l/leukeub.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "leukeub",
+ "headword_verified": "leukeub",
+ "search_form": "leukeub",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 545, baris 35; kutipan mentah: leukeub a gembung, bengkak, bincul          bawah perahu imi, (jika tidak) An- J1 PDF layout verification (layout_exact_or_normalized); source page 545.",
+ "jawi": "ليوکيوب",
+ "halaman": {
+  "mulai": 545.0,
+  "selesai": 545.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "leukeub a gembung, bengkak, bincul          bawah perahu imi, (jika tidak) An-",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

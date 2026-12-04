@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B175-0049",
+ "berkas": "l/lazevn.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "lazeVn",
+ "headword_verified": "lazeVn",
+ "search_form": "lazevn",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 535, baris 34; kutipan mentah: lazeVn -> ladem J1 PDF layout verification (layout_exact_or_normalized); source page 535.",
+ "jawi": "لازيۏن",
+ "halaman": {
+  "mulai": 535.0,
+  "selesai": 535.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lazeVn -> ladem",
+   "confidence": "low"
+  }
+ ]
+}

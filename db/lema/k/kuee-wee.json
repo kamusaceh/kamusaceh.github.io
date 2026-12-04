@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B174-0053",
+ "berkas": "k/kuee-wee.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "kuee, wee",
+ "headword_verified": "kuee, wee",
+ "search_form": "kuee, wee",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 485, baris 6; kutipan mentah: kuee, wee n kuan atau kuang, ayam        kuen zz padang yg berhutan, hu- J1 PDF layout verification (layout_exact_or_normalized); source page 485.",
+ "jawi": "کويي, ويي",
+ "halaman": {
+  "mulai": 485.0,
+  "selesai": 485.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kuee, wee n kuan atau kuang, ayam        kuen zz padang yg berhutan, hu-",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

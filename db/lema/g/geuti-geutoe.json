@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B169-0164",
+ "berkas": "g/geuti-geutoe.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "1geuti, geutoe",
+ "headword_verified": "1geuti, geutoe",
+ "search_form": "1geuti, geutoe",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 261, baris 25; kutipan mentah: 1geuti, geutoe zz bak~ , pohon turi; J1 PDF layout verification (layout_exact_or_normalized); source page 261.",
+ "jawi": "1گيوتي, گيوتوي",
+ "halaman": {
+  "mulai": 261.0,
+  "selesai": 261.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "1geuti, geutoe zz bak~ , pohon turi;",
+   "confidence": "low"
+  }
+ ]
+}

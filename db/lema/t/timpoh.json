@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B220-0004",
+ "berkas": "t/timpoh.json",
+ "volume_id": "J2",
+ "section_id": "B220",
+ "headword_original": "timpoh",
+ "headword_verified": "timpoh",
+ "search_form": "timpoh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 431, baris 34; unit 431-440; kutipan mentah: timpoh n timpuh atau simpuh, du-         timur; - laot, atau lawot, timur Visual check PDF halaman 431: lema \"timpoh\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تيمڤوه",
+ "halaman": {
+  "mulai": 431.0,
+  "selesai": 431.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "timpoh n timpuh atau simpuh, du-         timur; - laot, atau lawot, timur",
+   "confidence": "low"
+  }
+ ]
+}

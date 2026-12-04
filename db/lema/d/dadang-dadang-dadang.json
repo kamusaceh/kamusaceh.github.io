@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0111",
+ "berkas": "d/dadang-dadang-dadang.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "dadang, dadang-dadang",
+ "headword_verified": "dadang, dadang-dadang",
+ "search_form": "dadang, dadang-dadang",
+ "part_of_speech": "adv",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: dadang, dadang-dadang (dl hik), dang dang adv sedang selagi: fin pibh teukale gobnyan J1 PDF layout verification (layout_exact_or_normalized); source page 176.",
+ "jawi": "داداڠ, داداڠ-داداڠ",
+ "halaman": {
+  "mulai": "176",
+  "selesai": "176"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "(dl hik), dang dang adv sedang selagi",
+   "confidence": "low"
+  }
+ ]
+}

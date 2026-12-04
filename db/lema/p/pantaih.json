@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B188-0031",
+ "berkas": "p/pantaih.json",
+ "volume_id": "J2",
+ "section_id": "B188",
+ "headword_original": "pantaih",
+ "headword_verified": "pantaih",
+ "search_form": "pantaih",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 119, baris 20; unit 111-120; kutipan mentah: pantaih a cepat, lekas, segera, (hik)    makanan untuknya, tetapi ia tidak Visual check PDF halaman 119: lema \"pantaih\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤانتايه",
+ "halaman": {
+  "mulai": 119.0,
+  "selesai": 119.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pantaih a cepat, lekas, segera, (hik)    makanan untuknya, tetapi ia tidak",
+   "confidence": "low"
+  }
+ ]
+}

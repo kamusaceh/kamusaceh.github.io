@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B173-0075",
+ "berkas": "k/keusang-keusot.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "keusang-keusot",
+ "headword_verified": "keusang-keusot",
+ "search_form": "keusang-keusot",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 439, baris 29; kutipan mentah: keusang-keusot a berkisut-kisut; Bd J1 PDF layout verification (layout_exact_or_normalized); source page 439.",
+ "jawi": "کيوساڠ-کيوسوت",
+ "halaman": {
+  "mulai": 439.0,
+  "selesai": 439.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "keusang-keusot a berkisut-kisut; Bd",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

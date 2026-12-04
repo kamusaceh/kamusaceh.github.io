@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B174-0127",
+ "berkas": "l/lago.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "lago",
+ "headword_verified": "lago",
+ "search_form": "lago",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 508, baris 30; kutipan mentah: lago v pukul, hantam: Zcw — bak ulie-       an, laku banyak hari ini. pew - , J1 PDF layout verification (layout_exact_or_normalized); source page 508.",
+ "jawi": "لاگو",
+ "halaman": {
+  "mulai": 508.0,
+  "selesai": 508.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lago v pukul, hantam: Zcw — bak ulie-       an, laku banyak hari ini. pew - ,",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

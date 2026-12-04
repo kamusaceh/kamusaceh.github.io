@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B169-0031",
+ "berkas": "e/euntuek-ntuek.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "euntuek, ntuek",
+ "headword_verified": "euntuek, ntuek",
+ "search_form": "euntuek, ntuek",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 226, baris 25; kutipan mentah: euntuek, ntuek zz boh -, kalung             sare hgee ok km halua, Perka- J1 PDF layout verification (layout_exact_or_normalized); source page 226.",
+ "jawi": "يونتويک, نتويک",
+ "halaman": {
+  "mulai": 226.0,
+  "selesai": 226.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "euntuek, ntuek zz boh -, kalung             sare hgee ok km halua, Perka-",
+   "confidence": "low"
+  }
+ ]
+}

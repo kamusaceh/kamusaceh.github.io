@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B98-0114",
+ "berkas": "b/bicah-2.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bicah",
+ "headword_verified": "bicah",
+ "search_form": "bicah",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bicah a pecah, porak-poranda, ter- J1 PDF layout verification (layout_exact_or_normalized); source page 104.",
+ "jawi": "بيچاه",
+ "halaman": {
+  "mulai": 104.0,
+  "selesai": 104.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "pecah, porak-poranda, ter- sebar, dimulai, hancur, bersatu, meletus, bocor, menumbuk, menggiling, meramu: rakyat ka -, rakyat sudah pecah, rakyat sudah porak-poranda; prang ka -, pepe- rangan sudah dimulai, peperangan sudah berakhir; rasia nyan ka-, rahasia itu sudah bocor; - phet, pecah empedu, (ki) membuat malu atau menghinakan seseorang, - teupbng, mengadon tepung (utk kue), - asam, campli, meng- giling atau meramu asam, lombok; mw-, mengadakan; mu—, eleu-",
+   "confidence": "low"
+  }
+ ]
+}

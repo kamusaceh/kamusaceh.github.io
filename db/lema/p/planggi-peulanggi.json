@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B194-0018",
+ "berkas": "p/planggi-peulanggi.json",
+ "volume_id": "J2",
+ "section_id": "B194",
+ "headword_original": "planggi, peulanggi",
+ "headword_verified": "planggi, peulanggi",
+ "search_form": "planggi, peulanggi",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 175, baris 9; unit 171-180; kutipan mentah: planggi, peulanggi a beraneka warna, Visual check PDF halaman 175: lema \"planggi, peulanggi\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤلاڠگي, ڤيولاڠگي",
+ "halaman": {
+  "mulai": 175.0,
+  "selesai": 175.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "planggi, peulanggi a beraneka warna,",
+   "confidence": "low"
+  }
+ ]
+}

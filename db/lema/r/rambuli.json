@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B198-0021",
+ "berkas": "r/rambuli.json",
+ "volume_id": "J2",
+ "section_id": "B198",
+ "headword_original": "rambuli",
+ "headword_verified": "rambuli",
+ "search_form": "rambuli",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 215, baris 16; unit 211-220; kutipan mentah: rambuli n sj tanaman semak yg ber- Visual check PDF halaman 215: lema \"rambuli\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "رامبولي",
+ "halaman": {
+  "mulai": 215.0,
+  "selesai": 215.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "rambuli n sj tanaman semak yg ber-",
+   "confidence": "low"
+  }
+ ]
+}

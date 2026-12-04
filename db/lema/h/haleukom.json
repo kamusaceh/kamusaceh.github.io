@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B170-0094",
+ "berkas": "h/haleukom.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "haleukom",
+ "headword_verified": "haleukom",
+ "search_form": "haleukom",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 300, baris 6; kutipan mentah: haleukom zz, lekum, kerongkongan:             pedulikannya; bik ta - peue J1 PDF layout verification (layout_exact_or_normalized); source page 300.",
+ "jawi": "هاليوکوم",
+ "halaman": {
+  "mulai": 300.0,
+  "selesai": 300.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "haleukom zz, lekum, kerongkongan:             pedulikannya; bik ta - peue",
+   "confidence": "low"
+  }
+ ]
+}

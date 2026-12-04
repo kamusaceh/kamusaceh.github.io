@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B-0087",
+ "berkas": "b/bala-bala.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bala-bala",
+ "headword_verified": "bala-bala",
+ "search_form": "bala-bala",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 75.",
+ "jawi": "بالا-بالا",
+ "halaman": {
+  "mulai": "75",
+  "selesai": "75"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "porak-poranda, tersebar ke mana-mana",
+   "definition_verified": "porak-poranda, tersebar ke mana-mana",
+   "confidence": "high"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B215-0005",
+ "berkas": "t/tangkai.json",
+ "volume_id": "J2",
+ "section_id": "B215",
+ "headword_original": "tangkai",
+ "headword_verified": "tangkai",
+ "search_form": "tangkai",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 382, baris 35; unit 381-390; kutipan mentah: tangkai v menangkal, menjampi, Visual check PDF halaman 382: lema \"tangkai\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تاڠکاي",
+ "halaman": {
+  "mulai": 382.0,
+  "selesai": 382.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tangkai v menangkal, menjampi,",
+   "confidence": "low"
+  }
+ ]
+}

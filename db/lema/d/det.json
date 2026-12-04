@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0260",
+ "berkas": "d/det.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "det",
+ "headword_verified": "det",
+ "search_form": "det",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: det zz geladak kapal -*- glumeut J1 PDF layout verification (layout_exact_or_normalized); source page 188.",
+ "jawi": "ديت",
+ "halaman": {
+  "mulai": "188",
+  "selesai": "188"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "geladak kapal",
+   "confidence": "low"
+  }
+ ]
+}

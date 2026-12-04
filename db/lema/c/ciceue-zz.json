@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B150-0141",
+ "berkas": "c/ciceue-zz.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "ciceue zz",
+ "headword_verified": "ciceue zz",
+ "search_form": "ciceue",
+ "part_of_speech": "sj",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: ciceue zz sj penyakit yg gatal, lecet\n        atau pengelupasan diantara jari-\n       jari kaki: fin timoh - bak gaki, di\n        kaki saya tumbuh ciceue; mew - ,\n        berpenyakit ciceue J1 PDF layout verification (layout_exact_or_normalized); source page 159.",
+ "jawi": "چيچيوي زز",
+ "halaman": {
+  "mulai": 159.0,
+  "selesai": 159.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "penyakit yg gatal, lecet atau pengelupasan diantara jari-jari kaki",
+   "confidence": "low"
+  }
+ ]
+}

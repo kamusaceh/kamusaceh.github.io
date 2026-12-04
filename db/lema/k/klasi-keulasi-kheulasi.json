@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B173-0162",
+ "berkas": "k/klasi-keulasi-kheulasi.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "klasi, keulasi, kheulasi",
+ "headword_verified": "klasi, keulasi, kheulasi",
+ "search_form": "klasi, keulasi, kheulasi",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 461, baris 42; kutipan mentah: klasi, keulasi, kheulasi zz kelasi, man- J1 PDF layout verification (layout_exact_or_normalized); source page 461.",
+ "jawi": "کلاسي, کيولاسي, خيولاسي",
+ "halaman": {
+  "mulai": 461.0,
+  "selesai": 461.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "klasi, keulasi, kheulasi zz kelasi, man-",
+   "confidence": "low"
+  }
+ ]
+}

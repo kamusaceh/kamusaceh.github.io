@@ -1,0 +1,28 @@
+{
+ "id": "J1-E-A-0028",
+ "berkas": "a/achek.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "'achek",
+ "headword_verified": "’achèk",
+ "search_form": "achek",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Scan PDF27 cetak p.4 mengonfirmasi baris redirect `’achèk → achèk`; target cocok tepat dengan headword terverifikasi `achèk` pada J1-E-A-0027. Redirect adalah record tersendiri tanpa sense; lema berikutnya `achia` berada setelah batas ini.",
+ "jawi": "عاچيک",
+ "halaman": {
+  "mulai": "27",
+  "selesai": "27"
+ },
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P027-002",
+   "target_text": "achèk",
+   "target_entry_id": "J1-E-A-0027",
+   "relation": "redirect",
+   "resolution_status": "resolved",
+   "notes": "Visual scan PDF27 p.4 confirms literal redirect `’achèk → achèk`; target spelling matches verified headword `achèk` in J1-E-A-0027."
+  }
+ ]
+}

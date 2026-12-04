@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B219-0012",
+ "berkas": "t/ti.json",
+ "volume_id": "J2",
+ "section_id": "B219",
+ "headword_original": "ti",
+ "headword_verified": "ti",
+ "search_form": "ti",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 425, baris 11; unit 421-430; kutipan mentah: ti n kep dr siti, dipergunakan sbg Visual check PDF halaman 425: lema \"ti\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تي",
+ "halaman": {
+  "mulai": 425.0,
+  "selesai": 425.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ti n kep dr siti, dipergunakan sbg",
+   "confidence": "low"
+  }
+ ]
+}

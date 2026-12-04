@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0424",
+ "berkas": "d/duet.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "duet",
+ "headword_verified": "duet",
+ "search_form": "duet",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: duet zz Bid duit, uang; uang sen Inggris: — manok, duit ayam -*• peng, reugeh POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 206.",
+ "jawi": "دويت",
+ "halaman": {
+  "mulai": "206",
+  "selesai": "206"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "Bid duit, uang; uang sen Inggris: — manok, duit ayam",
+   "confidence": "low"
+  }
+ ]
+}

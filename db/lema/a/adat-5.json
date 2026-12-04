@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-A-0050",
+ "berkas": "a/adat-5.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "'adat",
+ "headword_verified": "'adat",
+ "search_form": "adat",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 30.",
+ "jawi": "عادات",
+ "halaman": {
+  "mulai": "30",
+  "selesai": "30"
+ },
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P030-001",
+   "target_text": "adat",
+   "relation": "redirect",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 30; target belum dicocokkan."
+  }
+ ]
+}

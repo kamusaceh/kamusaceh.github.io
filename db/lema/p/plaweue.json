@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B194-0025",
+ "berkas": "p/plaweue.json",
+ "volume_id": "J2",
+ "section_id": "B194",
+ "headword_original": "plaweue",
+ "headword_verified": "plaweue",
+ "search_form": "plaweue",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 176, baris 8; unit 171-180; kutipan mentah: plaweue -> plawa. Visual check PDF halaman 176: lema \"plaweue\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤلاويوي",
+ "halaman": {
+  "mulai": 176.0,
+  "selesai": 176.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "plaweue -> plawa.",
+   "confidence": "low"
+  }
+ ]
+}

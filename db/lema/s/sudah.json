@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B211-0041",
+ "berkas": "s/sudah.json",
+ "volume_id": "J2",
+ "section_id": "B211",
+ "headword_original": "sudah",
+ "headword_verified": "sudah",
+ "search_form": "sudah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 347, baris 36; unit 341-350; kutipan mentah: sudah a sudah, selesai, siap, telah:       kecil; menyudu, menyendok: ta - Visual check PDF halaman 347: lema \"sudah\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سوداه",
+ "halaman": {
+  "mulai": 347.0,
+  "selesai": 347.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sudah a sudah, selesai, siap, telah:       kecil; menyudu, menyendok: ta -",
+   "confidence": "low"
+  }
+ ]
+}

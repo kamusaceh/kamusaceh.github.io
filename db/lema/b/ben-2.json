@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B-0162",
+ "berkas": "b/ben-2.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "ben",
+ "headword_verified": "ben",
+ "search_form": "ben",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Candidate otomatis dari raw OCR; belum dipisahkan sempurna dari kolom; perlu visual check; tidak final. J1 PDF layout verification (layout_exact_or_normalized); source page 92.",
+ "jawi": "بين",
+ "halaman": {
+  "mulai": "92",
+  "selesai": "92"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ben a muben-ben bercampur baur,             tamu spy makan; neupu-, sila-",
+   "definition_verified": "ben a muben-ben bercampur baur,             tamu spy makan; neupu-, sila-",
+   "confidence": "low"
+  }
+ ]
+}

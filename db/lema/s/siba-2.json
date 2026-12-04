@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B209-0006",
+ "berkas": "s/siba-2.json",
+ "volume_id": "J2",
+ "section_id": "B209",
+ "headword_original": "3siba",
+ "headword_verified": "3siba",
+ "search_form": "3siba",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 322, baris 14; unit 321-330; kutipan mentah: 3siba v menyimbah, memercik, me- Visual check PDF halaman 322: lema \"3siba\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "3سيبا",
+ "halaman": {
+  "mulai": 322.0,
+  "selesai": 322.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "3siba v menyimbah, memercik, me-",
+   "confidence": "low"
+  }
+ ]
+}

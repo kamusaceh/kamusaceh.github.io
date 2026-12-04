@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B197-0011",
+ "berkas": "p/puteh.json",
+ "volume_id": "J2",
+ "section_id": "B197",
+ "headword_original": "putéh",
+ "headword_verified": "putéh",
+ "search_form": "putéh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 203, baris 20; unit 201-210; kutipan mentah: putéh   a  putih    (ump  rambut, fajar), Visual check PDF halaman 203: lema \"putéh\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤوتيه",
+ "halaman": {
+  "mulai": 203.0,
+  "selesai": 203.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "putéh   a  putih    (ump  rambut, fajar),",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B173-0156",
+ "berkas": "k/klala.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "klala",
+ "headword_verified": "klala",
+ "search_form": "klala",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 460, baris 23; kutipan mentah: klala v menjaga, mengawasi, memper- J1 PDF layout verification (layout_exact_or_normalized); source page 460.",
+ "jawi": "کلالا",
+ "halaman": {
+  "mulai": 460.0,
+  "selesai": 460.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "klala v menjaga, mengawasi, memper-",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B169-0029",
+ "berkas": "e/euntreut.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "euntreut",
+ "headword_verified": "euntreut",
+ "search_form": "euntreut",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 226, baris 11; kutipan mentah: euntreut v menggosok, menyentuh:            dak dapat dhenggangkan; keu- J1 PDF layout verification (layout_exact_or_normalized); source page 226.",
+ "jawi": "يونتريوت",
+ "halaman": {
+  "mulai": 226.0,
+  "selesai": 226.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "euntreut v menggosok, menyentuh:            dak dapat dhenggangkan; keu-",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

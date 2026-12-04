@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B170-0158",
+ "berkas": "h/hu.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "hu",
+ "headword_verified": "hu",
+ "search_form": "hu",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 320, baris 19; kutipan mentah: hu v menyala: apwz ka —, api sudah hue v tarik, seret, pimpin, bimbing: J1 PDF layout verification (layout_exact_or_normalized); source page 320.",
+ "jawi": "هو",
+ "halaman": {
+  "mulai": 320.0,
+  "selesai": 320.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "hu v menyala: apwz ka —, api sudah hue v tarik, seret, pimpin, bimbing:",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

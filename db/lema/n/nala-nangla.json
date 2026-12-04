@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B184-0015",
+ "berkas": "n/nala-nangla.json",
+ "volume_id": "J2",
+ "section_id": "B184",
+ "headword_original": "nala, nangla",
+ "headword_verified": "nala, nangla",
+ "search_form": "nala, nangla",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 72, baris 34; unit 71-80; kutipan mentah: nala, nangla n jali, sj padi-padian:       - breueh, ->bu;mè - , membawa Visual check PDF halaman 72: lema \"nala, nangla\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "نالا, ناڠلا",
+ "halaman": {
+  "mulai": 72.0,
+  "selesai": 72.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "nala, nangla n jali, sj padi-padian:       - breueh, ->bu;mè - , membawa",
+   "confidence": "low"
+  }
+ ]
+}

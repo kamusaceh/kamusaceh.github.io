@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B224-0025",
+ "berkas": "u/ukheue.json",
+ "volume_id": "J2",
+ "section_id": "B224",
+ "headword_original": "ukheue",
+ "headword_verified": "ukheue",
+ "search_form": "ukheue",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 477, baris 42; unit 471-480; kutipan mentah: ukheue n akar: - tUnggai, akar tung- Visual check PDF halaman 477: lema \"ukheue\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "وخيوي",
+ "halaman": {
+  "mulai": 477.0,
+  "selesai": 477.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ukheue n akar: - tUnggai, akar tung-",
+   "confidence": "low"
+  }
+ ]
+}

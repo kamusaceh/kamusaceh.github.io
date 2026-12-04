@@ -1,0 +1,19 @@
+{
+ "id": "J2-RECON-M-0002",
+ "berkas": "m/mo-2.json",
+ "volume_id": "J2",
+ "section_id": "M",
+ "headword_original": "mo",
+ "headword_verified": "mo",
+ "search_form": "mo",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Rekonsiliasi independen PDF J2, halaman 54; lema terbaca eksplisit pada layout PDF dan tidak ditemukan pada DB sebelum penambahan. Jawi transliterasi heuristik otomatis, bukan validasi ahli.",
+ "jawi": "مو",
+ "halaman": {
+  "mulai": "54",
+  "selesai": "54"
+ }
+}

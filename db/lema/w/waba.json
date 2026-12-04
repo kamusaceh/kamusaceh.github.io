@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B227-0003",
+ "berkas": "w/waba.json",
+ "volume_id": "J2",
+ "section_id": "B227",
+ "headword_original": "waba",
+ "headword_verified": "waba",
+ "search_form": "waba",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 504, baris 10; unit 501-510; kutipan mentah: waba n wabah, penyakit, sampar, me      wah n (teriakan km keheranan, atau Visual check PDF halaman 504: lema \"waba\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "وابا",
+ "halaman": {
+  "mulai": 504.0,
+  "selesai": 504.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "waba n wabah, penyakit, sampar, me      wah n (teriakan km keheranan, atau",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B173-0076",
+ "berkas": "k/keuta-in-meukeuta-in.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "keuta'in, meukeuta'in",
+ "headword_verified": "keuta'in, meukeuta'in",
+ "search_form": "keuta'in, meukeuta'in",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 439, baris 30; kutipan mentah: keuta'in, meukeuta'in a sangat tua J1 PDF layout verification (layout_exact_or_normalized); source page 439.",
+ "jawi": "کيوتاعين, ميوکيوتاعين",
+ "halaman": {
+  "mulai": 439.0,
+  "selesai": 439.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "keuta'in, meukeuta'in a sangat tua",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

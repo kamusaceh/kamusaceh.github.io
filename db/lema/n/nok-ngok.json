@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B185-0032",
+ "berkas": "n/nok-ngok.json",
+ "volume_id": "J2",
+ "section_id": "B185",
+ "headword_original": "nok, ngok",
+ "headword_verified": "nok, ngok",
+ "search_form": "nok, ngok",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 87, baris 12; unit 81-90; kutipan mentah: nok, ngok n maksud tertentu:          nubeuet    -» nubat. Visual check PDF halaman 87: lema \"nok, ngok\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "نوک, ڠوک",
+ "halaman": {
+  "mulai": 87.0,
+  "selesai": 87.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "nok, ngok n maksud tertentu:          nubeuet    -» nubat.",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0297",
+ "berkas": "d/deureuham.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "deureuham",
+ "headword_verified": "deureuham",
+ "search_form": "deureuham",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: deureuham zz dirham, sj mata uang Aceh pd masa dahulu J1 PDF layout verification (layout_exact_or_normalized); source page 192.",
+ "jawi": "ديوريوهام",
+ "halaman": {
+  "mulai": "192",
+  "selesai": "192"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "zz dirham, sj mata uang Aceh pd masa dahulu: boh -, kalung leher anak-anak yg merupakan rangkaian dhham ->» maih",
+   "confidence": "low"
+  }
+ ]
+}

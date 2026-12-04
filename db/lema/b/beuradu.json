@@ -1,0 +1,35 @@
+{
+ "id": "J1-E-B-0257",
+ "berkas": "b/beuradu.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "beuradu",
+ "headword_verified": "beuradu",
+ "search_form": "beuradu",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Visual scan 300 dpi dikonfirmasi; tetap staging. J1 PDF layout verification (layout_exact_or_normalized); source page 99.",
+ "jawi": "بيورادو",
+ "halaman": {
+  "mulai": "99",
+  "selesai": "99"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "bradu → peujam",
+   "definition_verified": "bradu → peujam",
+   "confidence": "high"
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-B38-001",
+   "target_text": "peujam",
+   "relation": "see",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan silang tercetak; target belum dicocokkan."
+  }
+ ]
+}

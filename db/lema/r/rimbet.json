@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B202-0018",
+ "berkas": "r/rimbet.json",
+ "volume_id": "J2",
+ "section_id": "B202",
+ "headword_original": "rimbet",
+ "headword_verified": "rimbet",
+ "search_form": "rimbet",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 253, baris 16; unit 251-260; kutipan mentah: rimbet a rambet, rimbit, mendapat Visual check PDF halaman 253: lema \"rimbet\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ريمبيت",
+ "halaman": {
+  "mulai": 253.0,
+  "selesai": 253.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "rimbet a rambet, rimbit, mendapat",
+   "confidence": "low"
+  }
+ ]
+}

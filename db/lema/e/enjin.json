@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0499",
+ "berkas": "e/enjin.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "enjin",
+ "headword_verified": "enjin",
+ "search_form": "enjin",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: enjin mesin (uap): - apwz, mesin kapal api J1 PDF layout verification (layout_exact_or_normalized); source page 217.",
+ "jawi": "ينجين",
+ "halaman": {
+  "mulai": "217",
+  "selesai": "217"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "mesin (uap)",
+   "confidence": "low"
+  }
+ ]
+}

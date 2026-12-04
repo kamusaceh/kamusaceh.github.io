@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B170-0068",
+ "berkas": "g/gura.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "gura",
+ "headword_verified": "gura",
+ "search_form": "gura",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 289, baris 25; kutipan mentah: gura a riang, bersemangat, meriah, ri- gurantam a (dl hik) bersemangat,ber- J1 PDF layout verification (layout_exact_or_normalized); source page 289.",
+ "jawi": "گورا",
+ "halaman": {
+  "mulai": 289.0,
+  "selesai": 289.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "gura a riang, bersemangat, meriah, ri- gurantam a (dl hik) bersemangat,ber-",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

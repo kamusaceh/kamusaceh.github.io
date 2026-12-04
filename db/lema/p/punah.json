@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B196-0025",
+ "berkas": "p/punah.json",
+ "volume_id": "J2",
+ "section_id": "B196",
+ "headword_original": "punah",
+ "headword_verified": "punah",
+ "search_form": "punah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 196, baris 22; unit 191-200; kutipan mentah: punah a mati (sangat kasar), punah, punè > punoe. Visual check PDF halaman 196: lema \"punah\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤوناه",
+ "halaman": {
+  "mulai": 196.0,
+  "selesai": 196.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "punah a mati (sangat kasar), punah, punè > punoe.",
+   "confidence": "low"
+  }
+ ]
+}

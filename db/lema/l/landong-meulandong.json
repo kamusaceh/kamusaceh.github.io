@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B175-0003",
+ "berkas": "l/landong-meulandong.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "landong, meulandong",
+ "headword_verified": "landong, meulandong",
+ "search_form": "landong, meulandong",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 521, baris 20; kutipan mentah: landong, meulandong a terkumpul,                bang melayang-layang di atas is- J1 PDF layout verification (layout_exact_or_normalized); source page 521.",
+ "jawi": "لاندوڠ, ميولاندوڠ",
+ "halaman": {
+  "mulai": 521.0,
+  "selesai": 521.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "landong, meulandong a terkumpul,                bang melayang-layang di atas is-",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

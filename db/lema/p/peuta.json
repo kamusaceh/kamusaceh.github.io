@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B192-0042",
+ "berkas": "p/peuta.json",
+ "volume_id": "J2",
+ "section_id": "B192",
+ "headword_original": "peuta",
+ "headword_verified": "peuta",
+ "search_form": "peuta",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 158, baris 18; unit 151-160; kutipan mentah: peuta n peta, gambar, tiruan (dl hik),    nyuruh mantik atau bekam di ke- Visual check PDF halaman 158: lema \"peuta\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤيوتا",
+ "halaman": {
+  "mulai": 158.0,
+  "selesai": 158.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "peuta n peta, gambar, tiruan (dl hik),    nyuruh mantik atau bekam di ke-",
+   "confidence": "low"
+  }
+ ]
+}

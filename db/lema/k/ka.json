@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B172-0042",
+ "berkas": "k/ka.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "ka",
+ "headword_verified": "ka",
+ "search_form": "ka",
+ "part_of_speech": "adv",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 382, baris 2; kutipan mentah: ka adv sudah: - jijak, Ia sudah per-    kaa-kao, ka'a-ka'u n keributan, hi- J1 PDF layout verification (layout_exact_or_normalized); source page 382.",
+ "jawi": "کا",
+ "halaman": {
+  "mulai": 382.0,
+  "selesai": 382.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ka adv sudah: - jijak, Ia sudah per-    kaa-kao, ka'a-ka'u n keributan, hi-",
+   "label": "adv",
+   "confidence": "low"
+  }
+ ]
+}

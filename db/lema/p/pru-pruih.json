@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B195-0040",
+ "berkas": "p/pru-pruih.json",
+ "volume_id": "J2",
+ "section_id": "B195",
+ "headword_original": "pru, pruih",
+ "headword_verified": "pru, pruih",
+ "search_form": "pru, pruih",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 189, baris 15; unit 181-190; kutipan mentah: pru, pruih n bunyi menderu: mu-,           pak tangan, - gaki, bahagian ba- Visual check PDF halaman 189: lema \"pru, pruih\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤرو, ڤرويه",
+ "halaman": {
+  "mulai": 189.0,
+  "selesai": 189.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pru, pruih n bunyi menderu: mu-,           pak tangan, - gaki, bahagian ba-",
+   "confidence": "low"
+  }
+ ]
+}

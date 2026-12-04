@@ -1,0 +1,43 @@
+{
+ "id": "J1-E-A-0016",
+ "berkas": "a/abo.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "abo",
+ "headword_verified": "abo",
+ "search_form": "abo",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "entri panjang; termasuk ungkapan dan bentuk terbitan",
+ "jawi": "ابو",
+ "halaman": {
+  "mulai": "26",
+  "selesai": "26"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sejenis siput yang biasanya hidup di paya-paya dan selalu naik turun pada tanaman kumpai",
+   "definition_verified": "sejenis siput yang biasanya hidup di paya-paya dan selalu naik turun pada tanaman kumpai",
+   "confidence": "high"
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P026-007",
+   "target_text": "jagat",
+   "relation": "see",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan tercetak pada PDF 26; target belum dicocokkan dengan entri lain."
+  },
+  {
+   "reference_id": "J1-REF-P026-008",
+   "target_text": "euntuek",
+   "relation": "see",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan tercetak pada PDF 26; target belum dicocokkan dengan entri lain."
+  }
+ ]
+}

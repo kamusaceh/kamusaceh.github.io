@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B181-0012",
+ "berkas": "m/meuntroe.json",
+ "volume_id": "J2",
+ "section_id": "B181",
+ "headword_original": "meuntroe",
+ "headword_verified": "meuntroe",
+ "search_form": "meuntroe",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 43, baris 34; unit 41-50; kutipan mentah: meuntroe n menteri, penasihat (hik)        pakon galak that ta - janji? Visual check PDF halaman 43: lema \"meuntroe\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ميونتروي",
+ "halaman": {
+  "mulai": 43.0,
+  "selesai": 43.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "meuntroe n menteri, penasihat (hik)        pakon galak that ta - janji?",
+   "confidence": "low"
+  }
+ ]
+}

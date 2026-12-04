@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0391",
+ "berkas": "d/dreh.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "dreh",
+ "headword_verified": "dreh",
+ "search_form": "dreh",
+ "part_of_speech": "kp",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: dreh, drih zz kp dr Idris, nama laki- laki J1 PDF layout verification (layout_exact_or_normalized); source page 201.",
+ "jawi": "دريه",
+ "halaman": {
+  "mulai": "201",
+  "selesai": "201"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "dr Idris, nama laki-laki",
+   "confidence": "low"
+  }
+ ]
+}

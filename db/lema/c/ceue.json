@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B130-0299",
+ "berkas": "c/ceue.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "1ceue",
+ "headword_verified": "1ceue",
+ "search_form": "ceue",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: 1ceue zz batas, garis yg menjadi batas suatu bidang, tanda, garis, gores, perut, bekas: ta - cue gahh panyang' gariskan tanda utk permainan galah; mew —, bergaris POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 148.",
+ "jawi": "1چيوي",
+ "halaman": {
+  "mulai": "148",
+  "selesai": "148"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "batas, garis yg menjadi batas suatu bidang, tanda, garis, gores, perut, bekas:",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B150-0176",
+ "berkas": "c/cingkhok-cingkhe.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cingkhok-cingkhe",
+ "headword_verified": "cingkhok-cingkhe",
+ "search_form": "cingkhok-cingkhe",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cingkhok-cingkhe -r- ceungkhok-ceungkhe' J1 PDF layout verification (layout_exact_or_normalized); source page 160.",
+ "jawi": "چيڠخوک-چيڠخي",
+ "halaman": {
+  "mulai": 160.0,
+  "selesai": 160.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B207-0051",
+ "berkas": "l/lseulingong.json",
+ "volume_id": "J2",
+ "section_id": "B207",
+ "headword_original": "lseulingong",
+ "headword_verified": "lseulingong",
+ "search_form": "lseulingong",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 306, baris 8; unit 301-310; kutipan mentah: lseulingong n sj p oh on, daunnya di-         kan oleh Allah Visual check PDF halaman 306: lema \"lseulingong\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "لسيوليڠوڠ",
+ "halaman": {
+  "mulai": 306.0,
+  "selesai": 306.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lseulingong n sj p oh on, daunnya di-         kan oleh Allah",
+   "confidence": "low"
+  }
+ ]
+}

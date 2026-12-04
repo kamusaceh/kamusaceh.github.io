@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B191-0057",
+ "berkas": "p/peunita.json",
+ "volume_id": "J2",
+ "section_id": "B191",
+ "headword_original": "peunita",
+ "headword_verified": "peunita",
+ "search_form": "peunita",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 149, baris 12; unit 141-150; kutipan mentah: peunita -> panita. Visual check PDF halaman 149: lema \"peunita\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤيونيتا",
+ "halaman": {
+  "mulai": 149.0,
+  "selesai": 149.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "peunita -> panita.",
+   "confidence": "low"
+  }
+ ]
+}

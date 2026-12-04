@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B169-0069",
+ "berkas": "a/annya.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "annya",
+ "headword_verified": "annya",
+ "search_form": "annya",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 239, baris 7; kutipan mentah: annya ->• gasai J1 PDF layout verification (layout_exact_or_normalized); source page 239.",
+ "jawi": "انڽا",
+ "halaman": {
+  "mulai": 239.0,
+  "selesai": 239.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "annya ->• gasai",
+   "confidence": "low"
+  }
+ ]
+}

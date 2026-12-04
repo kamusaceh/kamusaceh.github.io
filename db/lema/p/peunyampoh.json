@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B191-0063",
+ "berkas": "p/peunyampoh.json",
+ "volume_id": "J2",
+ "section_id": "B191",
+ "headword_original": "peunyampoh",
+ "headword_verified": "peunyampoh",
+ "search_form": "peunyampoh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Visual check PDF150 printed p704; kutipan OCR “bü-” dikoreksi ke bacaan visual “bu-”.",
+ "jawi": "ڤيوڽامڤوه",
+ "halaman": {
+  "mulai": 150.0,
+  "selesai": 150.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "peunyampoh n penyapu, sapu: - bü-                 kan utk memutar tali. -r sreng.",
+   "confidence": "low"
+  }
+ ]
+}

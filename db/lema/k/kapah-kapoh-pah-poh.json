@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B172-0112",
+ "berkas": "k/kapah-kapoh-pah-poh.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "kapah-kapoh, pah-poh",
+ "headword_verified": "kapah-kapoh, pah-poh",
+ "search_form": "kapah-kapoh, pah-poh",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 400, baris 7; kutipan mentah: kapah-kapoh, pah-poh a sibuk, ka-       kapeta a kapista, tidak bertuhan: J1 PDF layout verification (layout_exact_or_normalized); source page 400.",
+ "jawi": "کاڤاه-کاڤوه, ڤاه-ڤوه",
+ "halaman": {
+  "mulai": 400.0,
+  "selesai": 400.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kapah-kapoh, pah-poh a sibuk, ka-       kapeta a kapista, tidak bertuhan:",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

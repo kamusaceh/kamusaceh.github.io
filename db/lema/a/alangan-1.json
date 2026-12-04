@@ -1,0 +1,36 @@
+{
+ "id": "J1-E-A-0150",
+ "berkas": "a/alangan-1.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "2alangan",
+ "headword_verified": "2alangan",
+ "search_form": "alangan",
+ "homonym_no": "2",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 39.",
+ "jawi": "2الاڠان",
+ "halaman": {
+  "mulai": "39",
+  "selesai": "39"
+ },
+ "makna": [
+  {
+   "definition_raw": "kesusahan, bahaya, sekarat, ombak yg memukul di pantai atau kuala",
+   "confidence": "medium",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0075",
+     "example_raw": "gobnyan teungoh di - bek tamarit sapeue; prumohgeu teungoh di -; sure leupaih lam -",
+     "translation_raw": "ia sedang dl kesusahan, jangan Anda berkata apa-apa (dngnya); istrinya dl keadaan sekarat (krn melahirkan); setelah melewati ombak yg pantai, mereka lalu langsung menuju ke pelabuhan",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "true"
+    }
+   ]
+  }
+ ]
+}

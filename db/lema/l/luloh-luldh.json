@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B176-0035",
+ "berkas": "l/luloh-luldh.json",
+ "volume_id": "J1",
+ "section_id": "B176",
+ "headword_original": "luloh, luldh",
+ "headword_verified": "luloh, luldh",
+ "search_form": "luloh, luldh",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 580, baris 38; kutipan mentah: luloh, luldh a luluh: dl hanco luloh, J1 PDF layout verification (layout_exact_or_normalized); source page 580.",
+ "jawi": "لولوه, لولض",
+ "halaman": {
+  "mulai": 580.0,
+  "selesai": 580.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "luloh, luldh a luluh: dl hanco luloh,",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

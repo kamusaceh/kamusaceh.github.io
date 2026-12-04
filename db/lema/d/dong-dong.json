@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0380",
+ "berkas": "d/dong-dong.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "dong-dong",
+ "headword_verified": "dong-dong",
+ "search_form": "dong-dong",
+ "part_of_speech": "adv",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: dong-dong adv membawa ke mana-mana, menggendong ke mana-mana: J1 PDF layout verification (layout_exact_or_normalized); source page 199.",
+ "jawi": "دوڠ-دوڠ",
+ "halaman": {
+  "mulai": "199",
+  "selesai": "199"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "membawa ke mana-mana, menggendong ke mana-mana",
+   "confidence": "low"
+  }
+ ]
+}

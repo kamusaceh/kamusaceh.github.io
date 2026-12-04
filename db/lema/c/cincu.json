@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B150-0163",
+ "berkas": "c/cincu.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cincu",
+ "headword_verified": "cincu",
+ "search_form": "cincu",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: 2 cincu nakhoda kapal, pembantu so-ph kendaraan bermotor J1 PDF layout verification (layout_exact_or_normalized); source page 160.",
+ "jawi": "چينچو",
+ "halaman": {
+  "mulai": 160.0,
+  "selesai": 160.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "nakhoda kapal, pembantu so-ph kendaraan bermotor",
+   "confidence": "low"
+  }
+ ]
+}

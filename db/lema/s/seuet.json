@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B207-0012",
+ "berkas": "s/seuet.json",
+ "volume_id": "J2",
+ "section_id": "B207",
+ "headword_original": "seuet",
+ "headword_verified": "seuet",
+ "search_form": "seuet",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 302, baris 13; unit 301-310; kutipan mentah: seuet v menimba, mencebok, mengu-           itu kismis dan kurma Visual check PDF halaman 302: lema \"seuet\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيويت",
+ "halaman": {
+  "mulai": 302.0,
+  "selesai": 302.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "seuet v menimba, mencebok, mengu-           itu kismis dan kurma",
+   "confidence": "low"
+  }
+ ]
+}

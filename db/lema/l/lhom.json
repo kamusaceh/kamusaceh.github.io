@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B175-0158",
+ "berkas": "l/lhom.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "lhom",
+ "headword_verified": "lhom",
+ "search_form": "lhom",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 562, baris 31; kutipan mentah: lhom v membuang potongan-po-               nya). pew - , membuat shg terke- J1 PDF layout verification (layout_exact_or_normalized); source page 562.",
+ "jawi": "لهوم",
+ "halaman": {
+  "mulai": 562.0,
+  "selesai": 562.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lhom v membuang potongan-po-               nya). pew - , membuat shg terke-",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

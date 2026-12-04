@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B173-0052",
+ "berkas": "k/keupeng.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "keupeng",
+ "headword_verified": "keupeng",
+ "search_form": "keupeng",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 433, baris 38; kutipan mentah: keupeng n keping, kata hitung bantu         mew - ( - ) , berkepuk-kepuk, ber- J1 PDF layout verification (layout_exact_or_normalized); source page 433.",
+ "jawi": "کيوڤيڠ",
+ "halaman": {
+  "mulai": 433.0,
+  "selesai": 433.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "keupeng n keping, kata hitung bantu         mew - ( - ) , berkepuk-kepuk, ber-",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

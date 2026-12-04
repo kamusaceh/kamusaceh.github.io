@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B214-0015",
+ "berkas": "b/bunan.json",
+ "volume_id": "J2",
+ "section_id": "B214",
+ "headword_original": "bunan",
+ "headword_verified": "bunan",
+ "search_form": "bunan",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 375, baris 41; unit 371-380; kutipan mentah: bunan -> tumpok Visual check PDF halaman 375: lema \"bunan\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "بونان",
+ "halaman": {
+  "mulai": 375.0,
+  "selesai": 375.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "bunan -> tumpok",
+   "confidence": "low"
+  }
+ ]
+}

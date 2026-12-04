@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B169-0032",
+ "berkas": "g/gab.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "gab",
+ "headword_verified": "gab",
+ "search_form": "gab",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 227, baris 3; kutipan mentah: gab a kokoh, tetap: badan si Pukn       pul: /ewe —Jala kasar; taloe - , ta- J1 PDF layout verification (layout_exact_or_normalized); source page 227.",
+ "jawi": "گاب",
+ "halaman": {
+  "mulai": 227.0,
+  "selesai": 227.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "gab a kokoh, tetap: badan si Pukn       pul: /ewe —Jala kasar; taloe - , ta-",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

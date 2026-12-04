@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B220-0035",
+ "berkas": "t/tong.json",
+ "volume_id": "J2",
+ "section_id": "B220",
+ "headword_original": "tong",
+ "headword_verified": "tong",
+ "search_form": "tong",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 440, baris 39; unit 431-440; kutipan mentah: tong v menanduk, menumbuk (dng 4 Visual check PDF halaman 440: lema \"tong\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "توڠ",
+ "halaman": {
+  "mulai": 440.0,
+  "selesai": 440.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tong v menanduk, menumbuk (dng 4",
+   "confidence": "low"
+  }
+ ]
+}

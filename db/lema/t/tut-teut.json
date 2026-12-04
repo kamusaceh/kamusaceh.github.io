@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B223-0026",
+ "berkas": "t/tut-teut.json",
+ "volume_id": "J2",
+ "section_id": "B223",
+ "headword_original": "tut, teut",
+ "headword_verified": "tut, teut",
+ "search_form": "tut, teut",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 467, baris 3; unit 461-470; kutipan mentah: tut, teut n seruan utk mengusir ker-        ri, keadaan hari, makanan yg baru Visual check PDF halaman 467: lema \"tut, teut\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "توت, تيوت",
+ "halaman": {
+  "mulai": 467.0,
+  "selesai": 467.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tut, teut n seruan utk mengusir ker-        ri, keadaan hari, makanan yg baru",
+   "confidence": "low"
+  }
+ ]
+}

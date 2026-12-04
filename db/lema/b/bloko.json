@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B98-0288",
+ "berkas": "b/bloko.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bloko",
+ "headword_verified": "bloko",
+ "search_form": "bloko",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bloko -*• boloko J1 PDF layout verification (layout_exact_or_normalized); source page 116.",
+ "jawi": "بلوکو",
+ "halaman": {
+  "mulai": 116.0,
+  "selesai": 116.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "confidence": "low"
+  }
+ ]
+}

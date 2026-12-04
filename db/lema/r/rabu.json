@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B197-0023",
+ "berkas": "r/rabu.json",
+ "volume_id": "J2",
+ "section_id": "B197",
+ "headword_original": "rabu",
+ "headword_verified": "rabu",
+ "search_form": "rabu",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 208, baris 27; unit 201-210; kutipan mentah: rabu n Rabu: uroe -, hari Rabu;               —-y bisa, tuba Visual check PDF halaman 208: lema \"rabu\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "رابو",
+ "halaman": {
+  "mulai": 208.0,
+  "selesai": 208.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "rabu n Rabu: uroe -, hari Rabu;               —-y bisa, tuba",
+   "confidence": "low"
+  }
+ ]
+}

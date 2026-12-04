@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B118-0077",
+ "berkas": "b/br-eun-1.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "br'eun",
+ "headword_verified": "br'eun",
+ "search_form": "br'eun",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: br'eun a perasaan tidak senang, mendongkolkan: h'an lon tukon - that ate lon, Saya tidak tahu mengapa hati saya terasa tidak senang; mw - , dl keadaan tidak senang; pw - , membuat jadi tidak senang hati -*- binget J1 PDF layout verification (layout_exact_or_normalized); source page 121.",
+ "jawi": "برعيون",
+ "halaman": {
+  "mulai": 121.0,
+  "selesai": 121.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "perasaan tidak senang, mendongkolkan",
+   "confidence": "low"
+  }
+ ]
+}

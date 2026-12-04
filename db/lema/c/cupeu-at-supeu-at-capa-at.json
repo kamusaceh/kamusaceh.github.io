@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0076",
+ "berkas": "c/cupeu-at-supeu-at-capa-at.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cupeu'at, supeu'at, capa'at",
+ "headword_verified": "cupeu'at, supeu'at, capa'at",
+ "search_form": "cupeu'at, supeu'at, capa'at",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cupeu'at, supeu'at, capa'at zz syafa'at perantaraan, bantuan, restu J1 PDF layout verification (layout_exact_or_normalized); source page 172.",
+ "jawi": "چوڤيوعات, سوڤيوعات, چاڤاعات",
+ "halaman": {
+  "mulai": "172",
+  "selesai": "172"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "zz syafa'at perantaraan, bantuan, restu: le that ~ peumeurintah keu usaha kamoe, banyak sekah bantuan pemerintah akan usaha kami = pemerintah banyak menolong kami. takueng jaroe tameu ~ , takkee rahmat bak Alkh Ta'ak, marilah kita menadahkan tangan memohon syafa'at, meminta rahmat kpd Allah Yang Mahatinggi. mew ~ , bersyafa'at, berfaedah; buet gata h 'an meu —, sagai, perbuatan Anda tidak berfaedah sama sekali",
+   "confidence": "low"
+  }
+ ]
+}

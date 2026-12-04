@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B210-0040",
+ "berkas": "s/siwo.json",
+ "volume_id": "J2",
+ "section_id": "B210",
+ "headword_original": "siwo",
+ "headword_verified": "siwo",
+ "search_form": "siwo",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 337, baris 12; unit 331-340; kutipan mentah: siwo v menyimpang kekiri atau ke                ju; meu -, teu -, dirangkaikan; Visual check PDF halaman 337: lema \"siwo\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيوو",
+ "halaman": {
+  "mulai": 337.0,
+  "selesai": 337.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "siwo v menyimpang kekiri atau ke                ju; meu -, teu -, dirangkaikan;",
+   "confidence": "low"
+  }
+ ]
+}

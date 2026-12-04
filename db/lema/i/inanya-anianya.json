@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B171-0034",
+ "berkas": "i/inanya-anianya.json",
+ "volume_id": "J1",
+ "section_id": "B171",
+ "headword_original": "inanya, anianya",
+ "headword_verified": "inanya, anianya",
+ "search_form": "inanya, anianya",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 334, baris 26; kutipan mentah: inanya, anianya zz aniaya, tindakan       indai, hindai zz penyumbat pd jenis- J1 PDF layout verification (layout_exact_or_normalized); source page 334.",
+ "jawi": "يناڽا, انياڽا",
+ "halaman": {
+  "mulai": 334.0,
+  "selesai": 334.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "inanya, anianya zz aniaya, tindakan       indai, hindai zz penyumbat pd jenis-",
+   "confidence": "low"
+  }
+ ]
+}

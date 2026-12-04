@@ -1,0 +1,34 @@
+{
+ "id": "J1-E-A-0214",
+ "berkas": "a/ampeueng.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "ampeueng",
+ "headword_verified": "ampeueng",
+ "search_form": "ampeueng",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "boundary_uncertain J1 PDF layout verification (layout_exact_or_normalized); source page 46.",
+ "jawi": "امڤيويڠ",
+ "halaman": {
+  "mulai": "46",
+  "selesai": "46"
+ },
+ "makna": [
+  {
+   "definition_raw": "jemput, mendatangi, menghalangi: jamée ka teuka, beureujang tajak —, tamu-tamu sudah tiba, segeralah menjemputnya; jak — sadatinggon alangan, menjemput sadati dng arak-arakan alangan, → alangan; — narit, menghalangi orang yg sedang berbicara; meu —, mendatangi; lé that",
+   "confidence": "medium"
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P046-007",
+   "target_text": "alangan",
+   "relation": "see",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 46; target belum dicocokkan."
+  }
+ ]
+}

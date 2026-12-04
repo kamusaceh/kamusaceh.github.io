@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B173-0180",
+ "berkas": "k/kotcubah-khoteubah.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "kotcubah, khoteubah",
+ "headword_verified": "kotcubah, khoteubah",
+ "search_form": "kotcubah, khoteubah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 470, baris 11; kutipan mentah: kotcubah, khoteubah zz khotbah, ter J1 PDF layout verification (layout_exact_or_normalized); source page 470.",
+ "jawi": "کوتچوباه, خوتيوباه",
+ "halaman": {
+  "mulai": 470.0,
+  "selesai": 470.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kotcubah, khoteubah zz khotbah, ter",
+   "confidence": "low"
+  }
+ ]
+}

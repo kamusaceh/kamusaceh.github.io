@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B222-0025",
+ "berkas": "t/tumpoe.json",
+ "volume_id": "J2",
+ "section_id": "B222",
+ "headword_original": "tumpoe",
+ "headword_verified": "tumpoe",
+ "search_form": "tumpoe",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 458, baris 29; unit 451-460; kutipan mentah: tumpoe n sj penganan terbuat dr           long kpd kebaikan, bahkan ia me- Visual check PDF halaman 458: lema \"tumpoe\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تومڤوي",
+ "halaman": {
+  "mulai": 458.0,
+  "selesai": 458.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tumpoe n sj penganan terbuat dr           long kpd kebaikan, bahkan ia me-",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "id": "J1-E-A-0146",
+ "berkas": "a/a-lam.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "2a'lam",
+ "headword_verified": "2a'lam",
+ "search_form": "alam",
+ "homonym_no": "2",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 38.",
+ "jawi": "2اعلام",
+ "halaman": {
+  "mulai": "38",
+  "selesai": "38"
+ },
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P038-007",
+   "target_text": "aklam",
+   "relation": "see",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 38; target belum dicocokkan."
+  }
+ ]
+}

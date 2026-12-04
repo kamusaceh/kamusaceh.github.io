@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B186-0017",
+ "berkas": "o/ong-ong-ong-1.json",
+ "volume_id": "J2",
+ "section_id": "B186",
+ "headword_original": "ong, ong-ong",
+ "headword_verified": "ong, ong-ong",
+ "search_form": "ong, ong-ong",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 97, baris 4; unit 91-100; kutipan mentah: ong, ong-ong v mengeram, berde- Visual check PDF halaman 97: lema \"ong, ong-ong\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "وڠ, وڠ-وڠ",
+ "halaman": {
+  "mulai": 97.0,
+  "selesai": 97.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ong, ong-ong v mengeram, berde-",
+   "confidence": "low"
+  }
+ ]
+}

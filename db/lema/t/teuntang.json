@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B218-0006",
+ "berkas": "t/teuntang.json",
+ "volume_id": "J2",
+ "section_id": "B218",
+ "headword_original": "teuntang",
+ "headword_verified": "teuntang",
+ "search_form": "teuntang",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 412, baris 51; unit 411-420; kutipan mentah: teuntang n setentang, di sekitarnya, Visual check PDF halaman 412: lema \"teuntang\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تيونتاڠ",
+ "halaman": {
+  "mulai": 412.0,
+  "selesai": 412.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "teuntang n setentang, di sekitarnya,",
+   "confidence": "low"
+  }
+ ]
+}

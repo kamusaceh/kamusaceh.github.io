@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B170-0149",
+ "berkas": "i/ihisab.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "Ihisab",
+ "headword_verified": "Ihisab",
+ "search_form": "ihisab",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 316, baris 25; kutipan mentah: Ihisab v hisab, perhitungan: bak -            haba, uroe pi teuma le - sinja, Se- J1 PDF layout verification (layout_exact_or_normalized); source page 316.",
+ "jawi": "يهيساب",
+ "halaman": {
+  "mulai": 316.0,
+  "selesai": 316.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "Ihisab v hisab, perhitungan: bak -            haba, uroe pi teuma le - sinja, Se-",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

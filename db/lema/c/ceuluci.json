@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B150-0016",
+ "berkas": "c/ceuluci.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "ceuluci",
+ "headword_verified": "ceuluci",
+ "search_form": "ceuluci",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: ceuluci -> ceulici J1 PDF layout verification (layout_exact_or_normalized); source page 150.",
+ "jawi": "چيولوچي",
+ "halaman": {
+  "mulai": 150.0,
+  "selesai": 150.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B201-0034",
+ "berkas": "r/rhoh.json",
+ "volume_id": "J2",
+ "section_id": "B201",
+ "headword_original": "rhoh",
+ "headword_verified": "rhoh",
+ "search_form": "rhoh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 249, baris 8; unit 241-250; kutipan mentah: rhoh —> sroh. Visual check PDF halaman 249: lema \"rhoh\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "رهوه",
+ "halaman": {
+  "mulai": 249.0,
+  "selesai": 249.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "rhoh —> sroh.",
+   "confidence": "low"
+  }
+ ]
+}

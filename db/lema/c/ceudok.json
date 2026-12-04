@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B130-0295",
+ "berkas": "c/ceudok.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "ceudok",
+ "headword_verified": "ceudok",
+ "search_form": "ceudok",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: ceudok keadaan dahi yg sangat men-julur ke luar, bermata cekung, hidung pendek dan dagu kecil, bungkuk; mwzca si Puhn — hgee aweuek, Muka si Polan lekuk sekah spt irus. mew —, agak le-kuk J1 PDF layout verification (layout_exact_or_normalized); source page 148.",
+ "jawi": "چيودوک",
+ "halaman": {
+  "mulai": 148.0,
+  "selesai": 148.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "keadaan dahi yg sangat menjulur ke luar, bermata cekung, hidung pendek dan dagu kecil, bungkuk;",
+   "confidence": "low"
+  }
+ ]
+}

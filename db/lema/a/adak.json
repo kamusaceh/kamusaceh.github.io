@@ -1,0 +1,44 @@
+{
+ "id": "J1-E-A-0038",
+ "berkas": "a/adak.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "adak",
+ "headword_verified": "adak",
+ "search_form": "adak",
+ "part_of_speech": "adv",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 28.",
+ "jawi": "اداک",
+ "halaman": {
+  "mulai": "28",
+  "selesai": "28"
+ },
+ "makna": [
+  {
+   "definition_raw": "jika, sekiranya, kalau: - na peng Ion jak u Arab, sekiranya saya beruang, saya pergi ke negeri Arab",
+   "confidence": "high",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0009",
+     "example_raw": "- na peng Ion jak u Arab",
+     "translation_raw": "sekiranya saya beruang, saya pergi ke negeri Arab",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    }
+   ]
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P028-007",
+   "target_text": "dat",
+   "relation": "see",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 28; target belum dicocokkan."
+  }
+ ]
+}

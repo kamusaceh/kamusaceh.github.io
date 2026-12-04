@@ -1,0 +1,44 @@
+{
+ "id": "J1-E-A-0399",
+ "berkas": "a/awo-2.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "awo",
+ "headword_verified": "awo",
+ "search_form": "awo",
+ "homonym_no": "3",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 65.",
+ "jawi": "اوو",
+ "halaman": {
+  "mulai": "65",
+  "selesai": "65"
+ },
+ "makna": [
+  {
+   "definition_raw": "sj bola, terbuat dr daun kelapa: meu - (meu'en -), permainan bola daun kelapa.",
+   "confidence": "high",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0158",
+     "example_raw": "meu - (meu'en -)",
+     "translation_raw": "permainan bola daun kelapa",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    }
+   ]
+  }
+ ],
+ "varian": [
+  {
+   "variant_id": "J1-VAR-A-0042",
+   "variant_original": "meu'en awo",
+   "variant_type": "orthographic_variant",
+   "confidence": "high"
+  }
+ ]
+}

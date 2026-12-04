@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B173-0055",
+ "berkas": "k/keurajat-kheurajat.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "keurajat, kheurajat",
+ "headword_verified": "keurajat, kheurajat",
+ "search_form": "keurajat, kheurajat",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 435, baris 3; kutipan mentah: keurajat, kheurajat zz pajak, cukai,      — mate, upacara orang mening- J1 PDF layout verification (layout_exact_or_normalized); source page 435.",
+ "jawi": "کيوراجات, خيوراجات",
+ "halaman": {
+  "mulai": 435.0,
+  "selesai": 435.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "keurajat, kheurajat zz pajak, cukai,      — mate, upacara orang mening-",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B223-0010",
+ "berkas": "t/tunyok.json",
+ "volume_id": "J2",
+ "section_id": "B223",
+ "headword_original": "tunyok",
+ "headword_verified": "tunyok",
+ "search_form": "tunyok",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 464, baris 6; unit 461-470; kutipan mentah: tunyok v menunjuk (dng jari), mene- Visual check PDF halaman 464: lema \"tunyok\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "توڽوک",
+ "halaman": {
+  "mulai": 464.0,
+  "selesai": 464.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tunyok v menunjuk (dng jari), mene-",
+   "confidence": "low"
+  }
+ ]
+}

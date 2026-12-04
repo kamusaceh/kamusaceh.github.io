@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B170-0050",
+ "berkas": "g/gulita-glap-gulita.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "gulita, glap-gulita",
+ "headword_verified": "gulita, glap-gulita",
+ "search_form": "gulita, glap-gulita",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 285, baris 12; kutipan mentah: gulita, glap-gulita a gelap gulita, ge-     muruh -y g'am, g'am-g'um, J1 PDF layout verification (layout_exact_or_normalized); source page 285.",
+ "jawi": "گوليتا, گلاڤ-گوليتا",
+ "halaman": {
+  "mulai": 285.0,
+  "selesai": 285.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "gulita, glap-gulita a gelap gulita, ge-     muruh -y g'am, g'am-g'um,",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

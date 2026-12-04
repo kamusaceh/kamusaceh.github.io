@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B-0144",
+ "berkas": "b/batat.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "batat",
+ "headword_verified": "batat",
+ "search_form": "batat",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Candidate otomatis dari raw OCR; belum dipisahkan sempurna dari kolom; perlu visual check; tidak final. J1 PDF layout verification (layout_exact_or_normalized); source page 87.",
+ "jawi": "باتات",
+ "halaman": {
+  "mulai": "87",
+  "selesai": "87"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "batat a keras, tegar, mengeras, ti-          la; — ceng, batu timbangan da-",
+   "definition_verified": "batat a keras, tegar, mengeras, ti-          la; — ceng, batu timbangan da-",
+   "confidence": "low"
+  }
+ ]
+}

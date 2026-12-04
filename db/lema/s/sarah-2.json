@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B206-0022",
+ "berkas": "s/sarah-2.json",
+ "volume_id": "J2",
+ "section_id": "B206",
+ "headword_original": "sarah",
+ "headword_verified": "sarah",
+ "search_form": "sarah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 293, baris 4; unit 291-300; kutipan mentah: sarah n saraf: phon-phon Ion beuet Visual check PDF halaman 293: lema \"sarah\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ساراه",
+ "halaman": {
+  "mulai": 293.0,
+  "selesai": 293.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sarah n saraf: phon-phon Ion beuet",
+   "confidence": "low"
+  }
+ ]
+}

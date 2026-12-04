@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B199-0011",
+ "berkas": "r/ranjalee.json",
+ "volume_id": "J2",
+ "section_id": "B199",
+ "headword_original": "ranjalèe",
+ "headword_verified": "ranjalèe",
+ "search_form": "ranjalèe",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 223, baris 5; unit 221-230; kutipan mentah: ranjalèe n sj ikan laut yg besar mata-    lembut (tt wajah): mirah -, me- Visual check PDF halaman 223: lema \"ranjalèe\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "رانجاليي",
+ "halaman": {
+  "mulai": 223.0,
+  "selesai": 223.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ranjalèe n sj ikan laut yg besar mata-    lembut (tt wajah): mirah -, me-",
+   "confidence": "low"
+  }
+ ]
+}

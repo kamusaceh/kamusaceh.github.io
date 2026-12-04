@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B206-0070",
+ "berkas": "n/nak.json",
+ "volume_id": "J2",
+ "section_id": "B206",
+ "headword_original": "nak",
+ "headword_verified": "nak",
+ "search_form": "nak",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 300, baris 3; unit 291-300; kutipan mentah: nak -> blaneuk Visual check PDF halaman 300: lema \"nak\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ناک",
+ "halaman": {
+  "mulai": 300.0,
+  "selesai": 300.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "nak -> blaneuk",
+   "confidence": "low"
+  }
+ ]
+}

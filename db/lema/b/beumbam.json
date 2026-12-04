@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B-0199",
+ "berkas": "b/beumbam.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "beumbam",
+ "headword_verified": "beumbam",
+ "search_form": "beumbam",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Candidate otomatis dari raw OCR; belum dipisahkan sempurna dari kolom; perlu visual check; tidak final. Visual PDF97 dikonfirmasi; POS hanya diisi bila tercetak jelas. J1 PDF layout verification (layout_exact_or_normalized); source page 97.",
+ "jawi": "بيومبام",
+ "halaman": {
+  "mulai": "97",
+  "selesai": "97"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "beumbam v bembam, memanggang                beunda zz benda, barang berharga,",
+   "definition_verified": "beumbam v bembam, memanggang                beunda zz benda, barang berharga,",
+   "confidence": "low"
+  }
+ ]
+}

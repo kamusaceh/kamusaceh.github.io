@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B183-0027",
+ "berkas": "m/muparikah.json",
+ "volume_id": "J2",
+ "section_id": "B183",
+ "headword_original": "muparikah",
+ "headword_verified": "muparikah",
+ "search_form": "muparikah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 65, baris 10; unit 61-70; kutipan mentah: muparikah n mufarikah, muparikah,       mura lie k -> meurahèk Visual check PDF halaman 65: lema \"muparikah\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "موڤاريکاه",
+ "halaman": {
+  "mulai": 65.0,
+  "selesai": 65.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "muparikah n mufarikah, muparikah,       mura lie k -> meurahèk",
+   "confidence": "low"
+  }
+ ]
+}

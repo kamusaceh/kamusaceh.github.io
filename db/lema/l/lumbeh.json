@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B176-0040",
+ "berkas": "l/lumbeh.json",
+ "volume_id": "J1",
+ "section_id": "B176",
+ "headword_original": "lumbeh",
+ "headword_verified": "lumbeh",
+ "search_form": "lumbeh",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 582, baris 8; kutipan mentah: lumbeh a loba, tamak, selalu mengi-            dng orang. lain dl kendaraan atau J1 PDF layout verification (layout_exact_or_normalized); source page 582.",
+ "jawi": "لومبيه",
+ "halaman": {
+  "mulai": 582.0,
+  "selesai": 582.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lumbeh a loba, tamak, selalu mengi-            dng orang. lain dl kendaraan atau",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

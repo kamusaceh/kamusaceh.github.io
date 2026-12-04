@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B196-0011",
+ "berkas": "p/pukara.json",
+ "volume_id": "J2",
+ "section_id": "B196",
+ "headword_original": "pukara",
+ "headword_verified": "pukara",
+ "search_form": "pukara",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 192, baris 30; unit 191-200; kutipan mentah: pukara n fukara, pukara, orang- Visual check PDF halaman 192: lema \"pukara\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤوکارا",
+ "halaman": {
+  "mulai": 192.0,
+  "selesai": 192.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pukara n fukara, pukara, orang-",
+   "confidence": "low"
+  }
+ ]
+}

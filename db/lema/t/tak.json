@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B213-0024",
+ "berkas": "t/tak.json",
+ "volume_id": "J2",
+ "section_id": "B213",
+ "headword_original": "tak",
+ "headword_verified": "tak",
+ "search_form": "tak",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 366, baris 3; unit 361-370; kutipan mentah: tak v menetak atau memotong dng                pergi, teu -, tertetak; teumeu - Visual check PDF halaman 366: lema \"tak\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تاک",
+ "halaman": {
+  "mulai": 366.0,
+  "selesai": 366.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tak v menetak atau memotong dng                pergi, teu -, tertetak; teumeu -",
+   "confidence": "low"
+  }
+ ]
+}

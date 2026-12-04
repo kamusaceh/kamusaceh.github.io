@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B213-0030",
+ "berkas": "t/taklok-talok-t-aklok.json",
+ "volume_id": "J2",
+ "section_id": "B213",
+ "headword_original": "taklok, talok, t'aklok",
+ "headword_verified": "taklok, talok, t'aklok",
+ "search_form": "taklok, talok, t'aklok",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 368, baris 37; unit 361-370; kutipan mentah: taklok, talok, t'aklok v takluk, tun-      kali Visual check PDF halaman 368: lema \"taklok, talok, t'aklok\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تاکلوک, تالوک, تعاکلوک",
+ "halaman": {
+  "mulai": 368.0,
+  "selesai": 368.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "taklok, talok, t'aklok v takluk, tun-      kali",
+   "confidence": "low"
+  }
+ ]
+}

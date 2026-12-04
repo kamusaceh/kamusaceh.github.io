@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B130-0271",
+ "berkas": "c/cemcala.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cemcala",
+ "headword_verified": "cemcala",
+ "search_form": "cemcala",
+ "part_of_speech": "Skr a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cemcala Skr a bergerak-gerak, tidak tenang, tidak tetap J1 PDF layout verification (layout_exact_or_normalized); source page 147.",
+ "jawi": "چيمچالا",
+ "halaman": {
+  "mulai": 147.0,
+  "selesai": 147.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "bergerak-gerak, tidak tenang, tidak tetap: buet tan na piybh, siuroe suntok hm -, be- kerja tak berhenti-henti, sepanjang hari dl keadaan bergerak; Wzew glumbang meuyub manyang meu -, kita melihat gelombang bergerak-gerak ke atas dan ke bawah",
+   "confidence": "low"
+  }
+ ]
+}

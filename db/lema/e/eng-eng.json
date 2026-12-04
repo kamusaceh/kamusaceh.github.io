@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0497",
+ "berkas": "e/eng-eng.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "eng-eng",
+ "headword_verified": "eng-eng",
+ "search_form": "eng-eng",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: eng-eng zz suara nyanyian lem sadati: mew - , mengeluarkan suara spt itu; geunab makm meu - km gampong nyan, gakk that jimeu-sadati, Setiap malam terdengar suara eng-eng dl kampung itu, mereka sangat gemar bermain sadati; pew - (droe), dng sengaja mengeluarkan suara eng-eng. J1 PDF layout verification (layout_exact_or_normalized); source page 217.",
+ "jawi": "يڠ-يڠ",
+ "halaman": {
+  "mulai": "217",
+  "selesai": "217"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "suara nyanyian lem sadati",
+   "confidence": "low"
+  }
+ ]
+}

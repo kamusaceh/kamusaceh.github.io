@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B174-0168",
+ "berkas": "l/lanat.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "lanat",
+ "headword_verified": "lanat",
+ "search_form": "lanat",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 519, baris 39; kutipan mentah: lanat -> laknat J1 PDF layout verification (layout_exact_or_normalized); source page 519.",
+ "jawi": "لانات",
+ "halaman": {
+  "mulai": 519.0,
+  "selesai": 519.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lanat -> laknat",
+   "confidence": "low"
+  }
+ ]
+}

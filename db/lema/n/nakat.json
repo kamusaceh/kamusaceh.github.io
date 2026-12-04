@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B184-0012",
+ "berkas": "n/nakat.json",
+ "volume_id": "J2",
+ "section_id": "B184",
+ "headword_original": "nakat",
+ "headword_verified": "nakat",
+ "search_form": "nakat",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 72, baris 29; unit 71-80; kutipan mentah: nakat n mata uang, uang (dl hik)               kadang-kadang sbg kes-tuan tim- Visual check PDF halaman 72: lema \"nakat\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ناکات",
+ "halaman": {
+  "mulai": 72.0,
+  "selesai": 72.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "nakat n mata uang, uang (dl hik)               kadang-kadang sbg kes-tuan tim-",
+   "confidence": "low"
+  }
+ ]
+}

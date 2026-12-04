@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B221-0010",
+ "berkas": "t/troipada.json",
+ "volume_id": "J2",
+ "section_id": "B221",
+ "headword_original": "troipada",
+ "headword_verified": "troipada",
+ "search_form": "troipada",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 445, baris 30; unit 441-450; kutipan mentah: troipada -> sroepada Visual check PDF halaman 445: lema \"troipada\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ترويڤادا",
+ "halaman": {
+  "mulai": 445.0,
+  "selesai": 445.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "troipada -> sroepada",
+   "confidence": "low"
+  }
+ ]
+}

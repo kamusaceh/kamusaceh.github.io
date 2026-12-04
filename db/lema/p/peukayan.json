@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B191-0012",
+ "berkas": "p/peukayan.json",
+ "volume_id": "J2",
+ "section_id": "B191",
+ "headword_original": "peukayan",
+ "headword_verified": "peukayan",
+ "search_form": "peukayan",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 144, baris 17; unit 141-150; kutipan mentah: peukayan n pakaian, (terutama)               mar, belantan. Visual check PDF halaman 144: lema \"peukayan\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤيوکايان",
+ "halaman": {
+  "mulai": 144.0,
+  "selesai": 144.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "peukayan n pakaian, (terutama)               mar, belantan.",
+   "confidence": "low"
+  }
+ ]
+}

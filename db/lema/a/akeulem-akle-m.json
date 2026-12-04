@@ -1,0 +1,43 @@
+{
+ "id": "J1-E-A-0118",
+ "berkas": "a/akeulem-akle-m.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "akeulem, akle'm",
+ "headword_verified": "akeulem, akle'm",
+ "search_form": "akeulem",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 36.",
+ "jawi": "اکيوليم, اکليعم",
+ "halaman": {
+  "mulai": "36",
+  "selesai": "36"
+ },
+ "makna": [
+  {
+   "definition_raw": "iklim, daerah keadaan suatu daerah, dunia, bumi, alam",
+   "confidence": "medium",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0053",
+     "example_raw": "ban sabon - Poteu Allah; nyang keurajeuen tujoh -",
+     "translation_raw": "seluruh bumi Allah; yang memerintah di tujuh daerah itulah dia, wahai abang, bernama mulok (raja dunia)",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "true"
+    }
+   ]
+  }
+ ],
+ "varian": [
+  {
+   "variant_id": "J1-VAR-A-0013",
+   "variant_original": "akle'm",
+   "variant_type": "orthographic_variant",
+   "confidence": "medium"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B219-0026",
+ "berkas": "t/timoh.json",
+ "volume_id": "J2",
+ "section_id": "B219",
+ "headword_original": "timoh",
+ "headword_verified": "timoh",
+ "search_form": "timoh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 430, baris 19; unit 421-430; kutipan mentah: timoh a tumbuh, keluar (ump tanam-       an saya laksana mentimun panjang Visual check PDF halaman 430: lema \"timoh\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تيموه",
+ "halaman": {
+  "mulai": 430.0,
+  "selesai": 430.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "timoh a tumbuh, keluar (ump tanam-       an saya laksana mentimun panjang",
+   "confidence": "low"
+  }
+ ]
+}

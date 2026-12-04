@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B98-0148",
+ "berkas": "b/bilek.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bilek",
+ "headword_verified": "bilek",
+ "search_form": "bilek",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bilek zz bilik, kamar: mu-, berbi- lik, pu-, membuat kamar —• juree J1 PDF layout verification (layout_exact_or_normalized); source page 107.",
+ "jawi": "بيليک",
+ "halaman": {
+  "mulai": 107.0,
+  "selesai": 107.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "zz bilik, kamar",
+   "confidence": "low"
+  }
+ ]
+}

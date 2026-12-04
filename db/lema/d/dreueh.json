@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0393",
+ "berkas": "d/dreueh.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "dreueh",
+ "headword_verified": "dreueh",
+ "search_form": "dreueh",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: dreueh a sempurna, lengkap, ber- gantungan, lebat (pakaian buah- buahan) J1 PDF layout verification (layout_exact_or_normalized); source page 201.",
+ "jawi": "دريويه",
+ "halaman": {
+  "mulai": "201",
+  "selesai": "201"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sempurna, lengkap, bergantungan, lebat (pakaian buahan-buahan): 'oh - peukayan bak asoeji, lengkap benar pakaian di badannya. bak limeng nyan boh 'oh — ban saboh bak, pohon belimbing itu buahnya lebat sekali. zzzew — (-), sarat, terseret-seret; soe jak jih jingui peukayan 'oh meu ? siapa yg berjalan di sana berpakaian lengkap? pew-, membuat dreueb, membiarkan",
+   "confidence": "low"
+  }
+ ]
+}

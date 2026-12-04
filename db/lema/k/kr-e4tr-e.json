@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B174-0020",
+ "berkas": "k/kr-e4tr-e.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "kr'e4tr'e",
+ "headword_verified": "kr'e4tr'e",
+ "search_form": "kr'e4tr'e",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 474, baris 35; kutipan mentah: kr'e4tr'e zz suara kumbang gareng         ^kreh zz keris: — ba(h)ri, sj keris pan- J1 PDF layout verification (layout_exact_or_normalized); source page 474.",
+ "jawi": "کرعي4ترعي",
+ "halaman": {
+  "mulai": 474.0,
+  "selesai": 474.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kr'e4tr'e zz suara kumbang gareng         ^kreh zz keris: — ba(h)ri, sj keris pan-",
+   "confidence": "low"
+  }
+ ]
+}

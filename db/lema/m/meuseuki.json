@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B181-0040",
+ "berkas": "m/meuseuki.json",
+ "volume_id": "J2",
+ "section_id": "B181",
+ "headword_original": "meuseuki",
+ "headword_verified": "meuseuki",
+ "search_form": "meuseuki",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 48, baris 24; unit 41-50; kutipan mentah: meuseuki adv meski, kendati ; - h 'an      jadi bahagian-bahagian kain utk Visual check PDF halaman 48: lema \"meuseuki\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ميوسيوکي",
+ "halaman": {
+  "mulai": 48.0,
+  "selesai": 48.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "meuseuki adv meski, kendati ; - h 'an      jadi bahagian-bahagian kain utk",
+   "confidence": "low"
+  }
+ ]
+}

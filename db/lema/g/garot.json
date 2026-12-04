@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B169-0083",
+ "berkas": "g/garot.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "garot",
+ "headword_verified": "garot",
+ "search_form": "garot",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 242, baris 15; kutipan mentah: garot zz hutan belukar yg ditumbuhi             dang menggemal; geunasai, cara J1 PDF layout verification (layout_exact_or_normalized); source page 242.",
+ "jawi": "گاروت",
+ "halaman": {
+  "mulai": 242.0,
+  "selesai": 242.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "garot zz hutan belukar yg ditumbuhi             dang menggemal; geunasai, cara",
+   "confidence": "low"
+  }
+ ]
+}

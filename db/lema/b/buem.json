@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B118-0152",
+ "berkas": "b/buem.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "buem",
+ "headword_verified": "buem",
+ "search_form": "buem",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: buem a melekat, tersumpah, tersum- / bat, terjepit, sesak: - babah J1 PDF layout verification (layout_exact_or_normalized); source page 126.",
+ "jawi": "بويم",
+ "halaman": {
+  "mulai": 126.0,
+  "selesai": 126.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "melekat, tersumpah, tersum- bat, terjepit, sesak",
+   "confidence": "low"
+  }
+ ]
+}

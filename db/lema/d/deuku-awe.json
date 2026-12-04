@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0277",
+ "berkas": "d/deuku-awe.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "deuku,awe",
+ "headword_verified": "deuku,awe",
+ "search_form": "deuku,awe",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: deuku,awe — zz sj rotan POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 189.",
+ "jawi": "ديوکو,اوي",
+ "halaman": {
+  "mulai": "189",
+  "selesai": "189"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sj rotan",
+   "confidence": "low"
+  }
+ ]
+}

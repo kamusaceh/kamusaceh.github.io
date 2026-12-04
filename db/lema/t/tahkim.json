@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B213-0018",
+ "berkas": "t/tahkim.json",
+ "volume_id": "J2",
+ "section_id": "B213",
+ "headword_original": "tahkim",
+ "headword_verified": "tahkim",
+ "search_form": "tahkim",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 364, baris 16; unit 361-370; kutipan mentah: tahkim n tahkim, kekuasaan yg di              prang sabi, ka teuntee Neutulong Visual check PDF halaman 364: lema \"tahkim\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تاهکيم",
+ "halaman": {
+  "mulai": 364.0,
+  "selesai": 364.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tahkim n tahkim, kekuasaan yg di              prang sabi, ka teuntee Neutulong",
+   "confidence": "low"
+  }
+ ]
+}

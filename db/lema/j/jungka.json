@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B172-0033",
+ "berkas": "j/jungka.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "jungka",
+ "headword_verified": "jungka",
+ "search_form": "jungka",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 378, baris 16; kutipan mentah: jungka zz rahang, tulang rahang: Zcre- J1 PDF layout verification (layout_exact_or_normalized); source page 378.",
+ "jawi": "جوڠکا",
+ "halaman": {
+  "mulai": 378.0,
+  "selesai": 378.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "jungka zz rahang, tulang rahang: Zcre-",
+   "confidence": "low"
+  }
+ ]
+}

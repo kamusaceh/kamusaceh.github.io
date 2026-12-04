@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B224-0003",
+ "berkas": "u/uni-1.json",
+ "volume_id": "J2",
+ "section_id": "B224",
+ "headword_original": "uni",
+ "headword_verified": "uni",
+ "search_form": "uni",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 472, baris 7; unit 471-480; kutipan mentah: uni n ubi: sagèe boh -, tepung ubi          dihormati; meu - (-), beryo- Visual check PDF halaman 472: lema \"uni\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "وني",
+ "halaman": {
+  "mulai": 472.0,
+  "selesai": 472.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "uni n ubi: sagèe boh -, tepung ubi          dihormati; meu - (-), beryo-",
+   "confidence": "low"
+  }
+ ]
+}

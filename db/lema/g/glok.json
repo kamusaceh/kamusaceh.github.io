@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B170-0002",
+ "berkas": "g/glok.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "glok",
+ "headword_verified": "glok",
+ "search_form": "glok",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 271, baris 9; kutipan mentah: glok zz geluk, gayung penyedok ah             minayk: - hgee kiri hcin spt J1 PDF layout verification (layout_exact_or_normalized); source page 271.",
+ "jawi": "گلوک",
+ "halaman": {
+  "mulai": 271.0,
+  "selesai": 271.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "glok zz geluk, gayung penyedok ah             minayk: - hgee kiri hcin spt",
+   "confidence": "low"
+  }
+ ]
+}

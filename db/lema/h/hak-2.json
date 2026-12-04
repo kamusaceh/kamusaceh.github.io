@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B171-0048",
+ "berkas": "h/hak-2.json",
+ "volume_id": "J1",
+ "section_id": "B171",
+ "headword_original": "hak",
+ "headword_verified": "hak",
+ "search_form": "hak",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 337, baris 15; kutipan mentah: hak zz sj pohon akarnya dijadikan            tak sawah = sebab nila setitik J1 PDF layout verification (layout_exact_or_normalized); source page 337.",
+ "jawi": "هاک",
+ "halaman": {
+  "mulai": 337.0,
+  "selesai": 337.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "hak zz sj pohon akarnya dijadikan            tak sawah = sebab nila setitik",
+   "confidence": "low"
+  }
+ ]
+}

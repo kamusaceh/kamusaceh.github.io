@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B170-0047",
+ "berkas": "g/gulana-gundah-gundah.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "gulana, gundah-gundah",
+ "headword_verified": "gulana, gundah-gundah",
+ "search_form": "gulana, gundah-gundah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 284, baris 28; kutipan mentah: gulana, gundah-gundah ->- gundah          sesuatu: ta —jahn nyang get, Usa- J1 PDF layout verification (layout_exact_or_normalized); source page 284.",
+ "jawi": "گولانا, گونداه-گونداه",
+ "halaman": {
+  "mulai": 284.0,
+  "selesai": 284.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "gulana, gundah-gundah ->- gundah          sesuatu: ta —jahn nyang get, Usa-",
+   "confidence": "low"
+  }
+ ]
+}

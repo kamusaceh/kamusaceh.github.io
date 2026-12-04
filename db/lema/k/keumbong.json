@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B173-0031",
+ "berkas": "k/keumbong.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "keumbong",
+ "headword_verified": "keumbong",
+ "search_form": "keumbong",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 425, baris 38; kutipan mentah: keumbong a gembung, menggem- J1 PDF layout verification (layout_exact_or_normalized); source page 425.",
+ "jawi": "کيومبوڠ",
+ "halaman": {
+  "mulai": 425.0,
+  "selesai": 425.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "keumbong a gembung, menggem-",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

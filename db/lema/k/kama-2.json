@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B172-0087",
+ "berkas": "k/kama-2.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "kama",
+ "headword_verified": "kama",
+ "search_form": "kama",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 393, baris 16; kutipan mentah: kama zz kamar, bilik: pubuet gata         gak atau batang kayu, juga orang J1 PDF layout verification (layout_exact_or_normalized); source page 393.",
+ "jawi": "کاما",
+ "halaman": {
+  "mulai": 393.0,
+  "selesai": 393.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kama zz kamar, bilik: pubuet gata         gak atau batang kayu, juga orang",
+   "confidence": "low"
+  }
+ ]
+}

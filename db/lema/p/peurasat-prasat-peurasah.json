@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B192-0016",
+ "berkas": "p/peurasat-prasat-peurasah.json",
+ "volume_id": "J2",
+ "section_id": "B192",
+ "headword_original": "peurasat, prasat, peurasah",
+ "headword_verified": "peurasat, prasat, peurasah",
+ "search_form": "peurasat, prasat, peurasah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 152, baris 35; unit 151-160; kutipan mentah: peurasat, prasat, peurasah n firasat,   peureuda n perada, logam tipis spt Visual check PDF halaman 152: lema \"peurasat, prasat, peurasah\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤيوراسات, ڤراسات, ڤيوراساه",
+ "halaman": {
+  "mulai": 152.0,
+  "selesai": 152.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "peurasat, prasat, peurasah n firasat,   peureuda n perada, logam tipis spt",
+   "confidence": "low"
+  }
+ ]
+}

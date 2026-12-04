@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B173-0051",
+ "berkas": "k/keupanaihsan-keupanasan.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "keupanaihsan, keupanasan",
+ "headword_verified": "keupanaihsan, keupanasan",
+ "search_form": "keupanaihsan, keupanasan",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 433, baris 34; kutipan mentah: keupanaihsan, keupanasan zz kepa-           alas kayu, bambu yg dianyam atau J1 PDF layout verification (layout_exact_or_normalized); source page 433.",
+ "jawi": "کيوڤانايهسان, کيوڤاناسان",
+ "halaman": {
+  "mulai": 433.0,
+  "selesai": 433.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "keupanaihsan, keupanasan zz kepa-           alas kayu, bambu yg dianyam atau",
+   "confidence": "low"
+  }
+ ]
+}

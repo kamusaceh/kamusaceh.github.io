@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B198-0023",
+ "berkas": "r/ramai.json",
+ "volume_id": "J2",
+ "section_id": "B198",
+ "headword_original": "ramai",
+ "headword_verified": "ramai",
+ "search_form": "ramai",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 215, baris 21; unit 211-220; kutipan mentah: ramai n alat utk meramal, meramal-          mencoba-coba, mengadu per- Visual check PDF halaman 215: lema \"ramai\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "راماي",
+ "halaman": {
+  "mulai": 215.0,
+  "selesai": 215.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ramai n alat utk meramal, meramal-          mencoba-coba, mengadu per-",
+   "confidence": "low"
+  }
+ ]
+}

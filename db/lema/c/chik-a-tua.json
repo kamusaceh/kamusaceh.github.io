@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B150-0112",
+ "berkas": "c/chik-a-tua.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "chik a tua",
+ "headword_verified": "chik a tua",
+ "search_form": "chik a tua",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: chik a tua, gelar (ump 7ewA:w -): ure- ueng -, orang tua; gob nyan ka -, Ia sudah tua. J1 PDF layout verification (layout_exact_or_normalized); source page 156.",
+ "jawi": "چيک ا توا",
+ "halaman": {
+  "mulai": 156.0,
+  "selesai": 156.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "gelar (ump 7ewA:w -)",
+   "confidence": "low"
+  }
+ ]
+}

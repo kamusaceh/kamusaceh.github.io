@@ -1,0 +1,27 @@
+{
+ "id": "J2-E-B178-0016",
+ "berkas": "m/majed.json",
+ "volume_id": "J2",
+ "section_id": "B178",
+ "headword_original": "majed",
+ "headword_verified": "majed",
+ "search_form": "majed",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 12, baris 34; kutipan mentah: majed n nama laki-laki Abdo Majid, kependekan dari Abdul Majid. Visual check PDF halaman 12: lema majed, kelas kata n, dan definisi terbaca jelas; batas entri tepat sebelum majeue.",
+ "jawi": "ماجيد",
+ "halaman": {
+  "mulai": 12.0,
+  "selesai": 12.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "majed n nama laki-laki Abdo Majid,        mak -? mat.",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

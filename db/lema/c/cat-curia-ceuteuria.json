@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B130-0221",
+ "berkas": "c/cat-curia-ceuteuria.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cat curia, ceuteuria",
+ "headword_verified": "cat curia, ceuteuria",
+ "search_form": "cat curia ceuteuria",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cat curia, ceuteuria a satria\nrathe Ar a pandai, ahli, cerdik, licik: kamoe hana - meuh bak mupham narit gobnyan, kami tidak pandai memahami ucapannya J1 PDF layout verification (layout_exact_or_normalized); source page 144.",
+ "jawi": "چات چوريا, چيوتيوريا",
+ "halaman": {
+  "mulai": 144.0,
+  "selesai": 144.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "satria rathe Ar a pandai, ahli, cerdik, licik",
+   "confidence": "low"
+  }
+ ]
+}

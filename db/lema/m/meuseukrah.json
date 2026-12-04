@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B178-0062",
+ "berkas": "m/meuseukrah.json",
+ "volume_id": "J2",
+ "section_id": "B178",
+ "headword_original": "meuseukrah",
+ "headword_verified": "meuseukrah",
+ "search_form": "meuseukrah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 19, baris 18; batch evaluasi 10 halaman; kutipan mentah: meuseukrah -> meuseukrab; -              dan; aneuk nyan - asoe, bek ta- Visual check PDF halaman 19: lema \"meuseukrah\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ميوسيوکراه",
+ "halaman": {
+  "mulai": 19.0,
+  "selesai": 19.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "meuseukrah -> meuseukrab; -              dan; aneuk nyan - asoe, bek ta-",
+   "confidence": "low"
+  }
+ ]
+}

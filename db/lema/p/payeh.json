@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B190-0009",
+ "berkas": "p/payeh.json",
+ "volume_id": "J2",
+ "section_id": "B190",
+ "headword_original": "payéh",
+ "headword_verified": "payéh",
+ "search_form": "payéh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 133, baris 25; unit 131-140; kutipan mentah: payéh v memenyekkan, menginjak-            ateueh      kuta,     asap menyerupai Visual check PDF halaman 133: lema \"payéh\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤاييه",
+ "halaman": {
+  "mulai": 133.0,
+  "selesai": 133.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "payéh v memenyekkan, menginjak-            ateueh      kuta,     asap menyerupai",
+   "confidence": "low"
+  }
+ ]
+}

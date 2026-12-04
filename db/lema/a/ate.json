@@ -1,0 +1,34 @@
+{
+ "id": "J1-E-A-0377",
+ "berkas": "a/ate.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "ate",
+ "headword_verified": "ate",
+ "search_form": "ate",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Definition continues on PDF page 63; end of visible page text is ateueh entry start. J1 PDF layout verification (layout_exact_or_normalized); source page 62.",
+ "jawi": "اتي",
+ "halaman": {
+  "mulai": "62",
+  "selesai": "62"
+ },
+ "makna": [
+  {
+   "definition_raw": "hati, perasaan, pikiran, keberanian, perangai, watak: ulee —, hulu hati; boh —, ginjal; jantong —, jantung hati, kekasih; — saket — ubat, hati yg sakit, hati pula obatnya (pernyataan dua orang kekasih utk sama-sama hidup); tueng —, mengambil hati, memenuhi keinginan seseorang; teuboh, teuka, sampoe — sampai hati; ek teuboh bak — teuh aneuk manyak taamhnya? sampai hatikah Anda menganiaya anak kecil? bri —, memberi hati; brok —, busuk hati; na —, menaruh hati; lon na — keu inong nyan, saya menaruh hati kpd wanita itu. meunyo na — pade tatob, deureuham gob tapeugak (pb), Jika ada kemauan, bermacam jalan tersedia utk mengusahakan penyelesaian. bak — lon, pd pikiran saya; bak — lon h'an jijeuet jak keunoe, pd pikiran saya ia tidak berani datang kemari; — kgee pijet, penakut; — batee, hati batu, yi keras hati dl artikata tidak baik; biek — batee aleh kayee, hana akai hana make (pb), spt hati batu atau kayu, tidak berakal dan tidak tahu malu; meu —, berhati, menaruh hati",
+   "confidence": "medium",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0138",
+     "example_raw": "bak — lon h'an jijeuet jak keunoe",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "true"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B-0139",
+ "berkas": "b/basa.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "basa",
+ "headword_verified": "basa",
+ "search_form": "basa",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Candidate otomatis dari raw OCR; belum dipisahkan sempurna dari kolom; perlu visual check; tidak final. J1 PDF layout verification (layout_exact_or_normalized); source page 86.",
+ "jawi": "باسا",
+ "halaman": {
+  "mulai": "86",
+  "selesai": "86"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "basa a lembut, sedikit (dl hik);                dahm Ihee buleuen dua bhih,",
+   "definition_verified": "basa a lembut, sedikit (dl hik);                dahm Ihee buleuen dua bhih,",
+   "confidence": "low"
+  }
+ ]
+}

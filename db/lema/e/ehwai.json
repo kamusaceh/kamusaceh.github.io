@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0471",
+ "berkas": "e/ehwai.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "ehwai",
+ "headword_verified": "ehwai",
+ "search_form": "ehwai",
+ "part_of_speech": "adv",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: ehwai adv ihwal, hai ihwal (dl hik): bandum - gobnyan geupeugah bak raja, Semua ihwalnya diceritakannya kepada raja. -*• hai J1 PDF layout verification (layout_exact_or_normalized); source page 214.",
+ "jawi": "يهواي",
+ "halaman": {
+  "mulai": "214",
+  "selesai": "214"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ihwal, hai ihwal (dl hik)",
+   "confidence": "low"
+  }
+ ]
+}

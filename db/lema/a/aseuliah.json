@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-A-0362",
+ "berkas": "a/aseuliah.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "aseuliah",
+ "headword_verified": "aseuliah",
+ "search_form": "aseuliah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Entry redirect-only tercetak pada baris tersendiri; entri aseuli, aseuliah di halaman sebelumnya berlanjut di bagian atas halaman ini. J1 PDF layout verification (layout_exact_or_normalized); source page 61.",
+ "jawi": "اسيولياه",
+ "halaman": {
+  "mulai": "61",
+  "selesai": "61"
+ },
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P061-001",
+   "target_text": "aseuli",
+   "relation": "redirect",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 61; target belum dicocokkan."
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B213-0001",
+ "berkas": "t/tab-tub.json",
+ "volume_id": "J2",
+ "section_id": "B213",
+ "headword_original": "tab-tub",
+ "headword_verified": "tab-tub",
+ "search_form": "tab-tub",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 361, baris 3; unit 361-370; kutipan mentah: tab-tub, n berkali-kali tub = keutab-     tabee; meutabee, meudabee -> dabee Visual check PDF halaman 361: lema \"tab-tub\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تاب-توب",
+ "halaman": {
+  "mulai": 361.0,
+  "selesai": 361.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tab-tub, n berkali-kali tub = keutab-     tabee; meutabee, meudabee -> dabee",
+   "confidence": "low"
+  }
+ ]
+}

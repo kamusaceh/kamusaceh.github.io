@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B169-0173",
+ "berkas": "g/geutumba.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "geutumba",
+ "headword_verified": "geutumba",
+ "search_form": "geutumba",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 262, baris 37; kutipan mentah: geutumba ->- keutumba J1 PDF layout verification (layout_exact_or_normalized); source page 262.",
+ "jawi": "گيوتومبا",
+ "halaman": {
+  "mulai": 262.0,
+  "selesai": 262.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "geutumba ->- keutumba",
+   "confidence": "low"
+  }
+ ]
+}

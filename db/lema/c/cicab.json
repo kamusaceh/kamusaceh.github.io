@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B150-0136",
+ "berkas": "c/cicab.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cicab",
+ "headword_verified": "cicab",
+ "search_form": "cicab",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cicab v mencecah sesuatu dng ujung jari dan merasakannya, ramuan yg dipergunakan dl suatu upacara J1 PDF layout verification (layout_exact_or_normalized); source page 158.",
+ "jawi": "چيچاب",
+ "halaman": {
+  "mulai": 158.0,
+  "selesai": 158.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "mencecah sesuatu dng ujung jari dan merasakannya, ramuan yg dipergunakan dl suatu upacara",
+   "confidence": "low"
+  }
+ ]
+}

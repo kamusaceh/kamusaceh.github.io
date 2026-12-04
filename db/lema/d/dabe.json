@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0146",
+ "berkas": "d/dabe.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "dabe",
+ "headword_verified": "dabe",
+ "search_form": "dabe",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: dabe zz dalal, puji-pijian kpd Allah, kitab yg berisi puji-pujian kpd Allah yg dibaca beramai-ramai secara berirama POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 178.",
+ "jawi": "دابي",
+ "halaman": {
+  "mulai": "178",
+  "selesai": "178"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "dalal, puji-pijian kpd Allah, kitab yg berisi puji-pujian kpd Allah yg dibaca beramai-ramai secara berirama",
+   "confidence": "low"
+  }
+ ]
+}

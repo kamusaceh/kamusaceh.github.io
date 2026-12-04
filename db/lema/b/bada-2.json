@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B-0016",
+ "berkas": "b/bada-2.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "2bada",
+ "headword_verified": "2bada",
+ "search_form": "bada",
+ "homonym_no": "2",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Complete definition on PDF 69. J1 PDF layout verification (layout_exact_or_normalized); source page 69.",
+ "jawi": "2بادا",
+ "halaman": {
+  "mulai": "69",
+  "selesai": "69"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "bak bada, pohon bidara, sj tanaman yg daunnya diramas ke dl air utk memandikan jenazah",
+   "confidence": "high"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B169-0136",
+ "berkas": "g/geuratan-gratan.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "geuratan, gratan",
+ "headword_verified": "geuratan, gratan",
+ "search_form": "geuratan, gratan",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 256, baris 8; kutipan mentah: geuratan, gratan n karat (an):           geureubuk bunyi pekak suatu benda J1 PDF layout verification (layout_exact_or_normalized); source page 256.",
+ "jawi": "گيوراتان, گراتان",
+ "halaman": {
+  "mulai": 256.0,
+  "selesai": 256.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "geuratan, gratan n karat (an):           geureubuk bunyi pekak suatu benda",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

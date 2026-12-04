@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B183-0023",
+ "berkas": "m/mundok.json",
+ "volume_id": "J2",
+ "section_id": "B183",
+ "headword_original": "mundok",
+ "headword_verified": "mundok",
+ "search_form": "mundok",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 64, baris 35; unit 61-70; kutipan mentah: mundok n sj parang, berbentuk beng-     sj pohon yg rasa buahnya sepat Visual check PDF halaman 64: lema \"mundok\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "موندوک",
+ "halaman": {
+  "mulai": 64.0,
+  "selesai": 64.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "mundok n sj parang, berbentuk beng-     sj pohon yg rasa buahnya sepat",
+   "confidence": "low"
+  }
+ ]
+}

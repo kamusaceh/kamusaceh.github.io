@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B208-0020",
+ "berkas": "s/seuot.json",
+ "volume_id": "J2",
+ "section_id": "B208",
+ "headword_original": "seuot",
+ "headword_verified": "seuot",
+ "search_form": "seuot",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 314, baris 9; unit 311-320; kutipan mentah: seuot v menyahut, menjawab: ta — Visual check PDF halaman 314: lema \"seuot\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيووت",
+ "halaman": {
+  "mulai": 314.0,
+  "selesai": 314.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "seuot v menyahut, menjawab: ta —",
+   "confidence": "low"
+  }
+ ]
+}

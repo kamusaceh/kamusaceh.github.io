@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B204-0015",
+ "berkas": "p/peu-menyatukan-menyamakan-sa-at.json",
+ "volume_id": "J2",
+ "section_id": "B204",
+ "headword_original": "peu-, menyatukan, menyamakan, sa'at",
+ "headword_verified": "peu-, menyatukan, menyamakan, sa'at",
+ "search_form": "peu-, menyatukan, menyamakan, sa'at",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 275, baris 29; unit 271-280; kutipan mentah: peu-, menyatukan, menyamakan, sa'at n saat, waktu, sekejap, sebentar: Visual check PDF halaman 275: lema \"peu-, menyatukan, menyamakan, sa'at\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤيو-, ميڽاتوکان, ميڽاماکان, ساعات",
+ "halaman": {
+  "mulai": 275.0,
+  "selesai": 275.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "peu-, menyatukan, menyamakan, sa'at n saat, waktu, sekejap, sebentar:",
+   "confidence": "low"
+  }
+ ]
+}

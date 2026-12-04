@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B213-0015",
+ "berkas": "t/taguen.json",
+ "volume_id": "J2",
+ "section_id": "B213",
+ "headword_original": "taguen",
+ "headword_verified": "taguen",
+ "search_form": "taguen",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 363, baris 32; unit 361-370; kutipan mentah: taguen v memasak: — bu, eungkot,          utk menimbang candu (yg ditetap Visual check PDF halaman 363: lema \"taguen\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تاگوين",
+ "halaman": {
+  "mulai": 363.0,
+  "selesai": 363.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "taguen v memasak: — bu, eungkot,          utk menimbang candu (yg ditetap",
+   "confidence": "low"
+  }
+ ]
+}

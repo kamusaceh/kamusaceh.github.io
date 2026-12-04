@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B173-0099",
+ "berkas": "k/khatamon.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "khatamon",
+ "headword_verified": "khatamon",
+ "search_form": "khatamon",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 446, baris 30; kutipan mentah: khatamon -> khatam J1 PDF layout verification (layout_exact_or_normalized); source page 446.",
+ "jawi": "خاتامون",
+ "halaman": {
+  "mulai": 446.0,
+  "selesai": 446.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "khatamon -> khatam",
+   "confidence": "low"
+  }
+ ]
+}

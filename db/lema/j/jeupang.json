@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B171-0142",
+ "berkas": "j/jeupang.json",
+ "volume_id": "J1",
+ "section_id": "B171",
+ "headword_original": "jeupang",
+ "headword_verified": "jeupang",
+ "search_form": "jeupang",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 365, baris 32; kutipan mentah: jeupang -> ceupun J1 PDF layout verification (layout_exact_or_normalized); source page 365.",
+ "jawi": "جيوڤاڠ",
+ "halaman": {
+  "mulai": 365.0,
+  "selesai": 365.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "jeupang -> ceupun",
+   "confidence": "low"
+  }
+ ]
+}

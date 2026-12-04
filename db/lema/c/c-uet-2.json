@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0029",
+ "berkas": "c/c-uet-2.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "c'uet",
+ "headword_verified": "c'uet",
+ "search_form": "c'uet",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: 2 / c'uet zz sj ikan laut yg khusus di- / berikan kpd wanita-wanita yg ba- / ru melahhkan POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 169.",
+ "jawi": "چعويت",
+ "halaman": {
+  "mulai": "169",
+  "selesai": "169"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sj ikan laut yg khusus diberikan kpd wanita-wanita yg baru melahhkan",
+   "confidence": "low"
+  }
+ ]
+}

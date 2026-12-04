@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B170-0024",
+ "berkas": "g/gr-ot-gr-ot.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "gr'ot-gr'ot",
+ "headword_verified": "gr'ot-gr'ot",
+ "search_form": "gr'ot-gr'ot",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 280, baris 5; kutipan mentah: gr'ot-gr'ot zz sj ikan air tawar J1 PDF layout verification (layout_exact_or_normalized); source page 280.",
+ "jawi": "گرعوت-گرعوت",
+ "halaman": {
+  "mulai": 280.0,
+  "selesai": 280.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "gr'ot-gr'ot zz sj ikan air tawar",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "id": "J1-E-A-0217",
+ "berkas": "a/amplaih.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "amplaih",
+ "headword_verified": "amplaih",
+ "search_form": "amplaih",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 47.",
+ "jawi": "امڤلايه",
+ "halaman": {
+  "mulai": "47",
+  "selesai": "47"
+ },
+ "makna": [
+  {
+   "definition_raw": "empelas, menggosok sampai mengkilat: ta — beuget alee parang nyoe: gosoklah gagang parang ini hingga berkilat. reuncong nyan jroh that geu —, rencong itu sangat rapi diampelas",
+   "confidence": "high",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0100",
+     "example_raw": "ta — beuget alee parang nyoe; reuncong nyan jroh that geu —",
+     "translation_raw": "gosoklah gagang parang ini hingga berkilat; rencong itu sangat rapi diampelas",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    }
+   ]
+  }
+ ]
+}

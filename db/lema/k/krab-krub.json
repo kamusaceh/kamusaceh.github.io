@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B174-0006",
+ "berkas": "k/krab-krub.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "krab-krub",
+ "headword_verified": "krab-krub",
+ "search_form": "krab-krub",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 471, baris 32; kutipan mentah: krab-krub n berkali-kah bunyi krab),       teumambak, Orang-orang sudah J1 PDF layout verification (layout_exact_or_normalized); source page 471.",
+ "jawi": "کراب-کروب",
+ "halaman": {
+  "mulai": 471.0,
+  "selesai": 471.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "krab-krub n berkali-kah bunyi krab),       teumambak, Orang-orang sudah",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

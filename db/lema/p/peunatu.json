@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B191-0029",
+ "berkas": "p/peunatu.json",
+ "volume_id": "J2",
+ "section_id": "B191",
+ "headword_original": "peunatu",
+ "headword_verified": "peunatu",
+ "search_form": "peunatu",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 145, baris 31; unit 141-150; kutipan mentah: peunatu n penatu, binatu, menatu,        pening Visual check PDF halaman 145: lema \"peunatu\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤيوناتو",
+ "halaman": {
+  "mulai": 145.0,
+  "selesai": 145.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "peunatu n penatu, binatu, menatu,        pening",
+   "confidence": "low"
+  }
+ ]
+}

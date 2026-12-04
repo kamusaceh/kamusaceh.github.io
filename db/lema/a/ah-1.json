@@ -1,0 +1,34 @@
+{
+ "id": "J1-E-A-0084",
+ "berkas": "a/ah-1.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "ah",
+ "headword_verified": "ah",
+ "search_form": "ah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "boundary_uncertain J1 PDF layout verification (layout_exact_or_normalized); source page 33.",
+ "jawi": "اه",
+ "halaman": {
+  "mulai": "33",
+  "selesai": "33"
+ },
+ "makna": [
+  {
+   "definition_raw": "kata seru untuk menyatakan hal yang tidak menyenangkan, ah, kutukan tenaga",
+   "confidence": "medium",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0032",
+     "example_raw": "bek meunan tapubuet!; gadoh -, hilang tenaga atau keperkasaan",
+     "translation_raw": "ah, jangan Anda perbuat begitu!; hilang tenaga atau keperkasaannya",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "true"
+    }
+   ]
+  }
+ ]
+}

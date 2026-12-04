@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B170-0129",
+ "berkas": "h/hajeuek-ayeuek.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "hajeuek, ayeuek",
+ "headword_verified": "hajeuek, ayeuek",
+ "search_form": "hajeuek, ayeuek",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 309, baris 29; kutipan mentah: hajeuek, ayeuek v mengancam (dng            sipfih uroe, Dl sebulan, wanita J1 PDF layout verification (layout_exact_or_normalized); source page 309.",
+ "jawi": "هاجيويک, اييويک",
+ "halaman": {
+  "mulai": 309.0,
+  "selesai": 309.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "hajeuek, ayeuek v mengancam (dng            sipfih uroe, Dl sebulan, wanita",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

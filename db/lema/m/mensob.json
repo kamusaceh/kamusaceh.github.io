@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B180-0004",
+ "berkas": "m/mensob.json",
+ "volume_id": "J2",
+ "section_id": "B180",
+ "headword_original": "mensob",
+ "headword_verified": "mensob",
+ "search_form": "mensob",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 31, baris 11; unit 31-40; kutipan mentah: mensob a mansuh, dibatalkan, tidak          utanyoe, peue na abeh peunula Visual check PDF halaman 31: lema \"mensob\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "مينسوب",
+ "halaman": {
+  "mulai": 31.0,
+  "selesai": 31.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "mensob a mansuh, dibatalkan, tidak          utanyoe, peue na abeh peunula",
+   "confidence": "low"
+  }
+ ]
+}

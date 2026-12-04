@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B150-0032",
+ "berkas": "e/ecu-nana-cinana-ceundana.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "ecu nana, cinana, ceundana",
+ "headword_verified": "ecu nana, cinana, ceundana",
+ "search_form": "ecu nana",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: ecu nana, cinana, ceundana n (ka- yu) cendana J1 PDF layout verification (layout_exact_or_normalized); source page 151.",
+ "jawi": "يچو نانا, چينانا, چيوندانا",
+ "halaman": {
+  "mulai": 151.0,
+  "selesai": 151.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "(ka- yu) cendana",
+   "confidence": "low"
+  }
+ ]
+}

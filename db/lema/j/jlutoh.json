@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B171-0175",
+ "berkas": "j/jlutoh.json",
+ "volume_id": "J1",
+ "section_id": "B171",
+ "headword_original": "jlutoh",
+ "headword_verified": "jlutoh",
+ "search_form": "jlutoh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 370, baris 27; kutipan mentah: jlutoh -> glutrJh J1 PDF layout verification (layout_exact_or_normalized); source page 370.",
+ "jawi": "جلوتوه",
+ "halaman": {
+  "mulai": 370.0,
+  "selesai": 370.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "jlutoh -> glutrJh",
+   "confidence": "low"
+  }
+ ]
+}

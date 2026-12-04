@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B193-0025",
+ "berkas": "p/pinah.json",
+ "volume_id": "J2",
+ "section_id": "B193",
+ "headword_original": "pinah",
+ "headword_verified": "pinah",
+ "search_form": "pinah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 168, baris 21; unit 161-170; kutipan mentah: pinah v pindah, memindahkan, me- Visual check PDF halaman 168: lema \"pinah\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤيناه",
+ "halaman": {
+  "mulai": 168.0,
+  "selesai": 168.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pinah v pindah, memindahkan, me-",
+   "confidence": "low"
+  }
+ ]
+}

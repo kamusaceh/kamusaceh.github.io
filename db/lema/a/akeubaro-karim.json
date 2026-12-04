@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-A-0115",
+ "berkas": "a/akeubaro-karim.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "akeubaro karim",
+ "headword_verified": "akeubaro karim",
+ "search_form": "akeubaro karim",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "boundary_uncertain J1 PDF layout verification (layout_exact_or_normalized); source page 35.",
+ "jawi": "اکيوبارو کاريم",
+ "halaman": {
+  "mulai": "35",
+  "selesai": "36"
+ },
+ "makna": [
+  {
+   "definition_raw": "kisah-kisah yang maha besar, judul sebuah kitab berbentuk sanjak yang sangat terkenal di Aceh dan merupakan capita selecta pelajaran agama Islam",
+   "confidence": "medium"
+  }
+ ]
+}

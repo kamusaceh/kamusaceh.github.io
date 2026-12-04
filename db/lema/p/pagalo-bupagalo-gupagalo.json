@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B187-0007",
+ "berkas": "p/pagalo-bupagalo-gupagalo.json",
+ "volume_id": "J2",
+ "section_id": "B187",
+ "headword_original": "pagalo, bupagalo, gupagalo",
+ "headword_verified": "pagalo, bupagalo, gupagalo",
+ "search_form": "pagalo, bupagalo, gupagalo",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 104, baris 19; unit 101-110; kutipan mentah: pagalo, bupagalo, gupagalo n satu hi-      goe buleuen ji- bintang, laksana Visual check PDF halaman 104: lema \"pagalo, bupagalo, gupagalo\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤاگالو, بوڤاگالو, گوڤاگالو",
+ "halaman": {
+  "mulai": 104.0,
+  "selesai": 104.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pagalo, bupagalo, gupagalo n satu hi-      goe buleuen ji- bintang, laksana",
+   "confidence": "low"
+  }
+ ]
+}

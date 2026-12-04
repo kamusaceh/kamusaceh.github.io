@@ -1,0 +1,57 @@
+{
+ "id": "J1-E-A-0014",
+ "berkas": "a/abin.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "abin",
+ "headword_verified": "abin",
+ "search_form": "abin",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "entri beserta kolokasi susu dan varian buah",
+ "jawi": "ابين",
+ "halaman": {
+  "mulai": "26",
+  "selesai": "26"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tetek, pentil susu, buah dada wanita",
+   "definition_verified": "tetek, pentil susu, buah dada wanita",
+   "confidence": "high"
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P026-003",
+   "target_text": "dek",
+   "relation": "see_also",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan tercetak pada PDF 26; target belum dicocokkan dengan entri lain."
+  },
+  {
+   "reference_id": "J1-REF-P026-004",
+   "target_text": "mik",
+   "relation": "see_also",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan tercetak pada PDF 26; target belum dicocokkan dengan entri lain."
+  },
+  {
+   "reference_id": "J1-REF-P026-005",
+   "target_text": "mom",
+   "relation": "see_also",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan tercetak pada PDF 26; target belum dicocokkan dengan entri lain."
+  },
+  {
+   "reference_id": "J1-REF-P026-006",
+   "target_text": "tek",
+   "relation": "see_also",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan tercetak pada PDF 26; target belum dicocokkan dengan entri lain."
+  }
+ ]
+}

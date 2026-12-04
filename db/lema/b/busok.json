@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B130-0046",
+ "berkas": "b/busok.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "2 busok",
+ "headword_verified": "2 busok",
+ "search_form": "busok",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: 2 busok a busuk, berbau busuk: brok - buruk dan busuk ->- cabok J1 PDF layout verification (layout_exact_or_normalized); source page 132.",
+ "jawi": "2 بوسوک",
+ "halaman": {
+  "mulai": 132.0,
+  "selesai": 132.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "busuk, berbau busuk",
+   "confidence": "low"
+  }
+ ]
+}

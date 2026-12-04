@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B174-0060",
+ "berkas": "k/kukuet-gukuet.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "kukuet, gukuet",
+ "headword_verified": "kukuet, gukuet",
+ "search_form": "kukuet, gukuet",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 487, baris 28; kutipan mentah: kukuet, gukuet zz sendi pd bahagian     sediakanlah tiga bungkus nasi. Sa- J1 PDF layout verification (layout_exact_or_normalized); source page 487.",
+ "jawi": "کوکويت, گوکويت",
+ "halaman": {
+  "mulai": 487.0,
+  "selesai": 487.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kukuet, gukuet zz sendi pd bahagian     sediakanlah tiga bungkus nasi. Sa-",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B172-0081",
+ "berkas": "k/kalimah.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "kalimah",
+ "headword_verified": "kalimah",
+ "search_form": "kalimah",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 392, baris 9; kutipan mentah: kalimah n perkataan, kahmat, penga-          buleuen, juga; - darah, humf me- J1 PDF layout verification (layout_exact_or_normalized); source page 392.",
+ "jawi": "کاليماه",
+ "halaman": {
+  "mulai": 392.0,
+  "selesai": 392.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kalimah n perkataan, kahmat, penga-          buleuen, juga; - darah, humf me-",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

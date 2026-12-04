@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B214-0012",
+ "berkas": "k/kan.json",
+ "volume_id": "J2",
+ "section_id": "B214",
+ "headword_original": "kan",
+ "headword_verified": "kan",
+ "search_form": "kan",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 375, baris 20; unit 371-380; kutipan mentah: kan -> mumida Visual check PDF halaman 375: lema \"kan\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "کان",
+ "halaman": {
+  "mulai": 375.0,
+  "selesai": 375.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kan -> mumida",
+   "confidence": "low"
+  }
+ ]
+}

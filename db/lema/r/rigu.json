@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B202-0006",
+ "berkas": "r/rigu.json",
+ "volume_id": "J2",
+ "section_id": "B202",
+ "headword_original": "rigu",
+ "headword_verified": "rigu",
+ "search_form": "rigu",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 251, baris 35; unit 251-260; kutipan mentah: rigu —> regu Visual check PDF halaman 251: lema \"rigu\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ريگو",
+ "halaman": {
+  "mulai": 251.0,
+  "selesai": 251.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "rigu —> regu",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B171-0146",
+ "berkas": "j/jeureumeui.json",
+ "volume_id": "J1",
+ "section_id": "B171",
+ "headword_original": "jeureumeui",
+ "headword_verified": "jeureumeui",
+ "search_form": "jeureumeui",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 366, baris 6; kutipan mentah: jeureumeui zz insang kepiting    br' J1 PDF layout verification (layout_exact_or_normalized); source page 366.",
+ "jawi": "جيوريوميوي",
+ "halaman": {
+  "mulai": 366.0,
+  "selesai": 366.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "jeureumeui zz insang kepiting    br'",
+   "confidence": "low"
+  }
+ ]
+}

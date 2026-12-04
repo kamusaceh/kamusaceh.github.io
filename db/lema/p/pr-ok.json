@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B195-0009",
+ "berkas": "p/pr-ok.json",
+ "volume_id": "J2",
+ "section_id": "B195",
+ "headword_original": "pr'ok",
+ "headword_verified": "pr'ok",
+ "search_form": "pr'ok",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 183, baris 4; unit 181-190; kutipan mentah: pr'ok n bunyi kentut yg disertai          yg menghubungkan mata pancing Visual check PDF halaman 183: lema \"pr'ok\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤرعوک",
+ "halaman": {
+  "mulai": 183.0,
+  "selesai": 183.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pr'ok n bunyi kentut yg disertai          yg menghubungkan mata pancing",
+   "confidence": "low"
+  }
+ ]
+}

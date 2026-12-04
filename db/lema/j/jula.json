@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B172-0026",
+ "berkas": "j/jula.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "jula",
+ "headword_verified": "jula",
+ "search_form": "jula",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 376, baris 27; kutipan mentah: jula a terlambat, banyak makan wak-         Cepat cepat ia mengangkat tangan J1 PDF layout verification (layout_exact_or_normalized); source page 376.",
+ "jawi": "جولا",
+ "halaman": {
+  "mulai": 376.0,
+  "selesai": 376.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "jula a terlambat, banyak makan wak-         Cepat cepat ia mengangkat tangan",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

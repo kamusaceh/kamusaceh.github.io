@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B169-0025",
+ "berkas": "e/eungkot.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "eungkot",
+ "headword_verified": "eungkot",
+ "search_form": "eungkot",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 224, baris 27; kutipan mentah: eungkot n ikan: — kot, - pasi, ikan         keunong beude - dada, Ia terkena J1 PDF layout verification (layout_exact_or_normalized); source page 224.",
+ "jawi": "يوڠکوت",
+ "halaman": {
+  "mulai": 224.0,
+  "selesai": 224.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "eungkot n ikan: — kot, - pasi, ikan         keunong beude - dada, Ia terkena",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

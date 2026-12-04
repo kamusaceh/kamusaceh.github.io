@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B188-0001",
+ "berkas": "p/pamu.json",
+ "volume_id": "J2",
+ "section_id": "B188",
+ "headword_original": "pamu",
+ "headword_verified": "pamu",
+ "search_form": "pamu",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 112, baris 5; unit 111-120; kutipan mentah: pamu -> pamo. Visual check PDF halaman 112: lema \"pamu\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤامو",
+ "halaman": {
+  "mulai": 112.0,
+  "selesai": 112.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pamu -> pamo.",
+   "confidence": "low"
+  }
+ ]
+}

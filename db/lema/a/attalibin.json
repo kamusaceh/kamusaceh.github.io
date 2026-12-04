@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B180-0001",
+ "berkas": "a/attalibin.json",
+ "volume_id": "J2",
+ "section_id": "B180",
+ "headword_original": "attalibin",
+ "headword_verified": "attalibin",
+ "search_form": "attalibin",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 31, baris 6; unit 31-40; kutipan mentah: attalibin n judul sebuah kitab            selalu bergerak-gerak; Bd met Visual check PDF halaman 31: lema \"attalibin\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "اتتاليبين",
+ "halaman": {
+  "mulai": 31.0,
+  "selesai": 31.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "attalibin n judul sebuah kitab            selalu bergerak-gerak; Bd met",
+   "confidence": "low"
+  }
+ ]
+}

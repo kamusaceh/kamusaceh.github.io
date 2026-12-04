@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B225-0020",
+ "berkas": "u/unggaih.json",
+ "volume_id": "J2",
+ "section_id": "B225",
+ "headword_original": "unggaih",
+ "headword_verified": "unggaih",
+ "search_form": "unggaih",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 488, baris 28; unit 481-490; kutipan mentah: unggaih n unggas (dl hik)                sesak napas; si nyan h'an jeuet Visual check PDF halaman 488: lema \"unggaih\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "وڠگايه",
+ "halaman": {
+  "mulai": 488.0,
+  "selesai": 488.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "unggaih n unggas (dl hik)                sesak napas; si nyan h'an jeuet",
+   "confidence": "low"
+  }
+ ]
+}

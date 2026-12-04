@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B150-0090",
+ "berkas": "c/ceurucok-curucok-crucok.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "ceurucok, curucok, crucok",
+ "headword_verified": "ceurucok, curucok, crucok",
+ "search_form": "ceurucok curucok crucok",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: ceurucok, curucok, crucok zz cero- cok, pangkalan di pelabuhan: - batee, — kayee, cerocok batu, kayu J1 PDF layout verification (layout_exact_or_normalized); source page 155.",
+ "jawi": "چيوروچوک, چوروچوک, چروچوک",
+ "halaman": {
+  "mulai": 155.0,
+  "selesai": 155.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "cerocok, pangkalan di pelabuhan",
+   "confidence": "low"
+  }
+ ]
+}

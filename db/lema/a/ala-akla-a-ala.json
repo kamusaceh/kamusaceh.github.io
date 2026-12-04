@@ -1,0 +1,58 @@
+{
+ "id": "J1-E-A-0139",
+ "berkas": "a/ala-akla-a-ala.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "'ala, 'akla,a'ala",
+ "headword_verified": "'ala, 'akla,a'ala",
+ "search_form": "ala",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 38.",
+ "jawi": "عالا, عاکلا,اعالا",
+ "halaman": {
+  "mulai": "38",
+  "selesai": "38"
+ },
+ "makna": [
+  {
+   "definition_raw": "lebih tinggi, bangga, congkak",
+   "confidence": "medium",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0066",
+     "example_raw": "meu - (peu-droe); meu - that (peu - droe); meu - that; pew -; peukayan baro jipeu -",
+     "translation_raw": "membanggakan diri; congkak sekali; memuakkan; Mereka memuliakan orang yg berpakaian baru",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "true"
+    }
+   ]
+  }
+ ],
+ "varian": [
+  {
+   "variant_id": "J1-VAR-A-0018",
+   "variant_original": "'akla",
+   "variant_type": "orthographic_variant",
+   "confidence": "medium"
+  },
+  {
+   "variant_id": "J1-VAR-A-0019",
+   "variant_original": "a'ala",
+   "variant_type": "orthographic_variant",
+   "confidence": "medium"
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P038-004",
+   "target_text": "meulia",
+   "relation": "see",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 38; target belum dicocokkan."
+  }
+ ]
+}

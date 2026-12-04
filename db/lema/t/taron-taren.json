@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B216-0002",
+ "berkas": "t/taron-taren.json",
+ "volume_id": "J2",
+ "section_id": "B216",
+ "headword_original": "taron, taren",
+ "headword_verified": "taron, taren",
+ "search_form": "taron, taren",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 391, baris 23; unit 391-400; kutipan mentah: taron, taren n jerat (utk menangkap      tasek n laut, samudera, danau (di Visual check PDF halaman 391: lema \"taron, taren\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تارون, تارين",
+ "halaman": {
+  "mulai": 391.0,
+  "selesai": 391.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "taron, taren n jerat (utk menangkap      tasek n laut, samudera, danau (di",
+   "confidence": "low"
+  }
+ ]
+}

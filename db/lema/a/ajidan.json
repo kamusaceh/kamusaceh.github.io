@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-A-0103",
+ "berkas": "a/ajidan.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "ajidan",
+ "headword_verified": "ajidan",
+ "search_form": "ajidan",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 35.",
+ "jawi": "اجيدان",
+ "halaman": {
+  "mulai": "35",
+  "selesai": "35"
+ },
+ "makna": [
+  {
+   "definition_raw": "ajudan",
+   "confidence": "high"
+  }
+ ]
+}

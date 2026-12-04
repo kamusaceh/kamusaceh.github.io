@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B195-0021",
+ "berkas": "p/pr-eng-pr-eng-br-eng-br-eng.json",
+ "volume_id": "J2",
+ "section_id": "B195",
+ "headword_original": "pr'èng-pr'éng, br'èng-br'èng",
+ "headword_verified": "pr'èng-pr'éng, br'èng-br'èng",
+ "search_form": "pr'èng-pr'éng, br'èng-br'èng",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 185, baris 16; unit 181-190; kutipan mentah: pr'èng-pr'éng, br'èng-br'èng n bunyi      preuen, pleuen n sj cacing perut Visual check PDF halaman 185: lema \"pr'èng-pr'éng, br'èng-br'èng\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤرعيڠ-ڤرعيڠ, برعيڠ-برعيڠ",
+ "halaman": {
+  "mulai": 185.0,
+  "selesai": 185.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pr'èng-pr'éng, br'èng-br'èng n bunyi      preuen, pleuen n sj cacing perut",
+   "confidence": "low"
+  }
+ ]
+}

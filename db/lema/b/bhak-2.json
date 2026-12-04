@@ -1,0 +1,28 @@
+{
+ "id": "J1-E-B-0270",
+ "berkas": "b/bhak-2.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "1bhak",
+ "headword_verified": "1bhak",
+ "search_form": "1bhak",
+ "homonym_no": "1",
+ "part_of_speech": "a",
+ "confidence": "low",
+ "status": "duplicate",
+ "needs_visual_check": "TRUE",
+ "notes": "Record redundan; kanonik: J1-E-B-0231; operator Manus-lonaliakbar.",
+ "jawi": "1بهاک",
+ "halaman": {
+  "mulai": "102",
+  "selesai": "102"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lelah sekali, dalam keadaan terengah-engah, berhenti (tt angin); pu-, membuat lelah sekali, berhenti → phak, peungaba",
+   "definition_verified": "lelah sekali, dalam keadaan terengah-engah, berhenti (tt angin); pu-, membuat lelah sekali, berhenti → phak, peungaba",
+   "confidence": "high"
+  }
+ ]
+}

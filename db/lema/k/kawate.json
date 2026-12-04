@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B172-0141",
+ "berkas": "k/kawate.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "kawate",
+ "headword_verified": "kawate",
+ "search_form": "kawate",
+ "part_of_speech": "adv",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 408, baris 34; kutipan mentah: kawate adv khawath, sangsi, cemas,        pergi memancing J1 PDF layout verification (layout_exact_or_normalized); source page 408.",
+ "jawi": "کاواتي",
+ "halaman": {
+  "mulai": 408.0,
+  "selesai": 408.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kawate adv khawath, sangsi, cemas,        pergi memancing",
+   "label": "adv",
+   "confidence": "low"
+  }
+ ]
+}

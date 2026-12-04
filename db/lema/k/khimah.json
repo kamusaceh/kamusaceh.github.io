@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B173-0110",
+ "berkas": "k/khimah.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "khimah",
+ "headword_verified": "khimah",
+ "search_form": "khimah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 449, baris 13; kutipan mentah: khimah zz kemah, tenda utk penahan          katan dng raja saja, oleh pandai J1 PDF layout verification (layout_exact_or_normalized); source page 449.",
+ "jawi": "خيماه",
+ "halaman": {
+  "mulai": 449.0,
+  "selesai": 449.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "khimah zz kemah, tenda utk penahan          katan dng raja saja, oleh pandai",
+   "confidence": "low"
+  }
+ ]
+}

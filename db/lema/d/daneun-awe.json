@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0174",
+ "berkas": "d/daneun-awe.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "daneun, awe",
+ "headword_verified": "daneun, awe",
+ "search_form": "daneun, awe",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: daneun, awe, uret daneun, sj rotan besar yg kuat utk tali-tali kapal -*• bajak 1 J1 PDF layout verification (layout_exact_or_normalized); source page 181.",
+ "jawi": "دانيون, اوي",
+ "halaman": {
+  "mulai": "181",
+  "selesai": "181"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "uret daneun, sj rotan besar yg kuat utk tali-tali kapal",
+   "confidence": "low"
+  }
+ ]
+}

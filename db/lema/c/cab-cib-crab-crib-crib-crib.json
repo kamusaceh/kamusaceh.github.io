@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B130-0064",
+ "berkas": "c/cab-cib-crab-crib-crib-crib.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cab-cib, crab-crib, crib-crib",
+ "headword_verified": "cab-cib, crab-crib, crib-crib",
+ "search_form": "cab-cib",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cab-cib, crab-crib, crib-crib zz ciap-ciap, tiruan bunyi anak ayam atau burung yg baru menetes J1 PDF layout verification (layout_exact_or_normalized); source page 134.",
+ "jawi": "چاب-چيب, چراب-چريب, چريب-چريب",
+ "halaman": {
+  "mulai": 134.0,
+  "selesai": 134.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "ciap-ciap, tiruan bunyi anak ayam atau burung yg baru menetes",
+   "confidence": "low"
+  }
+ ]
+}

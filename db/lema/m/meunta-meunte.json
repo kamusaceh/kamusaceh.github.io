@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B181-0010",
+ "berkas": "m/meunta-meunte.json",
+ "volume_id": "J2",
+ "section_id": "B181",
+ "headword_original": "meunta-meunte'",
+ "headword_verified": "meunta-meunte'",
+ "search_form": "meunta-meunte'",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 43, baris 23; unit 41-50; kutipan mentah: meunta-meunte' a sekarang ya nanti          kir, mengingkari, menyangkal, Visual check PDF halaman 43: lema \"meunta-meunte'\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ميونتا-ميونتيع",
+ "halaman": {
+  "mulai": 43.0,
+  "selesai": 43.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "meunta-meunte' a sekarang ya nanti          kir, mengingkari, menyangkal,",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B223-0020",
+ "berkas": "t/turok.json",
+ "volume_id": "J2",
+ "section_id": "B223",
+ "headword_original": "turok",
+ "headword_verified": "turok",
+ "search_form": "turok",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 466, baris 10; unit 461-470; kutipan mentah: turok n sj ikan laut Visual check PDF halaman 466: lema \"turok\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "توروک",
+ "halaman": {
+  "mulai": 466.0,
+  "selesai": 466.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "turok n sj ikan laut",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B170-0023",
+ "berkas": "g/gritan-geuritan.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "gritan, geuritan",
+ "headword_verified": "gritan, geuritan",
+ "search_form": "gritan, geuritan",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 279, baris 31; kutipan mentah: gritan, geuritan n kereta: - apwz. ke- J1 PDF layout verification (layout_exact_or_normalized); source page 279.",
+ "jawi": "گريتان, گيوريتان",
+ "halaman": {
+  "mulai": 279.0,
+  "selesai": 279.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "gritan, geuritan n kereta: - apwz. ke-",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

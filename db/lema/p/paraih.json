@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B189-0004",
+ "berkas": "p/paraih.json",
+ "volume_id": "J2",
+ "section_id": "B189",
+ "headword_original": "paraih",
+ "headword_verified": "paraih",
+ "search_form": "paraih",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 122, baris 18; unit 121-130; kutipan mentah: paraih v meratakan (ump pisau yg Visual check PDF halaman 122: lema \"paraih\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤارايه",
+ "halaman": {
+  "mulai": 122.0,
+  "selesai": 122.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "paraih v meratakan (ump pisau yg",
+   "confidence": "low"
+  }
+ ]
+}

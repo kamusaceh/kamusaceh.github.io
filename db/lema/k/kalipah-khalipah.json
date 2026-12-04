@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B172-0082",
+ "berkas": "k/kalipah-khalipah.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "kalipah, khalipah",
+ "headword_verified": "kalipah, khalipah",
+ "search_form": "kalipah, khalipah",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 392, baris 23; kutipan mentah: kalipah, khalipah n kalifah, wakil,          sesuatu, menonton, menenung, J1 PDF layout verification (layout_exact_or_normalized); source page 392.",
+ "jawi": "کاليڤاه, خاليڤاه",
+ "halaman": {
+  "mulai": 392.0,
+  "selesai": 392.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kalipah, khalipah n kalifah, wakil,          sesuatu, menonton, menenung,",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

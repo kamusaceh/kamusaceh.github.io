@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B173-0152",
+ "berkas": "k/kiseueh.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "kiseueh",
+ "headword_verified": "kiseueh",
+ "search_form": "kiseueh",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 458, baris 36; kutipan mentah: kiseueh n kisas, tuntut bela,            kitang zz kitang, sj ikan yg hidup di J1 PDF layout verification (layout_exact_or_normalized); source page 458.",
+ "jawi": "کيسيويه",
+ "halaman": {
+  "mulai": 458.0,
+  "selesai": 458.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kiseueh n kisas, tuntut bela,            kitang zz kitang, sj ikan yg hidup di",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

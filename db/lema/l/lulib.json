@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B175-0179",
+ "berkas": "l/lulib.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "lulib",
+ "headword_verified": "lulib",
+ "search_form": "lulib",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 567, baris 30; kutipan mentah: lulib v mengendalikan kemudi berdiri      limeng -y seulimeng J1 PDF layout verification (layout_exact_or_normalized); source page 567.",
+ "jawi": "لوليب",
+ "halaman": {
+  "mulai": 567.0,
+  "selesai": 567.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lulib v mengendalikan kemudi berdiri      limeng -y seulimeng",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

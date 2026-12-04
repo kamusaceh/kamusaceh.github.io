@@ -1,0 +1,34 @@
+{
+ "id": "J1-E-B-0021",
+ "berkas": "b/badawi.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "badawi",
+ "headword_verified": "badawi",
+ "search_form": "badawi",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Entri redirect lengkap; running head badam bukan isi. J1 PDF layout verification (layout_exact_or_normalized); source page 70.",
+ "jawi": "باداوي",
+ "halaman": {
+  "mulai": "70",
+  "selesai": "70"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "→ beudawi",
+   "confidence": "high"
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P070-004",
+   "target_text": "beudawi",
+   "relation": "see_also",
+   "resolution_status": "unresolved_target",
+   "notes": "Source reference preserved from scan; target not yet matched to a verified entry."
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B169-0021",
+ "berkas": "e/eungkhe-ingkhe.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "eungkhe', ingkhe",
+ "headword_verified": "eungkhe', ingkhe",
+ "search_form": "eungkhe', ingkhe",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 224, baris 6; kutipan mentah: eungkhe', ingkhe v menjengkang, me-         ikan; mew —, sj permainan anak- J1 PDF layout verification (layout_exact_or_normalized); source page 224.",
+ "jawi": "يوڠخيع, يڠخي",
+ "halaman": {
+  "mulai": 224.0,
+  "selesai": 224.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "eungkhe', ingkhe v menjengkang, me-         ikan; mew —, sj permainan anak-",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

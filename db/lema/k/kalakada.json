@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B172-0074",
+ "berkas": "k/kalakada.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "kalakada",
+ "headword_verified": "kalakada",
+ "search_form": "kalakada",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 390, baris 17; kutipan mentah: kalakada -> kala J1 PDF layout verification (layout_exact_or_normalized); source page 390.",
+ "jawi": "کالاکادا",
+ "halaman": {
+  "mulai": 390.0,
+  "selesai": 390.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kalakada -> kala",
+   "confidence": "low"
+  }
+ ]
+}

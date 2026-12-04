@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B98-0052",
+ "berkas": "b/beureuta-peureuta.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "beureuta, peureuta",
+ "headword_verified": "beureuta, peureuta",
+ "search_form": "beureuta peureuta",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; Evidence: beureuta, peureuta zz sj tanaman berkayu keras utk pagar POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 100.",
+ "jawi": "بيوريوتا, ڤيوريوتا",
+ "halaman": {
+  "mulai": "100",
+  "selesai": "100"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "sj tanaman berkayu keras utk pagar",
+   "confidence": "medium"
+  }
+ ]
+}

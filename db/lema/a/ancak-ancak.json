@@ -1,0 +1,35 @@
+{
+ "id": "J1-E-A-0228",
+ "berkas": "a/ancak-ancak.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "ancak-ancak",
+ "headword_verified": "ancak-ancak",
+ "search_form": "ancak-ancak",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 48.",
+ "jawi": "انچاک-انچاک",
+ "halaman": {
+  "mulai": "48",
+  "selesai": "48"
+ },
+ "makna": [
+  {
+   "definition_raw": "gelombang: meu —, bergelombang-gelombang, bersinar-sinar; ie di hot meu —, air di laut bergelombang-gelombang: ban bintang timu meu — barangsoe gahk ate hn dada. (Rupanya cantik) bagaikan bintang timur yg bersinar-sinar cahayanya sehingga semua orang suka; peu —, membuat bergelombang-gelombang; bek kapeu — ie! jangan engkau menggelombangkan air!",
+   "confidence": "medium",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0109",
+     "example_raw": "bek kapeu — ie!",
+     "translation_raw": "jangan engkau menggelombangkan air!",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "true"
+    }
+   ]
+  }
+ ]
+}

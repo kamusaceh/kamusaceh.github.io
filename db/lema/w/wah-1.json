@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B185-0010",
+ "berkas": "w/wah-1.json",
+ "volume_id": "J2",
+ "section_id": "B185",
+ "headword_original": "wah",
+ "headword_verified": "wah",
+ "search_form": "wah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 82, baris 17; unit 81-90; kutipan mentah: wah ->         leunggôt, reunggôt ngob    a di bawah air, berada di di air, Visual check PDF halaman 82: lema \"wah\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "واه",
+ "halaman": {
+  "mulai": 82.0,
+  "selesai": 82.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "wah ->         leunggôt, reunggôt ngob    a di bawah air, berada di di air,",
+   "confidence": "low"
+  }
+ ]
+}

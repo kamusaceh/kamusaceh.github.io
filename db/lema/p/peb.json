@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B190-0011",
+ "berkas": "p/peb.json",
+ "volume_id": "J2",
+ "section_id": "B190",
+ "headword_original": "peb",
+ "headword_verified": "peb",
+ "search_form": "peb",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 134, baris 37; unit 131-140; kutipan mentah: peb -> pheb. Visual check PDF halaman 134: lema \"peb\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤيب",
+ "halaman": {
+  "mulai": 134.0,
+  "selesai": 134.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "peb -> pheb.",
+   "confidence": "low"
+  }
+ ]
+}

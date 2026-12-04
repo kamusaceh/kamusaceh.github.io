@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B170-0159",
+ "berkas": "h/hubatan.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "hubatan",
+ "headword_verified": "hubatan",
+ "search_form": "hubatan",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 320, baris 26; kutipan mentah: hubatan zz hobat, sihir (dl hik): keu-      buta; kawe —, -> kawe'^rak-gruk; J1 PDF layout verification (layout_exact_or_normalized); source page 320.",
+ "jawi": "هوباتان",
+ "halaman": {
+  "mulai": 320.0,
+  "selesai": 320.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "hubatan zz hobat, sihir (dl hik): keu-      buta; kawe —, -> kawe'^rak-gruk;",
+   "confidence": "low"
+  }
+ ]
+}

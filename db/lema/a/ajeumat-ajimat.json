@@ -1,0 +1,52 @@
+{
+ "id": "J1-E-A-0100",
+ "berkas": "a/ajeumat-ajimat.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "ajeumat, ajimat",
+ "headword_verified": "ajeumat, ajimat",
+ "search_form": "ajeumat",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "boundary_uncertain J1 PDF layout verification (layout_exact_or_normalized); source page 34.",
+ "jawi": "اجيومات, اجيمات",
+ "halaman": {
+  "mulai": "34",
+  "selesai": "34"
+ },
+ "makna": [
+  {
+   "definition_raw": "ajimat, jimat, penangkal",
+   "confidence": "medium",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0043",
+     "example_raw": "boh gum(b)euek; me uraket; peuet sagoe; boh agok",
+     "translation_raw": "ajimat berbentuk panjang; menyerupai rakit; berbentuk empat segi; berbentuk silinder",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "true"
+    }
+   ]
+  }
+ ],
+ "varian": [
+  {
+   "variant_id": "J1-VAR-A-0012",
+   "variant_original": "ajimat",
+   "variant_type": "orthographic_variant",
+   "confidence": "medium"
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P034-023",
+   "target_text": "agok",
+   "relation": "related",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 34; target belum dicocokkan."
+  }
+ ]
+}

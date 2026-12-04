@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B169-0185",
+ "berkas": "g/giseng.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "giseng",
+ "headword_verified": "giseng",
+ "search_form": "giseng",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 266, baris 33; kutipan mentah: giseng v menggesek: jih keubeue J1 PDF layout verification (layout_exact_or_normalized); source page 266.",
+ "jawi": "گيسيڠ",
+ "halaman": {
+  "mulai": 266.0,
+  "selesai": 266.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "giseng v menggesek: jih keubeue",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

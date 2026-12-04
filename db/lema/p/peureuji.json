@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B192-0021",
+ "berkas": "p/peureuji.json",
+ "volume_id": "J2",
+ "section_id": "B192",
+ "headword_original": "peureuji",
+ "headword_verified": "peureuji",
+ "search_form": "peureuji",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 153, baris 36; unit 151-160; kutipan mentah: peureuji -> parot. Visual check PDF halaman 153: lema \"peureuji\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤيوريوجي",
+ "halaman": {
+  "mulai": 153.0,
+  "selesai": 153.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "peureuji -> parot.",
+   "confidence": "low"
+  }
+ ]
+}

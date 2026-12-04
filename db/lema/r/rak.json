@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B198-0010",
+ "berkas": "r/rak.json",
+ "volume_id": "J2",
+ "section_id": "B198",
+ "headword_original": "rak",
+ "headword_verified": "rak",
+ "search_form": "rak",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 213, baris 30; unit 211-220; kutipan mentah: rak —> srak Visual check PDF halaman 213: lema \"rak\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "راک",
+ "halaman": {
+  "mulai": 213.0,
+  "selesai": 213.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "rak —> srak",
+   "confidence": "low"
+  }
+ ]
+}

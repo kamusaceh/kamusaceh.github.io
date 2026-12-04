@@ -1,0 +1,43 @@
+{
+ "id": "J1-E-A-0132",
+ "berkas": "a/aklam-a-lam.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "aklam,a'lam",
+ "headword_verified": "aklam,a'lam",
+ "search_form": "aklam",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 37.",
+ "jawi": "اکلام,اعلام",
+ "halaman": {
+  "mulai": "37",
+  "selesai": "37"
+ },
+ "makna": [
+  {
+   "definition_raw": "mengetahui",
+   "confidence": "high",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0061",
+     "example_raw": "Allahu~",
+     "translation_raw": "Tuhanlah yg mengetahui",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    }
+   ]
+  }
+ ],
+ "varian": [
+  {
+   "variant_id": "J1-VAR-A-0017",
+   "variant_original": "a'lam",
+   "variant_type": "orthographic_variant",
+   "confidence": "high"
+  }
+ ]
+}

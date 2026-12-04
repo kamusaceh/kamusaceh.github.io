@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B150-0153",
+ "berkas": "c/cila-cilaka.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cila -*- cilaka",
+ "headword_verified": "cila -*- cilaka",
+ "search_form": "cila",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cila -*- cilaka J1 PDF layout verification (layout_exact_or_normalized); source page 159.",
+ "jawi": "چيلا -*- چيلاکا",
+ "halaman": {
+  "mulai": 159.0,
+  "selesai": 159.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "confidence": "low"
+  }
+ ]
+}

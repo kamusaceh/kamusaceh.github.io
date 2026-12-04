@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B98-0270",
+ "berkas": "b/blida-1.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "blida",
+ "headword_verified": "blida",
+ "search_form": "blida",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: blida zz kisikisi pengepit kedua silinder pd alat penggiling tebu J1 PDF layout verification (layout_exact_or_normalized); source page 115.",
+ "jawi": "بليدا",
+ "halaman": {
+  "mulai": 115.0,
+  "selesai": 115.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "kisikisi pengepit kedua silinder pd alat penggiling tebu",
+   "confidence": "low"
+  }
+ ]
+}

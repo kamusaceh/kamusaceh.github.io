@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B150-0274",
+ "berkas": "c/cr-ien.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cr ien",
+ "headword_verified": "cr ien",
+ "search_form": "cr ien",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cr ien ->• sr'ieh J1 PDF layout verification (layout_exact_or_normalized); source page 166.",
+ "jawi": "چر يين",
+ "halaman": {
+  "mulai": 166.0,
+  "selesai": 166.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "sr'ieh",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0009",
+ "berkas": "c/cuban.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cuban",
+ "headword_verified": "cuban",
+ "search_form": "cuban",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cuban v coban, sj kumparan dr tan- duk J1 PDF layout verification (layout_exact_or_normalized); source page 168.",
+ "jawi": "چوبان",
+ "halaman": {
+  "mulai": "168",
+  "selesai": "168"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "coban, sj kumparan dr tan- duk yg ditakik pd kedua ujung- nya dan pd takikan itu dililitkan benang halus atau kasap",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B171-0140",
+ "berkas": "j/jeuntayu-je-ntayu.json",
+ "volume_id": "J1",
+ "section_id": "B171",
+ "headword_original": "jeuntayu, je'ntayu",
+ "headword_verified": "jeuntayu, je'ntayu",
+ "search_form": "jeuntayu, je'ntayu",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 364, baris 42; kutipan mentah: jeuntayu, je'ntayu zz jentayu, sj bu- J1 PDF layout verification (layout_exact_or_normalized); source page 364.",
+ "jawi": "جيونتايو, جيعنتايو",
+ "halaman": {
+  "mulai": 364.0,
+  "selesai": 364.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "jeuntayu, je'ntayu zz jentayu, sj bu-",
+   "confidence": "low"
+  }
+ ]
+}

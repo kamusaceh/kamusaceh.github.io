@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B218-0028",
+ "berkas": "n/nasi-2.json",
+ "volume_id": "J2",
+ "section_id": "B218",
+ "headword_original": "nasi",
+ "headword_verified": "nasi",
+ "search_form": "nasi",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 419, baris 19; unit 411-420; kutipan mentah: nasi -> gulama, peuda Visual check PDF halaman 419: lema \"nasi\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ناسي",
+ "halaman": {
+  "mulai": 419.0,
+  "selesai": 419.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "nasi -> gulama, peuda",
+   "confidence": "low"
+  }
+ ]
+}

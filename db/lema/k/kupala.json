@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B174-0085",
+ "berkas": "k/kupala.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "kupala",
+ "headword_verified": "kupala",
+ "search_form": "kupala",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 495, baris 5; kutipan mentah: kupala zz ketua atau kepala, temtama        membawa daging kelapa yg telah J1 PDF layout verification (layout_exact_or_normalized); source page 495.",
+ "jawi": "کوڤالا",
+ "halaman": {
+  "mulai": 495.0,
+  "selesai": 495.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kupala zz ketua atau kepala, temtama        membawa daging kelapa yg telah",
+   "confidence": "low"
+  }
+ ]
+}

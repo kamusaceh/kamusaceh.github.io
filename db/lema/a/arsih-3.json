@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-A-0315",
+ "berkas": "a/arsih-3.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "arsih",
+ "headword_verified": "arsih",
+ "search_form": "arsih",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "The scan shows a leading apostrophe-like mark before arsih in one of the two adjacent redirect lines; this line reads arsih → arab. J1 PDF layout verification (layout_exact_or_normalized); source page 56.",
+ "jawi": "ارسيه",
+ "halaman": {
+  "mulai": "56",
+  "selesai": "56"
+ },
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P056-008",
+   "target_text": "arab",
+   "relation": "redirect",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 56; target belum dicocokkan."
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B171-0105",
+ "berkas": "j/japhan.json",
+ "volume_id": "J1",
+ "section_id": "B171",
+ "headword_original": "japhan",
+ "headword_verified": "japhan",
+ "search_form": "japhan",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 354, baris 33; kutipan mentah: japhan zz penutup bubungan mmah,             nya  terdengar laksana peti menya- J1 PDF layout verification (layout_exact_or_normalized); source page 354.",
+ "jawi": "جافان",
+ "halaman": {
+  "mulai": 354.0,
+  "selesai": 354.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "japhan zz penutup bubungan mmah,             nya  terdengar laksana peti menya-",
+   "confidence": "low"
+  }
+ ]
+}

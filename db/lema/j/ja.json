@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B171-0059",
+ "berkas": "j/ja.json",
+ "volume_id": "J1",
+ "section_id": "B171",
+ "headword_original": "ja",
+ "headword_verified": "ja",
+ "search_form": "ja",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 341, baris 7; kutipan mentah: ja zz moyang: sewpo azzewzc lontd                 top bak -, Tutuplah rapat-rapat J1 PDF layout verification (layout_exact_or_normalized); source page 341.",
+ "jawi": "جا",
+ "halaman": {
+  "mulai": 341.0,
+  "selesai": 341.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ja zz moyang: sewpo azzewzc lontd                 top bak -, Tutuplah rapat-rapat",
+   "confidence": "low"
+  }
+ ]
+}

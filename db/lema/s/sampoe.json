@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B205-0044",
+ "berkas": "s/sampoe.json",
+ "volume_id": "J2",
+ "section_id": "B205",
+ "headword_original": "sampoe",
+ "headword_verified": "sampoe",
+ "search_form": "sampoe",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 287, baris 3; unit 281-290; kutipan mentah: sampoe v sampai, tiba, tercapai (mak-      samson — samsu Visual check PDF halaman 287: lema \"sampoe\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سامڤوي",
+ "halaman": {
+  "mulai": 287.0,
+  "selesai": 287.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sampoe v sampai, tiba, tercapai (mak-      samson — samsu",
+   "confidence": "low"
+  }
+ ]
+}

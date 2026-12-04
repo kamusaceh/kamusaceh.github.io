@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B202-0035",
+ "berkas": "r/ripe.json",
+ "volume_id": "J2",
+ "section_id": "B202",
+ "headword_original": "ripe",
+ "headword_verified": "ripe",
+ "search_form": "ripe",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 257, baris 27; unit 251-260; kutipan mentah: ripe n sumbangan, sokongan, pem-           dan kesal; peu-, mengesalkan, Visual check PDF halaman 257: lema \"ripe\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ريڤي",
+ "halaman": {
+  "mulai": 257.0,
+  "selesai": 257.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ripe n sumbangan, sokongan, pem-           dan kesal; peu-, mengesalkan,",
+   "confidence": "low"
+  }
+ ]
+}

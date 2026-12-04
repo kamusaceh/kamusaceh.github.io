@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0214",
+ "berkas": "d/data-n.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "data n",
+ "headword_verified": "data n",
+ "search_form": "data",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: data n kikir besar yg rata: bulee —, bagian yg meninggi pd kikir data •*- kki J1 PDF layout verification (layout_exact_or_normalized); source page 185.",
+ "jawi": "داتا ن",
+ "halaman": {
+  "mulai": "185",
+  "selesai": "185"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kikir besar yg rata: bulee —, bagian yg meninggi pd kikir data •*- kki",
+   "confidence": "low"
+  }
+ ]
+}

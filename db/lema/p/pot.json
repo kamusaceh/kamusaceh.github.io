@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B195-0003",
+ "berkas": "p/pot.json",
+ "volume_id": "J2",
+ "section_id": "B195",
+ "headword_original": "pot",
+ "headword_verified": "pot",
+ "search_form": "pot",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 181, baris 13; unit 181-190; kutipan mentah: pot -> pet. Visual check PDF halaman 181: lema \"pot\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤوت",
+ "halaman": {
+  "mulai": 181.0,
+  "selesai": 181.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pot -> pet.",
+   "confidence": "low"
+  }
+ ]
+}

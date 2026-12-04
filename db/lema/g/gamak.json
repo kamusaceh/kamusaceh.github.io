@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B169-0051",
+ "berkas": "g/gamak.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "gamak",
+ "headword_verified": "gamak",
+ "search_form": "gamak",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 235, baris 36; kutipan mentah: gamak v menggamak-gamak, mengan-          gambang. J1 PDF layout verification (layout_exact_or_normalized); source page 235.",
+ "jawi": "گاماک",
+ "halaman": {
+  "mulai": 235.0,
+  "selesai": 235.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "gamak v menggamak-gamak, mengan-          gambang.",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

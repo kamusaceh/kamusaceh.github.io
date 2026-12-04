@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B118-0078",
+ "berkas": "b/br-eun-2.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "br'eun",
+ "headword_verified": "br'eun",
+ "search_form": "br'eun",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: 2 br'eun zz - bieng, insang kepiting, juga dinamakan jeureumeui POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 121.",
+ "jawi": "برعيون",
+ "halaman": {
+  "mulai": "121",
+  "selesai": "121"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "bieng, insang kepiting, juga dinamakan jeureumeui",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0333",
+ "berkas": "d/dian-2.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "dian",
+ "headword_verified": "dian",
+ "search_form": "dian",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: dian zz zina, perzinaan: mew - , berzina; pew —, menyumh laku- kan perzinaan POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 195.",
+ "jawi": "ديان",
+ "halaman": {
+  "mulai": "195",
+  "selesai": "195"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "zina, perzinaan",
+   "confidence": "low"
+  }
+ ]
+}

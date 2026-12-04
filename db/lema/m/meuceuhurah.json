@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B180-0010",
+ "berkas": "m/meuceuhurah.json",
+ "volume_id": "J2",
+ "section_id": "B180",
+ "headword_original": "meuceuhurah",
+ "headword_verified": "meuceuhurah",
+ "search_form": "meuceuhurah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 34, baris 26; unit 31-40; kutipan mentah: meuceuhurah a mashur: krejeuen lu- meudeuba n pembebasan hamba Visual check PDF halaman 34: lema \"meuceuhurah\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ميوچيوهوراه",
+ "halaman": {
+  "mulai": 34.0,
+  "selesai": 34.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "meuceuhurah a mashur: krejeuen lu- meudeuba n pembebasan hamba",
+   "confidence": "low"
+  }
+ ]
+}

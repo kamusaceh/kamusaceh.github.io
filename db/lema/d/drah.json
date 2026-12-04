@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0386",
+ "berkas": "d/drah.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "drah",
+ "headword_verified": "drah",
+ "search_form": "drah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: drah zz sesuatu yg terkecil (dl hik): POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 200.",
+ "jawi": "دراه",
+ "halaman": {
+  "mulai": "200",
+  "selesai": "200"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sesuatu yg terkecil (dl hik): (hana) (b)ube -, (tidak) sebesar bagian yg terkecil, (tidak) sedikit jua; hana raya, cut bube -, tidak besar, hanya sekecil bagian yg terkecil",
+   "confidence": "low"
+  }
+ ]
+}

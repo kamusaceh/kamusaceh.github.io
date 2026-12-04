@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B176-0011",
+ "berkas": "l/lo-lo.json",
+ "volume_id": "J1",
+ "section_id": "B176",
+ "headword_original": "lo-lo",
+ "headword_verified": "lo-lo",
+ "search_form": "lo-lo",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 574, baris 40; kutipan mentah: lo-lo v melakukan sesuatu secara             melengkung (ump ujung tombak, J1 PDF layout verification (layout_exact_or_normalized); source page 574.",
+ "jawi": "لو-لو",
+ "halaman": {
+  "mulai": 574.0,
+  "selesai": 574.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lo-lo v melakukan sesuatu secara             melengkung (ump ujung tombak,",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

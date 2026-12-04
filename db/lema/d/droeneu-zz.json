@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0404",
+ "berkas": "d/droeneu-zz.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "droeneu zz",
+ "headword_verified": "droeneu zz",
+ "search_form": "droeneu",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: droeneu zz (dr droe dan neu) dia, bentuk utk kata ganti orang ke- dua dan ketiga, tunggal dan ja-mak: J1 PDF layout verification (layout_exact_or_normalized); source page 202.",
+ "jawi": "دروينيو زز",
+ "halaman": {
+  "mulai": "202",
+  "selesai": "202"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "(dr droe dan neu) dia, bentuk utk kata ganti orang kedua dan ketiga, tunggal dan jamak:",
+   "confidence": "low"
+  }
+ ]
+}

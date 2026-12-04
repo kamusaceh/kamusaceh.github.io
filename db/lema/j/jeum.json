@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B171-0124",
+ "berkas": "j/jeum.json",
+ "volume_id": "J1",
+ "section_id": "B171",
+ "headword_original": "jeum",
+ "headword_verified": "jeum",
+ "search_form": "jeum",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 360, baris 6; kutipan mentah: jeum zz jam: szwroe padum —? Berapa         ulee4>alang; zzj>azzg - (keu) meu- J1 PDF layout verification (layout_exact_or_normalized); source page 360.",
+ "jawi": "جيوم",
+ "halaman": {
+  "mulai": 360.0,
+  "selesai": 360.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "jeum zz jam: szwroe padum —? Berapa         ulee4>alang; zzj>azzg - (keu) meu-",
+   "confidence": "low"
+  }
+ ]
+}

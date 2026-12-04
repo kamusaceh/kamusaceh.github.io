@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B169-0196",
+ "berkas": "g/glet.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "glet",
+ "headword_verified": "glet",
+ "search_form": "glet",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 269, baris 28; kutipan mentah: glet v kepung: ji — kuta, Mereka            tempat mengikat kemudi; - - J1 PDF layout verification (layout_exact_or_normalized); source page 269.",
+ "jawi": "گليت",
+ "halaman": {
+  "mulai": 269.0,
+  "selesai": 269.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "glet v kepung: ji — kuta, Mereka            tempat mengikat kemudi; - -",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

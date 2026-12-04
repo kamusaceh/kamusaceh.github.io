@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0225",
+ "berkas": "d/dawot-n.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "dawot n",
+ "headword_verified": "dawot n",
+ "search_form": "dawot",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: dawot n Daud, nama laki-laki J1 PDF layout verification (layout_exact_or_normalized); source page 185.",
+ "jawi": "داووت ن",
+ "halaman": {
+  "mulai": "185",
+  "selesai": "185"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "Daud, nama laki-laki",
+   "confidence": "low"
+  }
+ ]
+}

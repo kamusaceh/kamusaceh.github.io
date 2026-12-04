@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B174-0062",
+ "berkas": "k/kulah.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "kulah",
+ "headword_verified": "kulah",
+ "search_form": "kulah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 488, baris 4; kutipan mentah: kulah zz kulah, ukuran banyaknya         klundong, cendawan yg tumbuh J1 PDF layout verification (layout_exact_or_normalized); source page 488.",
+ "jawi": "کولاه",
+ "halaman": {
+  "mulai": 488.0,
+  "selesai": 488.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kulah zz kulah, ukuran banyaknya         klundong, cendawan yg tumbuh",
+   "confidence": "low"
+  }
+ ]
+}

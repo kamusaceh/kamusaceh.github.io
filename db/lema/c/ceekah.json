@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B130-0249",
+ "berkas": "c/ceekah.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "ceekah",
+ "headword_verified": "ceekah",
+ "search_form": "ceekah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: ceekah sahabat laki4aki atau perempuan: J1 PDF layout verification (layout_exact_or_normalized); source page 146.",
+ "jawi": "چييکاه",
+ "halaman": {
+  "mulai": 146.0,
+  "selesai": 146.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "sahabat laki4aki atau perempuan: ~ inong, saudara perempuan; ~ agam, abang; ~ saboh ma saboh ku, abang atau kakak seibu se-ayah; ~ asee, abang atau kakak titi dr pihak ibu; ~ saboh nek, kemenakan laki-laki atau perempuan; ~ karong, kemenakan laki-laki atau perempuan dr pihak ibu; ~ wali, kemenakan laki-laki atau perempuan dr pihak ayah; mew —, bersaudara",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B176-0027",
+ "berkas": "l/ludahan.json",
+ "volume_id": "J1",
+ "section_id": "B176",
+ "headword_original": "ludahan",
+ "headword_verified": "ludahan",
+ "search_form": "ludahan",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 579, baris 22; kutipan mentah: ludahan -> ludah. J1 PDF layout verification (layout_exact_or_normalized); source page 579.",
+ "jawi": "لوداهان",
+ "halaman": {
+  "mulai": 579.0,
+  "selesai": 579.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ludahan -> ludah.",
+   "confidence": "low"
+  }
+ ]
+}

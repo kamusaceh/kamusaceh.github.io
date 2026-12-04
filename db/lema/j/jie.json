@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B171-0166",
+ "berkas": "j/jie.json",
+ "volume_id": "J1",
+ "section_id": "B171",
+ "headword_original": "jie",
+ "headword_verified": "jie",
+ "search_form": "jie",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 368, baris 34; kutipan mentah: jie a mengering dan berkerut: boh         jim gim zz benang yg dibalut kertas J1 PDF layout verification (layout_exact_or_normalized); source page 368.",
+ "jawi": "جيي",
+ "halaman": {
+  "mulai": 368.0,
+  "selesai": 368.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "jie a mengering dan berkerut: boh         jim gim zz benang yg dibalut kertas",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

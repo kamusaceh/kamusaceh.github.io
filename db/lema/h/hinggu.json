@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B170-0145",
+ "berkas": "h/hinggu.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "hinggu",
+ "headword_verified": "hinggu",
+ "search_form": "hinggu",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 315, baris 9; kutipan mentah: hinggu zz hinggu, sj tumbuh-tumbuh-     hireuen a heram, takjub, bersuka-su- J1 PDF layout verification (layout_exact_or_normalized); source page 315.",
+ "jawi": "هيڠگو",
+ "halaman": {
+  "mulai": 315.0,
+  "selesai": 315.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "hinggu zz hinggu, sj tumbuh-tumbuh-     hireuen a heram, takjub, bersuka-su-",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B204-0049",
+ "berkas": "s/sajadah.json",
+ "volume_id": "J2",
+ "section_id": "B204",
+ "headword_original": "sajadah",
+ "headword_verified": "sajadah",
+ "search_form": "sajadah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 280, baris 9; unit 271-280; kutipan mentah: sajadah —> sujadah Visual check PDF halaman 280: lema \"sajadah\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ساجاداه",
+ "halaman": {
+  "mulai": 280.0,
+  "selesai": 280.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sajadah —> sujadah",
+   "confidence": "low"
+  }
+ ]
+}

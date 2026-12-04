@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B179-0001",
+ "berkas": "m/manoe.json",
+ "volume_id": "J2",
+ "section_id": "B179",
+ "headword_original": "manoe",
+ "headword_verified": "manoe",
+ "search_form": "manoe",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 21, baris 4; unit 21-30; kutipan mentah: manoe v mandi: - junub, hadaih (ra-     paruh,        kaki, kulit dan daging Visual check PDF halaman 21: lema \"manoe\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "مانوي",
+ "halaman": {
+  "mulai": 21.0,
+  "selesai": 21.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "manoe v mandi: - junub, hadaih (ra-     paruh,        kaki, kulit dan daging",
+   "confidence": "low"
+  }
+ ]
+}

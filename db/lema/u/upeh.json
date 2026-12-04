@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B226-0009",
+ "berkas": "u/upeh.json",
+ "volume_id": "J2",
+ "section_id": "B226",
+ "headword_original": "upeh",
+ "headword_verified": "upeh",
+ "search_form": "upeh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 493, baris 11; unit 491-500; kutipan mentah: upeh -> pati upeh pd pati Visual check PDF halaman 493: lema \"upeh\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "وڤيه",
+ "halaman": {
+  "mulai": 493.0,
+  "selesai": 493.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "upeh -> pati upeh pd pati",
+   "confidence": "low"
+  }
+ ]
+}

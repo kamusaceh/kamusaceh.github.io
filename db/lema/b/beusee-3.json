@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B98-0062",
+ "berkas": "b/beusee-3.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "beusee",
+ "headword_verified": "beusee",
+ "search_form": "beusee",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: beusee n sj hantu anjing: kah lagee — ngon meungab Visual PDF101 300dpi dikonfirmasi; operator Manus-lonaliakbar; POS zz tidak digunakan; tetap staging. J1 PDF layout verification (layout_exact_or_normalized); source page 101.",
+ "jawi": "بيوسيي",
+ "halaman": {
+  "mulai": "101",
+  "selesai": "101"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "sj hantu anjing",
+   "confidence": "low"
+  }
+ ]
+}

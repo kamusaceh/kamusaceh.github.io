@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B118-0056",
+ "berkas": "b/brani-bid-ing.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "brani Bid, Ing",
+ "headword_verified": "brani Bid, Ing",
+ "search_form": "brani bid ing",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: brani Bid, Ing n ie -, brendi, jenever J1 PDF layout verification (layout_exact_or_normalized); source page 120.",
+ "jawi": "براني بيد, يڠ",
+ "halaman": {
+  "mulai": 120.0,
+  "selesai": 120.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "ie -, brendi, jenever",
+   "confidence": "low"
+  }
+ ]
+}

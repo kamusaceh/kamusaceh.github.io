@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B150-0067",
+ "berkas": "c/ceupun-jeupun-japang-jeupang.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "ceupun, Jeupun, japang, jeupang*",
+ "headword_verified": "ceupun, Jeupun, japang, jeupang*",
+ "search_form": "ceupun",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: ceupun, Jeupun, japang, jeupang* zz orang atau negeri Jepang POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 153.",
+ "jawi": "چيوڤون, جيوڤون, جاڤاڠ, جيوڤاڠ*",
+ "halaman": {
+  "mulai": "153",
+  "selesai": "153"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "orang atau negeri Jepang",
+   "confidence": "low"
+  }
+ ]
+}

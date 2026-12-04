@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B210-0030",
+ "berkas": "s/siruncieng.json",
+ "volume_id": "J2",
+ "section_id": "B210",
+ "headword_original": "siruncieng",
+ "headword_verified": "siruncieng",
+ "search_form": "siruncieng",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 335, baris 36; unit 331-340; kutipan mentah: siruncieng -> siruncien Visual check PDF halaman 335: lema \"siruncieng\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيرونچييڠ",
+ "halaman": {
+  "mulai": 335.0,
+  "selesai": 335.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "siruncieng -> siruncien",
+   "confidence": "low"
+  }
+ ]
+}

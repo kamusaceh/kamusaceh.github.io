@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B180-0030",
+ "berkas": "m/meulayu.json",
+ "volume_id": "J2",
+ "section_id": "B180",
+ "headword_original": "meulayu",
+ "headword_verified": "meulayu",
+ "search_form": "meulayu",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 39, baris 12; unit 31-40; kutipan mentah: meulayu n Melayu: ureueng —, orang meulintèe, beulintèe, beunintèe n Visual check PDF halaman 39: lema \"meulayu\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ميولايو",
+ "halaman": {
+  "mulai": 39.0,
+  "selesai": 39.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "meulayu n Melayu: ureueng —, orang meulintèe, beulintèe, beunintèe n",
+   "confidence": "low"
+  }
+ ]
+}

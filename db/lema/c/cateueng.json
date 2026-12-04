@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B130-0220",
+ "berkas": "c/cateueng.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cateueng",
+ "headword_verified": "cateueng",
+ "search_form": "cateueng",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cateueng a mengembang, menonjol,\n    mencuat: leuntek w likdt proetih      —, pemtnya lentik mencuat; mew        - , = canteueng; peu-, sengaja me-        ngembungkan perut -+• ceudeut J1 PDF layout verification (layout_exact_or_normalized); source page 144.",
+ "jawi": "چاتيويڠ",
+ "halaman": {
+  "mulai": 144.0,
+  "selesai": 144.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "mengembang, menonjol, mencuat",
+   "confidence": "low"
+  }
+ ]
+}

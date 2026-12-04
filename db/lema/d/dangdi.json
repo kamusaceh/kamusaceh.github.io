@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0179",
+ "berkas": "d/dangdi.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "dangdi",
+ "headword_verified": "dangdi",
+ "search_form": "dangdi",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: dangdi v dandi J1 PDF layout verification (layout_exact_or_normalized); source page 182.",
+ "jawi": "داڠدي",
+ "halaman": {
+  "mulai": "182",
+  "selesai": "182"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "dandi",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0149",
+ "berkas": "d/dalam-2.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "dalam",
+ "headword_verified": "dalam",
+ "search_form": "dalam",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: 2 dalam zz dl, istana raja: raja geudu- ek di ~ , raja bersemayam dl istana POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 179.",
+ "jawi": "دالام",
+ "halaman": {
+  "mulai": "179",
+  "selesai": "179"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "dl, istana raja: raja geudu- ek di ~ , raja bersemayam dl istana",
+   "confidence": "low"
+  }
+ ]
+}

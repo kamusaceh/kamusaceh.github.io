@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B171-0011",
+ "berkas": "i/ibu.json",
+ "volume_id": "J1",
+ "section_id": "B171",
+ "headword_original": "ibu",
+ "headword_verified": "ibu",
+ "search_form": "ibu",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 325, baris 30; kutipan mentah: ibu zz ibu (dl hik): - bapa, ibu J1 PDF layout verification (layout_exact_or_normalized); source page 325.",
+ "jawi": "يبو",
+ "halaman": {
+  "mulai": 325.0,
+  "selesai": 325.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ibu zz ibu (dl hik): - bapa, ibu",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-A-0087",
+ "berkas": "a/ahaloi.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "ahaloi",
+ "headword_verified": "ahaloi",
+ "search_form": "ahaloi",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 33.",
+ "jawi": "اهالوي",
+ "halaman": {
+  "mulai": "33",
+  "selesai": "33"
+ },
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P033-005",
+   "target_text": "ahloi",
+   "relation": "see",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 33; target belum dicocokkan."
+  }
+ ]
+}

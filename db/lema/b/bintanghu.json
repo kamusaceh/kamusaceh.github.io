@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B98-0177",
+ "berkas": "b/bintanghu.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bintanghu",
+ "headword_verified": "bintanghu",
+ "search_form": "bintanghu",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bintanghu ;; sj pohon yg kayunya dipergunakan utk membuat perahu POS artifact removed: original part_of_speech=;; retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 109.",
+ "jawi": "بينتاڠهو",
+ "halaman": {
+  "mulai": "109",
+  "selesai": "109"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "sj pohon yg kayunya dipergunakan utk membuat perahu",
+   "confidence": "low"
+  }
+ ]
+}

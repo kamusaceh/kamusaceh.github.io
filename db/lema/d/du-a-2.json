@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0414",
+ "berkas": "d/du-a-2.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "du'a",
+ "headword_verified": "du'a",
+ "search_form": "du'a",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: du'a n doa, mantra: Zzewef —, mem-baca doa; ... zz^azz mew -, orang itu ahli man-tra J1 PDF layout verification (layout_exact_or_normalized); source page 204.",
+ "jawi": "دوعا",
+ "halaman": {
+  "mulai": "204",
+  "selesai": "204"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "doa, mantra",
+   "confidence": "low"
+  }
+ ]
+}

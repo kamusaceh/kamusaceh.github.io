@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B185-0004",
+ "berkas": "n/ngeuldh.json",
+ "volume_id": "J2",
+ "section_id": "B185",
+ "headword_original": "ngeuldh",
+ "headword_verified": "ngeuldh",
+ "search_form": "ngeuldh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 81, baris 36; unit 81-90; kutipan mentah: ngeuldh v mengeluh (dl hik).               perdayakan, menipu: peu — droe, Visual check PDF halaman 81: lema \"ngeuldh\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڠيولض",
+ "halaman": {
+  "mulai": 81.0,
+  "selesai": 81.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ngeuldh v mengeluh (dl hik).               perdayakan, menipu: peu — droe,",
+   "confidence": "low"
+  }
+ ]
+}

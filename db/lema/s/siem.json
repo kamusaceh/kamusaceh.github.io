@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B209-0034",
+ "berkas": "s/siem.json",
+ "volume_id": "J2",
+ "section_id": "B209",
+ "headword_original": "siem",
+ "headword_verified": "siem",
+ "search_form": "siem",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 324, baris 46; unit 321-330; kutipan mentah: siem -> Siam Visual check PDF halaman 324: lema \"siem\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سييم",
+ "halaman": {
+  "mulai": 324.0,
+  "selesai": 324.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "siem -> Siam",
+   "confidence": "low"
+  }
+ ]
+}

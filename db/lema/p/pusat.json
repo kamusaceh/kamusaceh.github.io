@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B197-0008",
+ "berkas": "p/pusat.json",
+ "volume_id": "J2",
+ "section_id": "B197",
+ "headword_original": "pusat",
+ "headword_verified": "pusat",
+ "search_form": "pusat",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 202, baris 33; unit 201-210; kutipan mentah: pusat n pusat, titik tengah, tom-         bahaya      bagi    kendaraan     air, ke- Visual check PDF halaman 202: lema \"pusat\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤوسات",
+ "halaman": {
+  "mulai": 202.0,
+  "selesai": 202.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pusat n pusat, titik tengah, tom-         bahaya      bagi    kendaraan     air, ke-",
+   "confidence": "low"
+  }
+ ]
+}

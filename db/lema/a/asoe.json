@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-A-0367",
+ "berkas": "a/asoe.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "asoe",
+ "headword_verified": "asoe",
+ "search_form": "asoe",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 61.",
+ "jawi": "اسوي",
+ "halaman": {
+  "mulai": "61",
+  "selesai": "61"
+ },
+ "makna": [
+  {
+   "definition_raw": "isi, daging manusia atau hewan, isian warna dasar kain (terutama kain sarung); rumoh, isi rumah, penghuni rumah; nanggroe, penduduk suatu negeri atau kota; peu toe, isi peti; (hana) mangat asoe, tidak enak badan meu-, berisi, gemuk; bek tameu-hoi lon, lon teungoh meu-jaroe, jangan memanggil saya, sedang sibuk; keubeue nyan bek task di-lee, bah get meu-, kerbau itu jangan disembelih dahulu, biar gemuk sekali; peu-, menggemukkan; pasoe dr peu-, mengisi atau memasukkan; papasoe ija nyoe km peutoe, masukkanlah kain ini ke dl peti; bumasoe, melakukan pasoe, sedang mengisi; soe pumasoe lam peutoe nyoe? hana get jktro, siapa yg mengisi ke dl peti ini? h mengaturnya tidak baik; mupasoe, diisi; teupasoe, terisi; paunasoe, yg diisi, isinya",
+   "confidence": "medium"
+  }
+ ]
+}

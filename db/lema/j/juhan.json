@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B172-0020",
+ "berkas": "j/juhan.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "juhan",
+ "headword_verified": "juhan",
+ "search_form": "juhan",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 375, baris 21; kutipan mentah: juhan n johan, perwira, pemimpin: J1 PDF layout verification (layout_exact_or_normalized); source page 375.",
+ "jawi": "جوهان",
+ "halaman": {
+  "mulai": 375.0,
+  "selesai": 375.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "juhan n johan, perwira, pemimpin:",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B98-0008",
+ "berkas": "b/beiingu.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "beiingu",
+ "headword_verified": "beiingu",
+ "search_form": "beiingu",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: beiingu —• beungeu J1 PDF layout verification (layout_exact_or_normalized); source page 98.",
+ "jawi": "بيييڠو",
+ "halaman": {
+  "mulai": 98.0,
+  "selesai": 98.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "confidence": "low"
+  }
+ ]
+}

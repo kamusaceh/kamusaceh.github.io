@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B176-0048",
+ "berkas": "l/lunggi.json",
+ "volume_id": "J1",
+ "section_id": "B176",
+ "headword_original": "lunggi",
+ "headword_verified": "lunggi",
+ "search_form": "lunggi",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 583, baris 24; kutipan mentah: lunggi zz sj contoh dasar tenun yg            tempat tidur ular dl keadaan me- J1 PDF layout verification (layout_exact_or_normalized); source page 583.",
+ "jawi": "لوڠگي",
+ "halaman": {
+  "mulai": 583.0,
+  "selesai": 583.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lunggi zz sj contoh dasar tenun yg            tempat tidur ular dl keadaan me-",
+   "confidence": "low"
+  }
+ ]
+}

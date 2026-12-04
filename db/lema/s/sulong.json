@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B212-0012",
+ "berkas": "s/sulong.json",
+ "volume_id": "J2",
+ "section_id": "B212",
+ "headword_original": "sulong",
+ "headword_verified": "sulong",
+ "search_form": "sulong",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 352, baris 32; unit 351-360; kutipan mentah: sulong a sulung, yg lahir pertama, sumbang a sumbang, bersalah, tidak Visual check PDF halaman 352: lema \"sulong\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سولوڠ",
+ "halaman": {
+  "mulai": 352.0,
+  "selesai": 352.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sulong a sulung, yg lahir pertama, sumbang a sumbang, bersalah, tidak",
+   "confidence": "low"
+  }
+ ]
+}

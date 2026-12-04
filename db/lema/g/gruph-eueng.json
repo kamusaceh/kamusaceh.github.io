@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B170-0032",
+ "berkas": "g/gruph-eueng.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "gruph'eueng",
+ "headword_verified": "gruph'eueng",
+ "search_form": "gruph'eueng",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 282, baris 16; kutipan mentah: gruph'eueng zz lenggundi, sj tumbuh-          nunggu sebentar? aku sedang si- J1 PDF layout verification (layout_exact_or_normalized); source page 282.",
+ "jawi": "گروفعيويڠ",
+ "halaman": {
+  "mulai": 282.0,
+  "selesai": 282.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "gruph'eueng zz lenggundi, sj tumbuh-          nunggu sebentar? aku sedang si-",
+   "confidence": "low"
+  }
+ ]
+}

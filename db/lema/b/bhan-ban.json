@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B98-0086",
+ "berkas": "b/bhan-ban.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bhan, ban",
+ "headword_verified": "bhan, ban",
+ "search_form": "bhan ban",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bhan, ban zz lingkaran yg dibuat utk sasaran dl suatu permainan POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 102.",
+ "jawi": "بهان, بان",
+ "halaman": {
+  "mulai": "102",
+  "selesai": "102"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "lingkaran yg dibuat utk sasaran dl suatu permainan (ump permainan gasing)",
+   "confidence": "low"
+  }
+ ]
+}

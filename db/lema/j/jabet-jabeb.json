@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B171-0064",
+ "berkas": "j/jabet-jabeb.json",
+ "volume_id": "J1",
+ "section_id": "B171",
+ "headword_original": "jabet, jabeb",
+ "headword_verified": "jabet, jabeb",
+ "search_form": "jabet, jabeb",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 342, baris 37; kutipan mentah: jabet, jabeb zz kismis, nama wanita        pong, hana lagdt, Sudah saya jaja- J1 PDF layout verification (layout_exact_or_normalized); source page 342.",
+ "jawi": "جابيت, جابيب",
+ "halaman": {
+  "mulai": 342.0,
+  "selesai": 342.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "jabet, jabeb zz kismis, nama wanita        pong, hana lagdt, Sudah saya jaja-",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B200-0025",
+ "berkas": "r/reueng.json",
+ "volume_id": "J2",
+ "section_id": "B200",
+ "headword_original": "reueng",
+ "headword_verified": "reueng",
+ "search_form": "reueng",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 237, baris 35; unit 231-240; kutipan mentah: reueng a kering (krn panas api atau        ke tangan seseorang; padum na Visual check PDF halaman 237: lema \"reueng\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ريويڠ",
+ "halaman": {
+  "mulai": 237.0,
+  "selesai": 237.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "reueng a kering (krn panas api atau        ke tangan seseorang; padum na",
+   "confidence": "low"
+  }
+ ]
+}

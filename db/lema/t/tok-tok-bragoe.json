@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B220-0029",
+ "berkas": "t/tok-tok-bragoe.json",
+ "volume_id": "J2",
+ "section_id": "B220",
+ "headword_original": "tok-tok-bragoe",
+ "headword_verified": "tok-tok-bragoe",
+ "search_form": "tok-tok-bragoe",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 440, baris 7; unit 431-440; kutipan mentah: tok-tok-bragoe n sj burung pelatuk Visual check PDF halaman 440: lema \"tok-tok-bragoe\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "توک-توک-براگوي",
+ "halaman": {
+  "mulai": 440.0,
+  "selesai": 440.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tok-tok-bragoe n sj burung pelatuk",
+   "confidence": "low"
+  }
+ ]
+}

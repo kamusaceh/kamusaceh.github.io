@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B184-0022",
+ "berkas": "n/naph-aih.json",
+ "volume_id": "J2",
+ "section_id": "B184",
+ "headword_original": "naph'aih",
+ "headword_verified": "naph'aih",
+ "search_form": "naph'aih",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 75, baris 15; unit 71-80; kutipan mentah: naph'aih n nafas, napas, perna-                ucapan, perkataan, perjanjian: kah Visual check PDF halaman 75: lema \"naph'aih\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "نافعايه",
+ "halaman": {
+  "mulai": 75.0,
+  "selesai": 75.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "naph'aih n nafas, napas, perna-                ucapan, perkataan, perjanjian: kah",
+   "confidence": "low"
+  }
+ ]
+}

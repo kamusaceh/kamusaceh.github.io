@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B217-0007",
+ "berkas": "t/teue.json",
+ "volume_id": "J2",
+ "section_id": "B217",
+ "headword_original": "teue",
+ "headword_verified": "teue",
+ "search_form": "teue",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 402, baris 47; unit 401-410; kutipan mentah: teue n pohon lontar, siwalan (Lt            perkuat diri, memaksakan diri; Visual check PDF halaman 402: lema \"teue\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تيوي",
+ "halaman": {
+  "mulai": 402.0,
+  "selesai": 402.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "teue n pohon lontar, siwalan (Lt            perkuat diri, memaksakan diri;",
+   "confidence": "low"
+  }
+ ]
+}

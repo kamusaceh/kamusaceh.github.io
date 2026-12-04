@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B172-0048",
+ "berkas": "k/kablang-kablot.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "kablang-kablot",
+ "headword_verified": "kablang-kablot",
+ "search_form": "kablang-kablot",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 384, baris 24; kutipan mentah: kablang-kablot a bercahaya-cahaya, J1 PDF layout verification (layout_exact_or_normalized); source page 384.",
+ "jawi": "کابلاڠ-کابلوت",
+ "halaman": {
+  "mulai": 384.0,
+  "selesai": 384.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kablang-kablot a bercahaya-cahaya,",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

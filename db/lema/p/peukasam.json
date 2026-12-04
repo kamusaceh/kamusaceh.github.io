@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B191-0010",
+ "berkas": "p/peukasam.json",
+ "volume_id": "J2",
+ "section_id": "B191",
+ "headword_original": "peukasam",
+ "headword_verified": "peukasam",
+ "search_form": "peukasam",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 144, baris 11; unit 141-150; kutipan mentah: peukasam n pekasam, ikan atau da-           barang di bawah geladak kapal; Visual check PDF halaman 144: lema \"peukasam\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤيوکاسام",
+ "halaman": {
+  "mulai": 144.0,
+  "selesai": 144.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "peukasam n pekasam, ikan atau da-           barang di bawah geladak kapal;",
+   "confidence": "low"
+  }
+ ]
+}

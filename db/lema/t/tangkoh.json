@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B215-0011",
+ "berkas": "t/tangkoh.json",
+ "volume_id": "J2",
+ "section_id": "B215",
+ "headword_original": "tangkoh",
+ "headword_verified": "tangkoh",
+ "search_form": "tangkoh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 384, baris 3; unit 381-390; kutipan mentah: tangkoh a subur, makmur, banyak,             sarung yg terdiri dr dua bahagi- Visual check PDF halaman 384: lema \"tangkoh\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تاڠکوه",
+ "halaman": {
+  "mulai": 384.0,
+  "selesai": 384.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tangkoh a subur, makmur, banyak,             sarung yg terdiri dr dua bahagi-",
+   "confidence": "low"
+  }
+ ]
+}

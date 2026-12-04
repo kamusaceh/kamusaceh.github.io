@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B173-0122",
+ "berkas": "k/khusi.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "khusi",
+ "headword_verified": "khusi",
+ "search_form": "khusi",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 451, baris 15; kutipan mentah: khusi a suka cita, senang hati, puas        bur, binasa: wroe —, hari kiamat, J1 PDF layout verification (layout_exact_or_normalized); source page 451.",
+ "jawi": "خوسي",
+ "halaman": {
+  "mulai": 451.0,
+  "selesai": 451.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "khusi a suka cita, senang hati, puas        bur, binasa: wroe —, hari kiamat,",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

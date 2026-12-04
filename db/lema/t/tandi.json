@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B214-0028",
+ "berkas": "t/tandi.json",
+ "volume_id": "J2",
+ "section_id": "B214",
+ "headword_original": "tandi",
+ "headword_verified": "tandi",
+ "search_form": "tandi",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 380, baris 24; unit 371-380; kutipan mentah: tandi n tandil, pengapit, ajudan; juga       meu- that taikat keubeue nyan? Visual check PDF halaman 380: lema \"tandi\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تاندي",
+ "halaman": {
+  "mulai": 380.0,
+  "selesai": 380.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tandi n tandil, pengapit, ajudan; juga       meu- that taikat keubeue nyan?",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B224-0017",
+ "berkas": "s/sengaja.json",
+ "volume_id": "J2",
+ "section_id": "B224",
+ "headword_original": "sengaja",
+ "headword_verified": "sengaja",
+ "search_form": "sengaja",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 475, baris 12; unit 471-480; kutipan mentah: sengaja -> ak-uek, kaak-kaeuk        ket  lam reukueng, Saya tidak da- Visual check PDF halaman 475: lema \"sengaja\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيڠاجا",
+ "halaman": {
+  "mulai": 475.0,
+  "selesai": 475.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sengaja -> ak-uek, kaak-kaeuk        ket  lam reukueng, Saya tidak da-",
+   "confidence": "low"
+  }
+ ]
+}

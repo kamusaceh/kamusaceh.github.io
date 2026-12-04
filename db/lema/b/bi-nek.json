@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B98-0105",
+ "berkas": "b/bi-nek.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bi: nek",
+ "headword_verified": "bi: nek",
+ "search_form": "bi nek",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bi: nek —, kp dr gek srabi —• srabi J1 PDF layout verification (layout_exact_or_normalized); source page 103.",
+ "jawi": "بي: نيک",
+ "halaman": {
+  "mulai": 103.0,
+  "selesai": 103.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "kp dr gek srabi",
+   "confidence": "low"
+  }
+ ]
+}

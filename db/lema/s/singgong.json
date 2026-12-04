@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B210-0004",
+ "berkas": "s/singgong.json",
+ "volume_id": "J2",
+ "section_id": "B210",
+ "headword_original": "singgông",
+ "headword_verified": "singgông",
+ "search_form": "singgông",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 331, baris 32; unit 331-340; kutipan mentah: singgông —> sigong Visual check PDF halaman 331: lema \"singgông\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيڠگوڠ",
+ "halaman": {
+  "mulai": 331.0,
+  "selesai": 331.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "singgông —> sigong",
+   "confidence": "low"
+  }
+ ]
+}

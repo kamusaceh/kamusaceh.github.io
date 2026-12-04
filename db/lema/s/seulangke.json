@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B207-0034",
+ "berkas": "s/seulangke.json",
+ "volume_id": "J2",
+ "section_id": "B207",
+ "headword_original": "seulangke",
+ "headword_verified": "seulangke",
+ "search_form": "seulangke",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 304, baris 28; unit 301-310; kutipan mentah: seulangke, n seunangké, teulangke', seuleng, n sleng tali pengikat peti- Visual check PDF halaman 304: lema \"seulangke\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيولاڠکي",
+ "halaman": {
+  "mulai": 304.0,
+  "selesai": 304.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "seulangke, n seunangké, teulangke', seuleng, n sleng tali pengikat peti-",
+   "confidence": "low"
+  }
+ ]
+}

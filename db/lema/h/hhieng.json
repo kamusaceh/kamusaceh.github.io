@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B171-0002",
+ "berkas": "h/hhieng.json",
+ "volume_id": "J1",
+ "section_id": "B171",
+ "headword_original": "hHieng",
+ "headword_verified": "hHieng",
+ "search_form": "hhieng",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 321, baris 38; kutipan mentah: hHieng zz sj kumbang yg melubangi           kum adat; - ruesam, hukum kebi- J1 PDF layout verification (layout_exact_or_normalized); source page 321.",
+ "jawi": "ههييڠ",
+ "halaman": {
+  "mulai": 321.0,
+  "selesai": 321.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "hHieng zz sj kumbang yg melubangi           kum adat; - ruesam, hukum kebi-",
+   "confidence": "low"
+  }
+ ]
+}

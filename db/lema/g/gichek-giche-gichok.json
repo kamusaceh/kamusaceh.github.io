@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B169-0176",
+ "berkas": "g/gichek-giche-gichok.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "gichek, giche, gichok",
+ "headword_verified": "gichek, giche, gichok",
+ "search_form": "gichek, giche, gichok",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 263, baris 35; kutipan mentah: gichek, giche, gichok v menginjak- giduek v mengendarai: // - guda J1 PDF layout verification (layout_exact_or_normalized); source page 263.",
+ "jawi": "گيچيک, گيچي, گيچوک",
+ "halaman": {
+  "mulai": 263.0,
+  "selesai": 263.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "gichek, giche, gichok v menginjak- giduek v mengendarai: // - guda",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B170-0156",
+ "berkas": "h/h-ong.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "h'ong",
+ "headword_verified": "h'ong",
+ "search_form": "h'ong",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 319, baris 8; kutipan mentah: h'ong v melemparkan,membanting, J1 PDF layout verification (layout_exact_or_normalized); source page 319.",
+ "jawi": "هعوڠ",
+ "halaman": {
+  "mulai": 319.0,
+  "selesai": 319.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "h'ong v melemparkan,membanting,",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

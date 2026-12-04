@@ -1,0 +1,36 @@
+{
+ "id": "J1-E-A-0106",
+ "berkas": "a/ak-ak1.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "ak-ak¹",
+ "headword_verified": "ak-ak¹",
+ "search_form": "ak-ak",
+ "homonym_no": "1",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (manual_layout_review); source page 35.",
+ "jawi": "اک-اک1",
+ "halaman": {
+  "mulai": "35",
+  "selesai": "35"
+ },
+ "makna": [
+  {
+   "definition_raw": "sj gagak, dendang",
+   "confidence": "high",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0044",
+     "example_raw": "meu -, mengeluarkan bunyi ak-ak; nyang jeuet geupeunan -, sabab suaranya ak-ak",
+     "translation_raw": "(burung itu) dinamakan ak-ak karena suaranya ak-ak",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    }
+   ]
+  }
+ ]
+}

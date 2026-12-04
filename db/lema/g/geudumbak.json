@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B169-0108",
+ "berkas": "g/geudumbak.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "geudumbak",
+ "headword_verified": "geudumbak",
+ "search_form": "geudumbak",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 249, baris 18; kutipan mentah: geudumbak n sj gendang: meu —,           geugaseng -*» gaseng J1 PDF layout verification (layout_exact_or_normalized); source page 249.",
+ "jawi": "گيودومباک",
+ "halaman": {
+  "mulai": 249.0,
+  "selesai": 249.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "geudumbak n sj gendang: meu —,           geugaseng -*» gaseng",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

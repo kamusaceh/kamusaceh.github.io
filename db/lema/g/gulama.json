@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B170-0045",
+ "berkas": "g/gulama.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "gulama",
+ "headword_verified": "gulama",
+ "search_form": "gulama",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 284, baris 25; kutipan mentah: gulama zz gulama, sj ikan laut: z'zzozzg  weueh, buah nangka muda J1 PDF layout verification (layout_exact_or_normalized); source page 284.",
+ "jawi": "گولاما",
+ "halaman": {
+  "mulai": 284.0,
+  "selesai": 284.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "gulama zz gulama, sj ikan laut: z'zzozzg  weueh, buah nangka muda",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0287",
+ "berkas": "d/deungek.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "deungek",
+ "headword_verified": "deungek",
+ "search_form": "deungek",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: deungek zz dengik, bunyi: meu-, mendengik, mengeluarkan bunyi POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 191.",
+ "jawi": "ديوڠيک",
+ "halaman": {
+  "mulai": "191",
+  "selesai": "191"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "dengik, bunyi: meu-, mendengik, mengeluarkan bunyi, (ki) mengundang orang lain spy memperhatikan dirinya",
+   "confidence": "low"
+  }
+ ]
+}

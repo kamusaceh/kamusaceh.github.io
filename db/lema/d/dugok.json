@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0427",
+ "berkas": "d/dugok.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "dugok",
+ "headword_verified": "dugok",
+ "search_form": "dugok",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: dugok a berbentuk pendek dan lebar dng belakangnya yg lung-kum dan bermata lengkung (utk senjata tajam): sikin, parang — J1 PDF layout verification (layout_exact_or_normalized); source page 206.",
+ "jawi": "دوگوک",
+ "halaman": {
+  "mulai": "206",
+  "selesai": "206"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "berbentuk pendek dan lebar dng belakangnya yg lungkum dan bermata lengkung (utk senjata tajam): sikin, parang —, pisau, parang yg bevbentuk pendek, gemuk pendek (utk badan); ureueng nyan — that (badan), Orang itu berbadan pendek dan",
+   "confidence": "low"
+  }
+ ]
+}

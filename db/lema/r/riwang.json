@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B202-0037",
+ "berkas": "r/riwang.json",
+ "volume_id": "J2",
+ "section_id": "B202",
+ "headword_original": "riwang",
+ "headword_verified": "riwang",
+ "search_form": "riwang",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 258, baris 24; unit 251-260; kutipan mentah: riwang v kembali, balik, pulang:               hentikan sebentar tt raja dan saya Visual check PDF halaman 258: lema \"riwang\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ريواڠ",
+ "halaman": {
+  "mulai": 258.0,
+  "selesai": 258.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "riwang v kembali, balik, pulang:               hentikan sebentar tt raja dan saya",
+   "confidence": "low"
+  }
+ ]
+}

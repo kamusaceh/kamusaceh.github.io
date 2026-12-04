@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B179-0021",
+ "berkas": "m/masaila-masailai.json",
+ "volume_id": "J2",
+ "section_id": "B179",
+ "headword_original": "masaila, masailai",
+ "headword_verified": "masaila, masailai",
+ "search_form": "masaila, masailai",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 24, baris 19; unit 21-30; kutipan mentah: masaila, masailai n judul sebuah        buah; - muka, muka yg memper- Visual check PDF halaman 24: lema \"masaila, masailai\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ماسايلا, ماسايلاي",
+ "halaman": {
+  "mulai": 24.0,
+  "selesai": 24.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "masaila, masailai n judul sebuah        buah; - muka, muka yg memper-",
+   "confidence": "low"
+  }
+ ]
+}

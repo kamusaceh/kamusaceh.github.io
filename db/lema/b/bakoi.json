@@ -1,0 +1,36 @@
+{
+ "id": "J1-E-B-0081",
+ "berkas": "b/bakoi.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bakôi",
+ "headword_verified": "bakôi",
+ "search_form": "bakoi",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Bakul, keranjang; rujukan silang tercetak ke katéng. J1 PDF layout verification (layout_exact_or_normalized); source page 75.",
+ "jawi": "باکوي",
+ "halaman": {
+  "mulai": "75",
+  "selesai": "75"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "bakul, keranjang",
+   "definition_verified": "bakul, keranjang",
+   "confidence": "high"
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-B-0081-BAKOI",
+   "target_text": "katéng",
+   "relation": "see",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan silang tercetak dengan tanda panah; target belum dicocokkan dengan entri live."
+  }
+ ]
+}

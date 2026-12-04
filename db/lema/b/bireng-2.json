@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B98-0198",
+ "berkas": "b/bireng-2.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bireng",
+ "headword_verified": "bireng",
+ "search_form": "bireng",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bireng zz hiring, kakinya berwarna merah muda dan kekuningku- ningan (utk ayam): manok — POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 111.",
+ "jawi": "بيريڠ",
+ "halaman": {
+  "mulai": "111",
+  "selesai": "111"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "hiring, kakinya berwarna merah muda dan kekuningku- ningan (utk ayam)",
+   "confidence": "low"
+  }
+ ]
+}

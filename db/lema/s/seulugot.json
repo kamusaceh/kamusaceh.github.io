@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B207-0053",
+ "berkas": "s/seulugot.json",
+ "volume_id": "J2",
+ "section_id": "B207",
+ "headword_original": "seulugôt",
+ "headword_verified": "seulugôt",
+ "search_form": "seulugôt",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 306, baris 21; unit 301-310; kutipan mentah: seulugôt n hutan belukar yang ber- Visual check PDF halaman 306: lema \"seulugôt\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيولوگوت",
+ "halaman": {
+  "mulai": 306.0,
+  "selesai": 306.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "seulugôt n hutan belukar yang ber-",
+   "confidence": "low"
+  }
+ ]
+}

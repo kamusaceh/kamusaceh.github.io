@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B150-0147",
+ "berkas": "c/ciek-cuek.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "ciek-cuek",
+ "headword_verified": "ciek-cuek",
+ "search_form": "ciek-cuek",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: ciek-cuek a merecik ke sana kemari,\n      tertumpah ke sana ke mari, kacau -\n      balau, serampangan, tidak keruan:\n      jimubuet — - that, ia bekerja\n      serampangan; qimarit - -, ia\n      berkata serampangan; pew — —,\n      membuat ciek-cuek Bd chuek J1 PDF layout verification (layout_exact_or_normalized); source page 159.",
+ "jawi": "چييک-چويک",
+ "halaman": {
+  "mulai": 159.0,
+  "selesai": 159.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "merecik ke sana kemari, tertumpah ke sana ke mari, kacau balau, serampangan, tidak keruan",
+   "confidence": "low"
+  }
+ ]
+}

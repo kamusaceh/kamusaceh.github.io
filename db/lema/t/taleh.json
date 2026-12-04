@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B213-0037",
+ "berkas": "t/taleh.json",
+ "volume_id": "J2",
+ "section_id": "B213",
+ "headword_original": "taleh",
+ "headword_verified": "taleh",
+ "search_form": "taleh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 370, baris 7; unit 361-370; kutipan mentah: taleh v menjawab, membalas, mela- Visual check PDF halaman 370: lema \"taleh\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تاليه",
+ "halaman": {
+  "mulai": 370.0,
+  "selesai": 370.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "taleh v menjawab, membalas, mela-",
+   "confidence": "low"
+  }
+ ]
+}

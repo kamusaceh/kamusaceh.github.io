@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B206-0071",
+ "berkas": "s/seubon.json",
+ "volume_id": "J2",
+ "section_id": "B206",
+ "headword_original": "seubon",
+ "headword_verified": "seubon",
+ "search_form": "seubon",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 300, baris 5; unit 291-300; kutipan mentah: seubon a tak bersemangat, tak ber- Visual check PDF halaman 300: lema \"seubon\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيوبون",
+ "halaman": {
+  "mulai": 300.0,
+  "selesai": 300.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "seubon a tak bersemangat, tak ber-",
+   "confidence": "low"
+  }
+ ]
+}

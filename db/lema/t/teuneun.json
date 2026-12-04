@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B217-0040",
+ "berkas": "t/teuneun.json",
+ "volume_id": "J2",
+ "section_id": "B217",
+ "headword_original": "teuneun",
+ "headword_verified": "teuneun",
+ "search_form": "teuneun",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 410, baris 30; unit 401-410; kutipan mentah: teuneun n pakan (pd alat tenun); sa- Visual check PDF halaman 410: lema \"teuneun\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تيونيون",
+ "halaman": {
+  "mulai": 410.0,
+  "selesai": 410.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "teuneun n pakan (pd alat tenun); sa-",
+   "confidence": "low"
+  }
+ ]
+}

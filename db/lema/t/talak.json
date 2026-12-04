@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B213-0039",
+ "berkas": "t/talak.json",
+ "volume_id": "J2",
+ "section_id": "B213",
+ "headword_original": "talak",
+ "headword_verified": "talak",
+ "search_form": "talak",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 370, baris 14; unit 361-370; kutipan mentah: talak a lebih dr kenyang; memberi Visual check PDF halaman 370: lema \"talak\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تالاک",
+ "halaman": {
+  "mulai": 370.0,
+  "selesai": 370.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "talak a lebih dr kenyang; memberi",
+   "confidence": "low"
+  }
+ ]
+}

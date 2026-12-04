@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B98-0011",
+ "berkas": "b/beuno.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "beuno",
+ "headword_verified": "beuno",
+ "search_form": "beuno",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: beuno zz setan yg menekan dada / seseorang yg sedang tidur. Visual scan dikonfirmasi; POS zz tidak dipakai; tetap staging. J1 PDF layout verification (layout_exact_or_normalized); source page 98.",
+ "jawi": "بيونو",
+ "halaman": {
+  "mulai": "98",
+  "selesai": "98"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "setan yg menekan dada seseorang yg sedang tidur.",
+   "confidence": "low"
+  }
+ ]
+}

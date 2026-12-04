@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B224-0004",
+ "berkas": "u/ubit-bubit-ubeut.json",
+ "volume_id": "J2",
+ "section_id": "B224",
+ "headword_original": "ubit, bubit, ubeut",
+ "headword_verified": "ubit, bubit, ubeut",
+ "search_form": "ubit, bubit, ubeut",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 472, baris 10; unit 471-480; kutipan mentah: ubit, bubit, ubeut a kecil, sekecil        mbot-mbot Visual check PDF halaman 472: lema \"ubit, bubit, ubeut\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "وبيت, بوبيت, وبيوت",
+ "halaman": {
+  "mulai": 472.0,
+  "selesai": 472.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ubit, bubit, ubeut a kecil, sekecil        mbot-mbot",
+   "confidence": "low"
+  }
+ ]
+}

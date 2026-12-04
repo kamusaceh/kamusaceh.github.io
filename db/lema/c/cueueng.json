@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0030",
+ "berkas": "c/cueueng.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cueueng",
+ "headword_verified": "cueueng",
+ "search_form": "cueueng",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cueueng a tawar, hambar, tidak ada / rasanya: ie u nyoe — that, hana / meusasoe lorn, ait buah kelapa / ini hambar sekali, belum ada isi- / nya. J1 PDF layout verification (layout_exact_or_normalized); source page 169.",
+ "jawi": "چويويڠ",
+ "halaman": {
+  "mulai": "169",
+  "selesai": "169"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tawar, hambar, tidak ada rasanya",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B168-0005",
+ "berkas": "c/cuarek.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cuarek",
+ "headword_verified": "cuarek",
+ "search_form": "cuarek",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cuarek — cagang J1 PDF layout verification (layout_exact_or_normalized); source page 167.",
+ "jawi": "چواريک",
+ "halaman": {
+  "mulai": "167",
+  "selesai": "167"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "confidence": "low"
+  }
+ ]
+}

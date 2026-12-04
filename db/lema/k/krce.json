@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B174-0018",
+ "berkas": "k/krce.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "krce",
+ "headword_verified": "krce",
+ "search_form": "krce",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 474, baris 30; kutipan mentah: krce a kerdil (ump orang atau hewan) J1 PDF layout verification (layout_exact_or_normalized); source page 474.",
+ "jawi": "کرچي",
+ "halaman": {
+  "mulai": 474.0,
+  "selesai": 474.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "krce a kerdil (ump orang atau hewan)",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

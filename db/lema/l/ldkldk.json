@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B176-0013",
+ "berkas": "l/ldkldk.json",
+ "volume_id": "J1",
+ "section_id": "B176",
+ "headword_original": "ldkldk",
+ "headword_verified": "ldkldk",
+ "search_form": "ldkldk",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 576, baris 3; kutipan mentah: ldkldk zz mutiara: cahyaji sang -                - , goh -, belum lagi; goh - teu- J1 PDF layout verification (layout_exact_or_normalized); source page 576.",
+ "jawi": "لدکلدک",
+ "halaman": {
+  "mulai": 576.0,
+  "selesai": 576.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ldkldk zz mutiara: cahyaji sang -                - , goh -, belum lagi; goh - teu-",
+   "confidence": "low"
+  }
+ ]
+}

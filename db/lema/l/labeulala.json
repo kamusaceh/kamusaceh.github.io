@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B174-0113",
+ "berkas": "l/labeulala.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "labeulala",
+ "headword_verified": "labeulala",
+ "search_form": "labeulala",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 503, baris 34; kutipan mentah: labeulala a papa, melarat, susah, ter-       lon peulheueh naph'aih le, la J1 PDF layout verification (layout_exact_or_normalized); source page 503.",
+ "jawi": "لابيولالا",
+ "halaman": {
+  "mulai": 503.0,
+  "selesai": 503.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "labeulala a papa, melarat, susah, ter-       lon peulheueh naph'aih le, la",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

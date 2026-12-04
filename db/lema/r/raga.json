@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B197-0026",
+ "berkas": "r/raga.json",
+ "volume_id": "J2",
+ "section_id": "B197",
+ "headword_original": "raga",
+ "headword_verified": "raga",
+ "search_form": "raga",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 209, baris 18; unit 201-210; kutipan mentah: raga n keranjang terbuat dr bambu,           lontarkan engkau ke bawah nanti! Visual check PDF halaman 209: lema \"raga\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "راگا",
+ "halaman": {
+  "mulai": 209.0,
+  "selesai": 209.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "raga n keranjang terbuat dr bambu,           lontarkan engkau ke bawah nanti!",
+   "confidence": "low"
+  }
+ ]
+}

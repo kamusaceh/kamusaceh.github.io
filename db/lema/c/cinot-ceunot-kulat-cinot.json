@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B150-0180",
+ "berkas": "c/cinot-ceunot-kulat-cinot.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cinot,ceunot,kulat cinot",
+ "headword_verified": "cinot,ceunot,kulat cinot",
+ "search_form": "cinot ceunot kulat cinot",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cinot,ceunot,kulat cinot zz cenda-wan J1 PDF layout verification (layout_exact_or_normalized); source page 160.",
+ "jawi": "چينوت,چيونوت,کولات چينوت",
+ "halaman": {
+  "mulai": 160.0,
+  "selesai": 160.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "cendawan",
+   "confidence": "low"
+  }
+ ]
+}

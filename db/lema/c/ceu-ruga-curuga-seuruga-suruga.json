@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B150-0089",
+ "berkas": "c/ceu-ruga-curuga-seuruga-suruga.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "ceu ruga, curuga, seuruga, suruga",
+ "headword_verified": "ceu ruga, curuga, seuruga, suruga",
+ "search_form": "ceu ruga curuga seuruga suruga",
+ "part_of_speech": "Skr n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: ceu ruga, curuga, seuruga, suruga Skr n sorga, surga J1 PDF layout verification (layout_exact_or_normalized); source page 155.",
+ "jawi": "چيو روگا, چوروگا, سيوروگا, سوروگا",
+ "halaman": {
+  "mulai": 155.0,
+  "selesai": 155.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "sorga, surga",
+   "confidence": "low"
+  }
+ ]
+}

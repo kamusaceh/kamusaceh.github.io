@@ -1,0 +1,45 @@
+{
+ "id": "J1-E-B-0032",
+ "berkas": "b/baen.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "baén",
+ "headword_verified": "baén",
+ "search_form": "baen",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Headword mencetak aksen akut. Frasa taleuek — dipisahkan sebagai contoh; rujukan taleuek belum dicocokkan. J1 PDF layout verification (layout_exact_or_normalized); source page 70.",
+ "jawi": "باين",
+ "halaman": {
+  "mulai": "70",
+  "selesai": "70"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "talak baen",
+   "confidence": "high",
+   "contoh": [
+    {
+     "example_id": "J1-EX-B-0058",
+     "example_raw": "taleuek —",
+     "translation_raw": "talak baen",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    }
+   ]
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P070-015",
+   "target_text": "taleuek",
+   "relation": "see_also",
+   "resolution_status": "unresolved_target",
+   "notes": "Source reference preserved from scan; target not yet matched to a verified entry."
+  }
+ ]
+}

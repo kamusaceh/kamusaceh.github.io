@@ -1,0 +1,59 @@
+{
+ "id": "J1-E-A-0149",
+ "berkas": "a/alangan-2.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "alangan",
+ "headword_verified": "alangan",
+ "search_form": "alangan",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 39.",
+ "jawi": "الاڠان",
+ "halaman": {
+  "mulai": "39",
+  "selesai": "39"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "agak bujur bentuknya (terutama dikatakan utk muka seseorang); muda belia, tidak terlalu muda; agak telor berbicara; alang kepalang, tidak kesampaian",
+   "confidence": "high",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0073",
+     "example_raw": "buju -; muda -; tepei u nyang muda-muda -; tilo -; - keupalang",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    }
+   ]
+  },
+  {
+   "sense_no": "2",
+   "definition_raw": "bertolong-tolong; kesusahan, bahaya, sekarat, ombak yg memukul di pantai atau kuala",
+   "confidence": "high",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0074",
+     "example_raw": "meu -; geutanyoe sigampong cit patot that tameu -; peu -; lalangan; gobnyan teungoh di - bek tamarit sapeue; prumohgeu teungoh di -; sure leupaih lam -",
+     "translation_raw": "kita sekampung patut sekali bertolong-tolong; menolong, menyusahkan; Ia sedang dl kesusahan, jangan Anda berkata apa-apa (dngnya); istrinya dl keadaan sekarat (krn melahirkan); setelah melewati ombak yg pantai, mereka lalu langsung menuju ke pelabuhan",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    }
+   ]
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P039-001",
+   "target_text": "sapeh",
+   "relation": "see",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 39; target belum dicocokkan."
+  }
+ ]
+}

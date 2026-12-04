@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B171-0062",
+ "berkas": "j/jaban.json",
+ "volume_id": "J1",
+ "section_id": "B171",
+ "headword_original": "jaban",
+ "headword_verified": "jaban",
+ "search_form": "jaban",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 342, baris 18; kutipan mentah: jaban zz peruntungan, nasib (baik           anak yg bam lahir; mew - , beru- J1 PDF layout verification (layout_exact_or_normalized); source page 342.",
+ "jawi": "جابان",
+ "halaman": {
+  "mulai": 342.0,
+  "selesai": 342.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "jaban zz peruntungan, nasib (baik           anak yg bam lahir; mew - , beru-",
+   "confidence": "low"
+  }
+ ]
+}

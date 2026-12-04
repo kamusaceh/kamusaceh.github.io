@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B175-0101",
+ "berkas": "l/leulumba.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "leulumba",
+ "headword_verified": "leulumba",
+ "search_form": "leulumba",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 546, baris 29; kutipan mentah: leulumba —> lumba J1 PDF layout verification (layout_exact_or_normalized); source page 546.",
+ "jawi": "ليولومبا",
+ "halaman": {
+  "mulai": 546.0,
+  "selesai": 546.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "leulumba —> lumba",
+   "confidence": "low"
+  }
+ ]
+}

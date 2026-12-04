@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B196-0039",
+ "berkas": "p/pupaleh-kupaleh.json",
+ "volume_id": "J2",
+ "section_id": "B196",
+ "headword_original": "pupalèh, kupalèh",
+ "headword_verified": "pupalèh, kupalèh",
+ "search_form": "pupalèh, kupalèh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 199, baris 35; unit 191-200; kutipan mentah: pupalèh, kupalèh n mercu yg di-         pupu, kemenakan laki-laki atau Visual check PDF halaman 199: lema \"pupalèh, kupalèh\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤوڤاليه, کوڤاليه",
+ "halaman": {
+  "mulai": 199.0,
+  "selesai": 199.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pupalèh, kupalèh n mercu yg di-         pupu, kemenakan laki-laki atau",
+   "confidence": "low"
+  }
+ ]
+}

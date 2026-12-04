@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B171-0001",
+ "berkas": "h/huek.json",
+ "volume_id": "J1",
+ "section_id": "B171",
+ "headword_original": "huek",
+ "headword_verified": "huek",
+ "search_form": "huek",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 321, baris 25; kutipan mentah: huek a ketulangan, tersangkut tulang        lam): - zzgozz adat h 'an jeuet cri, J1 PDF layout verification (layout_exact_or_normalized); source page 321.",
+ "jawi": "هويک",
+ "halaman": {
+  "mulai": 321.0,
+  "selesai": 321.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "huek a ketulangan, tersangkut tulang        lam): - zzgozz adat h 'an jeuet cri,",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

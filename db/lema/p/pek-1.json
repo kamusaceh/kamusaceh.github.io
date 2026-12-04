@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B173-0091",
+ "berkas": "p/pek-1.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "pek",
+ "headword_verified": "pek",
+ "search_form": "pek",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 443, baris 28; kutipan mentah: pek n ketupat J1 PDF layout verification (layout_exact_or_normalized); source page 443.",
+ "jawi": "ڤيک",
+ "halaman": {
+  "mulai": 443.0,
+  "selesai": 443.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pek n ketupat",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B174-0114",
+ "berkas": "l/labo.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "labo",
+ "headword_verified": "labo",
+ "search_form": "labo",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 503, baris 38; kutipan mentah: labo v melabur, mengecat: boh -             meu - sinan, biarlah mereka ber- J1 PDF layout verification (layout_exact_or_normalized); source page 503.",
+ "jawi": "لابو",
+ "halaman": {
+  "mulai": 503.0,
+  "selesai": 503.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "labo v melabur, mengecat: boh -             meu - sinan, biarlah mereka ber-",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

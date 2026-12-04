@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B118-0160",
+ "berkas": "b/bugam.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bugam",
+ "headword_verified": "bugam",
+ "search_form": "bugam",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bugam a tumpul, lawan mncing;(ka- / tasama cindu, lancok, rancong, / tirut); bungong - J1 PDF layout verification (layout_exact_or_normalized); source page 126.",
+ "jawi": "بوگام",
+ "halaman": {
+  "mulai": 126.0,
+  "selesai": 126.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "tumpul, lawan mncing",
+   "confidence": "low"
+  }
+ ]
+}

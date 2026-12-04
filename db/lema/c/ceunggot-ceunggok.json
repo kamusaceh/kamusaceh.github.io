@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B150-0049",
+ "berkas": "c/ceunggot-ceunggok.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "ceunggot, ceunggok",
+ "headword_verified": "ceunggot, ceunggok",
+ "search_form": "ceunggot",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: ceunggot, ceunggok v mengangkat kepala dng memanjangkan leher, menunjuk atau menaikkan ke atas uleue nyan ka ji - ulee jikeume-ung ceumeucoh, ular mengangkat kepalanya hendak mematuk; mew - , bergerak ke atas; pew - , membuat supaya bergerak ke atas J1 PDF layout verification (layout_exact_or_normalized); source page 152.",
+ "jawi": "چيوڠگوت, چيوڠگوک",
+ "halaman": {
+  "mulai": 152.0,
+  "selesai": 152.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "mengangkat kepala dng memanjangkan leher, menunjuk atau menaikkan ke atas",
+   "confidence": "low"
+  }
+ ]
+}

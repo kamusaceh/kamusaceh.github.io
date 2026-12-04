@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B175-0075",
+ "berkas": "l/leucoh.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "leucoh",
+ "headword_verified": "leucoh",
+ "search_form": "leucoh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 541, baris 45; kutipan mentah: leucoh -> licoh J1 PDF layout verification (layout_exact_or_normalized); source page 541.",
+ "jawi": "ليوچوه",
+ "halaman": {
+  "mulai": 541.0,
+  "selesai": 541.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "leucoh -> licoh",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B207-0077",
+ "berkas": "s/seunagan.json",
+ "volume_id": "J2",
+ "section_id": "B207",
+ "headword_original": "seunagan",
+ "headword_verified": "seunagan",
+ "search_form": "seunagan",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 310, baris 18; unit 301-310; kutipan mentah: seunagan n nama sebuah kenegerian          seunanga -» seumanga Visual check PDF halaman 310: lema \"seunagan\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيوناگان",
+ "halaman": {
+  "mulai": 310.0,
+  "selesai": 310.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "seunagan n nama sebuah kenegerian          seunanga -» seumanga",
+   "confidence": "low"
+  }
+ ]
+}

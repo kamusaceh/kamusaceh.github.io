@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B118-0187",
+ "berkas": "b/bulat.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bulat",
+ "headword_verified": "bulat",
+ "search_form": "bulat",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bulat a bulat, (ki) telanjang, polos,\n   tanpa sesuatu perhiasan, tanpa\n   pakaian atau senjata, utuh, sen-\n   diri, tertuju selumh perhatian\n   kpd sesuatu, berketetapan hati:\n   kayee -, kayu yg bulat bentuk-\n   nya; - zzzaza, terbelalak mata-\n   nya; badan —, tanpa pakaian di\n   tubuh; ate ka - keu inong nyan,\n   Hatinya tertuju kpd perempuan J1 PDF layout verification (layout_exact_or_normalized); source page 128.",
+ "jawi": "بولات",
+ "halaman": {
+  "mulai": 128.0,
+  "selesai": 128.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "bulat, (ki) telanjang, polos, tanpa sesuatu perhiasan, tanpa pakaian atau senjata, utuh, sendiri, tertuju selumh perhatian kpd sesuatu, berketetapan hati",
+   "confidence": "low"
+  }
+ ]
+}

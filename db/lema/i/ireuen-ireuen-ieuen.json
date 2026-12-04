@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B171-0054",
+ "berkas": "i/ireuen-ireuen-ieuen.json",
+ "volume_id": "J1",
+ "section_id": "B171",
+ "headword_original": "ireuen, ireuen-ieuen",
+ "headword_verified": "ireuen, ireuen-ieuen",
+ "search_form": "ireuen, ireuen-ieuen",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 338, baris 31; kutipan mentah: ireuen, ireuen-ieuen v menggores,           nyakitnya. pew - droe, berbuat J1 PDF layout verification (layout_exact_or_normalized); source page 338.",
+ "jawi": "يريوين, يريوين-ييوين",
+ "halaman": {
+  "mulai": 338.0,
+  "selesai": 338.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ireuen, ireuen-ieuen v menggores,           nyakitnya. pew - droe, berbuat",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

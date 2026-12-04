@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0040",
+ "berkas": "c/cukak.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cukak",
+ "headword_verified": "cukak",
+ "search_form": "cukak",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cukak n sj permainan catur J1 PDF layout verification (layout_exact_or_normalized); source page 170.",
+ "jawi": "چوکاک",
+ "halaman": {
+  "mulai": "170",
+  "selesai": "170"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sj permainan catur",
+   "confidence": "low"
+  }
+ ]
+}

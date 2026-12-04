@@ -1,0 +1,18 @@
+{
+ "id": "J1-RECON-C-0003",
+ "berkas": "c/ceuhu.json",
+ "volume_id": "J1",
+ "section_id": "C",
+ "headword_original": "ceuhu",
+ "headword_verified": "ceuhu",
+ "search_form": "ceuhu",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Rekonsiliasi independen PDF J1, halaman 149; lema terbaca eksplisit pada layout PDF dan tidak ditemukan pada DB sebelum penambahan. Jawi adalah transliterasi heuristik otomatis, bukan validasi ahli.",
+ "jawi": "چيوهو",
+ "halaman": {
+  "mulai": "149",
+  "selesai": "149"
+ }
+}

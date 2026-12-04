@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B191-0005",
+ "berkas": "p/peugawe.json",
+ "volume_id": "J2",
+ "section_id": "B191",
+ "headword_original": "peugawe",
+ "headword_verified": "peugawe",
+ "search_form": "peugawe",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 143, baris 27; unit 141-150; kutipan mentah: peugawe n azimat yg dapat me-                nakah Anda hendak lari Visual check PDF halaman 143: lema \"peugawe\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤيوگاوي",
+ "halaman": {
+  "mulai": 143.0,
+  "selesai": 143.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "peugawe n azimat yg dapat me-                nakah Anda hendak lari",
+   "confidence": "low"
+  }
+ ]
+}

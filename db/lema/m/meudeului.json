@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B180-0014",
+ "berkas": "m/meudeului.json",
+ "volume_id": "J2",
+ "section_id": "B180",
+ "headword_original": "meudeului",
+ "headword_verified": "meudeului",
+ "search_form": "meudeului",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 35, baris 9; unit 31-40; kutipan mentah: meudeului v madelul, ditunpuk, di-              lam mon hana soe kalon, Kesuka- Visual check PDF halaman 35: lema \"meudeului\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ميوديولوي",
+ "halaman": {
+  "mulai": 35.0,
+  "selesai": 35.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "meudeului v madelul, ditunpuk, di-              lam mon hana soe kalon, Kesuka-",
+   "confidence": "low"
+  }
+ ]
+}

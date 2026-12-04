@@ -1,0 +1,36 @@
+{
+ "id": "J1-E-A-0246",
+ "berkas": "a/angget-1.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "angget 1",
+ "headword_verified": "angget 1",
+ "search_form": "angget",
+ "homonym_no": "1",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Definition/example continues beyond supplied page; boundary_uncertain. J1 PDF layout verification (manual_layout_review); source page 51.",
+ "jawi": "اڠگيت 1",
+ "halaman": {
+  "mulai": "51",
+  "selesai": "51"
+ },
+ "makna": [
+  {
+   "definition_raw": "menanjak, meninggi ke suatu arah, bergerak ke atas dan ke bawah: ceng ji — sibhh, neraca",
+   "confidence": "medium",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0118",
+     "example_raw": "ceng ji — sibhh",
+     "translation_raw": "neraca",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "true"
+    }
+   ]
+  }
+ ]
+}

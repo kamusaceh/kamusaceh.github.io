@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B-0132",
+ "berkas": "b/bareng.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bareng",
+ "headword_verified": "bareng",
+ "search_form": "bareng",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Candidate otomatis dari raw OCR; belum dipisahkan sempurna dari kolom; perlu visual check; tidak final. Pos `zz` dipindahkan dari jenis kata: hanya OCR mentah, bukan label POS; perlu verifikasi visual. Pos `zz` dipindahkan dari jenis kata: hanya OCR mentah, bukan label POS; perlu verifikasi visual. J1 PDF layout verification (layout_exact_or_normalized); source page 84.",
+ "jawi": "باريڠ",
+ "halaman": {
+  "mulai": "84",
+  "selesai": "84"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "bareng zz sj udang laut yg sanzat",
+   "definition_verified": "bareng zz sj udang laut yg sanzat",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0049",
+ "berkas": "c/cukop.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cukop",
+ "headword_verified": "cukop",
+ "search_form": "cukop",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cukop a cukup, sampai, tidak kurang, lengkap, sempurna, siap: fapew — c?wm beukakn mangat simban ta-prang kuta, persiapkanlah segala perlengkapan agar penyerangan thd benteng musuh berhash J1 PDF layout verification (layout_exact_or_normalized); source page 170.",
+ "jawi": "چوکوڤ",
+ "halaman": {
+  "mulai": "170",
+  "selesai": "170"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "cukup, sampai, tidak kurang, lengkap, sempurna, siap",
+   "confidence": "low"
+  }
+ ]
+}

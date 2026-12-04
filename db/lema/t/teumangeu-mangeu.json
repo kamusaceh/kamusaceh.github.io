@@ -1,0 +1,27 @@
+{
+ "id": "J2-E-B178-0064",
+ "berkas": "t/teumangeu-mangeu.json",
+ "volume_id": "J2",
+ "section_id": "B178",
+ "headword_original": "teumangeu-mangeu",
+ "headword_verified": "teumangeu-mangeu",
+ "search_form": "teumangeu-mangeu",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 20, baris 17; batch evaluasi 10 halaman; kutipan mentah: teumangeu-mangeu a termangu-           gang, saudarar; le that ureuèng jak Visual check PDF halaman 20: lema \"teumangeu-mangeu\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تيوماڠيو-ماڠيو",
+ "halaman": {
+  "mulai": 20.0,
+  "selesai": 20.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "teumangeu-mangeu a termangu-           gang, saudarar; le that ureuèng jak",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

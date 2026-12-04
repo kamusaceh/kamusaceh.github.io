@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B171-0176",
+ "berkas": "j/jlong-glong.json",
+ "volume_id": "J1",
+ "section_id": "B171",
+ "headword_original": "jlong, glong",
+ "headword_verified": "jlong, glong",
+ "search_form": "jlong, glong",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 370, baris 28; kutipan mentah: jlong, glong v memating atau mena-      joh-jah v jujuh, terus-menems mene- J1 PDF layout verification (layout_exact_or_normalized); source page 370.",
+ "jawi": "جلوڠ, گلوڠ",
+ "halaman": {
+  "mulai": 370.0,
+  "selesai": 370.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "jlong, glong v memating atau mena-      joh-jah v jujuh, terus-menems mene-",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

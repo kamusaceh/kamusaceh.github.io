@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B175-0120",
+ "berkas": "l/leunto.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "leunto",
+ "headword_verified": "leunto",
+ "search_form": "leunto",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 551, baris 14; kutipan mentah: leunto a melentur, lampai (ump J1 PDF layout verification (layout_exact_or_normalized); source page 551.",
+ "jawi": "ليونتو",
+ "halaman": {
+  "mulai": 551.0,
+  "selesai": 551.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "leunto a melentur, lampai (ump",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

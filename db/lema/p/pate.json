@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B189-0023",
+ "berkas": "p/pate.json",
+ "volume_id": "J2",
+ "section_id": "B189",
+ "headword_original": "pate",
+ "headword_verified": "pate",
+ "search_form": "pate",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 129, baris 4; unit 121-130; kutipan mentah: pate v melipat sesuatu di daun                kan tangga ketika menaikinya, Visual check PDF halaman 129: lema \"pate\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤاتي",
+ "halaman": {
+  "mulai": 129.0,
+  "selesai": 129.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pate v melipat sesuatu di daun                kan tangga ketika menaikinya,",
+   "confidence": "low"
+  }
+ ]
+}

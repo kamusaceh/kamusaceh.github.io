@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B173-0020",
+ "berkas": "k/keulamdan-keulandan.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "keulamdan, keulandan",
+ "headword_verified": "keulamdan, keulandan",
+ "search_form": "keulamdan, keulandan",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 423, baris 35; kutipan mentah: keulamdan, keulandan zz kotak ke-             tanah J1 PDF layout verification (layout_exact_or_normalized); source page 423.",
+ "jawi": "کيولامدان, کيولاندان",
+ "halaman": {
+  "mulai": 423.0,
+  "selesai": 423.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "keulamdan, keulandan zz kotak ke-             tanah",
+   "confidence": "low"
+  }
+ ]
+}

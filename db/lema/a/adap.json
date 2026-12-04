@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-A-0043",
+ "berkas": "a/adap.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "adap",
+ "headword_verified": "adap",
+ "search_form": "adap",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 28.",
+ "jawi": "اداڤ",
+ "halaman": {
+  "mulai": "28",
+  "selesai": "28"
+ },
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P028-010",
+   "target_text": "ngadap",
+   "relation": "redirect",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 28; target belum dicocokkan."
+  }
+ ]
+}

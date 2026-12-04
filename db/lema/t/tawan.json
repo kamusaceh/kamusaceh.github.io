@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B216-0007",
+ "berkas": "t/tawan.json",
+ "volume_id": "J2",
+ "section_id": "B216",
+ "headword_original": "tawan",
+ "headword_verified": "tawan",
+ "search_form": "tawan",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 394, baris 3; unit 391-400; kutipan mentah: tawan v menawan, menahan (ump                 -, bersandar; peu -, menjalar- Visual check PDF halaman 394: lema \"tawan\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تاوان",
+ "halaman": {
+  "mulai": 394.0,
+  "selesai": 394.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tawan v menawan, menahan (ump                 -, bersandar; peu -, menjalar-",
+   "confidence": "low"
+  }
+ ]
+}

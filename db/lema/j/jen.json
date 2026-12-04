@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B171-0119",
+ "berkas": "j/jen.json",
+ "volume_id": "J1",
+ "section_id": "B171",
+ "headword_original": "jen",
+ "headword_verified": "jen",
+ "search_form": "jen",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 359, baris 11; kutipan mentah: jen zz jin, hantu: - iseukm, jin Is-           hampir tersungkur ke tanah dan J1 PDF layout verification (layout_exact_or_normalized); source page 359.",
+ "jawi": "جين",
+ "halaman": {
+  "mulai": 359.0,
+  "selesai": 359.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "jen zz jin, hantu: - iseukm, jin Is-           hampir tersungkur ke tanah dan",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B169-0111",
+ "berkas": "g/geuh-euk.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "geuh'euk",
+ "headword_verified": "geuh'euk",
+ "search_form": "geuh'euk",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 249, baris 31; kutipan mentah: geuh'euk v mendahak: bek tliat ta -, J1 PDF layout verification (layout_exact_or_normalized); source page 249.",
+ "jawi": "گيوهعيوک",
+ "halaman": {
+  "mulai": 249.0,
+  "selesai": 249.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "geuh'euk v mendahak: bek tliat ta -,",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

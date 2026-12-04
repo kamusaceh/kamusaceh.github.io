@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B218-0031",
+ "berkas": "t/teutai.json",
+ "volume_id": "J2",
+ "section_id": "B218",
+ "headword_original": "teutai",
+ "headword_verified": "teutai",
+ "search_form": "teutai",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 419, baris 37; unit 411-420; kutipan mentah: teutai a tetal, padat, lebat (ump Visual check PDF halaman 419: lema \"teutai\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تيوتاي",
+ "halaman": {
+  "mulai": 419.0,
+  "selesai": 419.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "teutai a tetal, padat, lebat (ump",
+   "confidence": "low"
+  }
+ ]
+}

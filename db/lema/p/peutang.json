@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B192-0045",
+ "berkas": "p/peutang.json",
+ "volume_id": "J2",
+ "section_id": "B192",
+ "headword_original": "peutang",
+ "headword_verified": "peutang",
+ "search_form": "peutang",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 158, baris 30; unit 151-160; kutipan mentah: peutang n petang, sore, malam (di peutéh n arang yg diperoleh dgn me- Visual check PDF halaman 158: lema \"peutang\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤيوتاڠ",
+ "halaman": {
+  "mulai": 158.0,
+  "selesai": 158.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "peutang n petang, sore, malam (di peutéh n arang yg diperoleh dgn me-",
+   "confidence": "low"
+  }
+ ]
+}

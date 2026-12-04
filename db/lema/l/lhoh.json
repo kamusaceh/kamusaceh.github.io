@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B175-0155",
+ "berkas": "l/lhoh.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "lhoh",
+ "headword_verified": "lhoh",
+ "search_form": "lhoh",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 561, baris 3; kutipan mentah: lhoh v mencabut (ump gigi), mem-                perkongsian nelayan pukat yg J1 PDF layout verification (layout_exact_or_normalized); source page 561.",
+ "jawi": "لهوه",
+ "halaman": {
+  "mulai": 561.0,
+  "selesai": 561.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lhoh v mencabut (ump gigi), mem-                perkongsian nelayan pukat yg",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

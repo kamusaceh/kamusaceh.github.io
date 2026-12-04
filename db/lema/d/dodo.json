@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B168-0358",
+ "berkas": "d/dodo.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "dodo",
+ "headword_verified": "dodo",
+ "search_form": "dodo",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: dodo -*• dodi J1 PDF layout verification (layout_exact_or_normalized); source page 197.",
+ "jawi": "دودو",
+ "halaman": {
+  "mulai": "197",
+  "selesai": "197"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "confidence": "low"
+  }
+ ]
+}

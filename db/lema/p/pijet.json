@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B193-0018",
+ "berkas": "p/pijet.json",
+ "volume_id": "J2",
+ "section_id": "B193",
+ "headword_original": "pijet",
+ "headword_verified": "pijet",
+ "search_form": "pijet",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 165, baris 5; unit 161-170; kutipan mentah: pijet n kepinding, kutu busuk (lam- pik n petola, oyong, gambus: boh - Visual check PDF halaman 165: lema \"pijet\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤيجيت",
+ "halaman": {
+  "mulai": 165.0,
+  "selesai": 165.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pijet n kepinding, kutu busuk (lam- pik n petola, oyong, gambus: boh -",
+   "confidence": "low"
+  }
+ ]
+}

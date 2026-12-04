@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B183-0015",
+ "berkas": "m/mumando.json",
+ "volume_id": "J2",
+ "section_id": "B183",
+ "headword_original": "mumando",
+ "headword_verified": "mumando",
+ "search_form": "mumando",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 63, baris 30; unit 61-70; kutipan mentah: mumando -> pupeuték Visual check PDF halaman 63: lema \"mumando\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "موماندو",
+ "halaman": {
+  "mulai": 63.0,
+  "selesai": 63.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "mumando -> pupeuték",
+   "confidence": "low"
+  }
+ ]
+}

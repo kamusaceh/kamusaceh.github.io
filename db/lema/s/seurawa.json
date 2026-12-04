@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B208-0034",
+ "berkas": "s/seurawa.json",
+ "volume_id": "J2",
+ "section_id": "B208",
+ "headword_original": "seurawa",
+ "headword_verified": "seurawa",
+ "search_form": "seurawa",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 316, baris 11; unit 311-320; kutipan mentah: seurawa, n srawa kolak, sj penganan, Visual check PDF halaman 316: lema \"seurawa\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيوراوا",
+ "halaman": {
+  "mulai": 316.0,
+  "selesai": 316.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "seurawa, n srawa kolak, sj penganan,",
+   "confidence": "low"
+  }
+ ]
+}

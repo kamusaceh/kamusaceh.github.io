@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B170-0148",
+ "berkas": "h/hirup.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "hirup",
+ "headword_verified": "hirup",
+ "search_form": "hirup",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 316, baris 23; kutipan mentah: hirup -> hirop J1 PDF layout verification (layout_exact_or_normalized); source page 316.",
+ "jawi": "هيروڤ",
+ "halaman": {
+  "mulai": 316.0,
+  "selesai": 316.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "hirup -> hirop",
+   "confidence": "low"
+  }
+ ]
+}

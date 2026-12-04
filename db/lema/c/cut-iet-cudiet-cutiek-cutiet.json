@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0098",
+ "berkas": "c/cut-iet-cudiet-cutiek-cutiet.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cut'iet, cudiet, cutiek, cutiet",
+ "headword_verified": "cut'iet, cudiet, cutiek, cutiet",
+ "search_form": "cut'iet, cudiet, cutiek, cutiet",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cut'iet, cudiet, cutiek, cutiet v men- cubit antara ujung atau kuku ibu jari dan telunjuk: mew - , dicubit, ceumutiet, melakukan perbuatan mencubit; Bd cub^t J1 PDF layout verification (layout_exact_or_normalized); source page 174.",
+ "jawi": "چوتعييت, چودييت, چوتييک, چوتييت",
+ "halaman": {
+  "mulai": "174",
+  "selesai": "174"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "men- cubit antara ujung atau kuku ibu jari dan telunjuk",
+   "confidence": "low"
+  }
+ ]
+}

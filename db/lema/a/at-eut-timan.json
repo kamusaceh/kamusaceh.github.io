@@ -1,0 +1,33 @@
+{
+ "id": "J1-E-A-0371",
+ "berkas": "a/at-eut-timan.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "'at-'eut timan",
+ "headword_verified": "'at-'eut timan",
+ "search_form": "at-eut timan",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 62.",
+ "jawi": "عات-عيوت تيمان",
+ "halaman": {
+  "mulai": "62",
+  "selesai": "62"
+ },
+ "makna": [
+  {
+   "definition_raw": "bunyi tangis orang banyak, berbagai-bagai suara orang menangis; hdom ureueng meutuka aneuk, habeh — pungo gikj di antara orang-orang itu ada yg bertukar anaknya dan menangis spt orang gilajpew—, sengaja memperdengarkan 'at-'eut",
+   "confidence": "medium",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0134",
+     "example_raw": "hdom ureueng meutuka aneuk, habeh — pungo gikj",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "true"
+    }
+   ]
+  }
+ ]
+}

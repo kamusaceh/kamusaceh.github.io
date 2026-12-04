@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B169-0162",
+ "berkas": "g/geutek-geutok.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "geutek-geutok",
+ "headword_verified": "geutek-geutok",
+ "search_form": "geutek-geutok",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 261, baris 10; kutipan mentah: geutek-geutok ->.      keutek 4teutok       terdampar, berkelana: hana fin J1 PDF layout verification (layout_exact_or_normalized); source page 261.",
+ "jawi": "گيوتيک-گيوتوک",
+ "halaman": {
+  "mulai": 261.0,
+  "selesai": 261.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "geutek-geutok ->.      keutek 4teutok       terdampar, berkelana: hana fin",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-A-0375",
+ "berkas": "a/atana.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "atana",
+ "headword_verified": "atana",
+ "search_form": "atana",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 62.",
+ "jawi": "اتانا",
+ "halaman": {
+  "mulai": "62",
+  "selesai": "62"
+ },
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P062-002",
+   "target_text": "aseutana",
+   "relation": "redirect",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 62; target belum dicocokkan."
+  }
+ ]
+}

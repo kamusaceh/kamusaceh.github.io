@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B175-0175",
+ "berkas": "l/likhek.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "likhek",
+ "headword_verified": "likhek",
+ "search_form": "likhek",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 566, baris 29; kutipan mentah: likhek -> likek J1 PDF layout verification (layout_exact_or_normalized); source page 566.",
+ "jawi": "ليخيک",
+ "halaman": {
+  "mulai": 566.0,
+  "selesai": 566.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "likhek -> likek",
+   "confidence": "low"
+  }
+ ]
+}

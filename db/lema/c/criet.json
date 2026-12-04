@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B150-0276",
+ "berkas": "c/criet.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "criet",
+ "headword_verified": "criet",
+ "search_form": "criet",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: criet a tegang, regang, kencang, terbakar, terik panas: wroe - that, Hari panas sekah. pew - , membiarkan tegang; Bd tarek J1 PDF layout verification (layout_exact_or_normalized); source page 166.",
+ "jawi": "چرييت",
+ "halaman": {
+  "mulai": 166.0,
+  "selesai": 166.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "tegang, regang, kencang, terbakar, terik panas: wroe - that, Hari panas sekah. pew - , membiarkan tegang; Bd tarek",
+   "confidence": "low"
+  }
+ ]
+}

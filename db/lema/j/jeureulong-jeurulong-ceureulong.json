@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B171-0154",
+ "berkas": "j/jeureulong-jeurulong-ceureulong.json",
+ "volume_id": "J1",
+ "section_id": "B171",
+ "headword_original": "jeureulong, jeurulong, ceureulong",
+ "headword_verified": "jeureulong, jeurulong, ceureulong",
+ "search_form": "jeureulong, jeurulong, ceureulong",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 366, baris 29; kutipan mentah: jeureulong, jeurulong, ceureulong zz       jeureungie -> jeureungee J1 PDF layout verification (layout_exact_or_normalized); source page 366.",
+ "jawi": "جيوريولوڠ, جيورولوڠ, چيوريولوڠ",
+ "halaman": {
+  "mulai": 366.0,
+  "selesai": 366.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "jeureulong, jeurulong, ceureulong zz       jeureungie -> jeureungee",
+   "confidence": "low"
+  }
+ ]
+}

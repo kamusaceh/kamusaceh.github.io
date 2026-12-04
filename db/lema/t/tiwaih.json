@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B220-0023",
+ "berkas": "t/tiwaih.json",
+ "volume_id": "J2",
+ "section_id": "B220",
+ "headword_original": "tiwaih",
+ "headword_verified": "tiwaih",
+ "search_form": "tiwaih",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 437, baris 20; unit 431-440; kutipan mentah: tiwaih a kalah: leumo nyoe teuntee Visual check PDF halaman 437: lema \"tiwaih\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تيوايه",
+ "halaman": {
+  "mulai": 437.0,
+  "selesai": 437.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tiwaih a kalah: leumo nyoe teuntee",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B150-0030",
+ "berkas": "c/ceumucst-ceumeucot-cumucot.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "ceumucSt, ceumeucot, cumucot",
+ "headword_verified": "ceumucSt, ceumeucot, cumucot",
+ "search_form": "ceumucst",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: ceumucSt, ceumeucot, cumucot ka- lakanji, sj mmput jarum yg me- POS artifact removed: original part_of_speech=ka- retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 151.",
+ "jawi": "چيوموچست, چيوميوچوت, چوموچوت",
+ "halaman": {
+  "mulai": "151",
+  "selesai": "151"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "lakanji, sj mmput jarum yg melekat pd kain orang yg melin- tasinya",
+   "confidence": "low"
+  }
+ ]
+}

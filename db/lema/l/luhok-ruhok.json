@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B176-0030",
+ "berkas": "l/luhok-ruhok.json",
+ "volume_id": "J1",
+ "section_id": "B176",
+ "headword_original": "luhok, ruhok",
+ "headword_verified": "luhok, ruhok",
+ "search_form": "luhok, ruhok",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 580, baris 6; kutipan mentah: luhok, ruhok zz luka yg dl, dl bocor: J1 PDF layout verification (layout_exact_or_normalized); source page 580.",
+ "jawi": "لوهوک, روهوک",
+ "halaman": {
+  "mulai": 580.0,
+  "selesai": 580.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "luhok, ruhok zz luka yg dl, dl bocor:",
+   "confidence": "low"
+  }
+ ]
+}

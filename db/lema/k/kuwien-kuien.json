@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B174-0109",
+ "berkas": "k/kuwien-kuien.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "kuwien, kuien",
+ "headword_verified": "kuwien, kuien",
+ "search_form": "kuwien, kuien",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 501, baris 23; kutipan mentah: kuwien, kuien v membengkokkan,         lah satu kecantikan  wanita) J1 PDF layout verification (layout_exact_or_normalized); source page 501.",
+ "jawi": "کوويين, کويين",
+ "halaman": {
+  "mulai": 501.0,
+  "selesai": 501.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kuwien, kuien v membengkokkan,         lah satu kecantikan  wanita)",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

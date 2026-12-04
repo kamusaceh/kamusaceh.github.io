@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B211-0014",
+ "berkas": "i/isri.json",
+ "volume_id": "J2",
+ "section_id": "B211",
+ "headword_original": "Isri",
+ "headword_verified": "Isri",
+ "search_form": "isri",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 343, baris 11; unit 341-350; kutipan mentah: Isri n zat, pati, zat utama utk meng-     sriet, a rhiet, riet turun atau berku- Visual check PDF halaman 343: lema \"Isri\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "يسري",
+ "halaman": {
+  "mulai": 343.0,
+  "selesai": 343.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "Isri n zat, pati, zat utama utk meng-     sriet, a rhiet, riet turun atau berku-",
+   "confidence": "low"
+  }
+ ]
+}

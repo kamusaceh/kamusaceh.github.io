@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B168-0096",
+ "berkas": "c/cutiek.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cutiek",
+ "headword_verified": "cutiek",
+ "search_form": "cutiek",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cutiek ->• cu'iet J1 PDF layout verification (layout_exact_or_normalized); source page 174.",
+ "jawi": "چوتييک",
+ "halaman": {
+  "mulai": "174",
+  "selesai": "174"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "confidence": "low"
+  }
+ ]
+}

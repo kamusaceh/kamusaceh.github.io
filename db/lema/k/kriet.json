@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B174-0030",
+ "berkas": "k/kriet.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "kriet",
+ "headword_verified": "kriet",
+ "search_form": "kriet",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 478, baris 31; kutipan mentah: kriet a kikir, lokek, sekakar: - Zcew-     krisi n sj ikan besar yg dinamakan ju- J1 PDF layout verification (layout_exact_or_normalized); source page 478.",
+ "jawi": "کرييت",
+ "halaman": {
+  "mulai": 478.0,
+  "selesai": 478.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kriet a kikir, lokek, sekakar: - Zcew-     krisi n sj ikan besar yg dinamakan ju-",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

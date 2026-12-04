@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B175-0030",
+ "berkas": "l/lareue.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "lareue",
+ "headword_verified": "lareue",
+ "search_form": "lareue",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 529, baris 29; kutipan mentah: lareue -> raleue J1 PDF layout verification (layout_exact_or_normalized); source page 529.",
+ "jawi": "لاريوي",
+ "halaman": {
+  "mulai": 529.0,
+  "selesai": 529.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lareue -> raleue",
+   "confidence": "low"
+  }
+ ]
+}

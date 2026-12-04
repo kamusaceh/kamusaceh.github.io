@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B186-0001",
+ "berkas": "n/nyeb-nyeb-meunyeb-nyeb.json",
+ "volume_id": "J2",
+ "section_id": "B186",
+ "headword_original": "nyèb-nyèb, meunyèb-nyèb",
+ "headword_verified": "nyèb-nyèb, meunyèb-nyèb",
+ "search_form": "nyèb-nyèb, meunyèb-nyèb",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 91, baris 22; unit 91-100; kutipan mentah: nyèb-nyèb, meunyèb-nyèb a lembut       oleh anjing itu? -» meuih-meuih Visual check PDF halaman 91: lema \"nyèb-nyèb, meunyèb-nyèb\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڽيب-ڽيب, ميوڽيب-ڽيب",
+ "halaman": {
+  "mulai": 91.0,
+  "selesai": 91.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "nyèb-nyèb, meunyèb-nyèb a lembut       oleh anjing itu? -» meuih-meuih",
+   "confidence": "low"
+  }
+ ]
+}

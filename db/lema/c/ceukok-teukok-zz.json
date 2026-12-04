@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B150-0008",
+ "berkas": "c/ceukok-teukok-zz.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "ceukok, teukok zz",
+ "headword_verified": "ceukok, teukok zz",
+ "search_form": "ceukok teukok",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: ceukok, teukok zz sedu: ceumeu- kok, bersedu; pakon gata ceumeu- kok sabe? mengapa Anda tersedu selalu? peuceumeukok, membuat bersedu POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 150.",
+ "jawi": "چيوکوک, تيوکوک زز",
+ "halaman": {
+  "mulai": "150",
+  "selesai": "150"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "sedu",
+   "confidence": "low"
+  }
+ ]
+}

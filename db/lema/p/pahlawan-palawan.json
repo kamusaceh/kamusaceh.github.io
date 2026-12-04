@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B187-0012",
+ "berkas": "p/pahlawan-palawan.json",
+ "volume_id": "J2",
+ "section_id": "B187",
+ "headword_original": "pahlawan, palawan",
+ "headword_verified": "pahlawan, palawan",
+ "search_form": "pahlawan, palawan",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 105, baris 18; unit 101-110; kutipan mentah: pahlawan, palawan n pahlawan, peju-           bau); beeji mu       that, baunya Visual check PDF halaman 105: lema \"pahlawan, palawan\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤاهلاوان, ڤالاوان",
+ "halaman": {
+  "mulai": 105.0,
+  "selesai": 105.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pahlawan, palawan n pahlawan, peju-           bau); beeji mu       that, baunya",
+   "confidence": "low"
+  }
+ ]
+}

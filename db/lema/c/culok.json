@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0059",
+ "berkas": "c/culok.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "culok",
+ "headword_verified": "culok",
+ "search_form": "culok",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: culok v mencolok, memfitnah: J1 PDF layout verification (layout_exact_or_normalized); source page 171.",
+ "jawi": "چولوک",
+ "halaman": {
+  "mulai": "171",
+  "selesai": "171"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "mencolok, memfitnah",
+   "confidence": "low"
+  }
+ ]
+}

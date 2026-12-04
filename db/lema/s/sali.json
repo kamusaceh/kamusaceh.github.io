@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B205-0020",
+ "berkas": "s/sali.json",
+ "volume_id": "J2",
+ "section_id": "B205",
+ "headword_original": "sali",
+ "headword_verified": "sali",
+ "search_form": "sali",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 283, baris 24; unit 281-290; kutipan mentah: sali n sali, sama-sama seri, lunas, (u        - surat, sampul; meu, teu -, ter- Visual check PDF halaman 283: lema \"sali\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سالي",
+ "halaman": {
+  "mulai": 283.0,
+  "selesai": 283.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sali n sali, sama-sama seri, lunas, (u        - surat, sampul; meu, teu -, ter-",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B192-0024",
+ "berkas": "p/peureuloih.json",
+ "volume_id": "J2",
+ "section_id": "B192",
+ "headword_original": "peureuloih",
+ "headword_verified": "peureuloih",
+ "search_form": "peureuloih",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 154, baris 18; unit 151-160; kutipan mentah: peureuloih -> peureulok. Visual check PDF halaman 154: lema \"peureuloih\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤيوريولويه",
+ "halaman": {
+  "mulai": 154.0,
+  "selesai": 154.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "peureuloih -> peureulok.",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B172-0045",
+ "berkas": "k/kabi.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "kabi",
+ "headword_verified": "kabi",
+ "search_form": "kabi",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 384, baris 5; kutipan mentah: kabi a besar (dl kitab-kitab agama):         secara tidak jelas, komat-kamit, J1 PDF layout verification (layout_exact_or_normalized); source page 384.",
+ "jawi": "کابي",
+ "halaman": {
+  "mulai": 384.0,
+  "selesai": 384.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kabi a besar (dl kitab-kitab agama):         secara tidak jelas, komat-kamit,",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

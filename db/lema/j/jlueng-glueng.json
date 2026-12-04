@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B171-0174",
+ "berkas": "j/jlueng-glueng.json",
+ "volume_id": "J1",
+ "section_id": "B171",
+ "headword_original": "jlueng, glueng",
+ "headword_verified": "jlueng, glueng",
+ "search_form": "jlueng, glueng",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 370, baris 4; kutipan mentah: jlueng, glueng v tendang, sepak, me-       umeujbng, melakukan pekerjaan J1 PDF layout verification (layout_exact_or_normalized); source page 370.",
+ "jawi": "جلويڠ, گلويڠ",
+ "halaman": {
+  "mulai": 370.0,
+  "selesai": 370.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "jlueng, glueng v tendang, sepak, me-       umeujbng, melakukan pekerjaan",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

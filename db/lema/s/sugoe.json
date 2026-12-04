@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B211-0050",
+ "berkas": "s/sugoe.json",
+ "volume_id": "J2",
+ "section_id": "B211",
+ "headword_original": "sugoe",
+ "headword_verified": "sugoe",
+ "search_form": "sugoe",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 348, baris 47; unit 341-350; kutipan mentah: sugoe n sugi, sj sikat gigi terbuat dr Visual check PDF halaman 348: lema \"sugoe\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سوگوي",
+ "halaman": {
+  "mulai": 348.0,
+  "selesai": 348.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sugoe n sugi, sj sikat gigi terbuat dr",
+   "confidence": "low"
+  }
+ ]
+}

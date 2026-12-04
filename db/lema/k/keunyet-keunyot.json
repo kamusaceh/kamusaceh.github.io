@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B173-0047",
+ "berkas": "k/keunyet-keunyot.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "keunyet, keunyot",
+ "headword_verified": "keunyet, keunyot",
+ "search_form": "keunyet, keunyot",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 432, baris 21; kutipan mentah: keunyet, keunyot v mengemyit, me- keuot a kokot (ump kulit yg menge- J1 PDF layout verification (layout_exact_or_normalized); source page 432.",
+ "jawi": "کيوڽيت, کيوڽوت",
+ "halaman": {
+  "mulai": 432.0,
+  "selesai": 432.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "keunyet, keunyot v mengemyit, me- keuot a kokot (ump kulit yg menge-",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

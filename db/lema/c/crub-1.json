@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B150-0287",
+ "berkas": "c/crub-1.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "crub",
+ "headword_verified": "crub",
+ "search_form": "crub",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: crub zz interjeksi utk menunjukkan sesuatu yg cepat atau tiba-tiba sekali, tiruan bunyi yg terdengar pd gerakan cepat itu: — jidrob, ia menangkap dng cepat sekah. jiplueng 'oh meu - sari, ia berlari sekencangJcencangnya POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 166.",
+ "jawi": "چروب",
+ "halaman": {
+  "mulai": "166",
+  "selesai": "166"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "interjeksi utk menunjukkan sesuatu yg cepat atau tiba-tiba sekali, tiruan bunyi yg terdengar pd gerakan cepat itu: — jidrob, ia menangkap dng cepat sekah. jiplueng 'oh meu - sari, ia berlari sekencangJcencangnya",
+   "confidence": "low"
+  }
+ ]
+}

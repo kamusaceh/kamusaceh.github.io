@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B98-0255",
+ "berkas": "b/blet-3.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "blet",
+ "headword_verified": "blet",
+ "search_form": "blet",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: blet n kaleng: padum yum saboh - Berapa harganya sekaleng -> kan- so.t'em J1 PDF layout verification (layout_exact_or_normalized); source page 114.",
+ "jawi": "بليت",
+ "halaman": {
+  "mulai": 114.0,
+  "selesai": 114.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "kaleng",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B175-0036",
+ "berkas": "l/lawan.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "lawan",
+ "headword_verified": "lawan",
+ "search_form": "lawan",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 531, baris 28; kutipan mentah: lawan zz lawan, pihak yg bertentang-       saya. jipeu ruti ngon sie kameng, J1 PDF layout verification (layout_exact_or_normalized); source page 531.",
+ "jawi": "لاوان",
+ "halaman": {
+  "mulai": 531.0,
+  "selesai": 531.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lawan zz lawan, pihak yg bertentang-       saya. jipeu ruti ngon sie kameng,",
+   "confidence": "low"
+  }
+ ]
+}

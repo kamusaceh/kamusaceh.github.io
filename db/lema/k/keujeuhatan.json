@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B173-0004",
+ "berkas": "k/keujeuhatan.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "keujeuhatan",
+ "headword_verified": "keujeuhatan",
+ "search_form": "keujeuhatan",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 421, baris 36; kutipan mentah: keujeuhatan zz kejahatan, pekerjaan-         nya, tidak berubah: pewe nyang - J1 PDF layout verification (layout_exact_or_normalized); source page 421.",
+ "jawi": "کيوجيوهاتان",
+ "halaman": {
+  "mulai": 421.0,
+  "selesai": 421.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "keujeuhatan zz kejahatan, pekerjaan-         nya, tidak berubah: pewe nyang -",
+   "confidence": "low"
+  }
+ ]
+}

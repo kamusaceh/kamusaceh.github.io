@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B208-0002",
+ "berkas": "s/seundan.json",
+ "volume_id": "J2",
+ "section_id": "B208",
+ "headword_original": "seundan",
+ "headword_verified": "seundan",
+ "search_form": "seundan",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 311, baris 9; unit 311-320; kutipan mentah: seundan a seudan, sedan, tangis:              Aceh yang disulam dengan benang Visual check PDF halaman 311: lema \"seundan\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيوندان",
+ "halaman": {
+  "mulai": 311.0,
+  "selesai": 311.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "seundan a seudan, sedan, tangis:              Aceh yang disulam dengan benang",
+   "confidence": "low"
+  }
+ ]
+}

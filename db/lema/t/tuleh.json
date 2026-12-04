@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B222-0013",
+ "berkas": "t/tuleh.json",
+ "volume_id": "J2",
+ "section_id": "B222",
+ "headword_original": "tuleh",
+ "headword_verified": "tuleh",
+ "search_form": "tuleh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 454, baris 9; unit 451-460; kutipan mentah: tuleh v menulis; - surat, menulis su-        - singkee, - takue, tulang bahu, Visual check PDF halaman 454: lema \"tuleh\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "توليه",
+ "halaman": {
+  "mulai": 454.0,
+  "selesai": 454.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tuleh v menulis; - surat, menulis su-        - singkee, - takue, tulang bahu,",
+   "confidence": "low"
+  }
+ ]
+}

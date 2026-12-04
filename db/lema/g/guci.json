@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B170-0029",
+ "berkas": "g/guci.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "2guci",
+ "headword_verified": "2guci",
+ "search_form": "2guci",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 282, baris 4; kutipan mentah: 2guci zz jin, hantu: ka jipeuduek -, J1 PDF layout verification (layout_exact_or_normalized); source page 282.",
+ "jawi": "2گوچي",
+ "halaman": {
+  "mulai": 282.0,
+  "selesai": 282.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "2guci zz jin, hantu: ka jipeuduek -,",
+   "confidence": "low"
+  }
+ ]
+}

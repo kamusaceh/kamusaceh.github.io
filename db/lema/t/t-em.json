@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B216-0016",
+ "berkas": "t/t-em.json",
+ "volume_id": "J2",
+ "section_id": "B216",
+ "headword_original": "t'em",
+ "headword_verified": "t'em",
+ "search_form": "t'em",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 398, baris 22; unit 391-400; kutipan mentah: t'em -> tem Visual check PDF halaman 398: lema \"t'em\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تعيم",
+ "halaman": {
+  "mulai": 398.0,
+  "selesai": 398.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "t'em -> tem",
+   "confidence": "low"
+  }
+ ]
+}

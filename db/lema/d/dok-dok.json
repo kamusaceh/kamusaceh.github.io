@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0371",
+ "berkas": "d/dok-dok.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "dok-dok",
+ "headword_verified": "dok-dok",
+ "search_form": "dok-dok",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: d6k, dok-dok panggilan kpd anjing: mew ~ , memanggil dok-dok, me- manggil anjing J1 PDF layout verification (layout_exact_or_normalized); source page 198.",
+ "jawi": "دوک-دوک",
+ "halaman": {
+  "mulai": "198",
+  "selesai": "198"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "panggilan kpd anjing",
+   "confidence": "low"
+  }
+ ]
+}

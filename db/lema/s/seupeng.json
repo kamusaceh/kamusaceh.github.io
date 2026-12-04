@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B208-0027",
+ "berkas": "s/seupeng.json",
+ "volume_id": "J2",
+ "section_id": "B208",
+ "headword_original": "seupéng",
+ "headword_verified": "seupéng",
+ "search_form": "seupéng",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 315, baris 10; unit 311-320; kutipan mentah: seupéng n sj pohon yang menghasil-         seupoh; get that jibeudoih seu- Visual check PDF halaman 315: lema \"seupéng\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيوڤيڠ",
+ "halaman": {
+  "mulai": 315.0,
+  "selesai": 315.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "seupéng n sj pohon yang menghasil-         seupoh; get that jibeudoih seu-",
+   "confidence": "low"
+  }
+ ]
+}

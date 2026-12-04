@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B175-0022",
+ "berkas": "l/lapeng.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "lapeng",
+ "headword_verified": "lapeng",
+ "search_form": "lapeng",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 527, baris 20; kutipan mentah: lapeng n kayu buta-but-, sj pohon yg J1 PDF layout verification (layout_exact_or_normalized); source page 527.",
+ "jawi": "لاڤيڠ",
+ "halaman": {
+  "mulai": 527.0,
+  "selesai": 527.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lapeng n kayu buta-but-, sj pohon yg",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

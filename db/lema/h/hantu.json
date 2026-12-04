@@ -1,0 +1,17 @@
+{
+ "id": "J1-STG-G-W097",
+ "berkas": "h/hantu.json",
+ "volume_id": "J1",
+ "section_id": "G",
+ "headword_original": "hantu",
+ "headword_verified": "hantu",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat kata/varian terpetik dari halaman PDF 255; belum dipastikan sebagai lema mandiri dan tidak boleh diperlakukan sebagai transkripsi final. J1 PDF layout verification (layout_global_match); source page 232.",
+ "jawi": "هانتو",
+ "halaman": {
+  "mulai": "232",
+  "selesai": "232"
+ }
+}

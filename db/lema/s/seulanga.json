@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B207-0033",
+ "berkas": "s/seulanga.json",
+ "volume_id": "J2",
+ "section_id": "B207",
+ "headword_original": "seulanga",
+ "headword_verified": "seulanga",
+ "search_form": "seulanga",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 304, baris 25; unit 301-310; kutipan mentah: seulanga —> seumangga Visual check PDF halaman 304: lema \"seulanga\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيولاڠا",
+ "halaman": {
+  "mulai": 304.0,
+  "selesai": 304.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "seulanga —> seumangga",
+   "confidence": "low"
+  }
+ ]
+}

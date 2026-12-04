@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B197-0001",
+ "berkas": "p/pureh.json",
+ "volume_id": "J2",
+ "section_id": "B197",
+ "headword_original": "pureh",
+ "headword_verified": "pureh",
+ "search_form": "pureh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 201, baris 8; unit 201-210; kutipan mentah: pureh n lidi daun kelapa, daun enau,          torn - dilee nyang ka, yg sudah- Visual check PDF halaman 201: lema \"pureh\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤوريه",
+ "halaman": {
+  "mulai": 201.0,
+  "selesai": 201.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pureh n lidi daun kelapa, daun enau,          torn - dilee nyang ka, yg sudah-",
+   "confidence": "low"
+  }
+ ]
+}

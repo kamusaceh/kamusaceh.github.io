@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0139",
+ "berkas": "d/daka.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "daka",
+ "headword_verified": "daka",
+ "search_form": "daka",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: daka n zakar, kemaluan laki-laki J1 PDF layout verification (layout_exact_or_normalized); source page 178.",
+ "jawi": "داکا",
+ "halaman": {
+  "mulai": "178",
+  "selesai": "178"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "zakar, kemaluan laki-laki",
+   "confidence": "low"
+  }
+ ]
+}

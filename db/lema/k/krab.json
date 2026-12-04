@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B174-0004",
+ "berkas": "k/krab.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "krab",
+ "headword_verified": "krab",
+ "search_form": "krab",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 471, baris 19; kutipan mentah: krab zz bunyi menderap atau berde-         sesuatu tanpa memakai perhitung- J1 PDF layout verification (layout_exact_or_normalized); source page 471.",
+ "jawi": "کراب",
+ "halaman": {
+  "mulai": 471.0,
+  "selesai": 471.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "krab zz bunyi menderap atau berde-         sesuatu tanpa memakai perhitung-",
+   "confidence": "low"
+  }
+ ]
+}

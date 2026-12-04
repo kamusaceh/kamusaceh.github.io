@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B175-0151",
+ "berkas": "l/lhang.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "lhang",
+ "headword_verified": "lhang",
+ "search_form": "lhang",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 557, baris 39; kutipan mentah: lhang zz sj penyengat, berwarna me-             daweuet, - zzgozz kalam, carat J1 PDF layout verification (layout_exact_or_normalized); source page 557.",
+ "jawi": "لهاڠ",
+ "halaman": {
+  "mulai": 557.0,
+  "selesai": 557.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lhang zz sj penyengat, berwarna me-             daweuet, - zzgozz kalam, carat",
+   "confidence": "low"
+  }
+ ]
+}

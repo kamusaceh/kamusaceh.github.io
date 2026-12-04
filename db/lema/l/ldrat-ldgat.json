@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B176-0020",
+ "berkas": "l/ldrat-ldgat.json",
+ "volume_id": "J1",
+ "section_id": "B176",
+ "headword_original": "ldrat, ldgat",
+ "headword_verified": "ldrat, ldgat",
+ "search_form": "ldrat, ldgat",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 577, baris 34; kutipan mentah: ldrat, ldgat zz kata, bahasa, terjemah-        memanjakan; aneyk nyan ka jipeu J1 PDF layout verification (layout_exact_or_normalized); source page 577.",
+ "jawi": "لدرات, لدگات",
+ "halaman": {
+  "mulai": 577.0,
+  "selesai": 577.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ldrat, ldgat zz kata, bahasa, terjemah-        memanjakan; aneyk nyan ka jipeu",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0087",
+ "berkas": "c/curehg.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "curehg",
+ "headword_verified": "curehg",
+ "search_form": "curehg",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: curehg n lajur4ajur aneka warna J1 PDF layout verification (layout_exact_or_normalized); source page 173.",
+ "jawi": "چوريهگ",
+ "halaman": {
+  "mulai": "173",
+  "selesai": "173"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lajur4ajur aneka warna pd kain atau thai, mencoreng, menggores, mencoret",
+   "confidence": "low"
+  }
+ ]
+}

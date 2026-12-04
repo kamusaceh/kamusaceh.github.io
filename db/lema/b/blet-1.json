@@ -1,0 +1,28 @@
+{
+ "id": "J1-E-B98-0241",
+ "berkas": "b/blet-1.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "blèt",
+ "headword_verified": "blèt",
+ "search_form": "blet",
+ "homonym_no": "1",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Visual scan PDF113 printed p90: terbaca “¹blèt a”; arti: kali, masa; si-, sekali; si--, setiap kali/selalu/sekali-sekali. J1 PDF layout verification (layout_exact_or_normalized); source page 113.",
+ "jawi": "بليت",
+ "halaman": {
+  "mulai": 113.0,
+  "selesai": 113.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "kali, masa: - nyoe, kali ini; si-, sekali; si--, setiap kali, selalu, sekali-sekali, acap kali",
+   "definition_verified": "kali, masa: - nyoe, kali ini; si-, sekali; si--, setiap kali, selalu, sekali-sekali, acap kali",
+   "confidence": "high"
+  }
+ ]
+}

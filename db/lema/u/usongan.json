@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B226-0021",
+ "berkas": "u/usongan.json",
+ "volume_id": "J2",
+ "section_id": "B226",
+ "headword_original": "usongan",
+ "headword_verified": "usongan",
+ "search_form": "usongan",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 500, baris 15; unit 491-500; kutipan mentah: usongan -> usong Visual check PDF halaman 500: lema \"usongan\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "وسوڠان",
+ "halaman": {
+  "mulai": 500.0,
+  "selesai": 500.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "usongan -> usong",
+   "confidence": "low"
+  }
+ ]
+}

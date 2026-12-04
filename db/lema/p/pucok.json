@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B195-0047",
+ "berkas": "p/pucok.json",
+ "volume_id": "J2",
+ "section_id": "B195",
+ "headword_original": "pucôk",
+ "headword_verified": "pucôk",
+ "search_form": "pucôk",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 190, baris 18; unit 181-190; kutipan mentah: pucôk n pucuk, ujung, pucak, tu- Visual check PDF halaman 190: lema \"pucôk\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤوچوک",
+ "halaman": {
+  "mulai": 190.0,
+  "selesai": 190.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pucôk n pucuk, ujung, pucak, tu-",
+   "confidence": "low"
+  }
+ ]
+}

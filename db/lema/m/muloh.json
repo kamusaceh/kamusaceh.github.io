@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B176-0033",
+ "berkas": "m/muloh.json",
+ "volume_id": "J1",
+ "section_id": "B176",
+ "headword_original": "Muloh",
+ "headword_verified": "Muloh",
+ "search_form": "muloh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 580, baris 32; kutipan mentah: Muloh zz sj ikan belanak sungai yg J1 PDF layout verification (layout_exact_or_normalized); source page 580.",
+ "jawi": "مولوه",
+ "halaman": {
+  "mulai": 580.0,
+  "selesai": 580.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "Muloh zz sj ikan belanak sungai yg",
+   "confidence": "low"
+  }
+ ]
+}

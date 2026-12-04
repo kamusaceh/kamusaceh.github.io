@@ -1,0 +1,31 @@
+{
+ "id": "J1-E-A-0059",
+ "berkas": "a/adeunen-1.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "adeunen",
+ "headword_verified": "adeunen",
+ "search_form": "adeunen",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "boundary_uncertain: second sense continues onto PDF page 31 J1 PDF layout verification (layout_exact_or_normalized); source page 30.",
+ "jawi": "اديونين",
+ "halaman": {
+  "mulai": "30",
+  "selesai": "31"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sorga: janato, janatoi, janaton -, taman dl sorga",
+   "confidence": "medium"
+  },
+  {
+   "sense_no": "2",
+   "definition_raw": "nama laki-laki: Muhamad -.",
+   "confidence": "medium"
+  }
+ ]
+}

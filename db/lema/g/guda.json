@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B170-0033",
+ "berkas": "g/guda.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "guda",
+ "headword_verified": "guda",
+ "search_form": "guda",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 282, baris 19; kutipan mentah: guda zz kuda, kuda4cuda pd alat mu- J1 PDF layout verification (layout_exact_or_normalized); source page 282.",
+ "jawi": "گودا",
+ "halaman": {
+  "mulai": 282.0,
+  "selesai": 282.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "guda zz kuda, kuda4cuda pd alat mu-",
+   "confidence": "low"
+  }
+ ]
+}

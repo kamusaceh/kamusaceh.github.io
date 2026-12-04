@@ -1,0 +1,45 @@
+{
+ "id": "J1-E-A-0219",
+ "berkas": "a/ampu-1.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "ampu 1",
+ "headword_verified": "ampu 1",
+ "search_form": "ampu",
+ "homonym_no": "1",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_global_match); source page 47.",
+ "jawi": "امڤو 1",
+ "halaman": {
+  "mulai": "47",
+  "selesai": "47"
+ },
+ "makna": [
+  {
+   "definition_raw": "ampu menyangga, mengangkat, (ki) menopang, melindungi, * 3nolong: ta - pleuheun-ple- teun, angkatlah perlahan-lahan, beuneu - le Poteu Alhh nibak baya. moga-moga Allah akan melindungi (dita) dr bahaya. —• lampu",
+   "confidence": "medium",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0102",
+     "example_raw": "ta - pleuheun-ple- teun; beuneu - le Poteu Alhh nibak baya",
+     "translation_raw": "angkatlah perlahan-lahan; moga-moga Allah akan melindungi (dita) dr bahaya",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "true"
+    }
+   ]
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P047-003",
+   "target_text": "lampu",
+   "relation": "see_also",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 47; target belum dicocokkan."
+  }
+ ]
+}

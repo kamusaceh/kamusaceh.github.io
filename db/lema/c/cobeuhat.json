@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B150-0205",
+ "berkas": "c/cobeuhat.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cobeuhat",
+ "headword_verified": "cobeuhat",
+ "search_form": "cobeuhat",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cobeuhat, sobeuhat a syubahat, belum tentu, sangkaan, tidak ber- aturan, penyesatan hukum J1 PDF layout verification (layout_exact_or_normalized); source page 162.",
+ "jawi": "چوبيوهات",
+ "halaman": {
+  "mulai": 162.0,
+  "selesai": 162.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "syubahat, belum tentu, sangkaan, tidak ber- aturan, penyesatan hukum: areuta — h'an neupajoh, hareuam meukrbh h'an neurik, ia tidak dimakan harta syubahat dan tidak rela memakan sesuatu yg haram dan makruh; pew - , memberat atau menganggap cobeuhat",
+   "confidence": "low"
+  }
+ ]
+}

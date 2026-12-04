@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B207-0063",
+ "berkas": "s/seumat.json",
+ "volume_id": "J2",
+ "section_id": "B207",
+ "headword_original": "seumat",
+ "headword_verified": "seumat",
+ "search_form": "seumat",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 308, baris 5; unit 301-310; kutipan mentah: seumat v menyemat, memasang, me- seumè v menyemai: - bijèh, menye- Visual check PDF halaman 308: lema \"seumat\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيومات",
+ "halaman": {
+  "mulai": 308.0,
+  "selesai": 308.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "seumat v menyemat, memasang, me- seumè v menyemai: - bijèh, menye-",
+   "confidence": "low"
+  }
+ ]
+}

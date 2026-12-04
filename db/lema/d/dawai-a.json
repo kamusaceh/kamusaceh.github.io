@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0218",
+ "berkas": "d/dawai-a.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "dawai a",
+ "headword_verified": "dawai a",
+ "search_form": "dawai",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: dawai a gila, kekanakkanakan, bi-ngung, hilang akai: ureueng nyan ka -, orang itu sudah hilang akalnya J1 PDF layout verification (layout_exact_or_normalized); source page 185.",
+ "jawi": "داواي ا",
+ "halaman": {
+  "mulai": "185",
+  "selesai": "185"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "gila, kekanakkanakan, bingung, hilang akai",
+   "confidence": "low"
+  }
+ ]
+}

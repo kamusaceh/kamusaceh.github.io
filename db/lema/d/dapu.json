@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0190",
+ "berkas": "d/dapu.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "dapu",
+ "headword_verified": "dapu",
+ "search_form": "dapu",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: dapu zz dapur, tungku: rumoh —, ruang dapur di bagian belakang mmah Aceh; azzewzc di -, peng- ikut; ureueng di -, wanita yg bam melahirkan ->• madeueng; zzzafe di —, meninggal km melahir- kan; boih —, mengakhhi masa berdiang setelah melahirkan; mew - , mengadakan atau mem- punyai dapur; beude meu —, be- dil yg menggunakan batu api utk pelurunya; peu—, menempatkan sesuatu dekat tungku pendiangan, meninggikan tanah ->• kran, teu- lungkee J1 PDF layout verification (layout_exact_or_normalized); source page 182.",
+ "jawi": "داڤو",
+ "halaman": {
+  "mulai": "182",
+  "selesai": "182"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "dapur, tungku",
+   "confidence": "low"
+  }
+ ]
+}

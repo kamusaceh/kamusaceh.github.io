@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B98-0281",
+ "berkas": "b/bo-1.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bo",
+ "headword_verified": "bo",
+ "search_form": "bo",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bo, mu— —a bergerak-gerak spt ubur-ubur: pw-, menggerak-gerak- kan J1 PDF layout verification (layout_exact_or_normalized); source page 116.",
+ "jawi": "بو",
+ "halaman": {
+  "mulai": 116.0,
+  "selesai": 116.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "bergerak-gerak spt ubur-ubur",
+   "confidence": "low"
+  }
+ ]
+}

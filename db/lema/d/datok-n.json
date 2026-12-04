@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0216",
+ "berkas": "d/datok-n.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "datok n",
+ "headword_verified": "datok n",
+ "search_form": "datok",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: datok n datuk, kakek, ayah dr ayah, gelar kepalakepala adat di pantai Barat Aceh, penamaan harimau (->- gob, nek) J1 PDF layout verification (layout_exact_or_normalized); source page 185.",
+ "jawi": "داتوک ن",
+ "halaman": {
+  "mulai": "185",
+  "selesai": "185"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "datuk, kakek, ayah dr ayah, gelar kepalakepala adat di pantai Barat Aceh, penamaan harimau jika kita berada dl hutan",
+   "confidence": "low"
+  }
+ ]
+}

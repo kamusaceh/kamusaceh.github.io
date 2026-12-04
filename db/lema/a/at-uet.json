@@ -1,0 +1,34 @@
+{
+ "id": "J1-E-A-0373",
+ "berkas": "a/at-uet.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "'at-uet",
+ "headword_verified": "'at-uet",
+ "search_form": "at-uet",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 62.",
+ "jawi": "عات-ويت",
+ "halaman": {
+  "mulai": "62",
+  "selesai": "62"
+ },
+ "makna": [
+  {
+   "definition_raw": "bunyi menciut yg lebih keras dr 'at-'iet, misalnya, pd rumah yg digoncangkan oleh gempa bumi atau topan; raya that geumpa 'oh — rumoh, keras sekali gempa itu sehingga rumah berbunyi berderak-derak; peu-, mengeluarkan bunyi 'at-'uet",
+   "confidence": "high",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0136",
+     "example_raw": "raya that geumpa 'oh — rumoh",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    }
+   ]
+  }
+ ]
+}

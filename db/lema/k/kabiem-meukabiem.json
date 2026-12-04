@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B172-0046",
+ "berkas": "k/kabiem-meukabiem.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "kabiem, meukabiem",
+ "headword_verified": "kabiem, meukabiem",
+ "search_form": "kabiem, meukabiem",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 384, baris 9; kutipan mentah: kabiem, meukabiem a berisi air, ber-         katakan terhadap seseorang yang J1 PDF layout verification (layout_exact_or_normalized); source page 384.",
+ "jawi": "کابييم, ميوکابييم",
+ "halaman": {
+  "mulai": 384.0,
+  "selesai": 384.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kabiem, meukabiem a berisi air, ber-         katakan terhadap seseorang yang",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

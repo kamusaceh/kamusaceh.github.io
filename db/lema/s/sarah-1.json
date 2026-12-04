@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B206-0024",
+ "berkas": "s/sarah-1.json",
+ "volume_id": "J2",
+ "section_id": "B206",
+ "headword_original": "3sarah",
+ "headword_verified": "3sarah",
+ "search_form": "3sarah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 293, baris 11; unit 291-300; kutipan mentah: 3sarah n sara, sahra, saharah, sj peti Visual check PDF halaman 293: lema \"3sarah\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "3ساراه",
+ "halaman": {
+  "mulai": 293.0,
+  "selesai": 293.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "3sarah n sara, sahra, saharah, sj peti",
+   "confidence": "low"
+  }
+ ]
+}

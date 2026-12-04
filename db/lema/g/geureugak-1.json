@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B169-0143",
+ "berkas": "g/geureugak-1.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "geureugak",
+ "headword_verified": "geureugak",
+ "search_form": "geureugak",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 257, baris 18; kutipan mentah: geureugak zz sj ikan laut J1 PDF layout verification (layout_exact_or_normalized); source page 257.",
+ "jawi": "گيوريوگاک",
+ "halaman": {
+  "mulai": 257.0,
+  "selesai": 257.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "geureugak zz sj ikan laut",
+   "confidence": "low"
+  }
+ ]
+}

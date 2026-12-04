@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B209-0005",
+ "berkas": "s/siba-1.json",
+ "volume_id": "J2",
+ "section_id": "B209",
+ "headword_original": "2siba",
+ "headword_verified": "2siba",
+ "search_form": "2siba",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 322, baris 5; unit 321-330; kutipan mentah: 2siba v menyimpang, mengambil              nimang, membujuk-bujuk,me rayu- Visual check PDF halaman 322: lema \"2siba\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "2سيبا",
+ "halaman": {
+  "mulai": 322.0,
+  "selesai": 322.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "2siba v menyimpang, mengambil              nimang, membujuk-bujuk,me rayu-",
+   "confidence": "low"
+  }
+ ]
+}

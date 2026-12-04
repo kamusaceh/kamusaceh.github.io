@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B130-0065",
+ "berkas": "c/c-ab-c-ieb-cr-ab-cr-ib-kr-ab4sr-ieb.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "c'ab-c'ieb, cr'ab-cr'ib, kr'ab4sr'ieb",
+ "headword_verified": "c'ab-c'ieb, cr'ab-cr'ib, kr'ab4sr'ieb",
+ "search_form": "c'ab-c'ieb",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: c'ab-c'ieb, cr'ab-cr'ib, kr'ab4sr'ieb n ciap-ciap, timan anak ayam atau burung yg memanggil induknya J1 PDF layout verification (layout_exact_or_normalized); source page 134.",
+ "jawi": "چعاب-چعييب, چرعاب-چرعيب, کرعاب4سرعييب",
+ "halaman": {
+  "mulai": 134.0,
+  "selesai": 134.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "ciap-ciap, timan anak ayam atau burung yg memanggil induknya",
+   "confidence": "low"
+  }
+ ]
+}

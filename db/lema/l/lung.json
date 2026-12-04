@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B215-0015",
+ "berkas": "l/lung.json",
+ "volume_id": "J2",
+ "section_id": "B215",
+ "headword_original": "lung",
+ "headword_verified": "lung",
+ "search_form": "lung",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 385, baris 19; unit 381-390; kutipan mentah: lung -> kande Visual check PDF halaman 385: lema \"lung\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "لوڠ",
+ "halaman": {
+  "mulai": 385.0,
+  "selesai": 385.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lung -> kande",
+   "confidence": "low"
+  }
+ ]
+}

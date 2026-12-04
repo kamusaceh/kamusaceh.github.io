@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-A-0264",
+ "berkas": "a/anoe.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "anoe",
+ "headword_verified": "anoe",
+ "search_form": "anoe",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 52.",
+ "jawi": "انوي",
+ "halaman": {
+  "mulai": "52",
+  "selesai": "52"
+ },
+ "makna": [
+  {
+   "definition_raw": "pasir; - pasi, pasir laut; - pante, pasir sungai; - bre, pasir kering; - dak, pasir yang mengeras; - teunurab, pasir utk dicampuri kapur sbg semen; — itam, pasir hitam (utk obat sakit pinggang= saket keuieng); meu-, berpasir; kareng nyoe le meu—, ikan teri ini sangat berpasir. peu —, membubuhi pasir; kasampoh gaki beugleh, bek ka peutika, sapulah kakimu hingga bersih, jangan engkau kotori tikar dng pasir",
+   "confidence": "medium"
+  }
+ ]
+}

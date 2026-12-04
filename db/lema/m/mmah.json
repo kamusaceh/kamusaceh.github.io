@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B172-0132",
+ "berkas": "m/mmah.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "mmah",
+ "headword_verified": "mmah",
+ "search_form": "mmah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 406, baris 35; kutipan mentah: mmah -> niet J1 PDF layout verification (layout_exact_or_normalized); source page 406.",
+ "jawi": "مماه",
+ "halaman": {
+  "mulai": 406.0,
+  "selesai": 406.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "mmah -> niet",
+   "confidence": "low"
+  }
+ ]
+}

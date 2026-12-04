@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B173-0155",
+ "berkas": "k/klab.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "klab",
+ "headword_verified": "klab",
+ "search_form": "klab",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 460, baris 7; kutipan mentah: klab zz kecip, gerakan mata yg ter-          chi rotan yg menghubungkan pe- J1 PDF layout verification (layout_exact_or_normalized); source page 460.",
+ "jawi": "کلاب",
+ "halaman": {
+  "mulai": 460.0,
+  "selesai": 460.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "klab zz kecip, gerakan mata yg ter-          chi rotan yg menghubungkan pe-",
+   "confidence": "low"
+  }
+ ]
+}

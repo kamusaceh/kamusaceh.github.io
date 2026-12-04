@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B200-0029",
+ "berkas": "r/reuhak.json",
+ "volume_id": "J2",
+ "section_id": "B200",
+ "headword_original": "reuhak",
+ "headword_verified": "reuhak",
+ "search_form": "reuhak",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 238, baris 31; unit 231-240; kutipan mentah: reuhak n keinginan, kesukaan, nafsu, reuhung, reuhum n rongga, lobang, Visual check PDF halaman 238: lema \"reuhak\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ريوهاک",
+ "halaman": {
+  "mulai": 238.0,
+  "selesai": 238.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "reuhak n keinginan, kesukaan, nafsu, reuhung, reuhum n rongga, lobang,",
+   "confidence": "low"
+  }
+ ]
+}

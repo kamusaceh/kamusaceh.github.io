@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B-0116",
+ "berkas": "b/bangkuang.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bangkuang",
+ "headword_verified": "bangkuang",
+ "search_form": "bangkuang",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Candidate otomatis dari raw OCR; belum dipisahkan sempurna dari kolom; perlu visual check; tidak final. J1 PDF layout verification (layout_exact_or_normalized); source page 81.",
+ "jawi": "باڠکواڠ",
+ "halaman": {
+  "mulai": "81",
+  "selesai": "81"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "bangkuang n buah bengkuang: seuke            pu— droe, gata ureueng malem?",
+   "definition_verified": "bangkuang n buah bengkuang: seuke            pu— droe, gata ureueng malem?",
+   "confidence": "low"
+  }
+ ]
+}

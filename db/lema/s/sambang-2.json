@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B205-0031",
+ "berkas": "s/sambang-2.json",
+ "volume_id": "J2",
+ "section_id": "B205",
+ "headword_original": "'sambang",
+ "headword_verified": "'sambang",
+ "search_form": "'sambang",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 285, baris 4; unit 281-290; kutipan mentah: 'sambang n tembakan meriam sbg           Isambe v memberanikan diri, menga- Visual check PDF halaman 285: lema \"'sambang\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "عسامباڠ",
+ "halaman": {
+  "mulai": 285.0,
+  "selesai": 285.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "'sambang n tembakan meriam sbg           Isambe v memberanikan diri, menga-",
+   "confidence": "low"
+  }
+ ]
+}

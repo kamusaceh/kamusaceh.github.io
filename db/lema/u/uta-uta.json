@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B226-0024",
+ "berkas": "u/uta-uta.json",
+ "volume_id": "J2",
+ "section_id": "B226",
+ "headword_original": "uta-uta",
+ "headword_verified": "uta-uta",
+ "search_form": "uta-uta",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 500, baris 23; unit 491-500; kutipan mentah: uta-uta n utar-utar, sj perisai kecil,      Ion na - bak gobnyan, Saya Visual check PDF halaman 500: lema \"uta-uta\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "وتا-وتا",
+ "halaman": {
+  "mulai": 500.0,
+  "selesai": 500.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "uta-uta n utar-utar, sj perisai kecil,      Ion na - bak gobnyan, Saya",
+   "confidence": "low"
+  }
+ ]
+}

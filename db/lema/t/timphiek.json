@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B220-0002",
+ "berkas": "t/timphiek.json",
+ "volume_id": "J2",
+ "section_id": "B220",
+ "headword_original": "timphiek",
+ "headword_verified": "timphiek",
+ "search_form": "timphiek",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 431, baris 9; unit 431-440; kutipan mentah: timphiek a rata, pesek, ceper, tidak     simpuh; tapeu - gaki bacut, Li- Visual check PDF halaman 431: lema \"timphiek\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تيمفييک",
+ "halaman": {
+  "mulai": 431.0,
+  "selesai": 431.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "timphiek a rata, pesek, ceper, tidak     simpuh; tapeu - gaki bacut, Li-",
+   "confidence": "low"
+  }
+ ]
+}

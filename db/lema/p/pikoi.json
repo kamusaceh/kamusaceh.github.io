@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B193-0019",
+ "berkas": "p/pikoi.json",
+ "volume_id": "J2",
+ "section_id": "B193",
+ "headword_original": "pikôi",
+ "headword_verified": "pikôi",
+ "search_form": "pikôi",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 166, baris 26; unit 161-170; kutipan mentah: pikôi v memikul (sesuatu barang yg pileh a belang-belang (ump bulu Visual check PDF halaman 166: lema \"pikôi\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤيکوي",
+ "halaman": {
+  "mulai": 166.0,
+  "selesai": 166.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pikôi v memikul (sesuatu barang yg pileh a belang-belang (ump bulu",
+   "confidence": "low"
+  }
+ ]
+}

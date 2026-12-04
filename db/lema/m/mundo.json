@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B183-0022",
+ "berkas": "m/mundo.json",
+ "volume_id": "J2",
+ "section_id": "B183",
+ "headword_original": "mundo",
+ "headword_verified": "mundo",
+ "search_form": "mundo",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 64, baris 33; unit 61-70; kutipan mentah: mundo v mundur, bergerak ke bela- munti -» munteue Visual check PDF halaman 64: lema \"mundo\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "موندو",
+ "halaman": {
+  "mulai": 64.0,
+  "selesai": 64.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "mundo v mundur, bergerak ke bela- munti -» munteue",
+   "confidence": "low"
+  }
+ ]
+}

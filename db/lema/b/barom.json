@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B-0136",
+ "berkas": "b/barom.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "barom",
+ "headword_verified": "barom",
+ "search_form": "barom",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Candidate otomatis dari raw OCR; belum dipisahkan sempurna dari kolom; perlu visual check; tidak final. J1 PDF layout verification (layout_exact_or_normalized); source page 85.",
+ "jawi": "باروم",
+ "halaman": {
+  "mulai": "85",
+  "selesai": "85"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "barom n sj kumpai utk menganyam               kanlah yang sesungguhnya, silu-",
+   "definition_verified": "barom n sj kumpai utk menganyam               kanlah yang sesungguhnya, silu-",
+   "confidence": "low"
+  }
+ ]
+}

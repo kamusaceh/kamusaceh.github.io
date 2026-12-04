@@ -1,0 +1,43 @@
+{
+ "id": "J1-E-A-0021",
+ "berkas": "a/abuih.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "abuih",
+ "headword_verified": "abuih",
+ "search_form": "abuih",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "makna ukuran dan bentuk meu-/peu-",
+ "jawi": "ابويه",
+ "halaman": {
+  "mulai": "26",
+  "selesai": "26"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "bagian khayalan seperseratus dari 1 peng (peng = 70 abuih)",
+   "definition_verified": "bagian khayalan seperseratus dari 1 peng (peng = 70 abuih)",
+   "confidence": "high"
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P026-016",
+   "target_text": "angen",
+   "relation": "see",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan tercetak pada PDF 26; target belum dicocokkan dengan entri lain."
+  },
+  {
+   "reference_id": "J1-REF-P026-017",
+   "target_text": "Bd ajam alaih",
+   "relation": "see",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan tercetak pada PDF 26; target belum dicocokkan dengan entri lain."
+  }
+ ]
+}

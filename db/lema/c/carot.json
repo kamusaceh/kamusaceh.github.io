@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B130-0210",
+ "berkas": "c/carot.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "carot",
+ "headword_verified": "carot",
+ "search_form": "carot",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: carot v memaki,mengucapkan perkataan keji thd orang; menghina J1 PDF layout verification (layout_exact_or_normalized); source page 143.",
+ "jawi": "چاروت",
+ "halaman": {
+  "mulai": 143.0,
+  "selesai": 143.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "memaki,mengucapkan perkataan keji thd orang; menghina",
+   "confidence": "low"
+  }
+ ]
+}

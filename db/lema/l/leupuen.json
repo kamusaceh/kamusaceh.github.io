@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B175-0141",
+ "berkas": "l/leupuen.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "leupuen",
+ "headword_verified": "leupuen",
+ "search_form": "leupuen",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 555, baris 35; kutipan mentah: leupuen n sj pukat, berbentuk kecil          - pwfw, acuan membuat putu; J1 PDF layout verification (layout_exact_or_normalized); source page 555.",
+ "jawi": "ليوڤوين",
+ "halaman": {
+  "mulai": 555.0,
+  "selesai": 555.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "leupuen n sj pukat, berbentuk kecil          - pwfw, acuan membuat putu;",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

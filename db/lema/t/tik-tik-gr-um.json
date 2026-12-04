@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B219-0018",
+ "berkas": "t/tik-tik-gr-um.json",
+ "volume_id": "J2",
+ "section_id": "B219",
+ "headword_original": "tik-tik-gr'um",
+ "headword_verified": "tik-tik-gr'um",
+ "search_form": "tik-tik-gr'um",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 428, baris 16; unit 421-430; kutipan mentah: tik-tik-gr'um n tieuan bunyi yg               uleue - , ular pemakan tikus; Visual check PDF halaman 428: lema \"tik-tik-gr'um\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تيک-تيک-گرعوم",
+ "halaman": {
+  "mulai": 428.0,
+  "selesai": 428.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tik-tik-gr'um n tieuan bunyi yg               uleue - , ular pemakan tikus;",
+   "confidence": "low"
+  }
+ ]
+}

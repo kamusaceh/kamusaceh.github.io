@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B173-0115",
+ "berkas": "k/khoih.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "khoih",
+ "headword_verified": "khoih",
+ "search_form": "khoih",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 450, baris 16; kutipan mentah: khoih a keadaan apak: peutoe nyoe             dengarkan bunyi khub -> leuk- J1 PDF layout verification (layout_exact_or_normalized); source page 450.",
+ "jawi": "خويه",
+ "halaman": {
+  "mulai": 450.0,
+  "selesai": 450.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "khoih a keadaan apak: peutoe nyoe             dengarkan bunyi khub -> leuk-",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

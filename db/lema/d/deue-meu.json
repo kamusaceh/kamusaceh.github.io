@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0271",
+ "berkas": "d/deue-meu.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "deue, meu — —",
+ "headword_verified": "deue, meu — —",
+ "search_form": "deue, meu — —",
+ "part_of_speech": "adv",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: deue, meu — — adv tumt-tumtan: J1 PDF layout verification (layout_exact_or_normalized); source page 189.",
+ "jawi": "ديوي, ميو — —",
+ "halaman": {
+  "mulai": "189",
+  "selesai": "189"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tumt-tumtan: 'oh ka sidroe ngui sipatu, teuma nyang hin pi meu — —, jika seorang memakai sepatu, yg lain pun turut-tumtan juga",
+   "confidence": "low"
+  }
+ ]
+}

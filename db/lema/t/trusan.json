@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B221-0014",
+ "berkas": "t/trusan.json",
+ "volume_id": "J2",
+ "section_id": "B221",
+ "headword_original": "trusan",
+ "headword_verified": "trusan",
+ "search_form": "trusan",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 447, baris 5; unit 441-450; kutipan mentah: trusan n terusan, suak, anak air, alur,        diri, yg seorang lebih, yg lainnya Visual check PDF halaman 447: lema \"trusan\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تروسان",
+ "halaman": {
+  "mulai": 447.0,
+  "selesai": 447.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "trusan n terusan, suak, anak air, alur,        diri, yg seorang lebih, yg lainnya",
+   "confidence": "low"
+  }
+ ]
+}

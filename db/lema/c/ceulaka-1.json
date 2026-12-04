@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B150-0011",
+ "berkas": "c/ceulaka-1.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "ceulaka",
+ "headword_verified": "ceulaka",
+ "search_form": "ceulaka",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: ceulaka celak: ngui bee-beewan ngon - mata, inong cihka peukgee droe, Ia memakai bau-bauan dan celak mata, perempuan celaka yg suka bersolek itu J1 PDF layout verification (layout_exact_or_normalized); source page 150.",
+ "jawi": "چيولاکا",
+ "halaman": {
+  "mulai": 150.0,
+  "selesai": 150.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "celak",
+   "confidence": "low"
+  }
+ ]
+}

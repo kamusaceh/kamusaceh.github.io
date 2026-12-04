@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B190-0027",
+ "berkas": "p/peudeh.json",
+ "volume_id": "J2",
+ "section_id": "B190",
+ "headword_original": "peudeh",
+ "headword_verified": "peudeh",
+ "search_form": "peudeh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 139, baris 22; unit 131-140; kutipan mentah: peudeh a pedih, menyakitkan, pedis:       dua, atau Ihee kurok, pedang yg Visual check PDF halaman 139: lema \"peudeh\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤيوديه",
+ "halaman": {
+  "mulai": 139.0,
+  "selesai": 139.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "peudeh a pedih, menyakitkan, pedis:       dua, atau Ihee kurok, pedang yg",
+   "confidence": "low"
+  }
+ ]
+}

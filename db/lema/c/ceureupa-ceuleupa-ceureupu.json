@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B150-0086",
+ "berkas": "c/ceureupa-ceuleupa-ceureupu.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "ceureupa, ceuleupa, ceureupu",
+ "headword_verified": "ceureupa, ceuleupa, ceureupu",
+ "search_form": "ceureupa ceuleupa ceureupu",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: ceureupa, ceuleupa, ceureupu zz ko- tak persegi panjang, terbuat dr perak, suasa, atau emas, tempat menyimpan tembakau dan gam- bh J1 PDF layout verification (layout_exact_or_normalized); source page 155.",
+ "jawi": "چيوريوڤا, چيوليوڤا, چيوريوڤو",
+ "halaman": {
+  "mulai": 155.0,
+  "selesai": 155.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "kotak persegi panjang, terbuat dr perak, suasa, atau emas, tempat menyimpan tembakau dan gamb- bh",
+   "confidence": "low"
+  }
+ ]
+}

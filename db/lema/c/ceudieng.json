@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B130-0293",
+ "berkas": "c/ceudieng.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "ceudieng",
+ "headword_verified": "ceudieng",
+ "search_form": "ceudieng",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: ceudieng n taruk, sulur, tunas (tanaman padi atau tebu setelah dituai): — pade, tunas padi; mew Sertunas; beuteh dua meu J1 PDF layout verification (layout_exact_or_normalized); source page 148.",
+ "jawi": "چيودييڠ",
+ "halaman": {
+  "mulai": 148.0,
+  "selesai": 148.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "taruk, sulur, tunas (tanaman padi atau tebu setelah dituai):",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B188-0005",
+ "berkas": "p/panca.json",
+ "volume_id": "J2",
+ "section_id": "B188",
+ "headword_original": "panca",
+ "headword_verified": "panca",
+ "search_form": "panca",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 112, baris 34; unit 111-120; kutipan mentah: panca n dng tangan kanan meng-           jenis, berjenis-jenis (terutama utk Visual check PDF halaman 112: lema \"panca\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤانچا",
+ "halaman": {
+  "mulai": 112.0,
+  "selesai": 112.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "panca n dng tangan kanan meng-           jenis, berjenis-jenis (terutama utk",
+   "confidence": "low"
+  }
+ ]
+}

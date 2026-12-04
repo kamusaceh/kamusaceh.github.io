@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B184-0016",
+ "berkas": "n/naleueng.json",
+ "volume_id": "J2",
+ "section_id": "B184",
+ "headword_original": "naleueng",
+ "headword_verified": "naleueng",
+ "search_form": "naleueng",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 73, baris 5; unit 71-80; kutipan mentah: naleueng n rumput atau rerumputan,       da jangan membiarkan mmput Visual check PDF halaman 73: lema \"naleueng\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ناليويڠ",
+ "halaman": {
+  "mulai": 73.0,
+  "selesai": 73.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "naleueng n rumput atau rerumputan,       da jangan membiarkan mmput",
+   "confidence": "low"
+  }
+ ]
+}

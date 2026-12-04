@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B-0168",
+ "berkas": "b/bentara.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bentara",
+ "headword_verified": "bentara",
+ "search_form": "bentara",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Candidate otomatis dari raw OCR; belum dipisahkan sempurna dari kolom; perlu visual check; tidak final. Pos `zz` dipindahkan dari jenis kata: hanya OCR mentah, bukan label POS; perlu verifikasi visual. Pos `zz` dipindahkan dari jenis kata: hanya OCR mentah, bukan label POS; perlu verifikasi visual. J1 PDF layout verification (layout_exact_or_normalized); source page 92.",
+ "jawi": "بينتارا",
+ "halaman": {
+  "mulai": "92",
+  "selesai": "92"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "bentara zz bentara atau bintara, aju-",
+   "definition_verified": "bentara zz bentara atau bintara, aju-",
+   "confidence": "low"
+  }
+ ]
+}

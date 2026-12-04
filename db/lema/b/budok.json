@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B118-0146",
+ "berkas": "b/budok.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "budok",
+ "headword_verified": "budok",
+ "search_form": "budok",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: budok a (berpenyakit) kusta, juga disebut peunyaket jheut: bak - lon, (sumpah) semoga saya dihinggapi penyakit kusta J1 PDF layout verification (layout_exact_or_normalized); source page 125.",
+ "jawi": "بودوک",
+ "halaman": {
+  "mulai": 125.0,
+  "selesai": 125.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "(berpenyakit) kusta, juga disebut peunyaket jheut",
+   "confidence": "low"
+  }
+ ]
+}

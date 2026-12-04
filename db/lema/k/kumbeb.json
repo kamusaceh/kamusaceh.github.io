@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B174-0076",
+ "berkas": "k/kumbeb.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "kumbeb",
+ "headword_verified": "kumbeb",
+ "search_form": "kumbeb",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 491, baris 30; kutipan mentah: kumbeb a si kumbeb, si gembung pi-        sesuatu; few-, dikumai, diberi J1 PDF layout verification (layout_exact_or_normalized); source page 491.",
+ "jawi": "کومبيب",
+ "halaman": {
+  "mulai": 491.0,
+  "selesai": 491.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kumbeb a si kumbeb, si gembung pi-        sesuatu; few-, dikumai, diberi",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

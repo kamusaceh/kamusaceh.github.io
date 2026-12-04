@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-A-0271",
+ "berkas": "a/antok-hantok.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "antok, hantok",
+ "headword_verified": "antok, hantok",
+ "search_form": "antok",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 53.",
+ "jawi": "انتوک, هانتوک",
+ "halaman": {
+  "mulai": "53",
+  "selesai": "53"
+ },
+ "makna": [
+  {
+   "definition_raw": "memukul dng keras menghantam, menghempaskan: euntreuk ku ** uleekeuh bak ta-neh, nanti kuempaskan kepalamu ke tiang. ^ kakm, mengarang sajak; uton acu ~ kakm, ulbn reusam seun sibanja, saya coba mengarang sajak dan menyusunnya satu-satu baris; meu ~, terantuk; peu ~ mengantuk-kan; si Ali jipeu ~ulee si Amat agon ulee si Amin, si Ali mengantukkan kepala si Amat dng kepala si Amin",
+   "confidence": "low"
+  }
+ ]
+}

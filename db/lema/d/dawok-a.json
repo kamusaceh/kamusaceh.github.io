@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0223",
+ "berkas": "d/dawok-a.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "dawok a",
+ "headword_verified": "dawok a",
+ "search_form": "dawok",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: dawok a selalu, tetap, sepenuhnya menumpahkan perhatian, asyik, merasa cemas: — jimoe, Ia selalu menangis. J1 PDF layout verification (layout_exact_or_normalized); source page 185.",
+ "jawi": "داووک ا",
+ "halaman": {
+  "mulai": "185",
+  "selesai": "185"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "selalu, tetap, sepenuhnya menumpahkan perhatian, asyik, merasa cemas",
+   "confidence": "low"
+  }
+ ]
+}

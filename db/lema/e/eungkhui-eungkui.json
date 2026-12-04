@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B169-0023",
+ "berkas": "e/eungkhui-eungkui.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "eungkhui, eungkui",
+ "headword_verified": "eungkhui, eungkui",
+ "search_form": "eungkhui, eungkui",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 224, baris 17; kutipan mentah: eungkhui, eungkui zz sj kue, diperbu-       rumoh, hana lon tupeue, Saya ti- J1 PDF layout verification (layout_exact_or_normalized); source page 224.",
+ "jawi": "يوڠخوي, يوڠکوي",
+ "halaman": {
+  "mulai": 224.0,
+  "selesai": 224.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "eungkhui, eungkui zz sj kue, diperbu-       rumoh, hana lon tupeue, Saya ti-",
+   "confidence": "low"
+  }
+ ]
+}

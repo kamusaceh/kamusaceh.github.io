@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0495",
+ "berkas": "e/enca-ahah.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "enca ahah",
+ "headword_verified": "enca ahah",
+ "search_form": "enca ahah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: enca ahah zz.insya Allah J1 PDF layout verification (layout_exact_or_normalized); source page 217.",
+ "jawi": "ينچا اهاه",
+ "halaman": {
+  "mulai": "217",
+  "selesai": "217"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "insya Allah",
+   "confidence": "low"
+  }
+ ]
+}

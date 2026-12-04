@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B227-0001",
+ "berkas": "w/wa.json",
+ "volume_id": "J2",
+ "section_id": "B227",
+ "headword_original": "wa",
+ "headword_verified": "wa",
+ "search_form": "wa",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 503, baris 3; unit 501-510; kutipan mentah: wa n (nama-nama di hubungan ke- Visual check PDF halaman 503: lema \"wa\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "وا",
+ "halaman": {
+  "mulai": 503.0,
+  "selesai": 503.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "wa n (nama-nama di hubungan ke-",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B174-0058",
+ "berkas": "k/kuh.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "kuh",
+ "headword_verified": "kuh",
+ "search_form": "kuh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 486, baris 38; kutipan mentah: kuh -> ku J1 PDF layout verification (layout_exact_or_normalized); source page 486.",
+ "jawi": "کوه",
+ "halaman": {
+  "mulai": 486.0,
+  "selesai": 486.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kuh -> ku",
+   "confidence": "low"
+  }
+ ]
+}

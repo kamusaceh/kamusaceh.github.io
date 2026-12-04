@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B194-0037",
+ "berkas": "p/poh.json",
+ "volume_id": "J2",
+ "section_id": "B194",
+ "headword_original": "poh",
+ "headword_verified": "poh",
+ "search_form": "poh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 179, baris 17; unit 171-180; kutipan mentah: poh v memukul, membunuh, pu-           menyibukkan diri dng sesuatu, Visual check PDF halaman 179: lema \"poh\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤوه",
+ "halaman": {
+  "mulai": 179.0,
+  "selesai": 179.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "poh v memukul, membunuh, pu-           menyibukkan diri dng sesuatu,",
+   "confidence": "low"
+  }
+ ]
+}

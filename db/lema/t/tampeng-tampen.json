@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B214-0019",
+ "berkas": "t/tampeng-tampen.json",
+ "volume_id": "J2",
+ "section_id": "B214",
+ "headword_original": "tampeng, tampen",
+ "headword_verified": "tampeng, tampen",
+ "search_form": "tampeng, tampen",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 376, baris 23; unit 371-380; kutipan mentah: tampeng, tampen n (sesuatu yg dile- Visual check PDF halaman 376: lema \"tampeng, tampen\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تامڤيڠ, تامڤين",
+ "halaman": {
+  "mulai": 376.0,
+  "selesai": 376.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tampeng, tampen n (sesuatu yg dile-",
+   "confidence": "low"
+  }
+ ]
+}

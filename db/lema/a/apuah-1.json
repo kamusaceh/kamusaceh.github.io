@@ -1,0 +1,34 @@
+{
+ "id": "J1-E-A-0297",
+ "berkas": "a/apuah-1.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "apuah",
+ "headword_verified": "apuah",
+ "search_form": "apuah",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 55.",
+ "jawi": "اڤواه",
+ "halaman": {
+  "mulai": "55",
+  "selesai": "55"
+ },
+ "makna": [
+  {
+   "definition_raw": "afuah, tuah, ampun, kerelaan,karunia,anugerah: ngon beureukat - droeneuh, alhamdulilh Poteu Allah bri seukmat, berkat afuah anda dan segala puji kepada-Nya, Allah telah memberikan keselamatan kpd saya, ngon — sababiah Teungku, ulbn meuteumee seuang, berkat tuah Teungku saya memperoleh kesenangan → beureukat",
+   "confidence": "medium"
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P055-004",
+   "target_text": "beureukat",
+   "relation": "see_also",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 55; target belum dicocokkan."
+  }
+ ]
+}

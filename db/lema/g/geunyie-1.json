@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B169-0135",
+ "berkas": "g/geunyie-1.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "geunyie",
+ "headword_verified": "geunyie",
+ "search_form": "geunyie",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 255, baris 23; kutipan mentah: geunyie v mengelim (utk kain): ta       geupueh •*• geupuih J1 PDF layout verification (layout_exact_or_normalized); source page 255.",
+ "jawi": "گيوڽيي",
+ "halaman": {
+  "mulai": 255.0,
+  "selesai": 255.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "geunyie v mengelim (utk kain): ta       geupueh •*• geupuih",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

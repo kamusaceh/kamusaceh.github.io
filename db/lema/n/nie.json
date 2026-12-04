@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B185-0018",
+ "berkas": "n/nie.json",
+ "volume_id": "J2",
+ "section_id": "B185",
+ "headword_original": "nie",
+ "headword_verified": "nie",
+ "search_form": "nie",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 84, baris 31; unit 81-90; kutipan mentah: nie -> ndie * Visual check PDF halaman 84: lema \"nie\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "نيي",
+ "halaman": {
+  "mulai": 84.0,
+  "selesai": 84.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "nie -> ndie *",
+   "confidence": "low"
+  }
+ ]
+}

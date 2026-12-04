@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B188-0034",
+ "berkas": "p/panteng-panteueng.json",
+ "volume_id": "J2",
+ "section_id": "B188",
+ "headword_original": "panteng-panteueng",
+ "headword_verified": "panteng-panteueng",
+ "search_form": "panteng-panteueng",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 120, baris 19; unit 111-120; kutipan mentah: panteng-panteueng a berserak kema-      peugah saleuem kamoe keu nek Visual check PDF halaman 120: lema \"panteng-panteueng\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤانتيڠ-ڤانتيويڠ",
+ "halaman": {
+  "mulai": 120.0,
+  "selesai": 120.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "panteng-panteueng a berserak kema-      peugah saleuem kamoe keu nek",
+   "confidence": "low"
+  }
+ ]
+}

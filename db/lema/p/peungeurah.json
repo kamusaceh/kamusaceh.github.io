@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B191-0043",
+ "berkas": "p/peungeurah.json",
+ "volume_id": "J2",
+ "section_id": "B191",
+ "headword_original": "peungeurah",
+ "headword_verified": "peungeurah",
+ "search_form": "peungeurah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 148, baris 8; unit 141-150; kutipan mentah: peungeurah -> krah. Visual check PDF halaman 148: lema \"peungeurah\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤيوڠيوراه",
+ "halaman": {
+  "mulai": 148.0,
+  "selesai": 148.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "peungeurah -> krah.",
+   "confidence": "low"
+  }
+ ]
+}

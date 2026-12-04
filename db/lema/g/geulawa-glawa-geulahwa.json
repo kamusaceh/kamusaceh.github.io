@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B169-0118",
+ "berkas": "g/geulawa-glawa-geulahwa.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "geulawa,glawa,geulahwa",
+ "headword_verified": "geulawa,glawa,geulahwa",
+ "search_form": "geulawa,glawa,geulahwa",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 250, baris 10; kutipan mentah: geulawa,glawa,geulahwa v melempar         geulitek — gitek J1 PDF layout verification (layout_exact_or_normalized); source page 250.",
+ "jawi": "گيولاوا,گلاوا,گيولاهوا",
+ "halaman": {
+  "mulai": 250.0,
+  "selesai": 250.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "geulawa,glawa,geulahwa v melempar         geulitek — gitek",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B171-0010",
+ "berkas": "i/ibarat-ibarat.json",
+ "volume_id": "J1",
+ "section_id": "B171",
+ "headword_original": "ibarat, 'ibarat",
+ "headword_verified": "ibarat, 'ibarat",
+ "search_form": "ibarat, 'ibarat",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 325, baris 28; kutipan mentah: ibarat, 'ibarat n ibarat, penjelasan,              hon gebang: - minyeuk, sj J1 PDF layout verification (layout_exact_or_normalized); source page 325.",
+ "jawi": "يبارات, عيبارات",
+ "halaman": {
+  "mulai": 325.0,
+  "selesai": 325.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ibarat, 'ibarat n ibarat, penjelasan,              hon gebang: - minyeuk, sj",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

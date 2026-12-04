@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B215-0006",
+ "berkas": "t/tanggong.json",
+ "volume_id": "J2",
+ "section_id": "B215",
+ "headword_original": "tanggong",
+ "headword_verified": "tanggong",
+ "search_form": "tanggong",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 382, baris 37; unit 381-390; kutipan mentah: tanggong v menanggung, bertanggung            iera yg dibacakan utk menolak Visual check PDF halaman 382: lema \"tanggong\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تاڠگوڠ",
+ "halaman": {
+  "mulai": 382.0,
+  "selesai": 382.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tanggong v menanggung, bertanggung            iera yg dibacakan utk menolak",
+   "confidence": "low"
+  }
+ ]
+}

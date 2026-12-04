@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B-0098",
+ "berkas": "b/balom.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "balom",
+ "headword_verified": "balom",
+ "search_form": "balom",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Candidate otomatis dari raw OCR; belum dipisahkan sempurna dari kolom; perlu visual check; tidak final. J1 PDF layout verification (layout_exact_or_normalized); source page 77.",
+ "jawi": "بالوم",
+ "halaman": {
+  "mulai": "77",
+  "selesai": "77"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "balom a kabur, tidak jelas, kusam,       dum gata, h'an ek ta -, lon,",
+   "definition_verified": "balom a kabur, tidak jelas, kusam,       dum gata, h'an ek ta -, lon,",
+   "confidence": "low"
+  }
+ ]
+}

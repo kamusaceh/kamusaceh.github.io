@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B207-0017",
+ "berkas": "s/seugon.json",
+ "volume_id": "J2",
+ "section_id": "B207",
+ "headword_original": "seugon",
+ "headword_verified": "seugon",
+ "search_form": "seugon",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 302, baris 38; unit 301-310; kutipan mentah: seugon a merasa tidak bersemangat,           ka meu - Jangan Anda minum Visual check PDF halaman 302: lema \"seugon\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيوگون",
+ "halaman": {
+  "mulai": 302.0,
+  "selesai": 302.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "seugon a merasa tidak bersemangat,           ka meu - Jangan Anda minum",
+   "confidence": "low"
+  }
+ ]
+}

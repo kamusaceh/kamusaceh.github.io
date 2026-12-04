@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B192-0029",
+ "berkas": "p/peureumpieng.json",
+ "volume_id": "J2",
+ "section_id": "B192",
+ "headword_original": "peureumpieng",
+ "headword_verified": "peureumpieng",
+ "search_form": "peureumpieng",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 155, baris 6; unit 151-160; kutipan mentah: peureumpieng -> primpieng                peureusangga,     peusangga n persangga, Visual check PDF halaman 155: lema \"peureumpieng\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤيوريومڤييڠ",
+ "halaman": {
+  "mulai": 155.0,
+  "selesai": 155.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "peureumpieng -> primpieng                peureusangga,     peusangga n persangga,",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B175-0124",
+ "berkas": "l/leunyap.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "leunyap",
+ "headword_verified": "leunyap",
+ "search_form": "leunyap",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 552, baris 3; kutipan mentah: leunyap a lenyap, hilang dr pandang-    menghilang, terjadi (sesuatu yg ti- J1 PDF layout verification (layout_exact_or_normalized); source page 552.",
+ "jawi": "ليوڽاڤ",
+ "halaman": {
+  "mulai": 552.0,
+  "selesai": 552.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "leunyap a lenyap, hilang dr pandang-    menghilang, terjadi (sesuatu yg ti-",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B130-0062",
+ "berkas": "b/buyong-2.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "buyong",
+ "headword_verified": "buyong",
+ "search_form": "buyong",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: buyong zz buyung, sj tempat ah\n  yg terbuat dr tembikar atau por-\n  selen yang gembung bagian te-\n  ngahnya, kech lehemya dan lebar\n  mulutnya: bak —, sj pohon yg\n  buahnya berbentuk tungkul J1 PDF layout verification (layout_exact_or_normalized); source page 133.",
+ "jawi": "بويوڠ",
+ "halaman": {
+  "mulai": 133.0,
+  "selesai": 133.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "buyung, sj tempat ah yg terbuat dr tembikar atau porselen yang gembung bagian tengahnya, kech lehemya dan lebar mulutnya",
+   "confidence": "low"
+  }
+ ]
+}

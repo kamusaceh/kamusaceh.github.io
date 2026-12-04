@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B183-0044",
+ "berkas": "m/mutakabirin.json",
+ "volume_id": "J2",
+ "section_id": "B183",
+ "headword_original": "mutakabirin",
+ "headword_verified": "mutakabirin",
+ "search_form": "mutakabirin",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 68, baris 27; unit 61-70; kutipan mentah: mutakabirin a mutakabirin, mening        cengang semuanya Visual check PDF halaman 68: lema \"mutakabirin\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "موتاکابيرين",
+ "halaman": {
+  "mulai": 68.0,
+  "selesai": 68.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "mutakabirin a mutakabirin, mening        cengang semuanya",
+   "confidence": "low"
+  }
+ ]
+}

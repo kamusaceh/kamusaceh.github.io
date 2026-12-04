@@ -1,0 +1,41 @@
+{
+ "id": "J1-E-A-0296",
+ "berkas": "a/apong.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "apong",
+ "headword_verified": "apong",
+ "search_form": "apong",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 55.",
+ "jawi": "اڤوڠ",
+ "halaman": {
+  "mulai": "55",
+  "selesai": "55"
+ },
+ "makna": [
+  {
+   "definition_raw": "apung, enteng, ringan: kayee—, jenis kayu yg sangat ringan; batee—, batu timbul; peu-, meringankan → ampong, gaboih",
+   "confidence": "medium"
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P055-002",
+   "target_text": "ampong",
+   "relation": "see_also",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 55; target belum dicocokkan."
+  },
+  {
+   "reference_id": "J1-REF-P055-003",
+   "target_text": "gaboih",
+   "relation": "see_also",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 55; target belum dicocokkan."
+  }
+ ]
+}

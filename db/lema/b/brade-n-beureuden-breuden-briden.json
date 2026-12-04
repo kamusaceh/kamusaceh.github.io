@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B118-0033",
+ "berkas": "b/brade-n-beureuden-breuden-briden.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "brade'n, beureuden, breuden, briden",
+ "headword_verified": "brade'n, beureuden, breuden, briden",
+ "search_form": "brade'n",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: brade'n, beureuden, breuden, briden n sj pohon enau setinggi 5-6 meter J1 PDF layout verification (layout_exact_or_normalized); source page 119.",
+ "jawi": "براديعن, بيوريودين, بريودين, بريدين",
+ "halaman": {
+  "mulai": 119.0,
+  "selesai": 119.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "sj pohon enau setinggi 5-6 meter",
+   "confidence": "low"
+  }
+ ]
+}

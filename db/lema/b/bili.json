@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B98-0152",
+ "berkas": "b/bili.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bili",
+ "headword_verified": "bili",
+ "search_form": "bili",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bili n pandan; sj tanaman belukar yg seluruh batangnya (daging dan kulitnya) dipergunakan utk barang-barang anyaman J1 PDF layout verification (layout_exact_or_normalized); source page 107.",
+ "jawi": "بيلي",
+ "halaman": {
+  "mulai": 107.0,
+  "selesai": 107.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "pandan; sj tanaman belukar yg seluruh batangnya (daging dan kulitnya) dipergunakan utk barang-barang anyaman (keranjang, nyiru, dsb)",
+   "confidence": "low"
+  }
+ ]
+}

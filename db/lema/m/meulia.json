@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B180-0033",
+ "berkas": "m/meulia.json",
+ "volume_id": "J2",
+ "section_id": "B180",
+ "headword_original": "meulia",
+ "headword_verified": "meulia",
+ "search_form": "meulia",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 39, baris 31; unit 31-40; kutipan mentah: meulia n kemuliaan, derajat, mulia,      kapai mubungong~, air yg meme- Visual check PDF halaman 39: lema \"meulia\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ميوليا",
+ "halaman": {
+  "mulai": 39.0,
+  "selesai": 39.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "meulia n kemuliaan, derajat, mulia,      kapai mubungong~, air yg meme-",
+   "confidence": "low"
+  }
+ ]
+}

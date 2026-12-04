@@ -1,0 +1,100 @@
+{
+ "id": "J1-E-B-0006",
+ "berkas": "b/babab.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "babab",
+ "headword_verified": "babab",
+ "search_form": "babab",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Boundary corrected after high-resolution review: PDF 68 ends “mulut salur-”; PDF 69 has the running head “babat” at top, while the body begins “an air”, completing “mulut saluran air”. The babab entry continues through “protes orang” and ends before the next bold body headword “babat n bagian...”. Source abbreviation “hrf)” is kept verbatim. J1 PDF layout verification (layout_exact_or_normalized); source page 68.",
+ "jawi": "باباب",
+ "halaman": {
+  "mulai": "68",
+  "selesai": "69"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "mulut, peruh, kuala",
+   "confidence": "medium",
+   "contoh": [
+    {
+     "example_id": "J1-EX-B-0010",
+     "example_raw": "— krueng",
+     "translation_raw": "kuala sungai",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0011",
+     "example_raw": "— kuala",
+     "translation_raw": "kuala sungai besar",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0012",
+     "example_raw": "— lueng",
+     "translation_raw": "mulut saluran air",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0013",
+     "example_raw": "kreueh —",
+     "translation_raw": "keras mulut (ki)",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0014",
+     "example_raw": "le —",
+     "translation_raw": "hrf) banyak mulut, banyak cakap",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0015",
+     "example_raw": "meung le narit le nyang salah, meung le — le peue baha",
+     "translation_raw": "jika banyak berkata-kata, banyak pula yg salah diucapkan, jika banyak cakap, banyak ragam ceritanya",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0016",
+     "example_raw": "jeuet keu — gob",
+     "translation_raw": "menjadi pembicaraan orang",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0017",
+     "example_raw": "mu —",
+     "translation_raw": "bermulut; (ki) dibicarakan orang",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0018",
+     "example_raw": "peu nyang tapubuet lé geutanyoe le that —",
+     "translation_raw": "apa yg kita kerjakan banyak dibicarakan atau diprotes orang",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B-0233",
+ "berkas": "b/biasa-1.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "biasa",
+ "headword_verified": "biasa",
+ "search_form": "biasa",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Candidate otomatis dari raw OCR; belum dipisahkan sempurna dari kolom; perlu visual check; tidak final. J1 PDF layout verification (layout_exact_or_normalized); source page 103.",
+ "jawi": "بياسا",
+ "halaman": {
+  "mulai": "103",
+  "selesai": "103"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "biasa n biasa, kebiasaan, berpenga-",
+   "definition_verified": "biasa n biasa, kebiasaan, berpenga-",
+   "confidence": "low"
+  }
+ ]
+}

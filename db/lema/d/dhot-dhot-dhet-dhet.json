@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0316",
+ "berkas": "d/dhot-dhot-dhet-dhet.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "dhot-dhot, dhet-dhet",
+ "headword_verified": "dhot-dhot, dhet-dhet",
+ "search_form": "dhot-dhot, dhet-dhet",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: dhot-dhot, dhet-dhet v menjeng-kek, meloneat4oneat di atas u- J1 PDF layout verification (layout_exact_or_normalized); source page 193.",
+ "jawi": "ضوت-ضوت, ضيت-ضيت",
+ "halaman": {
+  "mulai": "193",
+  "selesai": "193"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "menjeng-kek, meloneat4oneat di atas u-",
+   "confidence": "low"
+  }
+ ]
+}

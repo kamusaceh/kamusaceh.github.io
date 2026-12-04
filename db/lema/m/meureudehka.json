@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B181-0022",
+ "berkas": "m/meureudehka.json",
+ "volume_id": "J2",
+ "section_id": "B181",
+ "headword_original": "meureudéhka",
+ "headword_verified": "meureudéhka",
+ "search_form": "meureudéhka",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 45, baris 26; unit 41-50; kutipan mentah: meureudéhka -> meureudéka               meureuhalah n marhalah, perjalanan Visual check PDF halaman 45: lema \"meureudéhka\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ميوريوديهکا",
+ "halaman": {
+  "mulai": 45.0,
+  "selesai": 45.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "meureudéhka -> meureudéka               meureuhalah n marhalah, perjalanan",
+   "confidence": "low"
+  }
+ ]
+}

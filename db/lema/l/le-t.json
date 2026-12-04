@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B175-0055",
+ "berkas": "l/le-t.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "le't",
+ "headword_verified": "le't",
+ "search_form": "le't",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 537, baris 6; kutipan mentah: le't v kejar, bum, ikuti, usir, kepung: J1 PDF layout verification (layout_exact_or_normalized); source page 537.",
+ "jawi": "ليعت",
+ "halaman": {
+  "mulai": 537.0,
+  "selesai": 537.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "le't v kejar, bum, ikuti, usir, kepung:",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

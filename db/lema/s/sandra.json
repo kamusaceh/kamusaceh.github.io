@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B205-0056",
+ "berkas": "s/sandra.json",
+ "volume_id": "J2",
+ "section_id": "B205",
+ "headword_original": "sandra",
+ "headword_verified": "sandra",
+ "search_form": "sandra",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 288, baris 36; unit 281-290; kutipan mentah: sandra n sandra, taruhan, korban:             jalan-jalan gagah sekali Visual check PDF halaman 288: lema \"sandra\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ساندرا",
+ "halaman": {
+  "mulai": 288.0,
+  "selesai": 288.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sandra n sandra, taruhan, korban:             jalan-jalan gagah sekali",
+   "confidence": "low"
+  }
+ ]
+}

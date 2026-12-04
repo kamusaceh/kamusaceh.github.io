@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B175-0153",
+ "berkas": "l/lheueb.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "lheueb",
+ "headword_verified": "lheueb",
+ "search_form": "lheueb",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 558, baris 43; kutipan mentah: lheueb v bantun, cabut, renggut,            mezzg, manok, melepaskan kam- J1 PDF layout verification (layout_exact_or_normalized); source page 558.",
+ "jawi": "لهيويب",
+ "halaman": {
+  "mulai": 558.0,
+  "selesai": 558.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lheueb v bantun, cabut, renggut,            mezzg, manok, melepaskan kam-",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

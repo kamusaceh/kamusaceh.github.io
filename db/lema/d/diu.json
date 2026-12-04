@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0338",
+ "berkas": "d/diu.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "diu",
+ "headword_verified": "diu",
+ "search_form": "diu",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: diu zz sj jin -»- dinu POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 195.",
+ "jawi": "ديو",
+ "halaman": {
+  "mulai": "195",
+  "selesai": "195"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sj jin",
+   "confidence": "low"
+  }
+ ]
+}

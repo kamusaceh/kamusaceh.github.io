@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B175-0103",
+ "berkas": "lain/tanpa-nama-2.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "'",
+ "headword_verified": "'",
+ "search_form": "'",
+ "part_of_speech": "z",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 546, baris 32; kutipan mentah: ' z that-, jelas sekah tampaknya;        pew-, membuat sehingga—, me- J1 PDF layout verification (manual_layout_review); source page 546.",
+ "jawi": "ع",
+ "halaman": {
+  "mulai": 546.0,
+  "selesai": 546.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "' z that-, jelas sekah tampaknya;        pew-, membuat sehingga—, me-",
+   "label": "z",
+   "confidence": "low"
+  }
+ ]
+}

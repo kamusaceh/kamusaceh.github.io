@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B98-0153",
+ "berkas": "b/biliek-1.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "biliek",
+ "headword_verified": "biliek",
+ "search_form": "biliek",
+ "part_of_speech": "adv",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: biliek adv berair mata, bercucur- an air mata: pu-, membuat mengeluarkan air mata •— bilaih J1 PDF layout verification (layout_exact_or_normalized); source page 107.",
+ "jawi": "بيلييک",
+ "halaman": {
+  "mulai": 107.0,
+  "selesai": 107.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "berair mata, bercucuran air mata: pu-, membuat mengeluarkan air mata",
+   "confidence": "low"
+  }
+ ]
+}

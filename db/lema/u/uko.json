@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B224-0027",
+ "berkas": "u/uko.json",
+ "volume_id": "J2",
+ "section_id": "B224",
+ "headword_original": "uko",
+ "headword_verified": "uko",
+ "search_form": "uko",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 478, baris 12; unit 471-480; kutipan mentah: uko v mengukur; ukuran, pembawa-           lain, tidak mungkin, tidak terperi, Visual check PDF halaman 478: lema \"uko\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "وکو",
+ "halaman": {
+  "mulai": 478.0,
+  "selesai": 478.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "uko v mengukur; ukuran, pembawa-           lain, tidak mungkin, tidak terperi,",
+   "confidence": "low"
+  }
+ ]
+}

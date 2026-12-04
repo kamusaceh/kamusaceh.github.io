@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B217-0023",
+ "berkas": "t/teulungkee.json",
+ "volume_id": "J2",
+ "section_id": "B217",
+ "headword_original": "teulungkee",
+ "headword_verified": "teulungkee",
+ "search_form": "teulungkee",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 407, baris 26; unit 401-410; kutipan mentah: teulungkee -> seunungkee Visual check PDF halaman 407: lema \"teulungkee\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تيولوڠکيي",
+ "halaman": {
+  "mulai": 407.0,
+  "selesai": 407.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "teulungkee -> seunungkee",
+   "confidence": "low"
+  }
+ ]
+}

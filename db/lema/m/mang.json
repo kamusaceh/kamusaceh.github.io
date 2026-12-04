@@ -1,0 +1,27 @@
+{
+ "id": "J2-E-B178-0063",
+ "berkas": "m/mang.json",
+ "volume_id": "J2",
+ "section_id": "B178",
+ "headword_original": "mang",
+ "headword_verified": "mang",
+ "search_form": "mang",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 19, baris 30; batch evaluasi 10 halaman; kutipan mentah: mang a kecenderungan utk tertawa,          memberitahukan kpd saya spy sa- Visual check PDF halaman 19: lema \"mang\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ماڠ",
+ "halaman": {
+  "mulai": 19.0,
+  "selesai": 19.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "mang a kecenderungan utk tertawa,          memberitahukan kpd saya spy sa-",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

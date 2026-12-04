@@ -1,0 +1,19 @@
+{
+ "id": "J2-RECON-N-0003",
+ "berkas": "n/nipeh.json",
+ "volume_id": "J2",
+ "section_id": "N",
+ "headword_original": "nipeh",
+ "headword_verified": "nipeh",
+ "search_form": "nipeh",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Rekonsiliasi independen PDF J2, halaman 86; lema terbaca eksplisit pada layout PDF dan tidak ditemukan pada DB sebelum penambahan. Jawi transliterasi heuristik otomatis, bukan validasi ahli.",
+ "jawi": "نيپه",
+ "halaman": {
+  "mulai": "86",
+  "selesai": "86"
+ }
+}

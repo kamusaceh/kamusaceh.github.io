@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B226-0018",
+ "berkas": "u/uni-2.json",
+ "volume_id": "J2",
+ "section_id": "B226",
+ "headword_original": "uni",
+ "headword_verified": "uni",
+ "search_form": "uni",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 498, baris 6; unit 491-500; kutipan mentah: uni v meniru, mencontoh orang              ke kampung Anda sudah tidak Visual check PDF halaman 498: lema \"uni\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "وني",
+ "halaman": {
+  "mulai": 498.0,
+  "selesai": 498.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "uni v meniru, mencontoh orang              ke kampung Anda sudah tidak",
+   "confidence": "low"
+  }
+ ]
+}

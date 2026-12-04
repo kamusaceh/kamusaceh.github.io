@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B208-0046",
+ "berkas": "s/seureupeh.json",
+ "volume_id": "J2",
+ "section_id": "B208",
+ "headword_original": "seureupeh",
+ "headword_verified": "seureupeh",
+ "search_form": "seureupeh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 318, baris 13; unit 311-320; kutipan mentah: seureupeh a bercelah, merekah, me-          papeuen peungapet meudang ara, Visual check PDF halaman 318: lema \"seureupeh\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيوريوڤيه",
+ "halaman": {
+  "mulai": 318.0,
+  "selesai": 318.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "seureupeh a bercelah, merekah, me-          papeuen peungapet meudang ara,",
+   "confidence": "low"
+  }
+ ]
+}

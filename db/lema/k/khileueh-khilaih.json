@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B173-0109",
+ "berkas": "k/khileueh-khilaih.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "khileueh, khilaih",
+ "headword_verified": "khileueh, khilaih",
+ "search_form": "khileueh, khilaih",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 449, baris 10; kutipan mentah: khileueh, khilaih zz khilaf, kesalahan      terletak di sebelah barat daya Ban- J1 PDF layout verification (layout_exact_or_normalized); source page 449.",
+ "jawi": "خيليويه, خيلايه",
+ "halaman": {
+  "mulai": 449.0,
+  "selesai": 449.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "khileueh, khilaih zz khilaf, kesalahan      terletak di sebelah barat daya Ban-",
+   "confidence": "low"
+  }
+ ]
+}

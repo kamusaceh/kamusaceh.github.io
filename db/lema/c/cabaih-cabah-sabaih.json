@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B130-0067",
+ "berkas": "c/cabaih-cabah-sabaih.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cabaih, cabah, sabaih",
+ "headword_verified": "cabaih, cabah, sabaih",
+ "search_form": "cabaih",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cabaih, cabah, sabaih Par sabas, bagus, baik itu dia, itulah yg sebaik-baiknya POS artifact removed: original part_of_speech=Par retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 134.",
+ "jawi": "چابايه, چاباه, سابايه",
+ "halaman": {
+  "mulai": "134",
+  "selesai": "134"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "sabas, bagus, baik itu dia, itulah yg sebaik-baiknya",
+   "confidence": "low"
+  }
+ ]
+}

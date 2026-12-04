@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B170-0012",
+ "berkas": "g/goh.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "goh",
+ "headword_verified": "goh",
+ "search_form": "goh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 275, baris 4; kutipan mentah: goh zz ponok, bonggol bukit kecil: -          berdukung; mew       , berdukung- J1 PDF layout verification (layout_exact_or_normalized); source page 275.",
+ "jawi": "گوه",
+ "halaman": {
+  "mulai": 275.0,
+  "selesai": 275.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "goh zz ponok, bonggol bukit kecil: -          berdukung; mew       , berdukung-",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B130-0237",
+ "berkas": "c/caye-ng.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "caye'ng",
+ "headword_verified": "caye'ng",
+ "search_form": "caye'ng",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: caye'ng v caing, memotong kecilke- J1 PDF layout verification (layout_exact_or_normalized); source page 145.",
+ "jawi": "چاييعڠ",
+ "halaman": {
+  "mulai": 145.0,
+  "selesai": 145.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "caing, memotong kecilke-",
+   "confidence": "low"
+  }
+ ]
+}

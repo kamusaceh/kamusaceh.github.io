@@ -1,0 +1,35 @@
+{
+ "id": "J1-E-A-0142",
+ "berkas": "l/lalaih.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "lalaih",
+ "headword_verified": "lalaih",
+ "search_form": "lalaih",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "boundary_uncertain J1 PDF layout verification (layout_exact_or_normalized); source page 38.",
+ "jawi": "لالايه",
+ "halaman": {
+  "mulai": "38",
+  "selesai": "38"
+ },
+ "makna": [
+  {
+   "definition_raw": "memilik, menyaring, menghiasi, menghiasi, mempersiapkan",
+   "confidence": "medium",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0067",
+     "example_raw": "- droe; ta - bungon nyoe, ta-cok nyang get-get mantong; ka ji - droejih jikeumeung meucang; inong nyan sabe ji - (-) droe",
+     "translation_raw": "mempersiapkan diri, menghiasi diri; pilihlah bunga ini, dan ambil yg baik-baik saja; Ia sudah bersiap-siap hendak bertempur; Wanita itu selalu menghias dirinya",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "true"
+    }
+   ]
+  }
+ ]
+}

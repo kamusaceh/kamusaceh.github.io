@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B194-0017",
+ "berkas": "p/plandok-peulandok.json",
+ "volume_id": "J2",
+ "section_id": "B194",
+ "headword_original": "plandôk, peulandôk",
+ "headword_verified": "plandôk, peulandôk",
+ "search_form": "plandôk, peulandôk",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 175, baris 6; unit 171-180; kutipan mentah: plandôk, peulandôk n pelanduk: Visual check PDF halaman 175: lema \"plandôk, peulandôk\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤلاندوک, ڤيولاندوک",
+ "halaman": {
+  "mulai": 175.0,
+  "selesai": 175.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "plandôk, peulandôk n pelanduk:",
+   "confidence": "low"
+  }
+ ]
+}

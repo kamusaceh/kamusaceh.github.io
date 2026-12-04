@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B188-0026",
+ "berkas": "p/panita-peunita-pandita.json",
+ "volume_id": "J2",
+ "section_id": "B188",
+ "headword_original": "panita, peunita, pandita",
+ "headword_verified": "panita, peunita, pandita",
+ "search_form": "panita, peunita, pandita",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 118, baris 8; unit 111-120; kutipan mentah: panita, peunita, pandita n pendeta,          alur pd bagian luarnya yg menja- Visual check PDF halaman 118: lema \"panita, peunita, pandita\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤانيتا, ڤيونيتا, ڤانديتا",
+ "halaman": {
+  "mulai": 118.0,
+  "selesai": 118.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "panita, peunita, pandita n pendeta,          alur pd bagian luarnya yg menja-",
+   "confidence": "low"
+  }
+ ]
+}

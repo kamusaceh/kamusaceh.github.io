@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B207-0042",
+ "berkas": "s/seuleungeui.json",
+ "volume_id": "J2",
+ "section_id": "B207",
+ "headword_original": "seuleungeui",
+ "headword_verified": "seuleungeui",
+ "search_form": "seuleungeui",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 305, baris 30; unit 301-310; kutipan mentah: seuleungeui —> seuleungj Visual check PDF halaman 305: lema \"seuleungeui\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيوليوڠيوي",
+ "halaman": {
+  "mulai": 305.0,
+  "selesai": 305.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "seuleungeui —> seuleungj",
+   "confidence": "low"
+  }
+ ]
+}

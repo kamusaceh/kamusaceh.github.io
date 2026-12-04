@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B223-0021",
+ "berkas": "t/turuboih.json",
+ "volume_id": "J2",
+ "section_id": "B223",
+ "headword_original": "turuboih",
+ "headword_verified": "turuboih",
+ "search_form": "turuboih",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 466, baris 11; unit 461-470; kutipan mentah: turuboih -> teureuboih Visual check PDF halaman 466: lema \"turuboih\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "توروبويه",
+ "halaman": {
+  "mulai": 466.0,
+  "selesai": 466.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "turuboih -> teureuboih",
+   "confidence": "low"
+  }
+ ]
+}

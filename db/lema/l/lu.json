@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B176-0019",
+ "berkas": "l/lu.json",
+ "volume_id": "J1",
+ "section_id": "B176",
+ "headword_original": "lu",
+ "headword_verified": "lu",
+ "search_form": "lu",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 577, baris 26; kutipan mentah: lu a manja: aneuk-, anak manja; J1 PDF layout verification (layout_exact_or_normalized); source page 577.",
+ "jawi": "لو",
+ "halaman": {
+  "mulai": 577.0,
+  "selesai": 577.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lu a manja: aneuk-, anak manja;",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

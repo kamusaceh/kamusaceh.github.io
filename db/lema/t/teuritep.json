@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B218-0025",
+ "berkas": "t/teuritep.json",
+ "volume_id": "J2",
+ "section_id": "B218",
+ "headword_original": "teuritep",
+ "headword_verified": "teuritep",
+ "search_form": "teuritep",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 419, baris 9; unit 411-420; kutipan mentah: teuritep n sj tiram kecil yg meleng-        (Lt canna Indica) n sj tanaman Visual check PDF halaman 419: lema \"teuritep\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تيوريتيڤ",
+ "halaman": {
+  "mulai": 419.0,
+  "selesai": 419.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "teuritep n sj tiram kecil yg meleng-        (Lt canna Indica) n sj tanaman",
+   "confidence": "low"
+  }
+ ]
+}

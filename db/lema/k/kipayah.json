@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B173-0144",
+ "berkas": "k/kipayah.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "kipayah",
+ "headword_verified": "kipayah",
+ "search_form": "kipayah",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 456, baris 20; kutipan mentah: kipayah n fardu kifayah, kewajiban          at perhitungan semalam suntuk. J1 PDF layout verification (layout_exact_or_normalized); source page 456.",
+ "jawi": "کيڤاياه",
+ "halaman": {
+  "mulai": 456.0,
+  "selesai": 456.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kipayah n fardu kifayah, kewajiban          at perhitungan semalam suntuk.",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

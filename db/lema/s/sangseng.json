@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B206-0001",
+ "berkas": "s/sangseng.json",
+ "volume_id": "J2",
+ "section_id": "B206",
+ "headword_original": "sangseng",
+ "headword_verified": "sangseng",
+ "search_form": "sangseng",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 291, baris 3; unit 291-300; kutipan mentah: sangseng a tiada menentu, tidak te-        tan, air santan yg mula-mula di- Visual check PDF halaman 291: lema \"sangseng\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ساڠسيڠ",
+ "halaman": {
+  "mulai": 291.0,
+  "selesai": 291.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sangseng a tiada menentu, tidak te-        tan, air santan yg mula-mula di-",
+   "confidence": "low"
+  }
+ ]
+}

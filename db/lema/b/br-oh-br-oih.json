@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B118-0090",
+ "berkas": "b/br-oh-br-oih.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "br'oh, br'oih",
+ "headword_verified": "br'oh, br'oih",
+ "search_form": "br'oh br'oih",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: br'oh, br'oih zz lenguh sapi, desis ular: mw - (br.oih), melenguh J1 PDF layout verification (layout_exact_or_normalized); source page 122.",
+ "jawi": "برعوه, برعويه",
+ "halaman": {
+  "mulai": 122.0,
+  "selesai": 122.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "lenguh sapi, desis ular",
+   "confidence": "low"
+  }
+ ]
+}

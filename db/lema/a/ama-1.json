@@ -1,0 +1,45 @@
+{
+ "id": "J1-E-A-0184",
+ "berkas": "a/ama-1.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "ama",
+ "headword_verified": "ama",
+ "search_form": "ama",
+ "homonym_no": "1",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 42.",
+ "jawi": "اما",
+ "halaman": {
+  "mulai": "42",
+  "selesai": "42"
+ },
+ "makna": [
+  {
+   "definition_raw": "amar nahi, perintah atau larangan di agama: tapeubuet ban — nahî, kerjakanlah hal-hal yang disuruh atau diperintahkan oleh Tuhan",
+   "confidence": "high",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0095",
+     "example_raw": "tapeubuet ban — nahî",
+     "translation_raw": "kerjakanlah hal-hal yang disuruh atau diperintahkan oleh Tuhan",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    }
+   ]
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P042-011",
+   "target_text": "bida",
+   "relation": "see",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 42; target belum dicocokkan."
+  }
+ ]
+}

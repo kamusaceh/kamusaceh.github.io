@@ -1,0 +1,33 @@
+{
+ "id": "J1-E-A-0369",
+ "berkas": "a/at-sa-at.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "at, sa'at",
+ "headword_verified": "at, sa'at",
+ "search_form": "at sa'at",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "boundary_uncertain: definisi berlanjut ke halaman setelah 61. J1 PDF layout verification (layout_exact_or_normalized); source page 61.",
+ "jawi": "ات, ساعات",
+ "halaman": {
+  "mulai": "61",
+  "selesai": "61"
+ },
+ "makna": [
+  {
+   "definition_raw": "saat, waktu: meunyo neu-keumeung tulong lon, neu tulong bak sa'at nyoe, meunyo go hen hana hana guna le, kalau Anda hendak menolong saya, tolonglah pd saat ini, (karena) jika lain kali tidak ada gunanya lagi. si-, sebentar; tajak keunoe si-, datanglah kemari sebentar; si- nyoe, tadi, barusan, (dr shtnyoe atau sk-nyoe); si- nyoe na mantong jih di rumoh, tadi ia ada di rumah; si- setiap saat; si- jijak saweue le geutanyoe, setiap saat",
+   "confidence": "medium"
+  }
+ ],
+ "varian": [
+  {
+   "variant_id": "J1-VAR-A-0038",
+   "variant_original": "sa'at",
+   "variant_type": "orthographic_variant",
+   "confidence": "medium"
+  }
+ ]
+}

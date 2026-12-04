@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B175-0085",
+ "berkas": "l/leuha.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "leuha",
+ "headword_verified": "leuha",
+ "search_form": "leuha",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 543, baris 32; kutipan mentah: leuha a rakus, gelojoh, demap; -*geu- J1 PDF layout verification (layout_exact_or_normalized); source page 543.",
+ "jawi": "ليوها",
+ "halaman": {
+  "mulai": 543.0,
+  "selesai": 543.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "leuha a rakus, gelojoh, demap; -*geu-",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

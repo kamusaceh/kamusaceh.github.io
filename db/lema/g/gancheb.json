@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B169-0058",
+ "berkas": "g/gancheb.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "gancheb",
+ "headword_verified": "gancheb",
+ "search_form": "gancheb",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 237, baris 26; kutipan mentah: gancheb zz kacip pinang -*• ganheb, J1 PDF layout verification (layout_exact_or_normalized); source page 237.",
+ "jawi": "گانچيب",
+ "halaman": {
+  "mulai": 237.0,
+  "selesai": 237.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "gancheb zz kacip pinang -*• ganheb,",
+   "confidence": "low"
+  }
+ ]
+}

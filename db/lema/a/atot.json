@@ -1,0 +1,34 @@
+{
+ "id": "J1-E-A-0383",
+ "berkas": "a/atot.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "atot",
+ "headword_verified": "atot",
+ "search_form": "atot",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Lema baru di PDF 63; definisi berlanjut dari bawah kolom kiri ke atas kolom kanan halaman yang sama. J1 PDF layout verification (layout_exact_or_normalized); source page 63.",
+ "jawi": "اتوت",
+ "halaman": {
+  "mulai": "63",
+  "selesai": "63"
+ },
+ "makna": [
+  {
+   "definition_raw": "pergelangan, bongkol, sambungan, buku, simpul (pd jaring), mas, — jaroe, pergelangan tangan; — teubee, trieng, ruas tebu, bambu; meu —, beruas, berbongkol, berbuku; peu —, menjadikan ruas; hm hmpoih nyan hana lon puh teubee, krah that jipeu —, biek tanoh hana get, di kebun itu saya tidak menanami tebu, sangat rapat masnya krn tanahnya tdk subur",
+   "confidence": "medium",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0143",
+     "example_raw": "— jaroe, pergelangan tangan",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "true"
+    }
+   ]
+  }
+ ]
+}

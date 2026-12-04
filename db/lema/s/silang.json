@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B209-0067",
+ "berkas": "s/silang.json",
+ "volume_id": "J2",
+ "section_id": "B209",
+ "headword_original": "silang",
+ "headword_verified": "silang",
+ "search_form": "silang",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 327, baris 42; unit 321-330; kutipan mentah: silang v bersilangan, berbentuk silang,         silat - * kilèk, mancak, panika Visual check PDF halaman 327: lema \"silang\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيلاڠ",
+ "halaman": {
+  "mulai": 327.0,
+  "selesai": 327.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "silang v bersilangan, berbentuk silang,         silat - * kilèk, mancak, panika",
+   "confidence": "low"
+  }
+ ]
+}

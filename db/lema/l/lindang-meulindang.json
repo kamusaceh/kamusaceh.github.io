@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B175-0186",
+ "berkas": "l/lindang-meulindang.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "lindang, meulindang",
+ "headword_verified": "lindang, meulindang",
+ "search_form": "lindang, meulindang",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 569, baris 5; kutipan mentah: lindang, meulindang a kental, sangat J1 PDF layout verification (layout_exact_or_normalized); source page 569.",
+ "jawi": "لينداڠ, ميولينداڠ",
+ "halaman": {
+  "mulai": 569.0,
+  "selesai": 569.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lindang, meulindang a kental, sangat",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

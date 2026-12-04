@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B216-0013",
+ "berkas": "t/teh.json",
+ "volume_id": "J2",
+ "section_id": "B216",
+ "headword_original": "teh",
+ "headword_verified": "teh",
+ "search_form": "teh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 396, baris 11; unit 391-400; kutipan mentah: teh n sebutan orang ke-2 dan 3 se- Visual check PDF halaman 396: lema \"teh\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تيه",
+ "halaman": {
+  "mulai": 396.0,
+  "selesai": 396.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "teh n sebutan orang ke-2 dan 3 se-",
+   "confidence": "low"
+  }
+ ]
+}

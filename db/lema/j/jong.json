@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B172-0002",
+ "berkas": "j/jong.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "jong",
+ "headword_verified": "jong",
+ "search_form": "jong",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 371, baris 20; kutipan mentah: jong n jung, perahu Cina (dl hik). J1 PDF layout verification (layout_exact_or_normalized); source page 371.",
+ "jawi": "جوڠ",
+ "halaman": {
+  "mulai": 371.0,
+  "selesai": 371.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "jong n jung, perahu Cina (dl hik).",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

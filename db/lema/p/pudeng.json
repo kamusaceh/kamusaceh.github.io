@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B196-0003",
+ "berkas": "p/pudeng.json",
+ "volume_id": "J2",
+ "section_id": "B196",
+ "headword_original": "pudéng",
+ "headword_verified": "pudéng",
+ "search_form": "pudéng",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 191, baris 13; unit 191-200; kutipan mentah: pudéng n puding, sj tanaman pokok          berat: ka - grah, haus sudah di- Visual check PDF halaman 191: lema \"pudéng\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤوديڠ",
+ "halaman": {
+  "mulai": 191.0,
+  "selesai": 191.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pudéng n puding, sj tanaman pokok          berat: ka - grah, haus sudah di-",
+   "confidence": "low"
+  }
+ ]
+}

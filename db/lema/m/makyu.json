@@ -1,0 +1,27 @@
+{
+ "id": "J2-E-B178-0034",
+ "berkas": "m/makyu.json",
+ "volume_id": "J2",
+ "section_id": "B178",
+ "headword_original": "makyu",
+ "headword_verified": "makyu",
+ "search_form": "makyu",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 15, baris 5; batch evaluasi 10 halaman; kutipan mentah: makyu n (Jw) mbakyu, wanita Jawa:               perkawinan ketika pengantin pe- Visual check PDF halaman 15: lema \"makyu\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ماکيو",
+ "halaman": {
+  "mulai": 15.0,
+  "selesai": 15.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "makyu n (Jw) mbakyu, wanita Jawa:               perkawinan ketika pengantin pe-",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

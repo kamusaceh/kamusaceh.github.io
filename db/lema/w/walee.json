@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B227-0015",
+ "berkas": "w/walee.json",
+ "volume_id": "J2",
+ "section_id": "B227",
+ "headword_original": "walèe",
+ "headword_verified": "walèe",
+ "search_form": "walèe",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 507, baris 32; unit 501-510; kutipan mentah: walèe adv walaupun, sekiranya, jika;      mat,    (tidak    lazim   eelia); -  di  bak, Visual check PDF halaman 507: lema \"walèe\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "واليي",
+ "halaman": {
+  "mulai": 507.0,
+  "selesai": 507.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "walèe adv walaupun, sekiranya, jika;      mat,    (tidak    lazim   eelia); -  di  bak,",
+   "confidence": "low"
+  }
+ ]
+}

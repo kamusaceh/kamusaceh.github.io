@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0500",
+ "berkas": "e/engks-engko.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "engkS, engko",
+ "headword_verified": "engkS, engko",
+ "search_form": "engkS, engko",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: engkS, engko zz sekutu dl perusaha- an J1 PDF layout verification (layout_exact_or_normalized); source page 218.",
+ "jawi": "يڠکس, يڠکو",
+ "halaman": {
+  "mulai": "218",
+  "selesai": "218"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sekutu dl perusaha-an",
+   "confidence": "low"
+  }
+ ]
+}

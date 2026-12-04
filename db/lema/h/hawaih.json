@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B170-0125",
+ "berkas": "h/hawaih.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "hawaih",
+ "headword_verified": "hawaih",
+ "search_form": "hawaih",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 309, baris 15; kutipan mentah: hawaih zz panca indera J1 PDF layout verification (layout_exact_or_normalized); source page 309.",
+ "jawi": "هاوايه",
+ "halaman": {
+  "mulai": 309.0,
+  "selesai": 309.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "hawaih zz panca indera",
+   "confidence": "low"
+  }
+ ]
+}

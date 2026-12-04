@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B173-0104",
+ "berkas": "k/kh-em-kh-om.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "kh'em-kh'om",
+ "headword_verified": "kh'em-kh'om",
+ "search_form": "kh'em-kh'om",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 447, baris 27; kutipan mentah: kh'em-kh'om a ribut, keributan (te-          adalah buatan almarhum MA. J1 PDF layout verification (layout_exact_or_normalized); source page 447.",
+ "jawi": "خعيم-خعوم",
+ "halaman": {
+  "mulai": 447.0,
+  "selesai": 447.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kh'em-kh'om a ribut, keributan (te-          adalah buatan almarhum MA.",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B-0207",
+ "berkas": "b/beungkong-1.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "beungkong",
+ "headword_verified": "beungkong",
+ "search_form": "beungkong",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Candidate otomatis dari raw OCR; belum dipisahkan sempurna dari kolom; perlu visual check; tidak final. Pos `zz` dipindahkan dari jenis kata: hanya OCR mentah, bukan label POS; perlu verifikasi visual. Pos `zz` dipindahkan dari jenis kata: hanya OCR mentah, bukan label POS; perlu verifikasi visual. J1 PDF layout verification (layout_exact_or_normalized); source page 98.",
+ "jawi": "بيوڠکوڠ",
+ "halaman": {
+  "mulai": "98",
+  "selesai": "98"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "beungkong zz ija —, nama sejenis                 sirupa, keningnya berbentuk spt",
+   "definition_verified": "beungkong zz ija —, nama sejenis                 sirupa, keningnya berbentuk spt",
+   "confidence": "low"
+  }
+ ]
+}

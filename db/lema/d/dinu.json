@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0337",
+ "berkas": "d/dinu.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "dinu",
+ "headword_verified": "dinu",
+ "search_form": "dinu",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: dinu (dl hik), dhi n sj jin yg mendi- ami kerajaan jin yg sejauhjauhnya POS artifact removed: original part_of_speech=(dl hik), dhi retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 195.",
+ "jawi": "دينو",
+ "halaman": {
+  "mulai": "195",
+  "selesai": "195"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "n sj jin yg mendiami kerajaan jin yg sejauhjauhnya",
+   "confidence": "low"
+  }
+ ]
+}

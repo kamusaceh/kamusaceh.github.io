@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B181-0034",
+ "berkas": "m/meurunggu.json",
+ "volume_id": "J2",
+ "section_id": "B181",
+ "headword_original": "meurunggu",
+ "headword_verified": "meurunggu",
+ "search_form": "meurunggu",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 47, baris 43; unit 41-50; kutipan mentah: meurunggu n merangu, sj alat musik,       Kitab al'Qur-an, (dl hik) buku teu- Visual check PDF halaman 47: lema \"meurunggu\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ميوروڠگو",
+ "halaman": {
+  "mulai": 47.0,
+  "selesai": 47.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "meurunggu n merangu, sj alat musik,       Kitab al'Qur-an, (dl hik) buku teu-",
+   "confidence": "low"
+  }
+ ]
+}

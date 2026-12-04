@@ -1,0 +1,35 @@
+{
+ "id": "J1-E-A-0144",
+ "berkas": "l/lalam.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "lalam",
+ "headword_verified": "lalam",
+ "search_form": "alam",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 38.",
+ "jawi": "لالام",
+ "halaman": {
+  "mulai": "38",
+  "selesai": "38"
+ },
+ "makna": [
+  {
+   "definition_raw": "panji, bendera",
+   "confidence": "medium",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0069",
+     "example_raw": "peudong -; tarik -",
+     "translation_raw": "memancangkan bendera; menaikkan bendera",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "true"
+    }
+   ]
+  }
+ ]
+}

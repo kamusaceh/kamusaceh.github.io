@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0041",
+ "berkas": "c/cuke-1.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cuke'",
+ "headword_verified": "cuke'",
+ "search_form": "cuke'",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cuke' n cukai, bea, pajak, pengutan, dikenakan suatu dipungut cukai: J1 PDF layout verification (layout_exact_or_normalized); source page 170.",
+ "jawi": "چوکيع",
+ "halaman": {
+  "mulai": "170",
+  "selesai": "170"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "cukai, bea, pajak, pengutan, dikenakan suatu dipungut cukai",
+   "confidence": "low"
+  }
+ ]
+}

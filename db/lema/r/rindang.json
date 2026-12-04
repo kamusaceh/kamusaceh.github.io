@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B202-0029",
+ "berkas": "r/rindang.json",
+ "volume_id": "J2",
+ "section_id": "B202",
+ "headword_original": "rindang",
+ "headword_verified": "rindang",
+ "search_form": "rindang",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 256, baris 5; unit 251-260; kutipan mentah: rindang a rindang, rampak, rimbun,         ringeut --> rih'eut Visual check PDF halaman 256: lema \"rindang\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "رينداڠ",
+ "halaman": {
+  "mulai": 256.0,
+  "selesai": 256.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "rindang a rindang, rampak, rimbun,         ringeut --> rih'eut",
+   "confidence": "low"
+  }
+ ]
+}

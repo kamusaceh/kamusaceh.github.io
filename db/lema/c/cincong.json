@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B150-0164",
+ "berkas": "c/cincong.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cincong",
+ "headword_verified": "cincong",
+ "search_form": "cincong",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; Evidence: cincong zz tiruan bunyi bahasa Cina, cara orang Cina berkata kata: trok u banda, meuteumee Cina, tadeungo subra basa -, sesampai di kota kami bertemu dng orang Cina dan mendengar mereka riuh rendah berbicara dl bahasanya J1 PDF layout verification (layout_exact_or_normalized); source page 160.",
+ "jawi": "چينچوڠ",
+ "halaman": {
+  "mulai": 160.0,
+  "selesai": 160.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "tiruan bunyi bahasa Cina, cara orang Cina berkata kata",
+   "confidence": "medium"
+  }
+ ]
+}

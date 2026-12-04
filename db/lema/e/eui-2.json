@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B169-0004",
+ "berkas": "e/eui-2.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "'eui",
+ "headword_verified": "'eui",
+ "search_form": "'eui",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 220, baris 30; kutipan mentah: 'eui v merangkak, menjalar, menular:      yg    engkau     katakan itu adalah J1 PDF layout verification (layout_exact_or_normalized); source page 220.",
+ "jawi": "عيوي",
+ "halaman": {
+  "mulai": 220.0,
+  "selesai": 220.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "'eui v merangkak, menjalar, menular:      yg    engkau     katakan itu adalah",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B171-0137",
+ "berkas": "j/jeuneh-jine-h.json",
+ "volume_id": "J1",
+ "section_id": "B171",
+ "headword_original": "jeuneh, jine'h",
+ "headword_verified": "jeuneh, jine'h",
+ "search_form": "jeuneh, jine'h",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 364, baris 11; kutipan mentah: jeuneh, jine'h zz jenis, keturunan, hu-     jeungkai n jengkal: si — git'ek, se- J1 PDF layout verification (layout_exact_or_normalized); source page 364.",
+ "jawi": "جيونيه, جينيعه",
+ "halaman": {
+  "mulai": 364.0,
+  "selesai": 364.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "jeuneh, jine'h zz jenis, keturunan, hu-     jeungkai n jengkal: si — git'ek, se-",
+   "confidence": "low"
+  }
+ ]
+}

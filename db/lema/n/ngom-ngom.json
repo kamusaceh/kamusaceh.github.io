@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B185-0014",
+ "berkas": "n/ngom-ngom.json",
+ "volume_id": "J2",
+ "section_id": "B185",
+ "headword_original": "ngom-ngom",
+ "headword_verified": "ngom-ngom",
+ "search_form": "ngom-ngom",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 83, baris 19; unit 81-90; kutipan mentah: ngom-ngom v menggumam, berde- Visual check PDF halaman 83: lema \"ngom-ngom\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڠوم-ڠوم",
+ "halaman": {
+  "mulai": 83.0,
+  "selesai": 83.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ngom-ngom v menggumam, berde-",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B208-0043",
+ "berkas": "s/seurengga.json",
+ "volume_id": "J2",
+ "section_id": "B208",
+ "headword_original": "seurengga",
+ "headword_verified": "seurengga",
+ "search_form": "seurengga",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 317, baris 32; unit 311-320; kutipan mentah: seurengga       n  sj  semut besar berwarna Visual check PDF halaman 317: lema \"seurengga\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيوريڠگا",
+ "halaman": {
+  "mulai": 317.0,
+  "selesai": 317.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "seurengga       n  sj  semut besar berwarna",
+   "confidence": "low"
+  }
+ ]
+}

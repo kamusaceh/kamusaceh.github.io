@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B98-0099",
+ "berkas": "b/bhom-bom.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bhom, bom",
+ "headword_verified": "bhom, bom",
+ "search_form": "bhom bom",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bhom, bom n bom; ureueng nyan mate keunong ~ J1 PDF layout verification (layout_exact_or_normalized); source page 103.",
+ "jawi": "بهوم, بوم",
+ "halaman": {
+  "mulai": 103.0,
+  "selesai": 103.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "bom",
+   "confidence": "low"
+  }
+ ]
+}

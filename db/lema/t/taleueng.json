@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B214-0001",
+ "berkas": "t/taleueng.json",
+ "volume_id": "J2",
+ "section_id": "B214",
+ "headword_original": "taleueng",
+ "headword_verified": "taleueng",
+ "search_form": "taleueng",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 371, baris 13; unit 371-380; kutipan mentah: taleueng n talang, sj ikan laut; (je-      kerbau, peu - , mengalahkan; ka Visual check PDF halaman 371: lema \"taleueng\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تاليويڠ",
+ "halaman": {
+  "mulai": 371.0,
+  "selesai": 371.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "taleueng n talang, sj ikan laut; (je-      kerbau, peu - , mengalahkan; ka",
+   "confidence": "low"
+  }
+ ]
+}

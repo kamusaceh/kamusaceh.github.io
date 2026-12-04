@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B168-0208",
+ "berkas": "d/daruih.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "daruih",
+ "headword_verified": "daruih",
+ "search_form": "daruih",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: daruih -> daroih J1 PDF layout verification (layout_exact_or_normalized); source page 184.",
+ "jawi": "دارويه",
+ "halaman": {
+  "mulai": "184",
+  "selesai": "184"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "confidence": "low"
+  }
+ ]
+}

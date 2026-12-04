@@ -1,0 +1,40 @@
+{
+ "id": "J1-E-A-0192",
+ "berkas": "a/amarah.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "amarah",
+ "headword_verified": "amarah",
+ "search_form": "amarah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 44.",
+ "jawi": "اماراه",
+ "halaman": {
+  "mulai": "44",
+  "selesai": "44"
+ },
+ "makna": [
+  {
+   "definition_raw": "marah a marah, geram, berang, jengkel: gobnyan — that, dia pemarah sekali; bek tapeuseutet napsu —, janganlah Anda turuti napsu pemarah; gobnyan reujang that jibeudoh teuka —, Ia cepat sekali marah; geu(peu) — (ateueh) lôn sidroe, ia memarahi saya. meu —, menjadi marah; gobnyan meu — lam batén keu kamoe, di batin ia memarahi kami. bek tameu — sabe keu droe-droe. jangan Anda saling bermarahan. teu —, terkena marah, mendapat marah; ulôn ka teu — nibak tengku; saya mendapat marah dr teungku; buet gata lagee nyan tapeu — gob mantong, perbuatan Anda spt itu hanya menimbulkan kemarahan orang saja.",
+   "confidence": "medium"
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P044-003",
+   "target_text": "beungéh",
+   "relation": "see",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 44; target belum dicocokkan."
+  },
+  {
+   "reference_id": "J1-REF-P044-004",
+   "target_text": "marah",
+   "relation": "see",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 44; target belum dicocokkan."
+  }
+ ]
+}

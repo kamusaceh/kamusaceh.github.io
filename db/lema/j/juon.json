@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B172-0038",
+ "berkas": "j/juon.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "juon",
+ "headword_verified": "juon",
+ "search_form": "juon",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 379, baris 36; kutipan mentah: juon a malas: jih - that, la malas se-     dap ke kiblat, duduklah agar se- J1 PDF layout verification (layout_exact_or_normalized); source page 379.",
+ "jawi": "جوون",
+ "halaman": {
+  "mulai": 379.0,
+  "selesai": 379.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "juon a malas: jih - that, la malas se-     dap ke kiblat, duduklah agar se-",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

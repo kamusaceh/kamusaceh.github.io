@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B192-0023",
+ "berkas": "p/peureuleng.json",
+ "volume_id": "J2",
+ "section_id": "B192",
+ "headword_original": "peureuleng",
+ "headword_verified": "peureuleng",
+ "search_form": "peureuleng",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 154, baris 10; unit 151-160; kutipan mentah: peureuleng n perling, sj burung kecil,     arti juga, tetapi jarang): perkataan Visual check PDF halaman 154: lema \"peureuleng\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤيوريوليڠ",
+ "halaman": {
+  "mulai": 154.0,
+  "selesai": 154.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "peureuleng n perling, sj burung kecil,     arti juga, tetapi jarang): perkataan",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B187-0030",
+ "berkas": "p/paleh.json",
+ "volume_id": "J2",
+ "section_id": "B187",
+ "headword_original": "paleh",
+ "headword_verified": "paleh",
+ "search_form": "paleh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 109, baris 12; unit 101-110; kutipan mentah: paleh a sial, celaka, bernasib sial,        ngaja); -> balieng, palang-paleng, Visual check PDF halaman 109: lema \"paleh\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤاليه",
+ "halaman": {
+  "mulai": 109.0,
+  "selesai": 109.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "paleh a sial, celaka, bernasib sial,        ngaja); -> balieng, palang-paleng,",
+   "confidence": "low"
+  }
+ ]
+}

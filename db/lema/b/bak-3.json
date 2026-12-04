@@ -1,0 +1,251 @@
+{
+ "id": "J1-E-B-0068",
+ "berkas": "b/bak-3.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "3bak",
+ "headword_verified": "3bak",
+ "search_form": "bak",
+ "homonym_no": "3",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Printed definition: “kpd, menurut, sambil”. Full entry crosses from lower-left to the upper-right column of printed page50; continuation joined as one headword. Several OCR diacritics corrected against 600-dpi scan; faint dash in “ni — teumakôtji” remains uncertain. Staging. J1 PDF layout verification (layout_exact_or_normalized); source page 73.",
+ "jawi": "3باک",
+ "halaman": {
+  "mulai": "73",
+  "selesai": "73"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kpd, menurut, sambil",
+   "confidence": "high",
+   "contoh": [
+    {
+     "example_id": "J1-EX-B-0152",
+     "example_raw": "peujôk —",
+     "translation_raw": "menyerahkan kpd",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0153",
+     "example_raw": "peugah, kheun —",
+     "translation_raw": "mengatakan kpd",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0154",
+     "example_raw": "— lôn hana pèng",
+     "translation_raw": "pd saya tidak ada uang saya tidak mempunyai uang",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0155",
+     "example_raw": "— lôn sangka",
+     "translation_raw": "menurut sangkaan saya",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0156",
+     "example_raw": "peue na — jih, meung jih ureueng geuyue",
+     "translation_raw": "ada apa baginya, dia hanya orang yg disuruh (melakukan sesuatu)",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0157",
+     "example_raw": "— até, nyeum",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0158",
+     "example_raw": "— ingat lôn",
+     "translation_raw": "menurut hemat saya",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0159",
+     "example_raw": "— jijak nyan, meuteumèe sidroe ureueng",
+     "translation_raw": "ketika ia berjalan, bertemulah ia dng seseorang.",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0160",
+     "example_raw": "Bd dang lam, teungoh; di — (ni —)",
+     "translation_raw": "menunjukkan asalnya",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0161",
+     "example_raw": "areuta ni — ku",
+     "translation_raw": "havta yg berasal dr ayah",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0162",
+     "example_raw": "bloe ni —",
+     "translation_raw": "membeli dr",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0163",
+     "example_raw": "lakèe ni —",
+     "translation_raw": "meminta dr",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0164",
+     "example_raw": "Sikin nyan jicue ni gob",
+     "translation_raw": "pisau itu dicurinya dr seseorang",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0165",
+     "example_raw": "ni — teumakôtji",
+     "translation_raw": "krn takutnya",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0166",
+     "example_raw": "teuka di (bukan di —) Timu",
+     "translation_raw": "datang dr (daerah) Timru",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0167",
+     "example_raw": "gèt nyoe ni — nyan",
+     "translation_raw": "Ini lebih bagus dr itu",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0168",
+     "example_raw": "ni — udép bahle’ maté",
+     "translation_raw": "dp hidup biarlah mati",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0169",
+     "example_raw": "u —",
+     "translation_raw": "ke (utk nama tempat dipergunakan hanya u dan tidak untuk orang)",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0170",
+     "example_raw": "jak u — teungku",
+     "translation_raw": "pergi kpd teungku",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0171",
+     "example_raw": "jak u Pidie, u peukan",
+     "translation_raw": "pergi ke Pidie, ke pasar",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0172",
+     "example_raw": "publoe u —",
+     "translation_raw": "menjual kpd",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0173",
+     "example_raw": "peujôk u —",
+     "translation_raw": "menyerahkan kpd",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0174",
+     "example_raw": "peugah u —",
+     "translation_raw": "memberitahukan kpd",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0175",
+     "example_raw": "lakèe u —",
+     "translation_raw": "meminta kpd",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0176",
+     "example_raw": "lakèe ni —",
+     "translation_raw": "meminta pd",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0177",
+     "example_raw": "bloe —",
+     "translation_raw": "membeli pd",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0178",
+     "example_raw": "publoe —",
+     "translation_raw": "menjual kpd",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0179",
+     "example_raw": "lakèe —",
+     "translation_raw": "meminta pd.",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    }
+   ]
+  }
+ ]
+}

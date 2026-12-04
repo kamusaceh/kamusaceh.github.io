@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B183-0032",
+ "berkas": "m/murib-murid.json",
+ "volume_id": "J2",
+ "section_id": "B183",
+ "headword_original": "murib, murid",
+ "headword_verified": "murib, murid",
+ "search_form": "murib, murid",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 66, baris 23; unit 61-70; kutipan mentah: murib, murid n murid, pelajar, ma-        muka yg menyerupai muka bu- Visual check PDF halaman 66: lema \"murib, murid\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "موريب, موريد",
+ "halaman": {
+  "mulai": 66.0,
+  "selesai": 66.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "murib, murid n murid, pelajar, ma-        muka yg menyerupai muka bu-",
+   "confidence": "low"
+  }
+ ]
+}

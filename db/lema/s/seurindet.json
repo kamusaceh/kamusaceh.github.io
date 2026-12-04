@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B208-0047",
+ "berkas": "s/seurindet.json",
+ "volume_id": "J2",
+ "section_id": "B208",
+ "headword_original": "seurindét",
+ "headword_verified": "seurindét",
+ "search_form": "seurindét",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 318, baris 17; unit 311-320; kutipan mentah: seurindét, n srindet burung serindit: Visual check PDF halaman 318: lema \"seurindét\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيورينديت",
+ "halaman": {
+  "mulai": 318.0,
+  "selesai": 318.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "seurindét, n srindet burung serindit:",
+   "confidence": "low"
+  }
+ ]
+}

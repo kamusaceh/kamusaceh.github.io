@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0313",
+ "berkas": "d/dhok.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "dhok",
+ "headword_verified": "dhok",
+ "search_form": "dhok",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: dhok zz sj bangau yg berbulu belang-belang putih dan hidup di rawa-rawa dekat gunung -> eunggang POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 193.",
+ "jawi": "ضوک",
+ "halaman": {
+  "mulai": "193",
+  "selesai": "193"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sj bangau yg berbulu belang-belang putih dan hidup di rawa-rawa dekat gunung",
+   "confidence": "low"
+  }
+ ]
+}

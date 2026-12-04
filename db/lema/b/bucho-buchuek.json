@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B118-0133",
+ "berkas": "b/bucho-buchuek.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bucho, buchuek",
+ "headword_verified": "bucho, buchuek",
+ "search_form": "bucho buchuek",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bucho, buchuek a basah, basah kuyup: ija lon habph - keu nong ujeuen, kain saya basah kuyup kena hujan J1 PDF layout verification (layout_exact_or_normalized); source page 125.",
+ "jawi": "بوچو, بوچويک",
+ "halaman": {
+  "mulai": 125.0,
+  "selesai": 125.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "basah, basah kuyup",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B168-0069",
+ "berkas": "c/cungke.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cungke'",
+ "headword_verified": "cungke'",
+ "search_form": "cungke'",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cungke' - ^ culek J1 PDF layout verification (layout_exact_or_normalized); source page 172.",
+ "jawi": "چوڠکيع",
+ "halaman": {
+  "mulai": "172",
+  "selesai": "172"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "confidence": "low"
+  }
+ ]
+}

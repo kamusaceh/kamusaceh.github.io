@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B173-0036",
+ "berkas": "k/keumieng.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "keumieng",
+ "headword_verified": "keumieng",
+ "search_form": "keumieng",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 427, baris 30; kutipan mentah: keumieng -> keumeung J1 PDF layout verification (layout_exact_or_normalized); source page 427.",
+ "jawi": "کيومييڠ",
+ "halaman": {
+  "mulai": 427.0,
+  "selesai": 427.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "keumieng -> keumeung",
+   "confidence": "low"
+  }
+ ]
+}

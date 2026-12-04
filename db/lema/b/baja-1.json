@@ -1,0 +1,53 @@
+{
+ "id": "J1-E-B-0058",
+ "berkas": "b/baja-1.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "1baja",
+ "headword_verified": "1baja",
+ "search_form": "baja",
+ "homonym_no": "1",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Body headword 1baja; three collocations/examples transcribed from the scan. Staging. J1 PDF layout verification (manual_layout_review); source page 72.",
+ "jawi": "1باجا",
+ "halaman": {
+  "mulai": "72",
+  "selesai": "72"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "baja, sj bahan utk menghitamkan gigi",
+   "confidence": "high",
+   "contoh": [
+    {
+     "example_id": "J1-EX-B-0115",
+     "example_raw": "— bruek",
+     "translation_raw": "baja yg dibuat dr batok kelapa yg dibakar",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0116",
+     "example_raw": "— kléng",
+     "translation_raw": "baja buatan India",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0117",
+     "example_raw": "— moih",
+     "translation_raw": "zat hitam yg terdapat pd cumi-cumi",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B-0201",
+ "berkas": "b/beuna-kl.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "beuna kl",
+ "headword_verified": "beuna kl",
+ "search_form": "beuna kl",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Candidate otomatis dari raw OCR; belum dipisahkan sempurna dari kolom; perlu visual check; tidak final. J1 PDF layout verification (layout_exact_or_normalized); source page 97.",
+ "jawi": "بيونا کل",
+ "halaman": {
+  "mulai": "97",
+  "selesai": "97"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "beuna kl n benar, betul, jujur, hak,",
+   "definition_verified": "beuna kl n benar, betul, jujur, hak,",
+   "confidence": "low"
+  }
+ ]
+}

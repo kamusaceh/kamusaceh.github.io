@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B169-0155",
+ "berkas": "t/ton-geuten.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "ton, geuten",
+ "headword_verified": "ton, geuten",
+ "search_form": "ton, geuten",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 259, baris 37; kutipan mentah: ton, geuten a keriting, kisut: ikil      pijet), penakut spt ikan gabus atau J1 PDF layout verification (layout_exact_or_normalized); source page 259.",
+ "jawi": "تون, گيوتين",
+ "halaman": {
+  "mulai": 259.0,
+  "selesai": 259.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ton, geuten a keriting, kisut: ikil      pijet), penakut spt ikan gabus atau",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

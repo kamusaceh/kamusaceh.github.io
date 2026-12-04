@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B183-0028",
+ "berkas": "m/mupeuti.json",
+ "volume_id": "J2",
+ "section_id": "B183",
+ "headword_original": "'mupeuti",
+ "headword_verified": "'mupeuti",
+ "search_form": "'mupeuti",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 65, baris 20; unit 61-70; kutipan mentah: 'mupeuti n mufti, ahli hukum dan          uet keu tikoih, uroe jeuet keu tu- Visual check PDF halaman 65: lema \"'mupeuti\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "عموڤيوتي",
+ "halaman": {
+  "mulai": 65.0,
+  "selesai": 65.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "'mupeuti n mufti, ahli hukum dan          uet keu tikoih, uroe jeuet keu tu-",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B214-0029",
+ "berkas": "t/tandok.json",
+ "volume_id": "J2",
+ "section_id": "B214",
+ "headword_original": "tandok",
+ "headword_verified": "tandok",
+ "search_form": "tandok",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 380, baris 27; unit 371-380; kutipan mentah: tandok n sj ikan laut yg besar, tan-          biarkan menengadah; teumangah, Visual check PDF halaman 380: lema \"tandok\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تاندوک",
+ "halaman": {
+  "mulai": 380.0,
+  "selesai": 380.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tandok n sj ikan laut yg besar, tan-          biarkan menengadah; teumangah,",
+   "confidence": "low"
+  }
+ ]
+}

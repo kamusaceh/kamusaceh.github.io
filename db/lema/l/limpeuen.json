@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B175-0185",
+ "berkas": "l/limpeuen.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "limpeuen",
+ "headword_verified": "limpeuen",
+ "search_form": "limpeuen",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 568, baris 34; kutipan mentah: limpeuen n lipan, kelabang: - wfew-         kan, memendam rindu yang tidak J1 PDF layout verification (layout_exact_or_normalized); source page 568.",
+ "jawi": "ليمڤيوين",
+ "halaman": {
+  "mulai": 568.0,
+  "selesai": 568.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "limpeuen n lipan, kelabang: - wfew-         kan, memendam rindu yang tidak",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B183-0040",
+ "berkas": "m/museb.json",
+ "volume_id": "J2",
+ "section_id": "B183",
+ "headword_original": "muséb",
+ "headword_verified": "muséb",
+ "search_form": "muséb",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 67, baris 29; unit 61-70; kutipan mentah: muséb -> meuse'b Visual check PDF halaman 67: lema \"muséb\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "موسيب",
+ "halaman": {
+  "mulai": 67.0,
+  "selesai": 67.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "muséb -> meuse'b",
+   "confidence": "low"
+  }
+ ]
+}

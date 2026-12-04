@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B200-0018",
+ "berkas": "r/reuban.json",
+ "volume_id": "J2",
+ "section_id": "B200",
+ "headword_original": "2reuban",
+ "headword_verified": "2reuban",
+ "search_form": "2reuban",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 235, baris 21; unit 231-240; kutipan mentah: 2reuban n sj sangkar berkatup tempat           hana - teuka ureueng, orang da- Visual check PDF halaman 235: lema \"2reuban\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "2ريوبان",
+ "halaman": {
+  "mulai": 235.0,
+  "selesai": 235.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "2reuban n sj sangkar berkatup tempat           hana - teuka ureueng, orang da-",
+   "confidence": "low"
+  }
+ ]
+}

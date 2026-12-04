@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B179-0020",
+ "berkas": "m/masaalah.json",
+ "volume_id": "J2",
+ "section_id": "B179",
+ "headword_original": "masaalah",
+ "headword_verified": "masaalah",
+ "search_form": "masaalah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 24, baris 15; unit 21-30; kutipan mentah: masaalah n masalah, hal: - nyoe         ueng, nama pola dwi warna yg Visual check PDF halaman 24: lema \"masaalah\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ماساالاه",
+ "halaman": {
+  "mulai": 24.0,
+  "selesai": 24.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "masaalah n masalah, hal: - nyoe         ueng, nama pola dwi warna yg",
+   "confidence": "low"
+  }
+ ]
+}

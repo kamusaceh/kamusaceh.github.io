@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-A-0255",
+ "berkas": "a/angkatan.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "Angkatan",
+ "headword_verified": "Angkatan",
+ "search_form": "angkatan",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 52.",
+ "jawi": "اڠکاتان",
+ "halaman": {
+  "mulai": "52",
+  "selesai": "52"
+ },
+ "makna": [
+  {
+   "definition_raw": "angkatan, tentara, pengikut, peserta: jimalee keu peukayan, jitakot keu- (pb), disegani krn berpakaian rapi, ditakuti krn armada yang kuat; meu—, mempunyai angkatan",
+   "confidence": "medium"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B183-0030",
+ "berkas": "m/meureuet.json",
+ "volume_id": "J2",
+ "section_id": "B183",
+ "headword_original": "meureuet",
+ "headword_verified": "meureuet",
+ "search_form": "meureuet",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 66, baris 13; unit 61-70; kutipan mentah: meureuet n murad, kehendak, mak-          geutah-, menyerupai getah kelor Visual check PDF halaman 66: lema \"meureuet\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ميوريويت",
+ "halaman": {
+  "mulai": 66.0,
+  "selesai": 66.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "meureuet n murad, kehendak, mak-          geutah-, menyerupai getah kelor",
+   "confidence": "low"
+  }
+ ]
+}

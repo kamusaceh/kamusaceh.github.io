@@ -1,0 +1,68 @@
+{
+ "id": "J1-E-B-0018",
+ "berkas": "b/badai.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "badai",
+ "headword_verified": "badai",
+ "search_form": "badai",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Entry spans PDF 69–70. Its final “kegi-” joins PDF 70 body “atan ini” as kegiatan ini; the running head is not body text. J1 PDF layout verification (layout_exact_or_normalized); source page 69.",
+ "jawi": "باداي",
+ "halaman": {
+  "mulai": "69",
+  "selesai": "70"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "badal, pengganti;",
+   "confidence": "high",
+   "contoh": [
+    {
+     "example_id": "J1-EX-B-0034",
+     "example_raw": "lôn hana meuteumeung jak, ka lôn bri —",
+     "translation_raw": "saya tak dapat pergi, saya telah memberikan seorang penggantinya",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0035",
+     "example_raw": "meu —",
+     "translation_raw": "mempunyai pengganti",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0036",
+     "example_raw": "geujak keudroe pi h’an, mu — pi h’an",
+     "translation_raw": "ia sendiri tidak pergi, penggantinya pun tidak ditunjukkannya",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0037",
+     "example_raw": "pu —",
+     "translation_raw": "menunjuk pengganti",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0038",
+     "example_raw": "lôn lonpu — gobnyan bak buet nyoe",
+     "translation_raw": "saya menunjuk dia sbg pengganti saya dl kegiatan ini",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B186-0007",
+ "berkas": "n/nyue-nyhue.json",
+ "volume_id": "J2",
+ "section_id": "B186",
+ "headword_original": "nyue,nyhue",
+ "headword_verified": "nyue,nyhue",
+ "search_form": "nyue,nyhue",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 93, baris 5; unit 91-100; kutipan mentah: nyue,nyhue v mengunjurkan, menge-          meu -, melakukan nyulo; me- Visual check PDF halaman 93: lema \"nyue,nyhue\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڽوي,ڽهوي",
+ "halaman": {
+  "mulai": 93.0,
+  "selesai": 93.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "nyue,nyhue v mengunjurkan, menge-          meu -, melakukan nyulo; me-",
+   "confidence": "low"
+  }
+ ]
+}

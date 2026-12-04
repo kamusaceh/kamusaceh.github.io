@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B175-0043",
+ "berkas": "l/laya.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "laya",
+ "headword_verified": "laya",
+ "search_form": "laya",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 533, baris 22; kutipan mentah: laya v mulai menganyam, pekerjaan             rik kertas); kleueng ji - bak teum- J1 PDF layout verification (layout_exact_or_normalized); source page 533.",
+ "jawi": "لايا",
+ "halaman": {
+  "mulai": 533.0,
+  "selesai": 533.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "laya v mulai menganyam, pekerjaan             rik kertas); kleueng ji - bak teum-",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

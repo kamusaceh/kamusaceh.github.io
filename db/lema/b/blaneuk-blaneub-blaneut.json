@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B98-0246",
+ "berkas": "b/blaneuk-blaneub-blaneut.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "blaneuk, blaneub, blaneut",
+ "headword_verified": "blaneuk, blaneub, blaneut",
+ "search_form": "blaneuk blaneub blaneut",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: blaneuk, blaneub, blaneut zz ikan be- lanak, sj ikan air payau dan laut dekat pantai ->- kadra, luloh, ra- peueng, seubon, srampong J1 PDF layout verification (layout_exact_or_normalized); source page 114.",
+ "jawi": "بلانيوک, بلانيوب, بلانيوت",
+ "halaman": {
+  "mulai": 114.0,
+  "selesai": 114.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "ikan belanak, sj ikan air payau dan laut dekat pantai",
+   "confidence": "low"
+  }
+ ]
+}

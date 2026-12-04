@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B98-0112",
+ "berkas": "b/bibeueh-3.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bibeueh",
+ "headword_verified": "bibeueh",
+ "search_form": "bibeueh",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bibeueh a merdeka, bebas: J1 PDF layout verification (layout_exact_or_normalized); source page 104.",
+ "jawi": "بيبيويه",
+ "halaman": {
+  "mulai": 104.0,
+  "selesai": 104.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "merdeka, bebas: pu-, memberikan kemerdekaan; nang- groe nyoe kupu- barang jan ma- sa, negeri ini kunyatakan bebas sepanjang masa",
+   "confidence": "low"
+  }
+ ]
+}

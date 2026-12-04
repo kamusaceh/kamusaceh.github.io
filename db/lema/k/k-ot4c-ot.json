@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B173-0179",
+ "berkas": "k/k-ot4c-ot.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "k'ot4c'ot",
+ "headword_verified": "k'ot4c'ot",
+ "search_form": "k'ot4c'ot",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 470, baris 8; kutipan mentah: k'ot4c'ot zz suara ayam betina yg se- J1 PDF layout verification (layout_exact_or_normalized); source page 470.",
+ "jawi": "کعوت4چعوت",
+ "halaman": {
+  "mulai": 470.0,
+  "selesai": 470.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "k'ot4c'ot zz suara ayam betina yg se-",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B187-0027",
+ "berkas": "p/palawan.json",
+ "volume_id": "J2",
+ "section_id": "B187",
+ "headword_original": "palawan",
+ "headword_verified": "palawan",
+ "search_form": "palawan",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 109, baris 2; unit 101-110; kutipan mentah: palawan -> pahlawan. Visual check PDF halaman 109: lema \"palawan\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤالاوان",
+ "halaman": {
+  "mulai": 109.0,
+  "selesai": 109.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "palawan -> pahlawan.",
+   "confidence": "low"
+  }
+ ]
+}

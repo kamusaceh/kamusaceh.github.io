@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B171-0120",
+ "berkas": "j/jeueb-jeuebieueb.json",
+ "volume_id": "J1",
+ "section_id": "B171",
+ "headword_original": "jeueb, jeuebieueb",
+ "headword_verified": "jeueb, jeuebieueb",
+ "search_form": "jeueb, jeuebieueb",
+ "part_of_speech": "adv",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 359, baris 34; kutipan mentah: jeueb, jeuebieueb adv tiap-tiap, sa- J1 PDF layout verification (layout_exact_or_normalized); source page 359.",
+ "jawi": "جيويب, جيويبييويب",
+ "halaman": {
+  "mulai": 359.0,
+  "selesai": 359.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "jeueb, jeuebieueb adv tiap-tiap, sa-",
+   "label": "adv",
+   "confidence": "low"
+  }
+ ]
+}

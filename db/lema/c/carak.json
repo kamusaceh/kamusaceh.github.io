@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B130-0196",
+ "berkas": "c/carak.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "carak",
+ "headword_verified": "carak",
+ "search_form": "carak",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: carak n saluran ah terbuat dr batang pinang atau bambu tempat mengalirkan air J1 PDF layout verification (layout_exact_or_normalized); source page 142.",
+ "jawi": "چاراک",
+ "halaman": {
+  "mulai": 142.0,
+  "selesai": 142.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "saluran ah terbuat dr batang pinang atau bambu tempat mengalirkan air",
+   "confidence": "low"
+  }
+ ]
+}

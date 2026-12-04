@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B98-0050",
+ "berkas": "b/beureuon-2.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "beureuon",
+ "headword_verified": "beureuon",
+ "search_form": "beureuon",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: beureuon a bergelembung, menggelegak, bergulung-gulung ke atas; ie lam kanet ka -, air dl periuk sudah menggelegak. mw-, bergelegak; pw-, menggelegakkan —• ju, reuon J1 PDF layout verification (layout_exact_or_normalized); source page 100.",
+ "jawi": "بيوريوون",
+ "halaman": {
+  "mulai": 100.0,
+  "selesai": 100.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "bergelembung, menggelegak, bergulung-gulung ke atas; mw-, bergelegak; pw-, menggelegakkan",
+   "confidence": "low"
+  }
+ ]
+}

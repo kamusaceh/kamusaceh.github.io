@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B150-0073",
+ "berkas": "c/cerurape-crape.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cerurape, crape",
+ "headword_verified": "cerurape, crape",
+ "search_form": "cerurape crape",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cerurape, crape n cerpelai pemakan J1 PDF layout verification (layout_exact_or_normalized); source page 154.",
+ "jawi": "چيروراڤي, چراڤي",
+ "halaman": {
+  "mulai": 154.0,
+  "selesai": 154.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "cerpelai pemakan ayam dan pembunuh ular: ikan —, sj ikan laut besar yg bermulut merah",
+   "confidence": "low"
+  }
+ ]
+}

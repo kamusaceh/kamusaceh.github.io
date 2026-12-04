@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B205-0033",
+ "berkas": "s/sambinoe.json",
+ "volume_id": "J2",
+ "section_id": "B205",
+ "headword_original": "sambinoe",
+ "headword_verified": "sambinoe",
+ "search_form": "sambinoe",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 285, baris 21; unit 281-290; kutipan mentah: sambinoe a jelita, cantik, molek, ma- Visual check PDF halaman 285: lema \"sambinoe\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سامبينوي",
+ "halaman": {
+  "mulai": 285.0,
+  "selesai": 285.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sambinoe a jelita, cantik, molek, ma-",
+   "confidence": "low"
+  }
+ ]
+}

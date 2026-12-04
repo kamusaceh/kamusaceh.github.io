@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B169-0061",
+ "berkas": "g/gandai-handai.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "gandai, handai",
+ "headword_verified": "gandai, handai",
+ "search_form": "gandai, handai",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 238, baris 7; kutipan mentah: gandai, handai a sutera: - swfra,         Bd.busu J1 PDF layout verification (layout_exact_or_normalized); source page 238.",
+ "jawi": "گانداي, هانداي",
+ "halaman": {
+  "mulai": 238.0,
+  "selesai": 238.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "gandai, handai a sutera: - swfra,         Bd.busu",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

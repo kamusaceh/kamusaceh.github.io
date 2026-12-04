@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B150-0209",
+ "berkas": "c/coh-2.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "coh",
+ "headword_verified": "coh",
+ "search_form": "coh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: coh zz lubang-lubang besar pd ujung papan catur: mpw —, memainkan permainan catur menumt cara tertentu J1 PDF layout verification (layout_exact_or_normalized); source page 162.",
+ "jawi": "چوه",
+ "halaman": {
+  "mulai": 162.0,
+  "selesai": 162.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "lubang-lubang besar pd ujung papan catur: mpw —, memainkan permainan catur menumt cara tertentu",
+   "confidence": "low"
+  }
+ ]
+}

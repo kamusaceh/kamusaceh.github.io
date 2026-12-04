@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B169-0149",
+ "berkas": "k/keupoh.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "keupoh",
+ "headword_verified": "keupoh",
+ "search_form": "keupoh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 258, baris 34; kutipan mentah: keupoh zz kandang yg terbuat dr     geuriwat -y griwat J1 PDF layout verification (layout_exact_or_normalized); source page 258.",
+ "jawi": "کيوڤوه",
+ "halaman": {
+  "mulai": 258.0,
+  "selesai": 258.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "keupoh zz kandang yg terbuat dr     geuriwat -y griwat",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B172-0108",
+ "berkas": "k/kanji.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "kanji",
+ "headword_verified": "kanji",
+ "search_form": "kanji",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 398, baris 4; kutipan mentah: kanji zz bubur tepung (biasanya          utk arwah orang-orang yg telah J1 PDF layout verification (layout_exact_or_normalized); source page 398.",
+ "jawi": "کانجي",
+ "halaman": {
+  "mulai": 398.0,
+  "selesai": 398.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kanji zz bubur tepung (biasanya          utk arwah orang-orang yg telah",
+   "confidence": "low"
+  }
+ ]
+}

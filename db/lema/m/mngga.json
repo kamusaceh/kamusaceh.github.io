@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B203-0039",
+ "berkas": "m/mngga.json",
+ "volume_id": "J2",
+ "section_id": "B203",
+ "headword_original": "2mngga",
+ "headword_verified": "2mngga",
+ "search_form": "2mngga",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 270, baris 33; unit 261-270; kutipan mentah: 2mngga n rongga,rumah di atas pung-            dah papa.peu-, membuat sehingga Visual check PDF halaman 270: lema \"2mngga\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "2مڠگا",
+ "halaman": {
+  "mulai": 270.0,
+  "selesai": 270.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "2mngga n rongga,rumah di atas pung-            dah papa.peu-, membuat sehingga",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B172-0030",
+ "berkas": "j/jumbeng.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "jumbeng",
+ "headword_verified": "jumbeng",
+ "search_form": "jumbeng",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 377, baris 24; kutipan mentah: jumbeng n sj binatang dl dongeng yg              (ki) cenderung: kajie nyan - ate- J1 PDF layout verification (layout_exact_or_normalized); source page 377.",
+ "jawi": "جومبيڠ",
+ "halaman": {
+  "mulai": 377.0,
+  "selesai": 377.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "jumbeng n sj binatang dl dongeng yg              (ki) cenderung: kajie nyan - ate-",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

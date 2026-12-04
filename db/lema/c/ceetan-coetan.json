@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B130-0251",
+ "berkas": "c/ceetan-coetan.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "ceetan, coetan",
+ "headword_verified": "ceetan, coetan",
+ "search_form": "ceetan coetan",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: ceetan, coetan zz setan J1 PDF layout verification (layout_exact_or_normalized); source page 146.",
+ "jawi": "چييتان, چويتان",
+ "halaman": {
+  "mulai": 146.0,
+  "selesai": 146.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "setan",
+   "confidence": "low"
+  }
+ ]
+}

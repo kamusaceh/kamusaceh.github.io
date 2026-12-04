@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B225-0028",
+ "berkas": "u/unoih-unoh.json",
+ "volume_id": "J2",
+ "section_id": "B225",
+ "headword_original": "unoih, unoh",
+ "headword_verified": "unoih, unoh",
+ "search_form": "unoih, unoh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 490, baris 23; unit 481-490; kutipan mentah: unoih, unoh n Yunus, nama laki-              nang atau tali yg telah dipintal Visual check PDF halaman 490: lema \"unoih, unoh\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ونويه, ونوه",
+ "halaman": {
+  "mulai": 490.0,
+  "selesai": 490.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "unoih, unoh n Yunus, nama laki-              nang atau tali yg telah dipintal",
+   "confidence": "low"
+  }
+ ]
+}

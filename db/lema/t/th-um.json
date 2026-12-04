@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B219-0011",
+ "berkas": "t/th-um.json",
+ "volume_id": "J2",
+ "section_id": "B219",
+ "headword_original": "th'um",
+ "headword_verified": "th'um",
+ "search_form": "th'um",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 425, baris 9; unit 421-430; kutipan mentah: th'um -> turn, t'am-fum Visual check PDF halaman 425: lema \"th'um\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تعوم",
+ "halaman": {
+  "mulai": 425.0,
+  "selesai": 425.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "th'um -> turn, t'am-fum",
+   "confidence": "low"
+  }
+ ]
+}

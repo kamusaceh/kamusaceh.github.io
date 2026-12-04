@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B172-0031",
+ "berkas": "j/jumoh.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "jumoh",
+ "headword_verified": "jumoh",
+ "search_form": "jumoh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 377, baris 30; kutipan mentah: jumoh zz moncong, mulut: - bui,                jeu-heut, Lagi pula ia cendemng J1 PDF layout verification (layout_exact_or_normalized); source page 377.",
+ "jawi": "جوموه",
+ "halaman": {
+  "mulai": 377.0,
+  "selesai": 377.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "jumoh zz moncong, mulut: - bui,                jeu-heut, Lagi pula ia cendemng",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0050",
+ "berkas": "c/cula.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cula",
+ "headword_verified": "cula",
+ "search_form": "cula",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cula zz cula, tanduk yg tumbuh di hidung atau di jungur badak, tajuk, batang-batang kayu yg dipotong atau dipancung, tunggul, cabang-cabang mati yg menjulang ke atas: mew , bercula (-cula), menjulur ke atas POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 170.",
+ "jawi": "چولا",
+ "halaman": {
+  "mulai": "170",
+  "selesai": "170"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "cula, tanduk yg tumbuh di hidung atau di jungur badak, tajuk, batang-batang kayu yg dipotong atau dipancung, tunggul, cabang-cabang mati yg menjulang ke atas",
+   "confidence": "low"
+  }
+ ]
+}

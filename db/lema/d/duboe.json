@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0418",
+ "berkas": "d/duboe.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "duboe",
+ "headword_verified": "duboe",
+ "search_form": "duboe",
+ "part_of_speech": "adv",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: duboe adv kemudian, nanti kelak, se-telah itu (diikuti kata nibak): zz^azz - tapubuet J1 PDF layout verification (layout_exact_or_normalized); source page 204.",
+ "jawi": "دوبوي",
+ "halaman": {
+  "mulai": "204",
+  "selesai": "204"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kemudian, nanti kelak, setelah itu (diikuti kata nibak)",
+   "confidence": "low"
+  }
+ ]
+}

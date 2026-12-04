@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B-0041",
+ "berkas": "b/bagok.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "1bagok",
+ "headword_verified": "1bagok",
+ "search_form": "bagok",
+ "homonym_no": "1",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Homonim pertama; teks contoh-keterangan disimpan utuh dalam definisi karena tidak ada gloss Aceh–Indonesia terpisah yang jelas. Berakhir sebelum 2lagok. Tetap staging. J1 PDF layout verification (manual_layout_review); source page 71.",
+ "jawi": "1باگوک",
+ "halaman": {
+  "mulai": "71",
+  "selesai": "71"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "eungkot —, sj ikan laut yg lebih besar dr ikan lele",
+   "confidence": "high"
+  }
+ ]
+}

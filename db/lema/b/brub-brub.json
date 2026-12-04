@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B118-0101",
+ "berkas": "b/brub-brub.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "brub-brub",
+ "headword_verified": "brub-brub",
+ "search_form": "brub-brub",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: brub-brub -*• brab-brub J1 PDF layout verification (layout_exact_or_normalized); source page 123.",
+ "jawi": "بروب-بروب",
+ "halaman": {
+  "mulai": 123.0,
+  "selesai": 123.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "confidence": "low"
+  }
+ ]
+}

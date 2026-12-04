@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B169-0081",
+ "berkas": "g/garam.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "garam",
+ "headword_verified": "garam",
+ "search_form": "garam",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 241, baris 36; kutipan mentah: garam n garam: pajoh asam - gob,           sekah, garuklah sebentar; - ok, J1 PDF layout verification (layout_exact_or_normalized); source page 241.",
+ "jawi": "گارام",
+ "halaman": {
+  "mulai": 241.0,
+  "selesai": 241.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "garam n garam: pajoh asam - gob,           sekah, garuklah sebentar; - ok,",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

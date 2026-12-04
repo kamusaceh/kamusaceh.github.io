@@ -1,0 +1,28 @@
+{
+ "id": "J1-E-B-0243",
+ "berkas": "b/beuna-1.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "1beuna",
+ "headword_verified": "1beuna",
+ "search_form": "1beuna",
+ "homonym_no": "1",
+ "part_of_speech": "kl n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Visual PDF97 dikonfirmasi; contoh belum dipisah; tetap staging. J1 PDF layout verification (manual_layout_review); source page 97.",
+ "jawi": "1بيونا",
+ "halaman": {
+  "mulai": "97",
+  "selesai": "97"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "benar, betul, jujur, hak, lurus",
+   "definition_verified": "benar, betul, jujur, hak, lurus",
+   "confidence": "high"
+  }
+ ]
+}

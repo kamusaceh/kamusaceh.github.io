@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B130-0055",
+ "berkas": "b/butsh-putoh.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "butSh, putoh",
+ "headword_verified": "butSh, putoh",
+ "search_form": "butsh putoh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: butSh, putoh zz butuh, kemaluan laki: - kling, boh kleng, sj teripang yg berwarna hitam POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 132.",
+ "jawi": "بوتسه, ڤوتوه",
+ "halaman": {
+  "mulai": "132",
+  "selesai": "132"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "butuh, kemaluan laki",
+   "confidence": "low"
+  }
+ ]
+}

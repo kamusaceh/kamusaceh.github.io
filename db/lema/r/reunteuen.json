@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B201-0015",
+ "berkas": "r/reunteuen.json",
+ "volume_id": "J2",
+ "section_id": "B201",
+ "headword_original": "reunteuen",
+ "headword_verified": "reunteuen",
+ "search_form": "reunteuen",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 244, baris 16; unit 241-250; kutipan mentah: reunteuen v menghalangi, mengham-          meu- sare, Ia memaki terus-me- Visual check PDF halaman 244: lema \"reunteuen\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ريونتيوين",
+ "halaman": {
+  "mulai": 244.0,
+  "selesai": 244.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "reunteuen v menghalangi, mengham-          meu- sare, Ia memaki terus-me-",
+   "confidence": "low"
+  }
+ ]
+}

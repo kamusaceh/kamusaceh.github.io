@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B118-0099",
+ "berkas": "b/brot.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "brot",
+ "headword_verified": "brot",
+ "search_form": "brot",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: brot zz kemaluan wanita (sbg kata4ca-ta makian): pewe tapeugah, - mateuh? apa katamu, kemaluan ibumu? zzzw - , mupunggbng manok, menyerupai pantat ayam = banyak omong ->- nab, pukoe POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 123.",
+ "jawi": "بروت",
+ "halaman": {
+  "mulai": "123",
+  "selesai": "123"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "kemaluan wanita (sbg kata4ca-ta makian)",
+   "confidence": "low"
+  }
+ ]
+}

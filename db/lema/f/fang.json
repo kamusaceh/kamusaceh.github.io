@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B214-0031",
+ "berkas": "f/fang.json",
+ "volume_id": "J2",
+ "section_id": "B214",
+ "headword_original": "fang",
+ "headword_verified": "fang",
+ "search_form": "fang",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 380, baris 30; unit 371-380; kutipan mentah: fang n tiruan bunyi, dentang: meu-,           tengadah di situ Visual check PDF halaman 380: lema \"fang\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "فاڠ",
+ "halaman": {
+  "mulai": 380.0,
+  "selesai": 380.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "fang n tiruan bunyi, dentang: meu-,           tengadah di situ",
+   "confidence": "low"
+  }
+ ]
+}

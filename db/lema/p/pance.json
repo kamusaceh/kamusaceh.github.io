@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B188-0008",
+ "berkas": "p/pance.json",
+ "volume_id": "J2",
+ "section_id": "B188",
+ "headword_original": "pance",
+ "headword_verified": "pance",
+ "search_form": "pance",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 113, baris 15; unit 111-120; kutipan mentah: pance v lancit, sembur, semprot, —       atap penyerang' dan perlindungan Visual check PDF halaman 113: lema \"pance\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤانچي",
+ "halaman": {
+  "mulai": 113.0,
+  "selesai": 113.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pance v lancit, sembur, semprot, —       atap penyerang' dan perlindungan",
+   "confidence": "low"
+  }
+ ]
+}

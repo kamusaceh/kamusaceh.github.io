@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B174-0098",
+ "berkas": "k/kuru-et-e-meukure-et-e.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "kuru'et'e, meukure'et'e",
+ "headword_verified": "kuru'et'e, meukure'et'e",
+ "search_form": "kuru'et'e, meukure'et'e",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 498, baris 27; kutipan mentah: kuru'et'e, meukure'et'e a penuh ber-        bunyikan; few - , sembunyi-sem- J1 PDF layout verification (layout_exact_or_normalized); source page 498.",
+ "jawi": "کوروعيتعي, ميوکوريعيتعي",
+ "halaman": {
+  "mulai": 498.0,
+  "selesai": 498.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kuru'et'e, meukure'et'e a penuh ber-        bunyikan; few - , sembunyi-sem-",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

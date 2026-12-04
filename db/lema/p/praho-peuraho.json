@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B195-0006",
+ "berkas": "p/praho-peuraho.json",
+ "volume_id": "J2",
+ "section_id": "B195",
+ "headword_original": "prahÔ, peuraho",
+ "headword_verified": "prahÔ, peuraho",
+ "search_form": "prahô, peuraho",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 182, baris 26; unit 181-190; kutipan mentah: prahÔ, peuraho n perahu, kendara-            pr'ak. Bd prak-prik, pr'ak-pr'ok Visual check PDF halaman 182: lema \"prahÔ, peuraho\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤراهو, ڤيوراهو",
+ "halaman": {
+  "mulai": 182.0,
+  "selesai": 182.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "prahÔ, peuraho n perahu, kendara-            pr'ak. Bd prak-prik, pr'ak-pr'ok",
+   "confidence": "low"
+  }
+ ]
+}

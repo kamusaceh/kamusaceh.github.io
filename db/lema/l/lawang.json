@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B175-0037",
+ "berkas": "l/lawang.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "lawang",
+ "headword_verified": "lawang",
+ "search_form": "lawang",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 532, baris 5; kutipan mentah: lawang zz bak lawang batang cengkeh,       banyak. meu-, berbekas; Zzwef si J1 PDF layout verification (layout_exact_or_normalized); source page 532.",
+ "jawi": "لاواڠ",
+ "halaman": {
+  "mulai": 532.0,
+  "selesai": 532.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lawang zz bak lawang batang cengkeh,       banyak. meu-, berbekas; Zzwef si",
+   "confidence": "low"
+  }
+ ]
+}

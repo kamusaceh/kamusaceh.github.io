@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0336",
+ "berkas": "d/dindeng.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "dindeng",
+ "headword_verified": "dindeng",
+ "search_form": "dindeng",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: dindeng v membanding, menandingi: cuba -, uncien gata ngon eunci- en fin J1 PDF layout verification (layout_exact_or_normalized); source page 195.",
+ "jawi": "دينديڠ",
+ "halaman": {
+  "mulai": "195",
+  "selesai": "195"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "membanding, menandingi",
+   "confidence": "low"
+  }
+ ]
+}

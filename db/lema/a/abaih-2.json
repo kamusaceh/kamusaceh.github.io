@@ -1,0 +1,37 @@
+{
+ "id": "J1-E-A-0007",
+ "berkas": "a/abaih-2.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "abaih",
+ "headword_verified": "abaih",
+ "search_form": "abaih",
+ "homonym_no": 2,
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "homonim nomor 2",
+ "jawi": "ابايه",
+ "halaman": {
+  "mulai": "24",
+  "selesai": "24"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "memarang miring dari atas ke bawah; mengarahkan; menyindir; menetak atau menakik",
+   "definition_verified": "memarang miring dari atas ke bawah; mengarahkan; menyindir; menetak atau menakik",
+   "confidence": "high"
+  }
+ ],
+ "catatan_entri": [
+  {
+   "note_id": "J1-NOTE-A-0002",
+   "note_type": "homonym",
+   "note_text": "²abaih dipisahkan dari ¹abaih sesuai nomor tercetak.",
+   "author": "Manus",
+   "status": "verified"
+  }
+ ]
+}

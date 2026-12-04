@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B130-0070",
+ "berkas": "s/sabanda.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "sabanda",
+ "headword_verified": "sabanda",
+ "search_form": "sabanda",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: sabanda -*• sabanda J1 PDF layout verification (layout_exact_or_normalized); source page 134.",
+ "jawi": "ساباندا",
+ "halaman": {
+  "mulai": 134.0,
+  "selesai": 134.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "confidence": "low"
+  }
+ ]
+}

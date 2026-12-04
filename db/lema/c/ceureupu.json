@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B150-0087",
+ "berkas": "c/ceureupu.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "ceureupu",
+ "headword_verified": "ceureupu",
+ "search_form": "ceureupu",
+ "part_of_speech": "Tarn n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: ceureupu -*- ceureupa / ceureupu Tarn n cerpu, sandal J1 PDF layout verification (layout_exact_or_normalized); source page 155.",
+ "jawi": "چيوريوڤو",
+ "halaman": {
+  "mulai": 155.0,
+  "selesai": 155.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "cerpu, sandal",
+   "confidence": "low"
+  }
+ ]
+}

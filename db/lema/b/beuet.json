@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B-0180",
+ "berkas": "b/beuet.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "beuet",
+ "headword_verified": "beuet",
+ "search_form": "beuet",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Candidate otomatis dari raw OCR; belum dipisahkan sempurna dari kolom; perlu visual check; tidak final. J1 PDF layout verification (layout_exact_or_normalized); source page 94.",
+ "jawi": "بيويت",
+ "halaman": {
+  "mulai": "94",
+  "selesai": "94"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "beuet v membaca, membaca dng              kan kpd seorang anak yg men-",
+   "definition_verified": "beuet v membaca, membaca dng              kan kpd seorang anak yg men-",
+   "confidence": "low"
+  }
+ ]
+}

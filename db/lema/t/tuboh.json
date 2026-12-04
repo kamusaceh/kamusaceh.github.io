@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B221-0023",
+ "berkas": "t/tuboh.json",
+ "volume_id": "J2",
+ "section_id": "B221",
+ "headword_original": "tuboh",
+ "headword_verified": "tuboh",
+ "search_form": "tuboh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 449, baris 25; unit 441-450; kutipan mentah: tuboh n tubuh, badan: phui -, hrf)         tonggeu ban tiong, lam keunurong Visual check PDF halaman 449: lema \"tuboh\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "توبوه",
+ "halaman": {
+  "mulai": 449.0,
+  "selesai": 449.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tuboh n tubuh, badan: phui -, hrf)         tonggeu ban tiong, lam keunurong",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B198-0024",
+ "berkas": "r/ramaih-ramah.json",
+ "volume_id": "J2",
+ "section_id": "B198",
+ "headword_original": "ramaih, ramah",
+ "headword_verified": "ramaih, ramah",
+ "search_form": "ramaih, ramah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 215, baris 28; unit 211-220; kutipan mentah: ramaih, ramah v remas, pijit, mere-         sebentar di sini dan sebentar di Visual check PDF halaman 215: lema \"ramaih, ramah\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "رامايه, راماه",
+ "halaman": {
+  "mulai": 215.0,
+  "selesai": 215.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ramaih, ramah v remas, pijit, mere-         sebentar di sini dan sebentar di",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "id": "J1-E-A-0162",
+ "berkas": "a/aleue.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "aleue",
+ "headword_verified": "aleue",
+ "search_form": "aleue",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 41.",
+ "jawi": "اليوي",
+ "halaman": {
+  "mulai": "41",
+  "selesai": "41"
+ },
+ "makna": [
+  {
+   "definition_raw": "lantai",
+   "confidence": "high",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0085",
+     "example_raw": "- papeuen; - trieng; lakoe -",
+     "translation_raw": "lantai papan; lantai bambu; yi bambu besar yg melintang yg dikepit oleh belahan-belahan bambu",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    }
+   ]
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P041-001",
+   "target_text": "geutieb",
+   "relation": "see",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 41; target belum dicocokkan."
+  }
+ ]
+}

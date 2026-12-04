@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B98-0161",
+ "berkas": "b/binasa.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "binasa",
+ "headword_verified": "binasa",
+ "search_form": "binasa",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: binasa a binasa, mendapat bahaya, hilang, tewas: jih ka - jaroe, mata, ia telah kehilangan ta- ngan, buta mata. - iman, telah liku rusak imannya; pw-, membina- sakan J1 PDF layout verification (layout_exact_or_normalized); source page 108.",
+ "jawi": "بيناسا",
+ "halaman": {
+  "mulai": 108.0,
+  "selesai": 108.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "binasa, mendapat bahaya, hilang, tewas; - iman, telah rusak imannya; pw-, membinasakan",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B196-0013",
+ "berkas": "p/puja.json",
+ "volume_id": "J2",
+ "section_id": "B196",
+ "headword_original": "puja",
+ "headword_verified": "puja",
+ "search_form": "puja",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 192, baris 40; unit 191-200; kutipan mentah: puja n memuja, memanterai, meng-             ikan di laut; sampan -, lancang Visual check PDF halaman 192: lema \"puja\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤوجا",
+ "halaman": {
+  "mulai": 192.0,
+  "selesai": 192.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "puja n memuja, memanterai, meng-             ikan di laut; sampan -, lancang",
+   "confidence": "low"
+  }
+ ]
+}

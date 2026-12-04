@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B227-0013",
+ "berkas": "w/wakeueh.json",
+ "volume_id": "J2",
+ "section_id": "B227",
+ "headword_original": "wakeueh",
+ "headword_verified": "wakeueh",
+ "search_form": "wakeueh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 506, baris 38; unit 501-510; kutipan mentah: wakeueh n wakaf, anugerah, tidak wakila-» waki Visual check PDF halaman 506: lema \"wakeueh\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "واکيويه",
+ "halaman": {
+  "mulai": 506.0,
+  "selesai": 506.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "wakeueh n wakaf, anugerah, tidak wakila-» waki",
+   "confidence": "low"
+  }
+ ]
+}

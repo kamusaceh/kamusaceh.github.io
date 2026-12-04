@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B207-0016",
+ "berkas": "s/seugeudo.json",
+ "volume_id": "J2",
+ "section_id": "B207",
+ "headword_original": "seugeudô",
+ "headword_verified": "seugeudô",
+ "search_form": "seugeudô",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 302, baris 37; unit 301-310; kutipan mentah: seugeudô —> sigeudeu Visual check PDF halaman 302: lema \"seugeudô\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيوگيودو",
+ "halaman": {
+  "mulai": 302.0,
+  "selesai": 302.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "seugeudô —> sigeudeu",
+   "confidence": "low"
+  }
+ ]
+}

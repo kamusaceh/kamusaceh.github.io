@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B185-0003",
+ "berkas": "n/ngeudeh.json",
+ "volume_id": "J2",
+ "section_id": "B185",
+ "headword_original": "ngeudéh",
+ "headword_verified": "ngeudéh",
+ "search_form": "ngeudéh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 81, baris 35; unit 81-90; kutipan mentah: ngeudéh a takut (dl hik) ; Bd ngeuri.      tidak tahu uarganya.pew - , mem- Visual check PDF halaman 81: lema \"ngeudéh\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڠيوديه",
+ "halaman": {
+  "mulai": 81.0,
+  "selesai": 81.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ngeudéh a takut (dl hik) ; Bd ngeuri.      tidak tahu uarganya.pew - , mem-",
+   "confidence": "low"
+  }
+ ]
+}

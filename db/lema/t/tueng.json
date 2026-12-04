@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B221-0026",
+ "berkas": "t/tueng.json",
+ "volume_id": "J2",
+ "section_id": "B221",
+ "headword_original": "tueng",
+ "headword_verified": "tueng",
+ "search_form": "tueng",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 450, baris 36; unit 441-450; kutipan mentah: tueng v mengambil, merebut, (ump             saya, saya mau menerimanya, (di- Visual check PDF halaman 450: lema \"tueng\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تويڠ",
+ "halaman": {
+  "mulai": 450.0,
+  "selesai": 450.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tueng v mengambil, merebut, (ump             saya, saya mau menerimanya, (di-",
+   "confidence": "low"
+  }
+ ]
+}

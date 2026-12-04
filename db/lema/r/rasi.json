@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B199-0022",
+ "berkas": "r/rasi.json",
+ "volume_id": "J2",
+ "section_id": "B199",
+ "headword_original": "rasi",
+ "headword_verified": "rasi",
+ "search_form": "rasi",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 227, baris 25; unit 221-230; kutipan mentah: rasi n rasi, perbintangan, mencari           tenun, mengatur abah-abah tenun Visual check PDF halaman 227: lema \"rasi\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "راسي",
+ "halaman": {
+  "mulai": 227.0,
+  "selesai": 227.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "rasi n rasi, perbintangan, mencari           tenun, mengatur abah-abah tenun",
+   "confidence": "low"
+  }
+ ]
+}

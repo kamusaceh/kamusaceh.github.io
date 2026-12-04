@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B181-0051",
+ "berkas": "m/meutah.json",
+ "volume_id": "J2",
+ "section_id": "B181",
+ "headword_original": "meutah",
+ "headword_verified": "meutah",
+ "search_form": "meutah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 49, baris 18; unit 41-50; kutipan mentah: meutah -> meuntah Visual check PDF halaman 49: lema \"meutah\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ميوتاه",
+ "halaman": {
+  "mulai": 49.0,
+  "selesai": 49.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "meutah -> meuntah",
+   "confidence": "low"
+  }
+ ]
+}

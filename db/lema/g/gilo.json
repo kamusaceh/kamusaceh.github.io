@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B169-0183",
+ "berkas": "g/gilo.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "gilo",
+ "headword_verified": "gilo",
+ "search_form": "gilo",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 265, baris 36; kutipan mentah: gilo ->• gilho J1 PDF layout verification (layout_exact_or_normalized); source page 265.",
+ "jawi": "گيلو",
+ "halaman": {
+  "mulai": 265.0,
+  "selesai": 265.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "gilo ->• gilho",
+   "confidence": "low"
+  }
+ ]
+}

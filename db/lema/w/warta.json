@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B227-0031",
+ "berkas": "w/warta.json",
+ "volume_id": "J2",
+ "section_id": "B227",
+ "headword_original": "warta",
+ "headword_verified": "warta",
+ "search_form": "warta",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 510, baris 28; unit 501-510; kutipan mentah: warta -> wareuta Visual check PDF halaman 510: lema \"warta\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "وارتا",
+ "halaman": {
+  "mulai": 510.0,
+  "selesai": 510.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "warta -> wareuta",
+   "confidence": "low"
+  }
+ ]
+}

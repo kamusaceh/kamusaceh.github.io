@@ -1,0 +1,34 @@
+{
+ "id": "J1-E-A-0171",
+ "berkas": "a/aliaha.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "aliaha",
+ "headword_verified": "aliaha",
+ "search_form": "aliaha",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 41.",
+ "jawi": "الياها",
+ "halaman": {
+  "mulai": "41",
+  "selesai": "41"
+ },
+ "makna": [
+  {
+   "definition_raw": "agung, tinggi",
+   "confidence": "medium",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0091",
+     "example_raw": "deelat -",
+     "translation_raw": "daulat yg agung (hanya dl hik)",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "true"
+    }
+   ]
+  }
+ ]
+}

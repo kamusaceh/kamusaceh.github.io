@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B175-0032",
+ "berkas": "l/latah.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "latah",
+ "headword_verified": "latah",
+ "search_form": "latah",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 530, baris 19; kutipan mentah: latah a latah, sj penyakit saraf yg         meu-, melakukan - ; dumpeu ka J1 PDF layout verification (layout_exact_or_normalized); source page 530.",
+ "jawi": "لاتاه",
+ "halaman": {
+  "mulai": 530.0,
+  "selesai": 530.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "latah a latah, sj penyakit saraf yg         meu-, melakukan - ; dumpeu ka",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

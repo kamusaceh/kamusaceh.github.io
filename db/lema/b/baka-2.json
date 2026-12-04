@@ -1,0 +1,45 @@
+{
+ "id": "J1-E-B-0071",
+ "berkas": "b/baka-2.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "2baka",
+ "headword_verified": "2baka",
+ "search_form": "baka",
+ "homonym_no": "2",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Printed definition “nama laki-laki”. Two examples; entry ends before bakai. Transcribed from PDF74 printed page51 upper-left column. Staging. J1 PDF layout verification (layout_exact_or_normalized); source page 74.",
+ "jawi": "2باکا",
+ "halaman": {
+  "mulai": "74",
+  "selesai": "74"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "nama laki-laki",
+   "confidence": "high",
+   "contoh": [
+    {
+     "example_id": "J1-EX-B-0194",
+     "example_raw": "abu —",
+     "translation_raw": "Abu Bakar",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0195",
+     "example_raw": "si —",
+     "translation_raw": "si Bakar",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    }
+   ]
+  }
+ ]
+}

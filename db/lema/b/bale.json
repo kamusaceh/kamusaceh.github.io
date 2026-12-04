@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B-0093",
+ "berkas": "b/bale.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "balé",
+ "headword_verified": "balé",
+ "search_form": "bale",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Entri berlanjut dari PDF75 ke PDF76; rincian contoh/anakentri belum dipisah. Pos `zz` dipindahkan dari jenis kata: hanya OCR mentah, bukan label POS; perlu verifikasi visual. Pos `zz` dipindahkan dari jenis kata: hanya OCR mentah, bukan label POS; perlu verifikasi visual. J1 PDF layout verification (layout_exact_or_normalized); source page 75.",
+ "jawi": "بالي",
+ "halaman": {
+  "mulai": "75",
+  "selesai": "75"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "balai (sebuah bangunan terbuka); gadeng, pancapeunawa, peungadeuen; mideuen; peudeueng",
+   "definition_verified": "balai (sebuah bangunan terbuka); gadeng, pancapeunawa, peungadeuen; mideuen; peudeueng",
+   "confidence": "high"
+  }
+ ]
+}

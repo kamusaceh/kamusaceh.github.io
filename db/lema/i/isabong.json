@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B204-0028",
+ "berkas": "i/isabong.json",
+ "volume_id": "J2",
+ "section_id": "B204",
+ "headword_original": "Isabong",
+ "headword_verified": "Isabong",
+ "search_form": "isabong",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 277, baris 15; unit 271-280; kutipan mentah: Isabong v menyabung, melagakan,         sadariah n: bajèe —, sj baju rompi Visual check PDF halaman 277: lema \"Isabong\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "يسابوڠ",
+ "halaman": {
+  "mulai": 277.0,
+  "selesai": 277.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "Isabong v menyabung, melagakan,         sadariah n: bajèe —, sj baju rompi",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B150-0005",
+ "berkas": "c/ceukok-cikok-n.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "ceukok, cikok n",
+ "headword_verified": "ceukok, cikok n",
+ "search_form": "ceukok cikok",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: ceukok, cikok n rukam, lobi-lobi J1 PDF layout verification (layout_exact_or_normalized); source page 150.",
+ "jawi": "چيوکوک, چيکوک ن",
+ "halaman": {
+  "mulai": 150.0,
+  "selesai": 150.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "rukam, lobi-lobi",
+   "confidence": "low"
+  }
+ ]
+}

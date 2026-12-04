@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B197-0028",
+ "berkas": "r/rah.json",
+ "volume_id": "J2",
+ "section_id": "B197",
+ "headword_original": "rah",
+ "headword_verified": "rah",
+ "search_form": "rah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 210, baris 38; unit 201-210; kutipan mentah: rah —> sran. Visual check PDF halaman 210: lema \"rah\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "راه",
+ "halaman": {
+  "mulai": 210.0,
+  "selesai": 210.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "rah —> sran.",
+   "confidence": "low"
+  }
+ ]
+}

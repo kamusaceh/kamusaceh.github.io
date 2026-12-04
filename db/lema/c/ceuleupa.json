@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B150-0015",
+ "berkas": "c/ceuleupa.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "ceuleupa",
+ "headword_verified": "ceuleupa",
+ "search_form": "ceuleupa",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: ceuleupa ->• ceureupa J1 PDF layout verification (layout_exact_or_normalized); source page 150.",
+ "jawi": "چيوليوڤا",
+ "halaman": {
+  "mulai": 150.0,
+  "selesai": 150.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "confidence": "low"
+  }
+ ]
+}

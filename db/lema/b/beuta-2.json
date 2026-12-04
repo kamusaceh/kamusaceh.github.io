@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B98-0069",
+ "berkas": "b/beuta-2.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "beuta",
+ "headword_verified": "beuta",
+ "search_form": "beuta",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: beuta zz terumbu, batu karang yg di laut te- J1 PDF layout verification (layout_exact_or_normalized); source page 101.",
+ "jawi": "بيوتا",
+ "halaman": {
+  "mulai": 101.0,
+  "selesai": 101.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "terumbu, batu karang yg di laut te- [hanya] terlihat ... waktu air surut",
+   "confidence": "low"
+  }
+ ]
+}

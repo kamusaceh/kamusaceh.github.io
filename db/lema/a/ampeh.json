@@ -1,0 +1,48 @@
+{
+ "id": "J1-E-A-0212",
+ "berkas": "a/ampeh.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "ampéh",
+ "headword_verified": "ampéh",
+ "search_form": "ampéh",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 46.",
+ "jawi": "امڤيه",
+ "halaman": {
+  "mulai": "46",
+  "selesai": "46"
+ },
+ "makna": [
+  {
+   "definition_raw": "rintangan, pengempang, penyekat, penutup: tabôh — bacut mangat jiek ie lam umong, buatlah pengempang sedikit spy masuk air ke dl sawah; bak ie raya bek tabôh —, bak ie ile bek tatheun bubee; bek tameungon ngon si paleh, atrateu habéh gata males! (pd) di air bah jangan memasang pengempang, di air mengalir, jangan memasang bubu, jangan berteman dng orang celaka; hartamu habis Anda mendapat malu. meu —, tersekat, terhempang; ie bak lueng ka meu —, air di dl saluran sudah terhempang. peu —, menghempang, menyekat; soe nyang peu — lueng nyoe? siapa yg menghempang saluran air ini?",
+   "confidence": "medium"
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P046-002",
+   "target_text": "ampélan",
+   "relation": "see",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 46; target belum dicocokkan."
+  },
+  {
+   "reference_id": "J1-REF-P046-003",
+   "target_text": "rubéng",
+   "relation": "see",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 46; target belum dicocokkan."
+  },
+  {
+   "reference_id": "J1-REF-P046-004",
+   "target_text": "simpi",
+   "relation": "see",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 46; target belum dicocokkan."
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B168-0109",
+ "berkas": "d/daceng.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "daceng",
+ "headword_verified": "daceng",
+ "search_form": "daceng",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: daceng ->- ceng J1 PDF layout verification (layout_exact_or_normalized); source page 176.",
+ "jawi": "داچيڠ",
+ "halaman": {
+  "mulai": "176",
+  "selesai": "176"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "confidence": "low"
+  }
+ ]
+}

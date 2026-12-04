@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B172-0164",
+ "berkas": "k/keudidi.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "keudidi",
+ "headword_verified": "keudidi",
+ "search_form": "keudidi",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 418, baris 27; kutipan mentah: keudidi zz kedidi, sebangsa burung ra- J1 PDF layout verification (layout_exact_or_normalized); source page 418.",
+ "jawi": "کيوديدي",
+ "halaman": {
+  "mulai": 418.0,
+  "selesai": 418.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "keudidi zz kedidi, sebangsa burung ra-",
+   "confidence": "low"
+  }
+ ]
+}

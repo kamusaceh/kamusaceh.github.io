@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B173-0071",
+ "berkas": "k/kreut-um.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "kreut'um",
+ "headword_verified": "kreut'um",
+ "search_form": "kreut'um",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 438, baris 34; kutipan mentah: kreut'um zz bunyi ledakan, ump       keuriman -*• kriman J1 PDF layout verification (layout_exact_or_normalized); source page 438.",
+ "jawi": "کريوتعوم",
+ "halaman": {
+  "mulai": 438.0,
+  "selesai": 438.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kreut'um zz bunyi ledakan, ump       keuriman -*• kriman",
+   "confidence": "low"
+  }
+ ]
+}

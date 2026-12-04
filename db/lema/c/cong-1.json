@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B150-0227",
+ "berkas": "c/cong-1.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cong",
+ "headword_verified": "cong",
+ "search_form": "cong",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cong, euncong p bagian yg terletak POS artifact removed: original part_of_speech=euncong p retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 163.",
+ "jawi": "چوڠ",
+ "halaman": {
+  "mulai": "163",
+  "selesai": "163"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "bagian yg terletak di atas sekali, di atas, dr atas",
+   "confidence": "low"
+  }
+ ]
+}

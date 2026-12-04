@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B173-0016",
+ "berkas": "k/keukurok-kurokokurok.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "keukurok, kurokOkurok",
+ "headword_verified": "keukurok, kurokOkurok",
+ "search_form": "keukurok, kurokokurok",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 423, baris 21; kutipan mentah: keukurok, kurokOkurok zz sj kutu yg           - me sira, Spt keledai pembawa J1 PDF layout verification (layout_exact_or_normalized); source page 423.",
+ "jawi": "کيوکوروک, کوروکوکوروک",
+ "halaman": {
+  "mulai": 423.0,
+  "selesai": 423.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "keukurok, kurokOkurok zz sj kutu yg           - me sira, Spt keledai pembawa",
+   "confidence": "low"
+  }
+ ]
+}

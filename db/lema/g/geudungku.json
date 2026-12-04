@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B169-0109",
+ "berkas": "g/geudungku.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "geudungku",
+ "headword_verified": "geudungku",
+ "search_form": "geudungku",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 249, baris 21; kutipan mentah: geudungku -> geunuku J1 PDF layout verification (layout_exact_or_normalized); source page 249.",
+ "jawi": "گيودوڠکو",
+ "halaman": {
+  "mulai": 249.0,
+  "selesai": 249.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "geudungku -> geunuku",
+   "confidence": "low"
+  }
+ ]
+}

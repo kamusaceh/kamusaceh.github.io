@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B-0234",
+ "berkas": "b/bhom-bid.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bhom Bid",
+ "headword_verified": "bhom Bid",
+ "search_form": "bhom bid",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Candidate otomatis dari raw OCR; belum dipisahkan sempurna dari kolom; perlu visual check; tidak final. J1 PDF layout verification (layout_exact_or_normalized); source page 103.",
+ "jawi": "بهوم بيد",
+ "halaman": {
+  "mulai": "103",
+  "selesai": "103"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "bhom Bid n dermaga, tempat kapal",
+   "definition_verified": "bhom Bid n dermaga, tempat kapal",
+   "confidence": "low"
+  }
+ ]
+}

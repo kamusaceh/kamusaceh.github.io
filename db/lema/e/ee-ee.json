@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0459",
+ "berkas": "e/ee-ee.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "'ee-'ee",
+ "headword_verified": "'ee-'ee",
+ "search_form": "'ee-'ee",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: 'ee-'ee deru angin topan, hujan lebat yg akan turun, laut yg menggelo- ra, air terjun, suara orang yg berte-riak-teriak J1 PDF layout verification (layout_exact_or_normalized); source page 212.",
+ "jawi": "عيي-عيي",
+ "halaman": {
+  "mulai": "212",
+  "selesai": "212"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "deru angin topan, hujan lebat yg akan turun, laut yg menggelo-ra, air terjun, suara orang yg berte-riak-teriak",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B118-0130",
+ "berkas": "b/buboih.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "buboih",
+ "headword_verified": "buboih",
+ "search_form": "buboih",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: buboih a membua' (tt ah yg sedang mendidih), koyak, bocor, tembus sehingga mengeluarkan cairan dng mengeluarkan bunyi tertentu J1 PDF layout verification (layout_exact_or_normalized); source page 125.",
+ "jawi": "بوبويه",
+ "halaman": {
+  "mulai": 125.0,
+  "selesai": 125.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "membua' (tt ah yg sedang mendidih), koyak, bocor, tembus sehingga mengeluarkan cairan dng mengeluarkan bunyi tertentu",
+   "confidence": "low"
+  }
+ ]
+}

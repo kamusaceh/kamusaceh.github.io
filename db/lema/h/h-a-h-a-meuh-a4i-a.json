@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B170-0079",
+ "berkas": "h/h-a-h-a-meuh-a4i-a.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "h'a-h'a, meuh'a4i'a",
+ "headword_verified": "h'a-h'a, meuh'a4i'a",
+ "search_form": "h'a-h'a, meuh'a4i'a",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 293, baris 4; kutipan mentah: h'a-h'a, meuh'a4i'a a menyala-nyala,           bentar menguap: pakon gata J1 PDF layout verification (layout_exact_or_normalized); source page 293.",
+ "jawi": "هعا-هعا, ميوهعا4يعا",
+ "halaman": {
+  "mulai": 293.0,
+  "selesai": 293.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "h'a-h'a, meuh'a4i'a a menyala-nyala,           bentar menguap: pakon gata",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

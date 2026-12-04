@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B118-0102",
+ "berkas": "b/brudui.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "brudui",
+ "headword_verified": "brudui",
+ "search_form": "brudui",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: brudui a agak gemetar (spt orang hendak sakit atau baru sembuh dr suatu penyakit): pakon gata -? ban Iheueh saket (keumeung saket), mengapa Anda spt orang gemetar? baru sembuh sakit atau hendak sakit. -*» bron J1 PDF layout verification (layout_exact_or_normalized); source page 123.",
+ "jawi": "برودوي",
+ "halaman": {
+  "mulai": 123.0,
+  "selesai": 123.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "agak gemetar (spt orang hendak sakit atau baru sembuh dr suatu penyakit)",
+   "confidence": "low"
+  }
+ ]
+}

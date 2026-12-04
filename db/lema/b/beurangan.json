@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B98-0029",
+ "berkas": "b/beurangan.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "beurangan",
+ "headword_verified": "beurangan",
+ "search_form": "beurangan",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; Evidence: beurangan —• brangan, bragang J1 PDF layout verification (layout_exact_or_normalized); source page 99.",
+ "jawi": "بيوراڠان",
+ "halaman": {
+  "mulai": 99.0,
+  "selesai": 99.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "confidence": "medium"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B192-0005",
+ "berkas": "p/peunyungke-peunyuke.json",
+ "volume_id": "J2",
+ "section_id": "B192",
+ "headword_original": "peunyungke, peunyuké",
+ "headword_verified": "peunyungke, peunyuké",
+ "search_form": "peunyungke, peunyuké",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 151, baris 21; unit 151-160; kutipan mentah: peunyungke, peunyuké n alat utk           perkawinan: - eunconz sreng, Visual check PDF halaman 151: lema \"peunyungke, peunyuké\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤيوڽوڠکي, ڤيوڽوکي",
+ "halaman": {
+  "mulai": 151.0,
+  "selesai": 151.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "peunyungke, peunyuké n alat utk           perkawinan: - eunconz sreng,",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B192-0022",
+ "berkas": "p/peureukah.json",
+ "volume_id": "J2",
+ "section_id": "B192",
+ "headword_original": "peureukah",
+ "headword_verified": "peureukah",
+ "search_form": "peureukah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 153, baris 37; unit 151-160; kutipan mentah: peureukah n firkah, kelompok (di            menjadikan, atau menganggap se- Visual check PDF halaman 153: lema \"peureukah\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤيوريوکاه",
+ "halaman": {
+  "mulai": 153.0,
+  "selesai": 153.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "peureukah n firkah, kelompok (di            menjadikan, atau menganggap se-",
+   "confidence": "low"
+  }
+ ]
+}

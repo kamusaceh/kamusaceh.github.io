@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B169-0147",
+ "berkas": "t/teugeurimpheueng.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "teugeurimpheueng",
+ "headword_verified": "teugeurimpheueng",
+ "search_form": "teugeurimpheueng",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 258, baris 17; kutipan mentah: teugeurimpheueng a mengangkang J1 PDF layout verification (layout_exact_or_normalized); source page 258.",
+ "jawi": "تيوگيوريمفيويڠ",
+ "halaman": {
+  "mulai": 258.0,
+  "selesai": 258.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "teugeurimpheueng a mengangkang",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

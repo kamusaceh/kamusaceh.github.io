@@ -1,0 +1,34 @@
+{
+ "id": "J1-E-A-0275",
+ "berkas": "a/a-o.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "a-o",
+ "headword_verified": "a-o",
+ "search_form": "a-o",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 53.",
+ "jawi": "ا-و",
+ "halaman": {
+  "mulai": "53",
+  "selesai": "53"
+ },
+ "makna": [
+  {
+   "definition_raw": "ribut, riuh, gaduh: peue su-that hm gampong nyan? keributan apa yg terdengar di kampung itu? bek tameu - sabe keu-droe, janganlah membuat keributan sesama Anda; peu - droe, menyibukkan atau meributkan diri sendiri → 'a-*u",
+   "confidence": "medium"
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P053-004",
+   "target_text": "'a-*u",
+   "relation": "see_also",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 53; target belum dicocokkan."
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B188-0010",
+ "berkas": "p/pancoran.json",
+ "volume_id": "J2",
+ "section_id": "B188",
+ "headword_original": "pancoran",
+ "headword_verified": "pancoran",
+ "search_form": "pancoran",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 113, baris 20; unit 111-120; kutipan mentah: pancoran n pancuran, saluran air         harap, menantikan: - donya, me- Visual check PDF halaman 113: lema \"pancoran\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤانچوران",
+ "halaman": {
+  "mulai": 113.0,
+  "selesai": 113.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pancoran n pancuran, saluran air         harap, menantikan: - donya, me-",
+   "confidence": "low"
+  }
+ ]
+}

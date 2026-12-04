@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0256",
+ "berkas": "d/denden-ikan.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "denden, ikan -",
+ "headword_verified": "denden, ikan -",
+ "search_form": "denden, ikan -",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: 2\n    denden, ikan - , sj ikan laut yg\n      sangat besar dl dongeng yg oleh\n      sementara orang disamakan dng\n      pawoih dan thok J1 PDF layout verification (layout_exact_or_normalized); source page 188.",
+ "jawi": "ديندين, يکان -",
+ "halaman": {
+  "mulai": "188",
+  "selesai": "188"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sj ikan laut yg sangat besar dl dongeng yg oleh sementara orang disamakan dng pawoih dan thok",
+   "confidence": "low"
+  }
+ ]
+}

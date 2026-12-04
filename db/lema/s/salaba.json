@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B205-0007",
+ "berkas": "s/salaba.json",
+ "volume_id": "J2",
+ "section_id": "B205",
+ "headword_original": "salaba",
+ "headword_verified": "salaba",
+ "search_form": "salaba",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 282, baris 19; unit 281-290; kutipan mentah: salaba —> sale'-ala Visual check PDF halaman 282: lema \"salaba\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سالابا",
+ "halaman": {
+  "mulai": 282.0,
+  "selesai": 282.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "salaba —> sale'-ala",
+   "confidence": "low"
+  }
+ ]
+}

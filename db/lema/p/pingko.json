@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B193-0035",
+ "berkas": "p/pingko.json",
+ "volume_id": "J2",
+ "section_id": "B193",
+ "headword_original": "pingko",
+ "headword_verified": "pingko",
+ "search_form": "pingko",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 169, baris 39; unit 161-170; kutipan mentah: pingko a keidil, tidak subur, tetap             permintaan yg ditujukan kpd Visual check PDF halaman 169: lema \"pingko\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤيڠکو",
+ "halaman": {
+  "mulai": 169.0,
+  "selesai": 169.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pingko a keidil, tidak subur, tetap             permintaan yg ditujukan kpd",
+   "confidence": "low"
+  }
+ ]
+}

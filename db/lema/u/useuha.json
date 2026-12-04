@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B226-0020",
+ "berkas": "u/useuha.json",
+ "volume_id": "J2",
+ "section_id": "B226",
+ "headword_original": "useuha",
+ "headword_verified": "useuha",
+ "search_form": "useuha",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 499, baris 17; unit 491-500; kutipan mentah: useuha n usaha, daya upaya, kerja,        man, spt lada), meninggalkan ti- Visual check PDF halaman 499: lema \"useuha\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "وسيوها",
+ "halaman": {
+  "mulai": 499.0,
+  "selesai": 499.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "useuha n usaha, daya upaya, kerja,        man, spt lada), meninggalkan ti-",
+   "confidence": "low"
+  }
+ ]
+}

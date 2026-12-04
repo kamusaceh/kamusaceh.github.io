@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B186-0035",
+ "berkas": "p/padan-1.json",
+ "volume_id": "J2",
+ "section_id": "B186",
+ "headword_original": "padan",
+ "headword_verified": "padan",
+ "search_form": "padan",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 100, baris 22; unit 91-100; kutipan mentah: padan n nasihat, cara, tipu daya, Visual check PDF halaman 100: lema \"padan\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤادان",
+ "halaman": {
+  "mulai": 100.0,
+  "selesai": 100.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "padan n nasihat, cara, tipu daya,",
+   "confidence": "low"
+  }
+ ]
+}

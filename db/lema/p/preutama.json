@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B195-0026",
+ "berkas": "p/preutama.json",
+ "volume_id": "J2",
+ "section_id": "B195",
+ "headword_original": "preutama",
+ "headword_verified": "preutama",
+ "search_form": "preutama",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 186, baris 13; unit 181-190; kutipan mentah: preutama -> peureutama. Visual check PDF halaman 186: lema \"preutama\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤريوتاما",
+ "halaman": {
+  "mulai": 186.0,
+  "selesai": 186.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "preutama -> peureutama.",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B174-0027",
+ "berkas": "k/kreut-ang4creut-ing.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "kreut'ang4creut'ing",
+ "headword_verified": "kreut'ang4creut'ing",
+ "search_form": "kreut'ang4creut'ing",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 477, baris 12; kutipan mentah: kreut'ang4creut'ing -> keureut'ang-        fin tu -! Bagaimana saya tahu! pa J1 PDF layout verification (layout_exact_or_normalized); source page 477.",
+ "jawi": "کريوتعاڠ4چريوتعيڠ",
+ "halaman": {
+  "mulai": 477.0,
+  "selesai": 477.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kreut'ang4creut'ing -> keureut'ang-        fin tu -! Bagaimana saya tahu! pa",
+   "confidence": "low"
+  }
+ ]
+}

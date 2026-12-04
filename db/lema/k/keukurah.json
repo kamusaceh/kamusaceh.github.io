@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B173-0015",
+ "berkas": "k/keukurah.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "keukurah",
+ "headword_verified": "keukurah",
+ "search_form": "keukurah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 423, baris 10; kutipan mentah: keukurah zz tiang yg ditanam pada         keuleude zz keledai : po nyoe lagee, J1 PDF layout verification (layout_exact_or_normalized); source page 423.",
+ "jawi": "کيوکوراه",
+ "halaman": {
+  "mulai": 423.0,
+  "selesai": 423.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "keukurah zz tiang yg ditanam pada         keuleude zz keledai : po nyoe lagee,",
+   "confidence": "low"
+  }
+ ]
+}

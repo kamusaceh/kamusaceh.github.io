@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-A-0187",
+ "berkas": "a/amai-amai.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "'amai amai",
+ "headword_verified": "'amai amai",
+ "search_form": "'amai amai",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 43.",
+ "jawi": "عاماي اماي",
+ "halaman": {
+  "mulai": "43",
+  "selesai": "43"
+ },
+ "makna": [
+  {
+   "definition_raw": "amal, pekerjaan, (biasanya dl arti kata yg baik), mimpi, belajar: — get, amal baik; — jheut, amal buruk; lon nyoe hana — sagai, le that maksiet, saya ini tidak beramal sedikit pun, banyak sekali melakukan maksiat; beuklam lon leumah —, nyeum lon jak u haji, tadi malam saya bermimpi seakan-akan saya pergi ke haji. keu peue ta — eleumee keubai? utk apa Anda mempelajari ilmu kebal? meu —, beramal; peu —, diajarkan, mengajarkan; le that ureueng nyang geupeu — lé teungku nyan, banyak orang yg diajar oleh teungku (dl berbagai-bagai ilmu), gobnyan geupeu — du'a keubai keu jih, Ia mengajarkan doa kebal kpdnya",
+   "confidence": "medium"
+  }
+ ]
+}

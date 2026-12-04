@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B211-0036",
+ "berkas": "s/suboh.json",
+ "volume_id": "J2",
+ "section_id": "B211",
+ "headword_original": "suboh",
+ "headword_verified": "suboh",
+ "search_form": "suboh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 347, baris 10; unit 341-350; kutipan mentah: suboh a subuh, fajar, dinihari: oroe       ada    taranya,     dan banyaklah pari Visual check PDF halaman 347: lema \"suboh\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سوبوه",
+ "halaman": {
+  "mulai": 347.0,
+  "selesai": 347.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "suboh a subuh, fajar, dinihari: oroe       ada    taranya,     dan banyaklah pari",
+   "confidence": "low"
+  }
+ ]
+}

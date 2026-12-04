@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B195-0031",
+ "berkas": "p/primpieng-peurimpieng.json",
+ "volume_id": "J2",
+ "section_id": "B195",
+ "headword_original": "primpieng, peurimpieng",
+ "headword_verified": "primpieng, peurimpieng",
+ "search_form": "primpieng, peurimpieng",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 186, baris 37; unit 181-190; kutipan mentah: primpieng, peurimpieng, p(eu)reum-            apui, bom, granat: meureuyam - Visual check PDF halaman 186: lema \"primpieng, peurimpieng\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤريمڤييڠ, ڤيوريمڤييڠ",
+ "halaman": {
+  "mulai": 186.0,
+  "selesai": 186.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "primpieng, peurimpieng, p(eu)reum-            apui, bom, granat: meureuyam -",
+   "confidence": "low"
+  }
+ ]
+}

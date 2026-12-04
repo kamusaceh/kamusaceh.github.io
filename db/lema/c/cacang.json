@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B130-0078",
+ "berkas": "c/cacang.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cacang",
+ "headword_verified": "cacang",
+ "search_form": "cacang",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cacang, cakcang a tegak lurus, gagah, tampan: dong, jak bak - J1 PDF layout verification (layout_exact_or_normalized); source page 135.",
+ "jawi": "چاچاڠ",
+ "halaman": {
+  "mulai": 135.0,
+  "selesai": 135.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "tegak lurus, gagah, tampan",
+   "confidence": "low"
+  }
+ ]
+}

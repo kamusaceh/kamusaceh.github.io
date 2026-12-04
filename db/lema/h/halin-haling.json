@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B170-0098",
+ "berkas": "h/halin-haling.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "halin, haling",
+ "headword_verified": "halin, haling",
+ "search_form": "halin, haling",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 300, baris 21; kutipan mentah: halin, haling v melontarkan, melem-           nis kue manis; - drien, halwa dr J1 PDF layout verification (layout_exact_or_normalized); source page 300.",
+ "jawi": "هالين, هاليڠ",
+ "halaman": {
+  "mulai": 300.0,
+  "selesai": 300.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "halin, haling v melontarkan, melem-           nis kue manis; - drien, halwa dr",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

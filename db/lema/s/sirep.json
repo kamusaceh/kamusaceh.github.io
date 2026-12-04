@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B210-0022",
+ "berkas": "s/sirep.json",
+ "volume_id": "J2",
+ "section_id": "B210",
+ "headword_original": "sirép",
+ "headword_verified": "sirép",
+ "search_form": "sirép",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 334, baris 38; unit 331-340; kutipan mentah: sirép n sirip (ikan), tajuk-tajuk yg Visual check PDF halaman 334: lema \"sirép\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيريڤ",
+ "halaman": {
+  "mulai": 334.0,
+  "selesai": 334.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sirép n sirip (ikan), tajuk-tajuk yg",
+   "confidence": "low"
+  }
+ ]
+}

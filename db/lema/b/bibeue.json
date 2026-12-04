@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B98-0110",
+ "berkas": "b/bibeue.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bibeue",
+ "headword_verified": "bibeue",
+ "search_form": "bibeue",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bibeue v memintal (tali), menjewer J1 PDF layout verification (layout_exact_or_normalized); source page 103.",
+ "jawi": "بيبيوي",
+ "halaman": {
+  "mulai": 103.0,
+  "selesai": 103.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "memintal (tali), menjewer",
+   "confidence": "low"
+  }
+ ]
+}

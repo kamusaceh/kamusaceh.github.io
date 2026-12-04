@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B172-0015",
+ "berkas": "j/jujoh.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "jujoh",
+ "headword_verified": "jujoh",
+ "search_form": "jujoh",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 374, baris 22; kutipan mentah: jujoh v mengeluarkan hawa, ber- J1 PDF layout verification (layout_exact_or_normalized); source page 374.",
+ "jawi": "جوجوه",
+ "halaman": {
+  "mulai": 374.0,
+  "selesai": 374.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "jujoh v mengeluarkan hawa, ber-",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

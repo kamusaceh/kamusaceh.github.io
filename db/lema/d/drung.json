@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0409",
+ "berkas": "d/drung.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "drung",
+ "headword_verified": "drung",
+ "search_form": "drung",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: drung v membengkokkan kaki muka atau meregangkan selumh badan sementara kaki belakang tetap berdiri J1 PDF layout verification (layout_exact_or_normalized); source page 203.",
+ "jawi": "دروڠ",
+ "halaman": {
+  "mulai": "203",
+  "selesai": "203"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "membengkokkan kaki muka atau meregangkan selumh badan sementara kaki belakang tetap berdiri, berlutut, membungkuk-kan badan (utk binatang); membungkukkan badan ke muka dng tangan menjulur ke tanah, meru-kuk dalam-dalam",
+   "confidence": "low"
+  }
+ ]
+}

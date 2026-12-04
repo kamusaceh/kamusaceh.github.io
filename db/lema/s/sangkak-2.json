@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B205-0067",
+ "berkas": "s/sangkak-2.json",
+ "volume_id": "J2",
+ "section_id": "B205",
+ "headword_original": "sangkak",
+ "headword_verified": "sangkak",
+ "search_form": "sangkak",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 290, baris 15; unit 281-290; kutipan mentah: sangkak n sangkak tempat ayam                sigo bak seuneulat, sangkutkan Visual check PDF halaman 290: lema \"sangkak\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ساڠکاک",
+ "halaman": {
+  "mulai": 290.0,
+  "selesai": 290.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sangkak n sangkak tempat ayam                sigo bak seuneulat, sangkutkan",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B181-0023",
+ "berkas": "m/madika-2.json",
+ "volume_id": "J2",
+ "section_id": "B181",
+ "headword_original": "madika",
+ "headword_verified": "madika",
+ "search_form": "madika",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 45, baris 28; unit 41-50; kutipan mentah: madika a merdeka, bebas, tidak           agama dan hik) Visual check PDF halaman 45: lema \"madika\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ماديکا",
+ "halaman": {
+  "mulai": 45.0,
+  "selesai": 45.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "madika a merdeka, bebas, tidak           agama dan hik)",
+   "confidence": "low"
+  }
+ ]
+}

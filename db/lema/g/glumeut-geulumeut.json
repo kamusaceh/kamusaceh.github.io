@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B170-0006",
+ "berkas": "g/glumeut-geulumeut.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "glumeut, geulumeut",
+ "headword_verified": "glumeut, geulumeut",
+ "search_form": "glumeut, geulumeut",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 272, baris 10; kutipan mentah: glumeut, geulumeut a gelap (dl            gelora; hdt meu - that, Keada- J1 PDF layout verification (layout_exact_or_normalized); source page 272.",
+ "jawi": "گلوميوت, گيولوميوت",
+ "halaman": {
+  "mulai": 272.0,
+  "selesai": 272.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "glumeut, geulumeut a gelap (dl            gelora; hdt meu - that, Keada-",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

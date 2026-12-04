@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B98-0109",
+ "berkas": "b/biaya.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "biaya",
+ "headword_verified": "biaya",
+ "search_form": "biaya",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: biaya n biaya, pengeluaran, pem- berian: J1 PDF layout verification (layout_exact_or_normalized); source page 103.",
+ "jawi": "بيايا",
+ "halaman": {
+  "mulai": 103.0,
+  "selesai": 103.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "biaya, pengeluaran, pemberian",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B209-0020",
+ "berkas": "s/sidanggilan.json",
+ "volume_id": "J2",
+ "section_id": "B209",
+ "headword_original": "sidanggilan",
+ "headword_verified": "sidanggilan",
+ "search_form": "sidanggilan",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 323, baris 26; unit 321-330; kutipan mentah: sidanggilan n sj jin yang hinggap pa- Visual check PDF halaman 323: lema \"sidanggilan\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيداڠگيلان",
+ "halaman": {
+  "mulai": 323.0,
+  "selesai": 323.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sidanggilan n sj jin yang hinggap pa-",
+   "confidence": "low"
+  }
+ ]
+}

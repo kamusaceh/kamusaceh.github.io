@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B173-0010",
+ "berkas": "k/keukupak.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "keukupak",
+ "headword_verified": "keukupak",
+ "search_form": "keukupak",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 422, baris 48; kutipan mentah: keukupak zz kopok, sj alat bunyi- J1 PDF layout verification (layout_exact_or_normalized); source page 422.",
+ "jawi": "کيوکوڤاک",
+ "halaman": {
+  "mulai": 422.0,
+  "selesai": 422.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "keukupak zz kopok, sj alat bunyi-",
+   "confidence": "low"
+  }
+ ]
+}

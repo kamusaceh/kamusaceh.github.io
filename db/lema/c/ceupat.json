@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B150-0057",
+ "berkas": "c/ceupat.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "ceupat",
+ "headword_verified": "ceupat",
+ "search_form": "ceupat",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; Evidence: ceupat -> jeupat J1 PDF layout verification (layout_exact_or_normalized); source page 153.",
+ "jawi": "چيوڤات",
+ "halaman": {
+  "mulai": 153.0,
+  "selesai": 153.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "confidence": "medium"
+  }
+ ]
+}

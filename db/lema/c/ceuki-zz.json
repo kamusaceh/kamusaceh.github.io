@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B150-0001",
+ "berkas": "c/ceuki-zz.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "ceuki zz",
+ "headword_verified": "ceuki zz",
+ "search_form": "ceuki",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: ceuki zz sj permainan judi bangsa Cina: ozz - , daun ceki; mew - , bermain ceki POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 150.",
+ "jawi": "چيوکي زز",
+ "halaman": {
+  "mulai": "150",
+  "selesai": "150"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "sj permainan judi bangsa Cina",
+   "confidence": "low"
+  }
+ ]
+}

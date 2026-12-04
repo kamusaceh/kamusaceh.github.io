@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B98-0215",
+ "berkas": "b/bla.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bla",
+ "headword_verified": "bla",
+ "search_form": "bla",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bla a tersekat, terpisah, melindungi, menyekat, terluang, mang celah: J1 PDF layout verification (layout_exact_or_normalized); source page 112.",
+ "jawi": "بلا",
+ "halaman": {
+  "mulai": 112.0,
+  "selesai": 112.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "tersekat, terpisah, melindungi, menyekat, terluang, mang celah",
+   "confidence": "low"
+  }
+ ]
+}

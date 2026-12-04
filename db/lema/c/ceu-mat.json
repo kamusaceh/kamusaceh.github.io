@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B150-0021",
+ "berkas": "c/ceu-mat.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "ceu mat",
+ "headword_verified": "ceu mat",
+ "search_form": "ceumat",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: ceu mat v menyematkan, menusuk, mencucukkan, merangkai J1 PDF layout verification (layout_exact_or_normalized); source page 151.",
+ "jawi": "چيو مات",
+ "halaman": {
+  "mulai": 151.0,
+  "selesai": 151.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "menyematkan, menusuk, mencucukkan, merangkai, menjahit, mengikat, menambat, mengikat secara kendur",
+   "confidence": "low"
+  }
+ ]
+}

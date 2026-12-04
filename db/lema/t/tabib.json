@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B213-0007",
+ "berkas": "t/tabib.json",
+ "volume_id": "J2",
+ "section_id": "B213",
+ "headword_original": "tabib",
+ "headword_verified": "tabib",
+ "search_form": "tabib",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 362, baris 17; unit 361-370; kutipan mentah: tabib n tabib, dukun, pawang;                angkat tangan utk menerima suatu Visual check PDF halaman 362: lema \"tabib\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تابيب",
+ "halaman": {
+  "mulai": 362.0,
+  "selesai": 362.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tabib n tabib, dukun, pawang;                angkat tangan utk menerima suatu",
+   "confidence": "low"
+  }
+ ]
+}

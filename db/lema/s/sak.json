@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B204-0053",
+ "berkas": "s/sak.json",
+ "volume_id": "J2",
+ "section_id": "B204",
+ "headword_original": "sak",
+ "headword_verified": "sak",
+ "search_form": "sak",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 280, baris 15; unit 271-280; kutipan mentah: sak v memasukkan, menyumbat, me- sakai v memukul, menghantam: Visual check PDF halaman 280: lema \"sak\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ساک",
+ "halaman": {
+  "mulai": 280.0,
+  "selesai": 280.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sak v memasukkan, menyumbat, me- sakai v memukul, menghantam:",
+   "confidence": "low"
+  }
+ ]
+}

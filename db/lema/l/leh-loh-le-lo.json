@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B175-0054",
+ "berkas": "l/leh-loh-le-lo.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "leh-loh, le-lo",
+ "headword_verified": "leh-loh, le-lo",
+ "search_form": "leh-loh, le-lo",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 536, baris 35; kutipan mentah: leh-loh, le-lo v melihat ke sana ke ma-      leklang-* kilang J1 PDF layout verification (layout_exact_or_normalized); source page 536.",
+ "jawi": "ليه-لوه, لي-لو",
+ "halaman": {
+  "mulai": 536.0,
+  "selesai": 536.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "leh-loh, le-lo v melihat ke sana ke ma-      leklang-* kilang",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

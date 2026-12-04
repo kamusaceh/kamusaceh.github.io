@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B200-0014",
+ "berkas": "r/ret-rot.json",
+ "volume_id": "J2",
+ "section_id": "B200",
+ "headword_original": "2ret, rot",
+ "headword_verified": "2ret, rot",
+ "search_form": "2ret, rot",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 234, baris 37; unit 231-240; kutipan mentah: 2ret, rot v makan rumput;gudaji-               - cot atau teusireuk cot, ter- Visual check PDF halaman 234: lema \"2ret, rot\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "2ريت, روت",
+ "halaman": {
+  "mulai": 234.0,
+  "selesai": 234.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "2ret, rot v makan rumput;gudaji-               - cot atau teusireuk cot, ter-",
+   "confidence": "low"
+  }
+ ]
+}

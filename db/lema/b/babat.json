@@ -1,0 +1,44 @@
+{
+ "id": "J1-E-B-0007",
+ "berkas": "b/babat.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "babat",
+ "headword_verified": "babat",
+ "search_form": "babat",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "First body headword after the existing babab continuation. Both examples are visible. The first example translation begins with printed “cobaan”; its segmentation is left verbatim and logged as open uncertainty. Second sample prints Cah Kubat in the Acehnese phrase and Cah Kulat in its Indonesian gloss. J1 PDF layout verification (layout_exact_or_normalized); source page 69.",
+ "jawi": "بابات",
+ "halaman": {
+  "mulai": "69",
+  "selesai": "69"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "bagian, pasal, kesanggupan;",
+   "confidence": "medium",
+   "contoh": [
+    {
+     "example_id": "J1-EX-B-0019",
+     "example_raw": "takalon — utang si Pulan",
+     "translation_raw": "cobaan Anda periksa bagian utang si Pulan",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "true"
+    },
+    {
+     "example_id": "J1-EX-B-0020",
+     "example_raw": "cahdan haba Cah Kubat, laén — jinoe lôn mula",
+     "translation_raw": "syahdan cerita Cah Kulat berhenti sampai disini, sekarang akan saya mulai pasal yg lain",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "true"
+    }
+   ]
+  }
+ ]
+}

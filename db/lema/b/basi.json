@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B-0138",
+ "berkas": "b/basi.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "basi",
+ "headword_verified": "basi",
+ "search_form": "basi",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Candidate otomatis dari raw OCR; belum dipisahkan sempurna dari kolom; perlu visual check; tidak final. J1 PDF layout verification (layout_exact_or_normalized); source page 86.",
+ "jawi": "باسي",
+ "halaman": {
+  "mulai": "86",
+  "selesai": "86"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "basi n tambahan pd jual beli; —",
+   "definition_verified": "basi n tambahan pd jual beli; —",
+   "confidence": "low"
+  }
+ ]
+}

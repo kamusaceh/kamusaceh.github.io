@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B179-0014",
+ "berkas": "m/manyen.json",
+ "volume_id": "J2",
+ "section_id": "B179",
+ "headword_original": "manyen",
+ "headword_verified": "manyen",
+ "search_form": "manyen",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 23, baris 3; unit 21-30; kutipan mentah: manyen v main, bermain: - mata,            luan dan buritan kapal; du'a Visual check PDF halaman 23: lema \"manyen\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ماڽين",
+ "halaman": {
+  "mulai": 23.0,
+  "selesai": 23.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "manyen v main, bermain: - mata,            luan dan buritan kapal; du'a",
+   "confidence": "low"
+  }
+ ]
+}

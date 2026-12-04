@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B220-0013",
+ "berkas": "t/tinjak-tinyak.json",
+ "volume_id": "J2",
+ "section_id": "B220",
+ "headword_original": "tinjak, tinyak",
+ "headword_verified": "tinjak, tinyak",
+ "search_form": "tinjak, tinyak",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 434, baris 25; unit 431-440; kutipan mentah: tinjak, tinyak n tinjak, pijak, lang-        peu -, menyuruh tinteueng; teu- Visual check PDF halaman 434: lema \"tinjak, tinyak\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تينجاک, تيڽاک",
+ "halaman": {
+  "mulai": 434.0,
+  "selesai": 434.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tinjak, tinyak n tinjak, pijak, lang-        peu -, menyuruh tinteueng; teu-",
+   "confidence": "low"
+  }
+ ]
+}

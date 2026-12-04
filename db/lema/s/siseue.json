@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B210-0026",
+ "berkas": "s/siseue.json",
+ "volume_id": "J2",
+ "section_id": "B210",
+ "headword_original": "siseue",
+ "headword_verified": "siseue",
+ "search_form": "siseue",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 335, baris 16; unit 331-340; kutipan mentah: siseue v menghamparkan, meratakan, Visual check PDF halaman 335: lema \"siseue\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيسيوي",
+ "halaman": {
+  "mulai": 335.0,
+  "selesai": 335.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "siseue v menghamparkan, meratakan,",
+   "confidence": "low"
+  }
+ ]
+}

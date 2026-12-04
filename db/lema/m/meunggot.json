@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B185-0009",
+ "berkas": "m/meunggot.json",
+ "volume_id": "J2",
+ "section_id": "B185",
+ "headword_original": "meunggôt",
+ "headword_verified": "meunggôt",
+ "search_form": "meunggôt",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 82, baris 15; unit 81-90; kutipan mentah: meunggôt a mengangguk-angguk- ngo, deungo (dl hik) -> deungo, Visual check PDF halaman 82: lema \"meunggôt\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ميوڠگوت",
+ "halaman": {
+  "mulai": 82.0,
+  "selesai": 82.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "meunggôt a mengangguk-angguk- ngo, deungo (dl hik) -> deungo,",
+   "confidence": "low"
+  }
+ ]
+}

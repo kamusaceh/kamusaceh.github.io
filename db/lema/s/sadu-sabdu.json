@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B204-0038",
+ "berkas": "s/sadu-sabdu.json",
+ "volume_id": "J2",
+ "section_id": "B204",
+ "headword_original": "sadu, sabdu",
+ "headword_verified": "sadu, sabdu",
+ "search_form": "sadu, sabdu",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 278, baris 37; unit 271-280; kutipan mentah: sadu, sabdu n nama tanda ganda tu-      sagob n kabut,halimun, uap: meu -, Visual check PDF halaman 278: lema \"sadu, sabdu\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سادو, سابدو",
+ "halaman": {
+  "mulai": 278.0,
+  "selesai": 278.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sadu, sabdu n nama tanda ganda tu-      sagob n kabut,halimun, uap: meu -,",
+   "confidence": "low"
+  }
+ ]
+}

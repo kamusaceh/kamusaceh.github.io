@@ -1,0 +1,17 @@
+{
+ "id": "J1-STG-G-W019",
+ "berkas": "g/geundra.json",
+ "volume_id": "J1",
+ "section_id": "G",
+ "headword_original": "geundra",
+ "headword_verified": "geundra",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Lema terbaca pada render visual halaman PDF 253; definisi/segmentasi lengkap dan normalisasi belum final. J1 PDF layout verification (layout_global_match); source page 230.",
+ "jawi": "گيوندرا",
+ "halaman": {
+  "mulai": "230",
+  "selesai": "230"
+ }
+}

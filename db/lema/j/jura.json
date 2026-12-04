@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B172-0039",
+ "berkas": "j/jura.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "jura",
+ "headword_verified": "jura",
+ "search_form": "jura",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 380, baris 7; kutipan mentah: jura zz juru, ahli dl suatu jurusan: -         pew —, membuat sesuatu menye- J1 PDF layout verification (layout_exact_or_normalized); source page 380.",
+ "jawi": "جورا",
+ "halaman": {
+  "mulai": 380.0,
+  "selesai": 380.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "jura zz juru, ahli dl suatu jurusan: -         pew —, membuat sesuatu menye-",
+   "confidence": "low"
+  }
+ ]
+}

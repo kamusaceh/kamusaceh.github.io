@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B199-0003",
+ "berkas": "i/iranggong.json",
+ "volume_id": "J2",
+ "section_id": "B199",
+ "headword_original": "Iranggong",
+ "headword_verified": "Iranggong",
+ "search_form": "iranggong",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 221, baris 18; unit 221-230; kutipan mentah: Iranggong n sebuah alat terbuat dr Visual check PDF halaman 221: lema \"Iranggong\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "يراڠگوڠ",
+ "halaman": {
+  "mulai": 221.0,
+  "selesai": 221.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "Iranggong n sebuah alat terbuat dr",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B211-0019",
+ "berkas": "s/sr-ieb.json",
+ "volume_id": "J2",
+ "section_id": "B211",
+ "headword_original": "sr'ieb",
+ "headword_verified": "sr'ieb",
+ "search_form": "sr'ieb",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 343, baris 37; unit 341-350; kutipan mentah: sr'ieb v rh'ieb, r'ieb menghirup,             atau keadaan mata), terbenam ke Visual check PDF halaman 343: lema \"sr'ieb\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سرعييب",
+ "halaman": {
+  "mulai": 343.0,
+  "selesai": 343.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sr'ieb v rh'ieb, r'ieb menghirup,             atau keadaan mata), terbenam ke",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B213-0040",
+ "berkas": "t/talam.json",
+ "volume_id": "J2",
+ "section_id": "B213",
+ "headword_original": "talam",
+ "headword_verified": "talam",
+ "search_form": "talam",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 370, baris 32; unit 361-370; kutipan mentah: talam n talam, baki besar: meu -,              lagi; - Ihee, talak tiga; teuboih Visual check PDF halaman 370: lema \"talam\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تالام",
+ "halaman": {
+  "mulai": 370.0,
+  "selesai": 370.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "talam n talam, baki besar: meu -,              lagi; - Ihee, talak tiga; teuboih",
+   "confidence": "low"
+  }
+ ]
+}

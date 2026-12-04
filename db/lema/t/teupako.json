@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B218-0010",
+ "berkas": "t/teupako.json",
+ "volume_id": "J2",
+ "section_id": "B218",
+ "headword_original": "teupako",
+ "headword_verified": "teupako",
+ "search_form": "teupako",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 414, baris 22; unit 411-420; kutipan mentah: teupako -> teupakho Visual check PDF halaman 414: lema \"teupako\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تيوڤاکو",
+ "halaman": {
+  "mulai": 414.0,
+  "selesai": 414.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "teupako -> teupakho",
+   "confidence": "low"
+  }
+ ]
+}

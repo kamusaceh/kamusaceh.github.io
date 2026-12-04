@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B98-0170",
+ "berkas": "b/bingkeh.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bingkeh",
+ "headword_verified": "bingkeh",
+ "search_form": "bingkeh",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bingkeh v membungkus, menyita, menguasai sesuatu harta benda: atra nyan bandum ka geu - le peumeurintah, semua harta itu telah dikuasai pemerintah. J1 PDF layout verification (layout_exact_or_normalized); source page 109.",
+ "jawi": "بيڠکيه",
+ "halaman": {
+  "mulai": 109.0,
+  "selesai": 109.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "membungkus, menyita, menguasai sesuatu harta benda",
+   "confidence": "low"
+  }
+ ]
+}

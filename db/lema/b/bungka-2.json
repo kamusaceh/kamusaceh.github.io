@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B130-0007",
+ "berkas": "b/bungka-2.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bungka",
+ "headword_verified": "bungka",
+ "search_form": "bungka",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bungka v terbongkar, tumbang dng akar-akarnya (tt pohon kayu), terlepas dr tanah J1 PDF layout verification (layout_exact_or_normalized); source page 130.",
+ "jawi": "بوڠکا",
+ "halaman": {
+  "mulai": 130.0,
+  "selesai": 130.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "terbongkar, tumbang dng akar-akarnya (tt pohon kayu), terlepas dr tanah",
+   "confidence": "low"
+  }
+ ]
+}

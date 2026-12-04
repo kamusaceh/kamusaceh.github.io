@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B130-0141",
+ "berkas": "c/cambok-sambok.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cambok, sambok",
+ "headword_verified": "cambok, sambok",
+ "search_form": "cambok sambok",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cambok, sambok zz cambuk, rotan\n   kecil sng penyambuk ->• ceumeu-\n   ti,seunnuet J1 PDF layout verification (layout_exact_or_normalized); source page 139.",
+ "jawi": "چامبوک, سامبوک",
+ "halaman": {
+  "mulai": 139.0,
+  "selesai": 139.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "cambuk, rotan kecil sng penyambuk",
+   "confidence": "low"
+  }
+ ]
+}

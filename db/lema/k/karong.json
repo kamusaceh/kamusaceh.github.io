@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B172-0128",
+ "berkas": "k/karong.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "karong",
+ "headword_verified": "karong",
+ "search_form": "karong",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 405, baris 24; kutipan mentah: karong zz karung atau sumpit besar,   kasa (Ar) zz pemendekan alat sehu- J1 PDF layout verification (layout_exact_or_normalized); source page 405.",
+ "jawi": "کاروڠ",
+ "halaman": {
+  "mulai": 405.0,
+  "selesai": 405.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "karong zz karung atau sumpit besar,   kasa (Ar) zz pemendekan alat sehu-",
+   "confidence": "low"
+  }
+ ]
+}

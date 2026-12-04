@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B150-0183",
+ "berkas": "c/cintamani-cintramani.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cintamani, cintramani",
+ "headword_verified": "cintamani, cintramani",
+ "search_form": "cintamani cintramani",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; Evidence: cintamani, cintramani n cintamani, sj batu wasiat yg mengabulkan se- mua keinginan, sj ular kech dl cerita dongeng yg mendatangkan kebahagiaan J1 PDF layout verification (layout_exact_or_normalized); source page 161.",
+ "jawi": "چينتاماني, چينتراماني",
+ "halaman": {
+  "mulai": 161.0,
+  "selesai": 161.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "cintamani, sj batu wasiat yg mengabulkan semua keinginan, sj ular kech dl cerita dongeng yg mendatangkan kebahagiaan",
+   "confidence": "medium"
+  }
+ ]
+}

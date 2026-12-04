@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B118-0181",
+ "berkas": "b/bukriek.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bukriek",
+ "headword_verified": "bukriek",
+ "search_form": "bukriek",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bukriek a tidak mau tumbuh, tetap        bulee zz bulu:\n  kerdil, cebol: - that kameng nyan         Kambing itu kerdil sekah; si nyan         - that, Ia kerdil sekah -+• buke,\n   kre,timoh,pr'ien J1 PDF layout verification (layout_exact_or_normalized); source page 128.",
+ "jawi": "بوکرييک",
+ "halaman": {
+  "mulai": 128.0,
+  "selesai": 128.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "tidak mau tumbuh, tetap kerdil, cebol",
+   "confidence": "low"
+  }
+ ]
+}

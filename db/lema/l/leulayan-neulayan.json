@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B175-0099",
+ "berkas": "l/leulayan-neulayan.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "leulayan, neulayan",
+ "headword_verified": "leulayan, neulayan",
+ "search_form": "leulayan, neulayan",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 546, baris 24; kutipan mentah: leulayan, neulayan zz sj cadik yg be-         nis, (ki) ramah-tamah, (ki) enak, J1 PDF layout verification (layout_exact_or_normalized); source page 546.",
+ "jawi": "ليولايان, نيولايان",
+ "halaman": {
+  "mulai": 546.0,
+  "selesai": 546.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "leulayan, neulayan zz sj cadik yg be-         nis, (ki) ramah-tamah, (ki) enak,",
+   "confidence": "low"
+  }
+ ]
+}

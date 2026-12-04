@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B175-0147",
+ "berkas": "l/lha.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "lha",
+ "headword_verified": "lha",
+ "search_form": "lha",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 556, baris 24; kutipan mentah: lha n bilah, sembilu: - kayee, bilah       dang menjarang-jarangkan tanam- J1 PDF layout verification (layout_exact_or_normalized); source page 556.",
+ "jawi": "لها",
+ "halaman": {
+  "mulai": 556.0,
+  "selesai": 556.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lha n bilah, sembilu: - kayee, bilah       dang menjarang-jarangkan tanam-",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B186-0006",
+ "berkas": "n/nyo.json",
+ "volume_id": "J2",
+ "section_id": "B186",
+ "headword_original": "nyo",
+ "headword_verified": "nyo",
+ "search_form": "nyo",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 92, baris 27; unit 91-100; kutipan mentah: nyo adv ya, benar, sesungguhnya,           ini; bak at -, pd saat ini; malam Visual check PDF halaman 92: lema \"nyo\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڽو",
+ "halaman": {
+  "mulai": 92.0,
+  "selesai": 92.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "nyo adv ya, benar, sesungguhnya,           ini; bak at -, pd saat ini; malam",
+   "confidence": "low"
+  }
+ ]
+}

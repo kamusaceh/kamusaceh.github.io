@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B182-0008",
+ "berkas": "m/minom.json",
+ "volume_id": "J2",
+ "section_id": "B182",
+ "headword_original": "minom",
+ "headword_verified": "minom",
+ "search_form": "minom",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 52, baris 16; unit 51-60; kutipan mentah: minom v minum: gajah -, gelang          yg telah dimasak dng nasi sedikit, Visual check PDF halaman 52: lema \"minom\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "مينوم",
+ "halaman": {
+  "mulai": 52.0,
+  "selesai": 52.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "minom v minum: gajah -, gelang          yg telah dimasak dng nasi sedikit,",
+   "confidence": "low"
+  }
+ ]
+}

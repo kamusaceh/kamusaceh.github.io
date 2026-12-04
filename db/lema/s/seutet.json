@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B208-0068",
+ "berkas": "s/seutet.json",
+ "volume_id": "J2",
+ "section_id": "B208",
+ "headword_original": "seutèt",
+ "headword_verified": "seutèt",
+ "search_form": "seutèt",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 320, baris 20; unit 311-320; kutipan mentah: seutèt, v seutot mengikuti, menuruti        tup kepala Visual check PDF halaman 320: lema \"seutèt\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيوتيت",
+ "halaman": {
+  "mulai": 320.0,
+  "selesai": 320.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "seutèt, v seutot mengikuti, menuruti        tup kepala",
+   "confidence": "low"
+  }
+ ]
+}

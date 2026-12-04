@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B219-0025",
+ "berkas": "t/timika.json",
+ "volume_id": "J2",
+ "section_id": "B219",
+ "headword_original": "timika",
+ "headword_verified": "timika",
+ "search_form": "timika",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 430, baris 18; unit 421-430; kutipan mentah: timika -> teumika Visual check PDF halaman 430: lema \"timika\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تيميکا",
+ "halaman": {
+  "mulai": 430.0,
+  "selesai": 430.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "timika -> teumika",
+   "confidence": "low"
+  }
+ ]
+}

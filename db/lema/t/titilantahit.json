@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B220-0021",
+ "berkas": "t/titilantahit.json",
+ "volume_id": "J2",
+ "section_id": "B220",
+ "headword_original": "titilantahit",
+ "headword_verified": "titilantahit",
+ "search_form": "titilantahit",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 437, baris 14; unit 431-440; kutipan mentah: titilantahit -> lansahit Visual check PDF halaman 437: lema \"titilantahit\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تيتيلانتاهيت",
+ "halaman": {
+  "mulai": 437.0,
+  "selesai": 437.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "titilantahit -> lansahit",
+   "confidence": "low"
+  }
+ ]
+}

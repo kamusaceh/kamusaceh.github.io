@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B210-0018",
+ "berkas": "s/sip8t.json",
+ "volume_id": "J2",
+ "section_id": "B210",
+ "headword_original": "sip8t",
+ "headword_verified": "sip8t",
+ "search_form": "sip8t",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 334, baris 16; unit 331-340; kutipan mentah: sip8t n siput: bruek - „ kulit siput Visual check PDF halaman 334: lema \"sip8t\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيڤ8ت",
+ "halaman": {
+  "mulai": 334.0,
+  "selesai": 334.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sip8t n siput: bruek - „ kulit siput",
+   "confidence": "low"
+  }
+ ]
+}

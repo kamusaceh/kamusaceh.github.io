@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B212-0027",
+ "berkas": "s/sunut.json",
+ "volume_id": "J2",
+ "section_id": "B212",
+ "headword_original": "sunut",
+ "headword_verified": "sunut",
+ "search_form": "sunut",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 355, baris 33; unit 351-360; kutipan mentah: sunut n turunan, generasi, bertahun-        manjangkan, (ump leher), me- Visual check PDF halaman 355: lema \"sunut\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سونوت",
+ "halaman": {
+  "mulai": 355.0,
+  "selesai": 355.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sunut n turunan, generasi, bertahun-        manjangkan, (ump leher), me-",
+   "confidence": "low"
+  }
+ ]
+}

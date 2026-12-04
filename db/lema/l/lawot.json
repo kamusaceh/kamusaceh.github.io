@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B175-0042",
+ "berkas": "l/lawot.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "lawot",
+ "headword_verified": "lawot",
+ "search_form": "lawot",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 533, baris 21; kutipan mentah: lawot zz laut; + barat, thnu, utara           yang di udara (ump bumng, seca- J1 PDF layout verification (layout_exact_or_normalized); source page 533.",
+ "jawi": "لاووت",
+ "halaman": {
+  "mulai": 533.0,
+  "selesai": 533.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lawot zz laut; + barat, thnu, utara           yang di udara (ump bumng, seca-",
+   "confidence": "low"
+  }
+ ]
+}

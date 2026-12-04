@@ -1,0 +1,35 @@
+{
+ "id": "J1-E-A-0112",
+ "berkas": "a/akek.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "akek",
+ "headword_verified": "akek",
+ "search_form": "akek",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 35.",
+ "jawi": "اکيک",
+ "halaman": {
+  "mulai": "35",
+  "selesai": "35"
+ },
+ "makna": [
+  {
+   "definition_raw": "batu akik (dianggap sebagai sinijuek, pendingin)",
+   "confidence": "medium",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0050",
+     "example_raw": "- puteh; - kuneng; - ijo; - mirah; - darah; - Yaman; - sulaiman; meu -",
+     "translation_raw": "akik putih; akik berwarna kuning, hijau, merah, merah darah; akik Yaman; akik Nabi Sulaiman; memiliki akik",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "true"
+    }
+   ]
+  }
+ ]
+}

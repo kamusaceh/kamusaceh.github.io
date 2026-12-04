@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B189-0024",
+ "berkas": "p/pateh.json",
+ "volume_id": "J2",
+ "section_id": "B189",
+ "headword_original": "patéh",
+ "headword_verified": "patéh",
+ "search_form": "patéh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 129, baris 17; unit 121-130; kutipan mentah: patéh v mempercayai, mendengar                utk seorang leube); -^ leube, u Visual check PDF halaman 129: lema \"patéh\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤاتيه",
+ "halaman": {
+  "mulai": 129.0,
+  "selesai": 129.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "patéh v mempercayai, mendengar                utk seorang leube); -^ leube, u",
+   "confidence": "low"
+  }
+ ]
+}

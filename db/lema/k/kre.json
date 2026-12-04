@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B174-0019",
+ "berkas": "k/kre.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "kre",
+ "headword_verified": "kre",
+ "search_form": "kre",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 474, baris 31; kutipan mentah: kre zz sj binatang yg sangat kecil, yg       kech, tidak mau besar: Zjwe - , Be- J1 PDF layout verification (layout_exact_or_normalized); source page 474.",
+ "jawi": "کري",
+ "halaman": {
+  "mulai": 474.0,
+  "selesai": 474.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kre zz sj binatang yg sangat kecil, yg       kech, tidak mau besar: Zjwe - , Be-",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "id": "J1-E-B-0066",
+ "berkas": "b/bak-1.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "1bak",
+ "headword_verified": "1bak",
+ "search_form": "bak",
+ "homonym_no": "1",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Complete noun entry on printed page50. Seven examples preserved; accent marks in kayèe and padé were checked against the 600-dpi scan. Staging. J1 PDF layout verification (manual_layout_review); source page 73.",
+ "jawi": "1باک",
+ "halaman": {
+  "mulai": "73",
+  "selesai": "73"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pohon, tanaman, tumbuh-tumbuhan",
+   "confidence": "high",
+   "contoh": [
+    {
+     "example_id": "J1-EX-B-0138",
+     "example_raw": "— kayèe",
+     "translation_raw": "batang kayu",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0139",
+     "example_raw": "— u",
+     "translation_raw": "pohon kelapa",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0140",
+     "example_raw": "— timoh",
+     "translation_raw": "tanaman mentimun",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0141",
+     "example_raw": "— padé",
+     "translation_raw": "batang padi",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0142",
+     "example_raw": "peuduek —",
+     "translation_raw": "membentuk batang",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0143",
+     "example_raw": "mu —",
+     "translation_raw": "berbatang",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0144",
+     "example_raw": "pu —",
+     "translation_raw": "membuat jadi batang",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    }
+   ]
+  }
+ ]
+}

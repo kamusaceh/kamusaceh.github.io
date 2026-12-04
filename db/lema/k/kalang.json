@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B172-0077",
+ "berkas": "k/kalang.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "'kalang",
+ "headword_verified": "'kalang",
+ "search_form": "'kalang",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 390, baris 35; kutipan mentah: 'kalang zz daki badan: mew - , berda-          kan, digantikan -*- aleh, taleh J1 PDF layout verification (layout_exact_or_normalized); source page 390.",
+ "jawi": "عکالاڠ",
+ "halaman": {
+  "mulai": 390.0,
+  "selesai": 390.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "'kalang zz daki badan: mew - , berda-          kan, digantikan -*- aleh, taleh",
+   "confidence": "low"
+  }
+ ]
+}

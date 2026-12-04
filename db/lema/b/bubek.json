@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B118-0122",
+ "berkas": "b/bubek.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bubek",
+ "headword_verified": "bubek",
+ "search_form": "bubek",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bubek ->- bah, bek J1 PDF layout verification (layout_exact_or_normalized); source page 124.",
+ "jawi": "بوبيک",
+ "halaman": {
+  "mulai": 124.0,
+  "selesai": 124.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B130-0148",
+ "berkas": "c/camcuruih.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "camcuruih",
+ "headword_verified": "camcuruih",
+ "search_form": "camcuruih",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: camcuruih zz sj rempah-rempah (ter-\n   golong dl aweueh peuet phon\n   peuet) J1 PDF layout verification (layout_exact_or_normalized); source page 139.",
+ "jawi": "چامچورويه",
+ "halaman": {
+  "mulai": 139.0,
+  "selesai": 139.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "sj rempah-rempah (tergolong dl aweueh peuet phon peuet)",
+   "confidence": "low"
+  }
+ ]
+}

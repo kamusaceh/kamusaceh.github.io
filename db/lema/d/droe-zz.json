@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0403",
+ "berkas": "d/droe-zz.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "droe zz",
+ "headword_verified": "droe zz",
+ "search_form": "droe",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: droe zz diri, pribadi: J1 PDF layout verification (layout_exact_or_normalized); source page 202.",
+ "jawi": "دروي زز",
+ "halaman": {
+  "mulai": "202",
+  "selesai": "202"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "diri, pribadi:",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B174-0140",
+ "berkas": "l/laku.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "laku",
+ "headword_verified": "laku",
+ "search_form": "laku",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 512, baris 33; kutipan mentah: laku n laku, kelakuan, tingkah laku, J1 PDF layout verification (layout_exact_or_normalized); source page 512.",
+ "jawi": "لاکو",
+ "halaman": {
+  "mulai": 512.0,
+  "selesai": 512.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "laku n laku, kelakuan, tingkah laku,",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

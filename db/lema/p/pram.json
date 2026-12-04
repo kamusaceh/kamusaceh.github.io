@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B195-0010",
+ "berkas": "p/pram.json",
+ "volume_id": "J2",
+ "section_id": "B195",
+ "headword_original": "pram",
+ "headword_verified": "pram",
+ "search_form": "pram",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 183, baris 35; unit 181-190; kutipan mentah: pram n sj ruam yg ringan, menderita          h'an niée taceumarot dalam pu- Visual check PDF halaman 183: lema \"pram\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤرام",
+ "halaman": {
+  "mulai": 183.0,
+  "selesai": 183.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pram n sj ruam yg ringan, menderita          h'an niée taceumarot dalam pu-",
+   "confidence": "low"
+  }
+ ]
+}

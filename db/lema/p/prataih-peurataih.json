@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B195-0018",
+ "berkas": "p/prataih-peurataih.json",
+ "volume_id": "J2",
+ "section_id": "B195",
+ "headword_original": "prataih, peurataih",
+ "headword_verified": "prataih, peurataih",
+ "search_form": "prataih, peurataih",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 184, baris 33; unit 181-190; kutipan mentah: prataih, peurataih n balai-balai, tem-        jan), memperdengarkan bunyi Visual check PDF halaman 184: lema \"prataih, peurataih\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤراتايه, ڤيوراتايه",
+ "halaman": {
+  "mulai": 184.0,
+  "selesai": 184.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "prataih, peurataih n balai-balai, tem-        jan), memperdengarkan bunyi",
+   "confidence": "low"
+  }
+ ]
+}

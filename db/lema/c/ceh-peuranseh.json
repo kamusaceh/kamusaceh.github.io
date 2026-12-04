@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B195-0014",
+ "berkas": "c/ceh-peuranseh.json",
+ "volume_id": "J2",
+ "section_id": "B195",
+ "headword_original": "ceh, peuranseh",
+ "headword_verified": "ceh, peuranseh",
+ "search_form": "ceh, peuranseh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 184, baris 19; unit 181-190; kutipan mentah: ceh, peuranseh n Prancis, ureueng,        menyuruh - , bersiap-siap, berjaga- Visual check PDF halaman 184: lema \"ceh, peuranseh\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "چيه, ڤيورانسيه",
+ "halaman": {
+  "mulai": 184.0,
+  "selesai": 184.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ceh, peuranseh n Prancis, ureueng,        menyuruh - , bersiap-siap, berjaga-",
+   "confidence": "low"
+  }
+ ]
+}

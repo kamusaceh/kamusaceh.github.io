@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B205-0018",
+ "berkas": "s/saleuek.json",
+ "volume_id": "J2",
+ "section_id": "B205",
+ "headword_original": "saleuek",
+ "headword_verified": "saleuek",
+ "search_form": "saleuek",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 283, baris 8; unit 281-290; kutipan mentah: saleuek v mencontoh, pola, bentuk,            beragama -»salinan Visual check PDF halaman 283: lema \"saleuek\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ساليويک",
+ "halaman": {
+  "mulai": 283.0,
+  "selesai": 283.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "saleuek v mencontoh, pola, bentuk,            beragama -»salinan",
+   "confidence": "low"
+  }
+ ]
+}

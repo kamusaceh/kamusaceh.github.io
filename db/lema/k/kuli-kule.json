@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B174-0067",
+ "berkas": "k/kuli-kule.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "kuli, kule'",
+ "headword_verified": "kuli, kule'",
+ "search_form": "kuli, kule'",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 489, baris 35; kutipan mentah: kuli, kule' n kulhn, sj pohon yg              yg tidak disunat; bangsa - paleh, J1 PDF layout verification (layout_exact_or_normalized); source page 489.",
+ "jawi": "کولي, کوليع",
+ "halaman": {
+  "mulai": 489.0,
+  "selesai": 489.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kuli, kule' n kulhn, sj pohon yg              yg tidak disunat; bangsa - paleh,",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

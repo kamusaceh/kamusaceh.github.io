@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B199-0024",
+ "berkas": "r/ratah.json",
+ "volume_id": "J2",
+ "section_id": "B199",
+ "headword_original": "ratah",
+ "headword_verified": "ratah",
+ "search_form": "ratah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 228, baris 21; unit 221-230; kutipan mentah: ratah n lauk-pauk nasi, spt daging,      setengah gila atau berlaku seteng- Visual check PDF halaman 228: lema \"ratah\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "راتاه",
+ "halaman": {
+  "mulai": 228.0,
+  "selesai": 228.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ratah n lauk-pauk nasi, spt daging,      setengah gila atau berlaku seteng-",
+   "confidence": "low"
+  }
+ ]
+}

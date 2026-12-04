@@ -1,0 +1,17 @@
+{
+ "id": "J1-STG-G-0254",
+ "berkas": "g/geunta-2.json",
+ "volume_id": "J1",
+ "section_id": "G",
+ "headword_original": "geunta",
+ "headword_verified": "geunta",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Halaman 254; marker awal/lanjutan halaman; segmentasi geunta dan geuneu perlu verifikasi. Last visible headword candidate: geuneu. J1 PDF layout verification (layout_global_match); source page 231.",
+ "jawi": "گيونتا",
+ "halaman": {
+  "mulai": "231",
+  "selesai": "231"
+ }
+}

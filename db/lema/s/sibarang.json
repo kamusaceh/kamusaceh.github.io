@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B209-0009",
+ "berkas": "s/sibarang.json",
+ "volume_id": "J2",
+ "section_id": "B209",
+ "headword_original": "sibarang",
+ "headword_verified": "sibarang",
+ "search_form": "sibarang",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 322, baris 28; unit 321-330; kutipan mentah: sibarang -> barang Visual check PDF halaman 322: lema \"sibarang\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيباراڠ",
+ "halaman": {
+  "mulai": 322.0,
+  "selesai": 322.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sibarang -> barang",
+   "confidence": "low"
+  }
+ ]
+}

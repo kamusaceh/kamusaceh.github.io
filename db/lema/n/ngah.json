@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B184-0044",
+ "berkas": "n/ngah.json",
+ "volume_id": "J2",
+ "section_id": "B184",
+ "headword_original": "ngah",
+ "headword_verified": "ngah",
+ "search_form": "ngah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 80, baris 28; unit 71-80; kutipan mentah: ngah -> ngoh Visual check PDF halaman 80: lema \"ngah\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڠاه",
+ "halaman": {
+  "mulai": 80.0,
+  "selesai": 80.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ngah -> ngoh",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-A-0326",
+ "berkas": "a/arat.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "arat",
+ "headword_verified": "arat",
+ "search_form": "arat",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 57.",
+ "jawi": "ارات",
+ "halaman": {
+  "mulai": "57",
+  "selesai": "57"
+ },
+ "makna": [
+  {
+   "definition_raw": "sempit, sesak, kepenuhan, sarat, padat, sibuk, terdesak: sarong sikin nyoe arat that, sarung pisau ini sempit sekali; bek arat that taduek, tapeurueueng bacut, janganlah duduk terlalu sesak, longgarkanlah sedikit. bek arat that tameuhkee, tapreh dike sht, janganlah anda mendesak sekali, tunggulah sebentar; kamoe eungoh arat that di blang, kami sedang sibuk sekali di sawah; raga ka arat boh jambee; keranjang sudah penuh buah jambu, bit arat lon leupaih nibak bahya nyan baroe, untung saya terlepas dari bahaya itu kemaren. bek ta arat lon, utang nyan cit lon bayeue, jangan Anda mendesak saya, utang itu memang akan saya bayar",
+   "confidence": "medium"
+  }
+ ]
+}

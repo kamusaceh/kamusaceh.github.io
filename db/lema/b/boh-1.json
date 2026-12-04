@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B98-0285",
+ "berkas": "b/boh-1.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "boh",
+ "headword_verified": "boh",
+ "search_form": "boh",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: boh v meletakkan, menaruh, me- nempatkan, mengadakan: ija nyoe ta - hm peutoe, masukkan kain ini ke dl peti, — boh bajee, mema- sang kancing baju; — dakwa, berdebat, berdakwa; - zzazz, mem- beri nama; - panglima, meng- angkat panglima; - keu panglima, menganzkat menjadi panglima; — hgee, (hrf) membuat lagu, ber- laku tidak senonoh; - ubat, menamh obat; - bu, memasuk- kan nasi ke dl sesuatu; - inong gob, menyetubuhi istri orang; mu-, membalas pemberian sese- orang; teu - , ditempatkan; mew- J1 PDF layout verification (layout_exact_or_normalized); source page 116.",
+ "jawi": "بوه",
+ "halaman": {
+  "mulai": 116.0,
+  "selesai": 116.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "meletakkan, menaruh, menempatkan, mengadakan",
+   "confidence": "low"
+  }
+ ]
+}

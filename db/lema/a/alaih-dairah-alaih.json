@@ -1,0 +1,36 @@
+{
+ "id": "J1-E-A-0143",
+ "berkas": "a/alaih-dairah-alaih.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "2alaih dairah Alaih",
+ "headword_verified": "2alaih dairah Alaih",
+ "search_form": "alaih",
+ "homonym_no": "2",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 38.",
+ "jawi": "2الايه دايراه الايه",
+ "halaman": {
+  "mulai": "38",
+  "selesai": "38"
+ },
+ "makna": [
+  {
+   "definition_raw": "daerah Alas",
+   "confidence": "medium",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0068",
+     "example_raw": "nanggroe -; ureueng -",
+     "translation_raw": "negeri Alas; penduduk daerah Alas",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "true"
+    }
+   ]
+  }
+ ]
+}

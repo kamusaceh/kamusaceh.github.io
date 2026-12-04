@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B206-0028",
+ "berkas": "s/sara-3.json",
+ "volume_id": "J2",
+ "section_id": "B206",
+ "headword_original": "sara",
+ "headword_verified": "sara",
+ "search_form": "sara",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 293, baris 22; unit 291-300; kutipan mentah: sara n harta wakaf yg dimanfaatkan        burûhg, sarang burung yg dapat Visual check PDF halaman 293: lema \"sara\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سارا",
+ "halaman": {
+  "mulai": 293.0,
+  "selesai": 293.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sara n harta wakaf yg dimanfaatkan        burûhg, sarang burung yg dapat",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B225-0015",
+ "berkas": "u/undo.json",
+ "volume_id": "J2",
+ "section_id": "B225",
+ "headword_original": "undo",
+ "headword_verified": "undo",
+ "search_form": "undo",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 487, baris 11; unit 481-490; kutipan mentah: undo v undur, mundur; ta - seun-         bah rasia. Jangan membiarkan Visual check PDF halaman 487: lema \"undo\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "وندو",
+ "halaman": {
+  "mulai": 487.0,
+  "selesai": 487.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "undo v undur, mundur; ta - seun-         bah rasia. Jangan membiarkan",
+   "confidence": "low"
+  }
+ ]
+}

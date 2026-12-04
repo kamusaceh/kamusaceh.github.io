@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B212-0039",
+ "berkas": "s/surot.json",
+ "volume_id": "J2",
+ "section_id": "B212",
+ "headword_original": "surot",
+ "headword_verified": "surot",
+ "search_form": "surot",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 358, baris 11; unit 351-360; kutipan mentah: surot v mundur, surut, undur, ber-        mak dum, Anda mengumpulkan Visual check PDF halaman 358: lema \"surot\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سوروت",
+ "halaman": {
+  "mulai": 358.0,
+  "selesai": 358.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "surot v mundur, surut, undur, ber-        mak dum, Anda mengumpulkan",
+   "confidence": "low"
+  }
+ ]
+}

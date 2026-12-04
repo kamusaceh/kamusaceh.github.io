@@ -1,0 +1,147 @@
+{
+ "id": "J1-E-B-0044",
+ "berkas": "b/bah-2.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "2bah",
+ "headword_verified": "2bah",
+ "search_form": "bah",
+ "homonym_no": "2",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Homonim 2 mulai pada marker tercetak 2 setelah contoh 1bah nibak udep — lé’maté. Contoh terakhir melintasi PDF71–72 dan berakhir sebelum body bab-bôh; rujukan akhir bak, bôh, pubieue pd bieue dicatat terpisah. Running head bab-boh PDF72 tidak dimasukkan. Tetap staging. J1 PDF layout verification (manual_layout_review); source page 71.",
+ "jawi": "2باه",
+ "halaman": {
+  "mulai": "71",
+  "selesai": "72"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "dl beberapa kejadian, bah diperlemah menjadi bak dan di depan huruf bibir menjadi bu",
+   "confidence": "medium",
+   "contoh": [
+    {
+     "example_id": "J1-EX-B-0096",
+     "example_raw": "— that, (bak that)",
+     "translation_raw": "kendatipun",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0097",
+     "example_raw": "bak that sakétji, tameji cit, atau — lé jih saket (— (lé) bak saket jih, tameji cit)",
+     "translation_raw": "kendatipun ia sakit, hendaknya Anda membawanya juga",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0098",
+     "example_raw": "— bèk, bak bèk, bubèk",
+     "translation_raw": "biarlah tidak",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0099",
+     "example_raw": "bu bèk tajak!",
+     "translation_raw": "biarpun Anda tidak pergi",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0100",
+     "example_raw": "— bèk",
+     "translation_raw": "spy tidak",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0101",
+     "example_raw": "inong nyan tame keu deh, — bèk jieu le",
+     "translation_raw": "Bawalah wanita itu ke sana spy ia tidak melihatnya lagi.",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0102",
+     "example_raw": "paban ta —, pakri ta —, ta-paban —",
+     "translation_raw": "apa yg akan kita lakukan dl hal itu?",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0103",
+     "example_raw": "wahe adék putroe indah, toh pakri — keu anuekeunda?",
+     "translation_raw": "wahai adikku putri jelita, apa yg akan kita lakukan dng anak kita?",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0104",
+     "example_raw": "pakri —",
+     "translation_raw": "bagaimana mungkin",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0105",
+     "example_raw": "pakri — nyang leuet keu meunan?",
+     "translation_raw": "bagaimana mungkin menjadi begitu?",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0106",
+     "example_raw": "pu —",
+     "translation_raw": "mengancam dng menyebut bak",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0107",
+     "example_raw": "lôn ka jipu —, hana lôn takôt",
+     "translation_raw": "ia sudah mengancam saya (dng menyebut bak!), ttp saya tidak takut (kepadanya)",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "false"
+    }
+   ]
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P071-006",
+   "target_text": "bak",
+   "relation": "see_also",
+   "resolution_status": "unresolved_target",
+   "notes": "Source arrow-reference preserved; target not yet matched to a verified entry."
+  },
+  {
+   "reference_id": "J1-REF-P071-007",
+   "target_text": "bôh",
+   "relation": "see_also",
+   "resolution_status": "unresolved_target",
+   "notes": "Source arrow-reference preserved; target not yet matched to a verified entry."
+  },
+  {
+   "reference_id": "J1-REF-P071-008",
+   "target_text": "pubieue pd bieue",
+   "relation": "see_also",
+   "resolution_status": "unresolved_target",
+   "notes": "Source arrow-reference preserved; target not yet matched to a verified entry."
+  }
+ ]
+}

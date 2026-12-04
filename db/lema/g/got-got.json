@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B170-0016",
+ "berkas": "g/got-got.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "got-got",
+ "headword_verified": "got-got",
+ "search_form": "got-got",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 276, baris 16; kutipan mentah: got-got zz sj burung hutan yg kepa- J1 PDF layout verification (layout_exact_or_normalized); source page 276.",
+ "jawi": "گوت-گوت",
+ "halaman": {
+  "mulai": 276.0,
+  "selesai": 276.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "got-got zz sj burung hutan yg kepa-",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B183-0013",
+ "berkas": "m/mula.json",
+ "volume_id": "J2",
+ "section_id": "B183",
+ "headword_original": "mula",
+ "headword_verified": "mula",
+ "search_form": "mula",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 63, baris 23; unit 61-70; kutipan mentah: mula n permulaan, awal, dasar, Visual check PDF halaman 63: lema \"mula\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "مولا",
+ "halaman": {
+  "mulai": 63.0,
+  "selesai": 63.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "mula n permulaan, awal, dasar,",
+   "confidence": "low"
+  }
+ ]
+}

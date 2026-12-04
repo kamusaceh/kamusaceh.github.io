@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B228-0020",
+ "berkas": "y/yasin.json",
+ "volume_id": "J2",
+ "section_id": "B228",
+ "headword_original": "yasin",
+ "headword_verified": "yasin",
+ "search_form": "yasin",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 516, baris 9; unit 511-520; kutipan mentah: yasin n surat Yasin di Quran, nama       yee; n eungkdt - ikan yu; (jenis Visual check PDF halaman 516: lema \"yasin\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ياسين",
+ "halaman": {
+  "mulai": 516.0,
+  "selesai": 516.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "yasin n surat Yasin di Quran, nama       yee; n eungkdt - ikan yu; (jenis",
+   "confidence": "low"
+  }
+ ]
+}

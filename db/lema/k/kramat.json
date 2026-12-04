@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B174-0008",
+ "berkas": "k/kramat.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "kramat",
+ "headword_verified": "kramat",
+ "search_form": "kramat",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 473, baris 8; kutipan mentah: kramat a keramat, kesaktian sbg tan-      kranji -» kranjoe J1 PDF layout verification (layout_exact_or_normalized); source page 473.",
+ "jawi": "کرامات",
+ "halaman": {
+  "mulai": 473.0,
+  "selesai": 473.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kramat a keramat, kesaktian sbg tan-      kranji -» kranjoe",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

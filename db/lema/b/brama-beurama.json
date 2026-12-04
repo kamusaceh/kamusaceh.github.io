@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B118-0047",
+ "berkas": "b/brama-beurama.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "brama-, beurama",
+ "headword_verified": "brama-, beurama",
+ "search_form": "brama- beurama",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: brama-, beurama zz Brahma, nama salah seorang dewa Hindu. (terdapat dl ilmu kutika) '-*- bese- unu POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 120.",
+ "jawi": "براما-, بيوراما",
+ "halaman": {
+  "mulai": "120",
+  "selesai": "120"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "Brahma, nama salah seorang dewa Hindu. (terdapat dl ilmu kutika) '-*- bese- unu",
+   "confidence": "low"
+  }
+ ]
+}

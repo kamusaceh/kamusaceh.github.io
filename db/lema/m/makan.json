@@ -1,0 +1,27 @@
+{
+ "id": "J2-E-B178-0019",
+ "berkas": "m/makan.json",
+ "volume_id": "J2",
+ "section_id": "B178",
+ "headword_original": "makan",
+ "headword_verified": "makan",
+ "search_form": "makan",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 13, baris 13; batch evaluasi 10 halaman; kutipan mentah: makan v makan, mengena: kakeu -           keuen, makanan, sesuatu yg di- Visual check PDF halaman 13: lema \"makan\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ماکان",
+ "halaman": {
+  "mulai": 13.0,
+  "selesai": 13.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "makan v makan, mengena: kakeu -           keuen, makanan, sesuatu yg di-",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

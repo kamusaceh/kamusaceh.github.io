@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B150-0247",
+ "berkas": "c/cr-ang.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cr'ang",
+ "headword_verified": "cr'ang",
+ "search_form": "cr'ang",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cr'ang n tiruan bunyi yg berdenting (ump genderang, senjata tajam, spt pedang dsb) J1 PDF layout verification (layout_exact_or_normalized); source page 164.",
+ "jawi": "چرعاڠ",
+ "halaman": {
+  "mulai": 164.0,
+  "selesai": 164.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "tiruan bunyi yg berdenting (ump genderang, senjata tajam, spt pedang dsb): mew - , berdering",
+   "confidence": "low"
+  }
+ ]
+}

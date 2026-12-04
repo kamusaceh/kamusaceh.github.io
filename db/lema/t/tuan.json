@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B210-0051",
+ "berkas": "t/tuan.json",
+ "volume_id": "J2",
+ "section_id": "B210",
+ "headword_original": "tuan",
+ "headword_verified": "tuan",
+ "search_form": "tuan",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 339, baris 7; unit 331-340; kutipan mentah: tuan -> soida, soiden, soidi           paha. — srang-abrang Visual check PDF halaman 339: lema \"tuan\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "توان",
+ "halaman": {
+  "mulai": 339.0,
+  "selesai": 339.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tuan -> soida, soiden, soidi           paha. — srang-abrang",
+   "confidence": "low"
+  }
+ ]
+}

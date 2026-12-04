@@ -1,0 +1,107 @@
+{
+ "id": "J1-E-B-0040",
+ "berkas": "b/bagoe.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bagoe",
+ "headword_verified": "bagoe",
+ "search_form": "bagoe",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kolom kiri PDF71. Pemenggalan baris disatukan; rujukan beugi, lagee, tara dicatat terpisah. Tetap staging. J1 PDF layout verification (layout_exact_or_normalized); source page 71.",
+ "jawi": "باگوي",
+ "halaman": {
+  "mulai": "71",
+  "selesai": "71"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "jenis, bagian, seperti, bandingan",
+   "confidence": "high",
+   "contoh": [
+    {
+     "example_id": "J1-EX-B-0081",
+     "example_raw": "saboh — mirah, saboh — puteh",
+     "translation_raw": "sebagian merah, sebagian putih",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0082",
+     "example_raw": "meung nyang si — nyan, pat nyang tan!",
+     "translation_raw": "jika seperti itu, di mana tidak ada!",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0083",
+     "example_raw": "suka ateneuh hana —",
+     "translation_raw": "hatinya senang tidak ada bandingannya",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0084",
+     "example_raw": "tan —",
+     "translation_raw": "tidak ada bandingannya",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0085",
+     "example_raw": "mu —, —",
+     "translation_raw": "berbagai-bagai",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0086",
+     "example_raw": "adeueb mu — —",
+     "translation_raw": "berbagai-bagai jenis azab",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0087",
+     "example_raw": "pu — — droe",
+     "translation_raw": "mempersolek diri dng berbagai cara",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    }
+   ]
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P071-003",
+   "target_text": "beugi",
+   "relation": "see_also",
+   "resolution_status": "unresolved_target",
+   "notes": "Source arrow-reference preserved; target not yet matched to a verified entry."
+  },
+  {
+   "reference_id": "J1-REF-P071-004",
+   "target_text": "lagee",
+   "relation": "see_also",
+   "resolution_status": "unresolved_target",
+   "notes": "Source arrow-reference preserved; target not yet matched to a verified entry."
+  },
+  {
+   "reference_id": "J1-REF-P071-005",
+   "target_text": "tara",
+   "relation": "see_also",
+   "resolution_status": "unresolved_target",
+   "notes": "Source arrow-reference preserved; target not yet matched to a verified entry."
+  }
+ ]
+}

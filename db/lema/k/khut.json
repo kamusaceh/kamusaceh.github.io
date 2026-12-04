@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B173-0123",
+ "berkas": "k/khut.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "khut",
+ "headword_verified": "khut",
+ "search_form": "khut",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 451, baris 18; kutipan mentah: khut zz bahagian yg menjadi hak sese-       dum, Semuanya sudah binasa J1 PDF layout verification (layout_exact_or_normalized); source page 451.",
+ "jawi": "خوت",
+ "halaman": {
+  "mulai": 451.0,
+  "selesai": 451.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "khut zz bahagian yg menjadi hak sese-       dum, Semuanya sudah binasa",
+   "confidence": "low"
+  }
+ ]
+}

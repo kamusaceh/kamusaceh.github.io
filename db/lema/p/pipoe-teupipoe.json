@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B194-0005",
+ "berkas": "p/pipoe-teupipoe.json",
+ "volume_id": "J2",
+ "section_id": "B194",
+ "headword_original": "pipoe, teupipoe",
+ "headword_verified": "pipoe, teupipoe",
+ "search_form": "pipoe, teupipoe",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 172, baris 11; unit 171-180; kutipan mentah: pipoe, teupipoe a roboh, neupoh              sak keu noe, mu- Ion! Anda Visual check PDF halaman 172: lema \"pipoe, teupipoe\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤيڤوي, تيوڤيڤوي",
+ "halaman": {
+  "mulai": 172.0,
+  "selesai": 172.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pipoe, teupipoe a roboh, neupoh              sak keu noe, mu- Ion! Anda",
+   "confidence": "low"
+  }
+ ]
+}

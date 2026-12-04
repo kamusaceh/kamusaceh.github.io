@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B187-0022",
+ "berkas": "p/pala.json",
+ "volume_id": "J2",
+ "section_id": "B187",
+ "headword_original": "pala",
+ "headword_verified": "pala",
+ "search_form": "pala",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 108, baris 15; unit 101-110; kutipan mentah: pala n pala: boh -, buah pala; bak Visual check PDF halaman 108: lema \"pala\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤالا",
+ "halaman": {
+  "mulai": 108.0,
+  "selesai": 108.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pala n pala: boh -, buah pala; bak",
+   "confidence": "low"
+  }
+ ]
+}

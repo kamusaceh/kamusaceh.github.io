@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B211-0035",
+ "berkas": "s/subo.json",
+ "volume_id": "J2",
+ "section_id": "B211",
+ "headword_original": "subo",
+ "headword_verified": "subo",
+ "search_form": "subo",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 347, baris 7; unit 341-350; kutipan mentah: subo, a seubo gemuk, montok,               halus:    angin pi raya bukon bu- Visual check PDF halaman 347: lema \"subo\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سوبو",
+ "halaman": {
+  "mulai": 347.0,
+  "selesai": 347.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "subo, a seubo gemuk, montok,               halus:    angin pi raya bukon bu-",
+   "confidence": "low"
+  }
+ ]
+}

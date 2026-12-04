@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B189-0019",
+ "berkas": "p/pasu.json",
+ "volume_id": "J2",
+ "section_id": "B189",
+ "headword_original": "pasu",
+ "headword_verified": "pasu",
+ "search_form": "pasu",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 126, baris 35; unit 121-130; kutipan mentah: pasu n pasu, terbuat dr tanah di ben- Visual check PDF halaman 126: lema \"pasu\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤاسو",
+ "halaman": {
+  "mulai": 126.0,
+  "selesai": 126.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pasu n pasu, terbuat dr tanah di ben-",
+   "confidence": "low"
+  }
+ ]
+}

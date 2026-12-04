@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B192-0049",
+ "berkas": "i/ipeutua.json",
+ "volume_id": "J2",
+ "section_id": "B192",
+ "headword_original": "Ipeutua",
+ "headword_verified": "Ipeutua",
+ "search_form": "ipeutua",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 159, baris 20; unit 151-160; kutipan mentah: Ipeutua n fatwa, petuah, keputusan Visual check PDF halaman 159: lema \"Ipeutua\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "يڤيوتوا",
+ "halaman": {
+  "mulai": 159.0,
+  "selesai": 159.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "Ipeutua n fatwa, petuah, keputusan",
+   "confidence": "low"
+  }
+ ]
+}

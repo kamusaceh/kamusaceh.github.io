@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B224-0008",
+ "berkas": "u/ubon.json",
+ "volume_id": "J2",
+ "section_id": "B224",
+ "headword_original": "ubon",
+ "headword_verified": "ubon",
+ "search_form": "ubon",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 472, baris 38; unit 471-480; kutipan mentah: ubon n ubun-ubun, jemala: ateueh              u Visual check PDF halaman 472: lema \"ubon\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "وبون",
+ "halaman": {
+  "mulai": 472.0,
+  "selesai": 472.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ubon n ubun-ubun, jemala: ateueh              u",
+   "confidence": "low"
+  }
+ ]
+}

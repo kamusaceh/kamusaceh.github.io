@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B173-0166",
+ "berkas": "g/geudeumbak-kheuleumbak.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "geudeumbak, kheuleumbak",
+ "headword_verified": "geudeumbak, kheuleumbak",
+ "search_form": "geudeumbak, kheuleumbak",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 463, baris 19; kutipan mentah: geudeumbak, kheuleumbak zz ke-       klibeuet > jalo J1 PDF layout verification (layout_exact_or_normalized); source page 463.",
+ "jawi": "گيوديومباک, خيوليومباک",
+ "halaman": {
+  "mulai": 463.0,
+  "selesai": 463.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "geudeumbak, kheuleumbak zz ke-       klibeuet > jalo",
+   "confidence": "low"
+  }
+ ]
+}

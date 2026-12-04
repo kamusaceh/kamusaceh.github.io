@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B169-0092",
+ "berkas": "g/gatu.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "gatu",
+ "headword_verified": "gatu",
+ "search_form": "gatu",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 245, baris 27; kutipan mentah: gatu a senang hati, sukacita: ulon-        bace nyan, ek meufeumee, Coba- J1 PDF layout verification (layout_exact_or_normalized); source page 245.",
+ "jawi": "گاتو",
+ "halaman": {
+  "mulai": 245.0,
+  "selesai": 245.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "gatu a senang hati, sukacita: ulon-        bace nyan, ek meufeumee, Coba-",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

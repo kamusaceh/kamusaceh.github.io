@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0392",
+ "berkas": "d/dreh-dreh-treh-treh-meudreh-dreh.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "dreh-dreh, treh-treh, meudreh-dreh",
+ "headword_verified": "dreh-dreh, treh-treh, meudreh-dreh",
+ "search_form": "dreh-dreh, treh-treh, meudreh-dreh",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: dreh-dreh, treh-treh, meudreh-dreh a terserat (utk kain) J1 PDF layout verification (layout_exact_or_normalized); source page 201.",
+ "jawi": "دريه-دريه, تريه-تريه, ميودريه-دريه",
+ "halaman": {
+  "mulai": "201",
+  "selesai": "201"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "terserat (utk kain): bek meu — — kangui ija, habeh teuboih bandum, Janganlah engkau mengenakan kain rendah sekah sehingga terseret di tanah dan akan kotor semua; pew ~ , menyuruh seret; bek kapeu ~ ija, janganlah engkau membiarkan kainmu terseret.",
+   "confidence": "low"
+  }
+ ]
+}

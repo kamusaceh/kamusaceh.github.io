@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B98-0017",
+ "berkas": "b/beuok.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "beuok",
+ "headword_verified": "beuok",
+ "search_form": "beuok",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; Evidence: beuok—•buok Visual scan dikonfirmasi; POS zz tidak dipakai; tetap staging. J1 PDF layout verification (layout_exact_or_normalized); source page 99.",
+ "jawi": "بيووک",
+ "halaman": {
+  "mulai": "99",
+  "selesai": "99"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "confidence": "medium"
+  }
+ ]
+}

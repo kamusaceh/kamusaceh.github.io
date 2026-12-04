@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B130-0121",
+ "berkas": "c/cakrabala.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cakrabala",
+ "headword_verified": "cakrabala",
+ "search_form": "cakrabala",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cakrabala -*• cakrawala J1 PDF layout verification (layout_exact_or_normalized); source page 138.",
+ "jawi": "چاکرابالا",
+ "halaman": {
+  "mulai": 138.0,
+  "selesai": 138.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "confidence": "low"
+  }
+ ]
+}

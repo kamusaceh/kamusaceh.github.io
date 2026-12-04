@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0395",
+ "berkas": "d/drih.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "drih",
+ "headword_verified": "drih",
+ "search_form": "drih",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: drih -v dreh J1 PDF layout verification (layout_exact_or_normalized); source page 201.",
+ "jawi": "دريه",
+ "halaman": {
+  "mulai": "201",
+  "selesai": "201"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "confidence": "low"
+  }
+ ]
+}

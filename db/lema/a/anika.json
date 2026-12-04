@@ -1,0 +1,34 @@
+{
+ "id": "J1-E-A-0262",
+ "berkas": "a/anika.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "anika",
+ "headword_verified": "anika",
+ "search_form": "anika",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 52.",
+ "jawi": "انيکا",
+ "halaman": {
+  "mulai": "52",
+  "selesai": "52"
+ },
+ "makna": [
+  {
+   "definition_raw": "aneka, aneka ragam (dl hik) - ragam, berbagai-bagai ragam; dum—, pelbagai macam → rampoe",
+   "confidence": "medium"
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P052-019",
+   "target_text": "rampoe",
+   "relation": "see_also",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 52; target belum dicocokkan."
+  }
+ ]
+}

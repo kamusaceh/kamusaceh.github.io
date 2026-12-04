@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B180-0024",
+ "berkas": "m/meuih-meuih.json",
+ "volume_id": "J2",
+ "section_id": "B180",
+ "headword_original": "meuih-meuih",
+ "headword_verified": "meuih-meuih",
+ "search_form": "meuih-meuih",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 37, baris 6; unit 31-40; kutipan mentah: meuih-meuih v menggigit apa saja:           rab dng (ngon): mupasai-pasai, ha- Visual check PDF halaman 37: lema \"meuih-meuih\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ميويه-ميويه",
+ "halaman": {
+  "mulai": 37.0,
+  "selesai": 37.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "meuih-meuih v menggigit apa saja:           rab dng (ngon): mupasai-pasai, ha-",
+   "confidence": "low"
+  }
+ ]
+}

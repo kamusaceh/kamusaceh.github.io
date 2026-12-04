@@ -1,0 +1,35 @@
+{
+ "id": "J1-E-A-0049",
+ "berkas": "a/adat-4.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "5adat",
+ "headword_verified": "5adat",
+ "search_form": "adat",
+ "homonym_no": "5",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "boundary_uncertain: definition continues onto PDF page 30 J1 PDF layout verification (manual_layout_review); source page 29.",
+ "jawi": "5ادات",
+ "halaman": {
+  "mulai": "29",
+  "selesai": "30"
+ },
+ "makna": [
+  {
+   "definition_raw": "tanaman semak yg berbunga kuning dan daunnya dijadikan bahan rukok siawan",
+   "confidence": "medium"
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P029-001",
+   "target_text": "siawan",
+   "relation": "see",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 29; target belum dicocokkan."
+  }
+ ]
+}

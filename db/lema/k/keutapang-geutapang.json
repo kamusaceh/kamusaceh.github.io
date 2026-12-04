@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B173-0084",
+ "berkas": "k/keutapang-geutapang.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "keutapang, geutapang",
+ "headword_verified": "keutapang, geutapang",
+ "search_form": "keutapang, geutapang",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 441, baris 14; kutipan mentah: keutapang, geutapang zz ketapang, sj        satu, hanya; cit saboh meu -, ha- J1 PDF layout verification (layout_exact_or_normalized); source page 441.",
+ "jawi": "کيوتاڤاڠ, گيوتاڤاڠ",
+ "halaman": {
+  "mulai": 441.0,
+  "selesai": 441.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "keutapang, geutapang zz ketapang, sj        satu, hanya; cit saboh meu -, ha-",
+   "confidence": "low"
+  }
+ ]
+}

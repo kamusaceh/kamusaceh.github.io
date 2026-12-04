@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0121",
+ "berkas": "d/dagu.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "dagu",
+ "headword_verified": "dagu",
+ "search_form": "dagu",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: dagu zz bagian atas lunas perahu, pentung, cokmar; mementung, memukul dsb J1 PDF layout verification (layout_exact_or_normalized); source page 176.",
+ "jawi": "داگو",
+ "halaman": {
+  "mulai": "176",
+  "selesai": "176"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "zz bagian atas lunas perahu, pentung, cokmar; mementung, memukul dsb: gada, belanta, ruang segitiga pd bagian depan linggi perahu; ulee, - iku, bagian belakang perahu; zca - bak ulee jih, pentungkan kepalanya",
+   "confidence": "low"
+  }
+ ]
+}

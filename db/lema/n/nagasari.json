@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B184-0001",
+ "berkas": "n/nagasari.json",
+ "volume_id": "J2",
+ "section_id": "B184",
+ "headword_original": "nagasari",
+ "headword_verified": "nagasari",
+ "search_form": "nagasari",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 71, baris 21; unit 71-80; kutipan mentah: nagasari n naga sari, penaga lilin, Visual check PDF halaman 71: lema \"nagasari\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ناگاساري",
+ "halaman": {
+  "mulai": 71.0,
+  "selesai": 71.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "nagasari n naga sari, penaga lilin,",
+   "confidence": "low"
+  }
+ ]
+}

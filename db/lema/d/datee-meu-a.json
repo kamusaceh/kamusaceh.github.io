@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0215",
+ "berkas": "d/datee-meu-a.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "datee, meu - a",
+ "headword_verified": "datee, meu - a",
+ "search_form": "datee",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: datee, meu - a berjiwa, peka sekah utk dimasuki roh; peu—, mema-sukkan roh ke dl tubuh seseorang; -»-mayam 1; Bd ratee J1 PDF layout verification (layout_exact_or_normalized); source page 185.",
+ "jawi": "داتيي, ميو - ا",
+ "halaman": {
+  "mulai": "185",
+  "selesai": "185"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "berjiwa, peka sekah utk dimasuki roh; peu—, memasukkan roh ke dl tubuh seseorang",
+   "confidence": "low"
+  }
+ ]
+}

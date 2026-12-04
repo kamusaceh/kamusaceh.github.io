@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B208-0004",
+ "berkas": "s/seundi.json",
+ "volume_id": "J2",
+ "section_id": "B208",
+ "headword_original": "seundi",
+ "headword_verified": "seundi",
+ "search_form": "seundi",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 311, baris 17; unit 311-320; kutipan mentah: seundi n sendi buku, pergelangan,             angkat kepala ke atas, melihat se- Visual check PDF halaman 311: lema \"seundi\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيوندي",
+ "halaman": {
+  "mulai": 311.0,
+  "selesai": 311.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "seundi n sendi buku, pergelangan,             angkat kepala ke atas, melihat se-",
+   "confidence": "low"
+  }
+ ]
+}

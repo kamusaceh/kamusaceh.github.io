@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B174-0162",
+ "berkas": "l/lampee.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "lampee",
+ "headword_verified": "lampee",
+ "search_form": "lampee",
+ "part_of_speech": "adv",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 518, baris 29; kutipan mentah: lampee adv lebih dr, di atas dr: J1 PDF layout verification (layout_exact_or_normalized); source page 518.",
+ "jawi": "لامڤيي",
+ "halaman": {
+  "mulai": 518.0,
+  "selesai": 518.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lampee adv lebih dr, di atas dr:",
+   "label": "adv",
+   "confidence": "low"
+  }
+ ]
+}

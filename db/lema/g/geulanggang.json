@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B169-0116",
+ "berkas": "g/geulanggang.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "geulanggang",
+ "headword_verified": "geulanggang",
+ "search_form": "geulanggang",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 250, baris 7; kutipan mentah: geulanggang ->• glanggang J1 PDF layout verification (layout_exact_or_normalized); source page 250.",
+ "jawi": "گيولاڠگاڠ",
+ "halaman": {
+  "mulai": 250.0,
+  "selesai": 250.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "geulanggang ->• glanggang",
+   "confidence": "low"
+  }
+ ]
+}

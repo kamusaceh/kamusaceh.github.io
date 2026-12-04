@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B206-0012",
+ "berkas": "s/sapeng.json",
+ "volume_id": "J2",
+ "section_id": "B206",
+ "headword_original": "sapeng",
+ "headword_verified": "sapeng",
+ "search_form": "sapeng",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 292, baris 16; unit 291-300; kutipan mentah: sapeng, p sapeng-sapeng, sisapeng di Visual check PDF halaman 292: lema \"sapeng\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ساڤيڠ",
+ "halaman": {
+  "mulai": 292.0,
+  "selesai": 292.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sapeng, p sapeng-sapeng, sisapeng di",
+   "confidence": "low"
+  }
+ ]
+}

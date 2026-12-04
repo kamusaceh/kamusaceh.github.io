@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B174-0097",
+ "berkas": "k/kurubeuen.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "kurubeuen",
+ "headword_verified": "kurubeuen",
+ "search_form": "kurubeuen",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 498, baris 15; kutipan mentah: kurubeuen zz korban, terutama yg di-     kusangka y jalo. J1 PDF layout verification (layout_exact_or_normalized); source page 498.",
+ "jawi": "کوروبيوين",
+ "halaman": {
+  "mulai": 498.0,
+  "selesai": 498.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kurubeuen zz korban, terutama yg di-     kusangka y jalo.",
+   "confidence": "low"
+  }
+ ]
+}

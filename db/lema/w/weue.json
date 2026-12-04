@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B216-0009",
+ "berkas": "w/weue.json",
+ "volume_id": "J2",
+ "section_id": "B216",
+ "headword_original": "weue",
+ "headword_verified": "weue",
+ "search_form": "weue",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 394, baris 23; unit 391-400; kutipan mentah: weue -> teupong, bd tabeue, tawa        teunawok, panggilan, undangan, Visual check PDF halaman 394: lema \"weue\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ويوي",
+ "halaman": {
+  "mulai": 394.0,
+  "selesai": 394.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "weue -> teupong, bd tabeue, tawa        teunawok, panggilan, undangan,",
+   "confidence": "low"
+  }
+ ]
+}

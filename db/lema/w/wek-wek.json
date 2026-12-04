@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B228-0004",
+ "berkas": "w/wek-wek.json",
+ "volume_id": "J2",
+ "section_id": "B228",
+ "headword_original": "wek-wek",
+ "headword_verified": "wek-wek",
+ "search_form": "wek-wek",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 512, baris 9; unit 511-520; kutipan mentah: wek-wek -> 'ek, 'uek, w'ak-w'ak,      didapat di pegunungan dan sangat Visual check PDF halaman 512: lema \"wek-wek\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ويک-ويک",
+ "halaman": {
+  "mulai": 512.0,
+  "selesai": 512.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "wek-wek -> 'ek, 'uek, w'ak-w'ak,      didapat di pegunungan dan sangat",
+   "confidence": "low"
+  }
+ ]
+}

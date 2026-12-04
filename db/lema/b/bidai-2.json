@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B98-0118",
+ "berkas": "b/bidai-2.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bidai",
+ "headword_verified": "bidai",
+ "search_form": "bidai",
+ "part_of_speech": "nd",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Visual scan PDF105 200dpi; canonicalized from OCR candidate; printed page 82; operator Manus-lonaliakbar. J1 PDF layout verification (layout_exact_or_normalized); source page 105.",
+ "jawi": "بيداي",
+ "halaman": {
+  "mulai": "105",
+  "selesai": "105"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "bidal, ia sarung jari: meung hana ngon — h’an jeuet lon ceumeucob di lon, jika tidak memakai bidal, saya tak dapat menjahit.",
+   "definition_verified": "bidal, ia sarung jari: meung hana ngon — h’an jeuet lon ceumeucob di lon, jika tidak memakai bidal, saya tak dapat menjahit.",
+   "confidence": "high"
+  }
+ ]
+}

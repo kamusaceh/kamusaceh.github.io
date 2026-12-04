@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B170-0064",
+ "berkas": "g/guntoe.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "guntoe",
+ "headword_verified": "guntoe",
+ "search_form": "guntoe",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 289, baris 11; kutipan mentah: guntoe a pendek gemuk: - rzzaf ba-        duk -y branda J1 PDF layout verification (layout_exact_or_normalized); source page 289.",
+ "jawi": "گونتوي",
+ "halaman": {
+  "mulai": 289.0,
+  "selesai": 289.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "guntoe a pendek gemuk: - rzzaf ba-        duk -y branda",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

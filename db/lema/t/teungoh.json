@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B218-0003",
+ "berkas": "t/teungoh.json",
+ "volume_id": "J2",
+ "section_id": "B218",
+ "headword_original": "teungoh",
+ "headword_verified": "teungoh",
+ "search_form": "teungoh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 412, baris 27; unit 411-420; kutipan mentah: teungoh n pertengahan, ditengah,           Ion jeuet jak tawok gob nyan, - Visual check PDF halaman 412: lema \"teungoh\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تيوڠوه",
+ "halaman": {
+  "mulai": 412.0,
+  "selesai": 412.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "teungoh n pertengahan, ditengah,           Ion jeuet jak tawok gob nyan, -",
+   "confidence": "low"
+  }
+ ]
+}

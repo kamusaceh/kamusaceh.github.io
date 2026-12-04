@@ -1,0 +1,19 @@
+{
+ "id": "J2-RECON-N-0004",
+ "berkas": "n/nira-ie-nira.json",
+ "volume_id": "J2",
+ "section_id": "N",
+ "headword_original": "nira, ie nira",
+ "headword_verified": "nira, ie nira",
+ "search_form": "nira, ie nira",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Rekonsiliasi independen PDF J2, halaman 86; lema terbaca eksplisit pada layout PDF dan tidak ditemukan pada DB sebelum penambahan. Jawi transliterasi heuristik otomatis, bukan validasi ahli.",
+ "jawi": "نيرا, اي نيرا",
+ "halaman": {
+  "mulai": "86",
+  "selesai": "86"
+ }
+}

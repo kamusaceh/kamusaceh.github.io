@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B200-0022",
+ "berkas": "r/reuet.json",
+ "volume_id": "J2",
+ "section_id": "B200",
+ "headword_original": "reuet",
+ "headword_verified": "reuet",
+ "search_form": "reuet",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 237, baris 11; unit 231-240; kutipan mentah: reuet v merenggut, menarik atau Visual check PDF halaman 237: lema \"reuet\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ريويت",
+ "halaman": {
+  "mulai": 237.0,
+  "selesai": 237.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "reuet v merenggut, menarik atau",
+   "confidence": "low"
+  }
+ ]
+}

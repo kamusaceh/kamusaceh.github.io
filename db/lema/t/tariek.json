@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B215-0028",
+ "berkas": "t/tariek.json",
+ "volume_id": "J2",
+ "section_id": "B215",
+ "headword_original": "tariek",
+ "headword_verified": "tariek",
+ "search_form": "tariek",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 390, baris 28; unit 381-390; kutipan mentah: tariek v mempertahankan harga, ti-        kuti ketentuan sesuatu tarikat, Visual check PDF halaman 390: lema \"tariek\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تارييک",
+ "halaman": {
+  "mulai": 390.0,
+  "selesai": 390.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tariek v mempertahankan harga, ti-        kuti ketentuan sesuatu tarikat,",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B222-0017",
+ "berkas": "t/tumbak.json",
+ "volume_id": "J2",
+ "section_id": "B222",
+ "headword_original": "tumbak",
+ "headword_verified": "tumbak",
+ "search_form": "tumbak",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 456, baris 9; unit 451-460; kutipan mentah: tumbak n tombak, lembing, menom- tumbak v menumbuk, meninju, me- Visual check PDF halaman 456: lema \"tumbak\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تومباک",
+ "halaman": {
+  "mulai": 456.0,
+  "selesai": 456.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tumbak n tombak, lembing, menom- tumbak v menumbuk, meninju, me-",
+   "confidence": "low"
+  }
+ ]
+}

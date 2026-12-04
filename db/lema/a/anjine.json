@@ -1,0 +1,41 @@
+{
+ "id": "J1-E-A-0233",
+ "berkas": "a/anjine.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "anjine",
+ "headword_verified": "anjine",
+ "search_form": "anjine",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "POS artifact removed: original part_of_speech=Ing retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 49.",
+ "jawi": "انجيني",
+ "halaman": {
+  "mulai": "49",
+  "selesai": "49"
+ },
+ "makna": [
+  {
+   "definition_raw": "anjinet n insinyur —• onsinyo",
+   "confidence": "medium"
+  }
+ ],
+ "varian": [
+  {
+   "variant_id": "J1-VAR-A-0030",
+   "variant_original": "anjinet",
+   "variant_type": "orthographic_variant",
+   "confidence": "medium"
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P049-002",
+   "target_text": "onsinyo",
+   "relation": "see_also",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 49; target belum dicocokkan."
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B170-0004",
+ "berkas": "g/glumeut.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "glumeut",
+ "headword_verified": "glumeut",
+ "search_form": "glumeut",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 272, baris 5; kutipan mentah: glumeut a gelumat, atap, geladak          pekak; mew - , bertelinga, menye- J1 PDF layout verification (layout_exact_or_normalized); source page 272.",
+ "jawi": "گلوميوت",
+ "halaman": {
+  "mulai": 272.0,
+  "selesai": 272.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "glumeut a gelumat, atap, geladak          pekak; mew - , bertelinga, menye-",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B168-0469",
+ "berkas": "e/ehram.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "ehram",
+ "headword_verified": "ehram",
+ "search_form": "ehram",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: ehram ->• eheuram J1 PDF layout verification (layout_exact_or_normalized); source page 214.",
+ "jawi": "يهرام",
+ "halaman": {
+  "mulai": "214",
+  "selesai": "214"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "confidence": "low"
+  }
+ ]
+}

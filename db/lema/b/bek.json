@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B170-0131",
+ "berkas": "b/bek.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "bek",
+ "headword_verified": "bek",
+ "search_form": "bek",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 310, baris 20; kutipan mentah: bek a lelah, penat: fin - that, ban J1 PDF layout verification (layout_exact_or_normalized); source page 310.",
+ "jawi": "بيک",
+ "halaman": {
+  "mulai": 310.0,
+  "selesai": 310.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "bek a lelah, penat: fin - that, ban",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

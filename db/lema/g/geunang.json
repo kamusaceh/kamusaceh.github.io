@@ -1,0 +1,17 @@
+{
+ "id": "J1-STG-G-W014",
+ "berkas": "g/geunang.json",
+ "volume_id": "J1",
+ "section_id": "G",
+ "headword_original": "geunang",
+ "headword_verified": "geunang",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Lema terbaca pada render visual halaman PDF 252; definisi/segmentasi lengkap dan normalisasi belum final. J1 PDF layout verification (layout_global_match); source page 229.",
+ "jawi": "گيوناڠ",
+ "halaman": {
+  "mulai": "229",
+  "selesai": "229"
+ }
+}

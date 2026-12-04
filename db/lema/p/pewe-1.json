@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B170-0058",
+ "berkas": "p/pewe-1.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "pewe",
+ "headword_verified": "pewe",
+ "search_form": "pewe",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 287, baris 22; kutipan mentah: pewe zzj>azzg jeuet tapeu -, Pergu-      habeh-, Seluruh penduduk negeri J1 PDF layout verification (layout_exact_or_normalized); source page 287.",
+ "jawi": "ڤيوي",
+ "halaman": {
+  "mulai": 287.0,
+  "selesai": 287.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pewe zzj>azzg jeuet tapeu -, Pergu-      habeh-, Seluruh penduduk negeri",
+   "confidence": "low"
+  }
+ ]
+}

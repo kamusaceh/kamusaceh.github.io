@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B217-0038",
+ "berkas": "t/teumpat.json",
+ "volume_id": "J2",
+ "section_id": "B217",
+ "headword_original": "teumpat",
+ "headword_verified": "teumpat",
+ "search_form": "teumpat",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 410, baris 10; unit 401-410; kutipan mentah: teumpat n tempat, daerah, tempat                tukang besi; - (lebih lazim lan- Visual check PDF halaman 410: lema \"teumpat\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تيومڤات",
+ "halaman": {
+  "mulai": 410.0,
+  "selesai": 410.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "teumpat n tempat, daerah, tempat                tukang besi; - (lebih lazim lan-",
+   "confidence": "low"
+  }
+ ]
+}

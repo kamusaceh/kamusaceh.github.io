@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B169-0059",
+ "berkas": "g/ganceng.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "ganceng",
+ "headword_verified": "ganceng",
+ "search_form": "ganceng",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 237, baris 27; kutipan mentah: ganceng n sj perhiasan dada wanita,      ram pa goe J1 PDF layout verification (layout_exact_or_normalized); source page 237.",
+ "jawi": "گانچيڠ",
+ "halaman": {
+  "mulai": 237.0,
+  "selesai": 237.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ganceng n sj perhiasan dada wanita,      ram pa goe",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

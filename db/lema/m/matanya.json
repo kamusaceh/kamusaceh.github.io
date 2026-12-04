@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B203-0037",
+ "berkas": "m/matanya.json",
+ "volume_id": "J2",
+ "section_id": "B203",
+ "headword_original": "matanya",
+ "headword_verified": "matanya",
+ "search_form": "matanya",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 270, baris 18; unit 261-270; kutipan mentah: matanya —> daniet Visual check PDF halaman 270: lema \"matanya\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ماتاڽا",
+ "halaman": {
+  "mulai": 270.0,
+  "selesai": 270.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "matanya —> daniet",
+   "confidence": "low"
+  }
+ ]
+}

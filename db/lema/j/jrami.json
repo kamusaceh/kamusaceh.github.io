@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B172-0005",
+ "berkas": "j/jrami.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "jrami",
+ "headword_verified": "jrami",
+ "search_form": "jrami",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 372, baris 30; kutipan mentah: jrami n serabut biji buah panaih dan         tameu — bandum geutanyoe sabe- J1 PDF layout verification (layout_exact_or_normalized); source page 372.",
+ "jawi": "جرامي",
+ "halaman": {
+  "mulai": 372.0,
+  "selesai": 372.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "jrami n serabut biji buah panaih dan         tameu — bandum geutanyoe sabe-",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B172-0009",
+ "berkas": "j/jruek.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "jruek",
+ "headword_verified": "jruek",
+ "search_form": "jruek",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 373, baris 18; kutipan mentah: jruek zz pekasam, sj asam-asaman (bi-           Air laor bergelora. - meudok- J1 PDF layout verification (layout_exact_or_normalized); source page 373.",
+ "jawi": "جرويک",
+ "halaman": {
+  "mulai": 373.0,
+  "selesai": 373.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "jruek zz pekasam, sj asam-asaman (bi-           Air laor bergelora. - meudok-",
+   "confidence": "low"
+  }
+ ]
+}

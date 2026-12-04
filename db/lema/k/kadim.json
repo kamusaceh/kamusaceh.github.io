@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B172-0064",
+ "berkas": "k/kadim.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "Kadim",
+ "headword_verified": "Kadim",
+ "search_form": "kadim",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 387, baris 32; kutipan mentah: Kadim a kadim, abadi, tidak berke-            jak ejekan, dikatakan thd sese- J1 PDF layout verification (layout_exact_or_normalized); source page 387.",
+ "jawi": "کاديم",
+ "halaman": {
+  "mulai": 387.0,
+  "selesai": 387.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "Kadim a kadim, abadi, tidak berke-            jak ejekan, dikatakan thd sese-",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

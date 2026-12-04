@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B173-0017",
+ "berkas": "k/keulabee-klabee.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "keulabee, klabee",
+ "headword_verified": "keulabee, klabee",
+ "search_form": "keulabee, klabee",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 423, baris 25; kutipan mentah: keulabee, klabee a kelabu, berwarna           -* hima J1 PDF layout verification (layout_exact_or_normalized); source page 423.",
+ "jawi": "کيولابيي, کلابيي",
+ "halaman": {
+  "mulai": 423.0,
+  "selesai": 423.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "keulabee, klabee a kelabu, berwarna           -* hima",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

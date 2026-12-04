@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B170-0136",
+ "berkas": "h/hi-1.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "hi",
+ "headword_verified": "hi",
+ "search_form": "hi",
+ "part_of_speech": "adv",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 312, baris 23; kutipan mentah: hi adv spt, menyerupai, berwajah:         hebat sekah sehingga menimbul- J1 PDF layout verification (layout_exact_or_normalized); source page 312.",
+ "jawi": "هي",
+ "halaman": {
+  "mulai": 312.0,
+  "selesai": 312.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "hi adv spt, menyerupai, berwajah:         hebat sekah sehingga menimbul-",
+   "label": "adv",
+   "confidence": "low"
+  }
+ ]
+}

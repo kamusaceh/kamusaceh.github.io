@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0303",
+ "berkas": "d/dhat-dhub.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "dhat-dhub",
+ "headword_verified": "dhat-dhub",
+ "search_form": "dhat-dhub",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: dhat-dhub, mew - (teu -) a tergesa-gesa, terbum-bum POS artifact removed: original part_of_speech=mew - (teu -) retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 192.",
+ "jawi": "ضات-ضوب",
+ "halaman": {
+  "mulai": "192",
+  "selesai": "192"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "a tergesa-gesa, terbum-bum ->- se-unzkak, sungkab (pb); ureueng nyan meu that jijak, cuba tatanyong peue haba! orang itu berjalan sangat tergesa-gesa, coba Anda tanyakan kepadanya khabar apa yg dibawanya; pew - membuat sesuatu dng tergesa-gesa; h'an jeuet fin mubuet meung-nyo teu - , saya tidak dpt bekerja jika terbum-bum",
+   "confidence": "low"
+  }
+ ]
+}

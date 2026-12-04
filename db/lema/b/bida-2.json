@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B98-0117",
+ "berkas": "b/bida-2.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bida",
+ "headword_verified": "bida",
+ "search_form": "bida",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Visual scan PDF105 200dpi; canonicalized from OCR candidate; printed page 82; operator Manus-lonaliakbar. J1 PDF layout verification (layout_exact_or_normalized); source page 105.",
+ "jawi": "بيدا",
+ "halaman": {
+  "mulai": "105",
+  "selesai": "105"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "perbedaan, beda, selisih, kelainan, berbeda: nyoe ngon jeh that, ini berbeda sekali dng itu; mu-, memiliki daya utk membedakan sesuatu; pu-, membedakan.",
+   "definition_verified": "perbedaan, beda, selisih, kelainan, berbeda: nyoe ngon jeh that, ini berbeda sekali dng itu; mu-, memiliki daya utk membedakan sesuatu; pu-, membedakan.",
+   "confidence": "high"
+  }
+ ]
+}

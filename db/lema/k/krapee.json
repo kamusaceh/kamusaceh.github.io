@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B174-0013",
+ "berkas": "k/krapee.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "krapee",
+ "headword_verified": "krapee",
+ "search_form": "krapee",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 474, baris 3; kutipan mentah: krapee -> grapee J1 PDF layout verification (layout_exact_or_normalized); source page 474.",
+ "jawi": "کراڤيي",
+ "halaman": {
+  "mulai": 474.0,
+  "selesai": 474.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "krapee -> grapee",
+   "confidence": "low"
+  }
+ ]
+}

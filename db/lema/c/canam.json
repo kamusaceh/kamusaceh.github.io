@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B130-0149",
+ "berkas": "c/canam.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "canam",
+ "headword_verified": "canam",
+ "search_form": "canam",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; Evidence: canam zz sj benang halus yg kuat. J1 PDF layout verification (layout_exact_or_normalized); source page 139.",
+ "jawi": "چانام",
+ "halaman": {
+  "mulai": 139.0,
+  "selesai": 139.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "sj benang halus yg kuat",
+   "confidence": "medium"
+  }
+ ]
+}

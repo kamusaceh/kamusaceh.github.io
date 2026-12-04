@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B176-0054",
+ "berkas": "l/lupot.json",
+ "volume_id": "J1",
+ "section_id": "B176",
+ "headword_original": "lupot",
+ "headword_verified": "lupot",
+ "search_form": "lupot",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 584, baris 33; kutipan mentah: lupot a luput, alpa. binung, kalah,           lob lam cintra, Ia sedang bemn- J1 PDF layout verification (layout_exact_or_normalized); source page 584.",
+ "jawi": "لوڤوت",
+ "halaman": {
+  "mulai": 584.0,
+  "selesai": 584.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lupot a luput, alpa. binung, kalah,           lob lam cintra, Ia sedang bemn-",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B182-0014",
+ "berkas": "m/miriek.json",
+ "volume_id": "J2",
+ "section_id": "B182",
+ "headword_original": "miriek",
+ "headword_verified": "miriek",
+ "search_form": "miriek",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 53, baris 33; unit 51-60; kutipan mentah: miriek n manyar, burung pemakan mise n misai, kumis, garis-garis yg Visual check PDF halaman 53: lema \"miriek\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ميرييک",
+ "halaman": {
+  "mulai": 53.0,
+  "selesai": 53.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "miriek n manyar, burung pemakan mise n misai, kumis, garis-garis yg",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B191-0009",
+ "berkas": "p/peukasa.json",
+ "volume_id": "J2",
+ "section_id": "B191",
+ "headword_original": "peukasa",
+ "headword_verified": "peukasa",
+ "search_form": "peukasa",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 144, baris 9; unit 141-150; kutipan mentah: peukasa a perkasa, berani, gagah             perlahan-lahan Visual check PDF halaman 144: lema \"peukasa\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤيوکاسا",
+ "halaman": {
+  "mulai": 144.0,
+  "selesai": 144.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "peukasa a perkasa, berani, gagah             perlahan-lahan",
+   "confidence": "low"
+  }
+ ]
+}

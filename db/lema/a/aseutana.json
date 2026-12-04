@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-A-0363",
+ "berkas": "a/aseutana.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "aseutana",
+ "headword_verified": "aseutana",
+ "search_form": "aseutana",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 61.",
+ "jawi": "اسيوتانا",
+ "halaman": {
+  "mulai": "61",
+  "selesai": "61"
+ },
+ "makna": [
+  {
+   "definition_raw": "istana",
+   "confidence": "high"
+  }
+ ]
+}

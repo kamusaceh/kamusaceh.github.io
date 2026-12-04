@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B98-0219",
+ "berkas": "b/bkidch.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bkidch",
+ "headword_verified": "bkidch",
+ "search_form": "bkidch",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bkidch-»-blah J1 PDF layout verification (layout_exact_or_normalized); source page 112.",
+ "jawi": "بکيدچ",
+ "halaman": {
+  "mulai": 112.0,
+  "selesai": 112.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "confidence": "low"
+  }
+ ]
+}

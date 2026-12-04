@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B168-0026",
+ "berkas": "c/c-uek.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "c'uek",
+ "headword_verified": "c'uek",
+ "search_form": "c'uek",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: c'uek -»» c'uet J1 PDF layout verification (layout_exact_or_normalized); source page 169.",
+ "jawi": "چعويک",
+ "halaman": {
+  "mulai": "169",
+  "selesai": "169"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B210-0034",
+ "berkas": "s/site.json",
+ "volume_id": "J2",
+ "section_id": "B210",
+ "headword_original": "site",
+ "headword_verified": "site",
+ "search_form": "site",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 336, baris 16; unit 331-340; kutipan mentah: site n sj kutu yg hidup di dinding-        siu n siur, silang-menyilang ke kiri Visual check PDF halaman 336: lema \"site\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيتي",
+ "halaman": {
+  "mulai": 336.0,
+  "selesai": 336.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "site n sj kutu yg hidup di dinding-        siu n siur, silang-menyilang ke kiri",
+   "confidence": "low"
+  }
+ ]
+}

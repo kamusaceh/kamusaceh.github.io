@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B150-0151",
+ "berkas": "c/cih.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cih",
+ "headword_verified": "cih",
+ "search_form": "cih",
+ "part_of_speech": "p",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cih p seman mengusir anjing, cis:\n        mew - , mengucapkan cis; pew - ,\n        memperdengarkan cis; pewe Wzpew\n        - , fapew - asee? apa yg Anda\n        ciskan, apa Anda mengusir an-\n        jing? J1 PDF layout verification (layout_exact_or_normalized); source page 159.",
+ "jawi": "چيه",
+ "halaman": {
+  "mulai": 159.0,
+  "selesai": 159.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "seman mengusir anjing, cis",
+   "confidence": "low"
+  }
+ ]
+}

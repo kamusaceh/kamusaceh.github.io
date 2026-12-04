@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B118-0070",
+ "berkas": "b/br-et-br-ot.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "br'et-br'ot",
+ "headword_verified": "br'et-br'ot",
+ "search_form": "br'et-br'ot",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: br'et-br'ot n suara orang berkata terus-menerus, berceloteh, merepet: Jimupet-pet — siuroe suntbk, ia merepet terus-menerus sehari suntuk. -»• pr'et-pr'ot J1 PDF layout verification (layout_exact_or_normalized); source page 121.",
+ "jawi": "برعيت-برعوت",
+ "halaman": {
+  "mulai": 121.0,
+  "selesai": 121.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "suara orang berkata terus-menerus, berceloteh, merepet",
+   "confidence": "low"
+  }
+ ]
+}

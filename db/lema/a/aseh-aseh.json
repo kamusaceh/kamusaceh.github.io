@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-A-0356",
+ "berkas": "a/aseh-aseh.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "aseh-aseh",
+ "headword_verified": "aseh-aseh",
+ "search_form": "aseh-aseh",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 60.",
+ "jawi": "اسيه-اسيه",
+ "halaman": {
+  "mulai": "60",
+  "selesai": "60"
+ },
+ "makna": [
+  {
+   "definition_raw": "ruku-ruku, kemangi (sj daun yg dipakai utk penambah bau harum pd ikan, daging dsb atau sbg obat sakit kepala dan penyakit demam)",
+   "confidence": "high"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B170-0123",
+ "berkas": "h/hatam.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "hatam",
+ "headword_verified": "hatam",
+ "search_form": "hatam",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 308, baris 21; kutipan mentah: hatam zz tamat: 'oh Iheueh - deung- J1 PDF layout verification (layout_exact_or_normalized); source page 308.",
+ "jawi": "هاتام",
+ "halaman": {
+  "mulai": 308.0,
+  "selesai": 308.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "hatam zz tamat: 'oh Iheueh - deung-",
+   "confidence": "low"
+  }
+ ]
+}

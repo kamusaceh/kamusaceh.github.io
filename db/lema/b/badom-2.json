@@ -1,0 +1,37 @@
+{
+ "id": "J1-E-B-0027",
+ "berkas": "b/badom-2.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "2badom",
+ "headword_verified": "2badom",
+ "search_form": "badom",
+ "homonym_no": "2",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Homonim 2; contoh bak — dipisahkan dari gloss. J1 PDF layout verification (layout_exact_or_normalized); source page 70.",
+ "jawi": "2بادوم",
+ "halaman": {
+  "mulai": "70",
+  "selesai": "70"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sj pohon besar yg tumbuh di hutan",
+   "confidence": "high",
+   "contoh": [
+    {
+     "example_id": "J1-EX-B-0054",
+     "example_raw": "bak —",
+     "translation_raw": "sj pohon besar yg tumbuh di hutan",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    }
+   ]
+  }
+ ]
+}

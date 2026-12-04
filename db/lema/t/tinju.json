@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B220-0015",
+ "berkas": "t/tinju.json",
+ "volume_id": "J2",
+ "section_id": "B220",
+ "headword_original": "tinju",
+ "headword_verified": "tinju",
+ "search_form": "tinju",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 434, baris 32; unit 431-440; kutipan mentah: tinju v meninju, menumbuk dng                nya): - apui, - batèe, (diper- Visual check PDF halaman 434: lema \"tinju\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تينجو",
+ "halaman": {
+  "mulai": 434.0,
+  "selesai": 434.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tinju v meninju, menumbuk dng                nya): - apui, - batèe, (diper-",
+   "confidence": "low"
+  }
+ ]
+}

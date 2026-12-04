@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B98-0266",
+ "berkas": "b/blimbeng.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "blimbeng",
+ "headword_verified": "blimbeng",
+ "search_form": "blimbeng",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: blimbeng zz gigi-gigi yg menggigit kedua silinder penggiling tebu Aceh, kaki gunung yg menjorong jauh ke luar; mw-, bergigi, -*• ba-nie, pinyie J1 PDF layout verification (layout_exact_or_normalized); source page 115.",
+ "jawi": "بليمبيڠ",
+ "halaman": {
+  "mulai": 115.0,
+  "selesai": 115.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "gigi-gigi yg menggigit kedua silinder penggiling tebu Aceh, kaki gunung yg menjorong jauh ke luar; bergigi",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B179-0019",
+ "berkas": "m/mara.json",
+ "volume_id": "J2",
+ "section_id": "B179",
+ "headword_original": "mara",
+ "headword_verified": "mara",
+ "search_form": "mara",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 23, baris 29; unit 21-30; kutipan mentah: mara n mara, halangan, aral, ben-        orang itu; ji - nyang kon-kon Visual check PDF halaman 23: lema \"mara\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "مارا",
+ "halaman": {
+  "mulai": 23.0,
+  "selesai": 23.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "mara n mara, halangan, aral, ben-        orang itu; ji - nyang kon-kon",
+   "confidence": "low"
+  }
+ ]
+}

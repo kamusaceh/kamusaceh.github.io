@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B175-0087",
+ "berkas": "l/leuka-deuka.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "leuka, deuka",
+ "headword_verified": "leuka, deuka",
+ "search_form": "leuka, deuka",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 544, baris 4; kutipan mentah: leuka, deuka a mujur, berbahagia, bei         hana teubah le, Lukanya sudah J1 PDF layout verification (layout_exact_or_normalized); source page 544.",
+ "jawi": "ليوکا, ديوکا",
+ "halaman": {
+  "mulai": 544.0,
+  "selesai": 544.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "leuka, deuka a mujur, berbahagia, bei         hana teubah le, Lukanya sudah",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

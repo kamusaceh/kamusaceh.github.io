@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B169-0140",
+ "berkas": "g/geureuba-1.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "geureuba",
+ "headword_verified": "geureuba",
+ "search_form": "geureuba",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 256, baris 15; kutipan mentah: geureuba a (dl hik) bersemangat se-          dng timba dl sumur), mengucak J1 PDF layout verification (layout_exact_or_normalized); source page 256.",
+ "jawi": "گيوريوبا",
+ "halaman": {
+  "mulai": 256.0,
+  "selesai": 256.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "geureuba a (dl hik) bersemangat se-          dng timba dl sumur), mengucak",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

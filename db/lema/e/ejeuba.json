@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0472",
+ "berkas": "e/ejeuba.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "ejeuba",
+ "headword_verified": "ejeuba",
+ "search_form": "ejeuba",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: ejeuba n hukuman, ketidaksenangan krn difitnah: Teuku ka keunong - bak Poteu, Teuku tidak disenangi lagi oleh baginda J1 PDF layout verification (layout_exact_or_normalized); source page 214.",
+ "jawi": "يجيوبا",
+ "halaman": {
+  "mulai": "214",
+  "selesai": "214"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "hukuman, ketidaksenangan krn difitnah",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B173-0097",
+ "berkas": "k/khanah.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "khanah",
+ "headword_verified": "khanah",
+ "search_form": "khanah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 446, baris 17; kutipan mentah: khanah zz mmah, tempat kediaman        kh'eb a berbau busuk (ump telur yg J1 PDF layout verification (layout_exact_or_normalized); source page 446.",
+ "jawi": "خاناه",
+ "halaman": {
+  "mulai": 446.0,
+  "selesai": 446.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "khanah zz mmah, tempat kediaman        kh'eb a berbau busuk (ump telur yg",
+   "confidence": "low"
+  }
+ ]
+}

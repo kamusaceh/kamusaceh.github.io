@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B170-0065",
+ "berkas": "g/gunye.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "gunye",
+ "headword_verified": "gunye",
+ "search_form": "gunye",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 289, baris 16; kutipan mentah: gunye ->- gunje J1 PDF layout verification (layout_exact_or_normalized); source page 289.",
+ "jawi": "گوڽي",
+ "halaman": {
+  "mulai": 289.0,
+  "selesai": 289.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "gunye ->- gunje",
+   "confidence": "low"
+  }
+ ]
+}

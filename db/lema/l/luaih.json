@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B176-0022",
+ "berkas": "l/luaih.json",
+ "volume_id": "J1",
+ "section_id": "B176",
+ "headword_original": "luaih",
+ "headword_verified": "luaih",
+ "search_form": "luaih",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 578, baris 16; kutipan mentah: luaih a luas, lapang, lebar: blang-, J1 PDF layout verification (layout_exact_or_normalized); source page 578.",
+ "jawi": "لوايه",
+ "halaman": {
+  "mulai": 578.0,
+  "selesai": 578.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "luaih a luas, lapang, lebar: blang-,",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

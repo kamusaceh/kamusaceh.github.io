@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0182",
+ "berkas": "d/danjabih.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "danjabih",
+ "headword_verified": "danjabih",
+ "search_form": "danjabih",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: danjabih zz halia, jahe: geupeuja- mee ngon ie -, Ia dijamu dng air halia J1 PDF layout verification (layout_exact_or_normalized); source page 182.",
+ "jawi": "دانجابيه",
+ "halaman": {
+  "mulai": "182",
+  "selesai": "182"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "halia, jahe",
+   "confidence": "low"
+  }
+ ]
+}

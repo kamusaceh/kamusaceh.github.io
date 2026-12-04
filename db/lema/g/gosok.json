@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B169-0030",
+ "berkas": "g/gosok.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "gosok",
+ "headword_verified": "gosok",
+ "search_form": "gosok",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 226, baris 23; kutipan mentah: gosok ->• euntho J1 PDF layout verification (layout_exact_or_normalized); source page 226.",
+ "jawi": "گوسوک",
+ "halaman": {
+  "mulai": 226.0,
+  "selesai": 226.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "gosok ->• euntho",
+   "confidence": "low"
+  }
+ ]
+}

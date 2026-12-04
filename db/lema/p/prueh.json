@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B195-0042",
+ "berkas": "p/prueh.json",
+ "volume_id": "J2",
+ "section_id": "B195",
+ "headword_original": "prueh",
+ "headword_verified": "prueh",
+ "search_form": "prueh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 189, baris 27; unit 181-190; kutipan mentah: prueh n penyakit campak: sakét             kanèt? Apakah yg berbunyi pruk, Visual check PDF halaman 189: lema \"prueh\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤرويه",
+ "halaman": {
+  "mulai": 189.0,
+  "selesai": 189.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "prueh n penyakit campak: sakét             kanèt? Apakah yg berbunyi pruk,",
+   "confidence": "low"
+  }
+ ]
+}

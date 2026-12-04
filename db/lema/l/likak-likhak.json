@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B175-0166",
+ "berkas": "l/likak-likhak.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "likak, likhak",
+ "headword_verified": "likak, likhak",
+ "search_form": "likak, likhak",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 565, baris 7; kutipan mentah: likak, likhak v menari-nari sambil J1 PDF layout verification (layout_exact_or_normalized); source page 565.",
+ "jawi": "ليکاک, ليخاک",
+ "halaman": {
+  "mulai": 565.0,
+  "selesai": 565.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "likak, likhak v menari-nari sambil",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

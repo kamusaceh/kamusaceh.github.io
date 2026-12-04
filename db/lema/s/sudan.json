@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B211-0034",
+ "berkas": "s/sudan.json",
+ "volume_id": "J2",
+ "section_id": "B211",
+ "headword_original": "sudan",
+ "headword_verified": "sudan",
+ "search_form": "sudan",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 347, baris 6; unit 341-350; kutipan mentah: sudan   n sj makhluk langit, makhluk Visual check PDF halaman 347: lema \"sudan\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سودان",
+ "halaman": {
+  "mulai": 347.0,
+  "selesai": 347.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sudan   n sj makhluk langit, makhluk",
+   "confidence": "low"
+  }
+ ]
+}

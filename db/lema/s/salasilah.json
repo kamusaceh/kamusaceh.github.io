@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B205-0013",
+ "berkas": "s/salasilah.json",
+ "volume_id": "J2",
+ "section_id": "B205",
+ "headword_original": "salasilah",
+ "headword_verified": "salasilah",
+ "search_form": "salasilah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 282, baris 32; unit 281-290; kutipan mentah: salasilah n saleusflah silsilah ahli aga- salén v menukar, menggantikan, me- Visual check PDF halaman 282: lema \"salasilah\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سالاسيلاه",
+ "halaman": {
+  "mulai": 282.0,
+  "selesai": 282.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "salasilah n saleusflah silsilah ahli aga- salén v menukar, menggantikan, me-",
+   "confidence": "low"
+  }
+ ]
+}

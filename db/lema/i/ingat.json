@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B171-0037",
+ "berkas": "i/ingat.json",
+ "volume_id": "J1",
+ "section_id": "B171",
+ "headword_original": "ingat",
+ "headword_verified": "ingat",
+ "search_form": "ingat",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 335, baris 18; kutipan mentah: ingat v ingat: bak na ta - keu Allah,    ingen n ingin, keinginan (terutama J1 PDF layout verification (layout_exact_or_normalized); source page 335.",
+ "jawi": "يڠات",
+ "halaman": {
+  "mulai": 335.0,
+  "selesai": 335.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ingat v ingat: bak na ta - keu Allah,    ingen n ingin, keinginan (terutama",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

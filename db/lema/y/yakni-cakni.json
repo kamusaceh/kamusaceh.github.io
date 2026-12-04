@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B228-0016",
+ "berkas": "y/yakni-cakni.json",
+ "volume_id": "J2",
+ "section_id": "B228",
+ "headword_original": "yakni, cakni",
+ "headword_verified": "yakni, cakni",
+ "search_form": "yakni, cakni",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 515, baris 8; unit 511-520; kutipan mentah: yakni, cakni adv yakni, yaitu, mak- Visual check PDF halaman 515: lema \"yakni, cakni\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ياکني, چاکني",
+ "halaman": {
+  "mulai": 515.0,
+  "selesai": 515.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "yakni, cakni adv yakni, yaitu, mak-",
+   "confidence": "low"
+  }
+ ]
+}

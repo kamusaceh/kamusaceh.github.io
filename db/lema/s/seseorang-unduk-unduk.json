@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B203-0036",
+ "berkas": "s/seseorang-unduk-unduk.json",
+ "volume_id": "J2",
+ "section_id": "B203",
+ "headword_original": "seseorang, unduk-unduk",
+ "headword_verified": "seseorang, unduk-unduk",
+ "search_form": "seseorang, unduk-unduk",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 270, baris 7; unit 261-270; kutipan mentah: seseorang, unduk-unduk       —>             - , wanita penari ronggeng: lagee Visual check PDF halaman 270: lema \"seseorang, unduk-unduk\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيسيوراڠ, وندوک-وندوک",
+ "halaman": {
+  "mulai": 270.0,
+  "selesai": 270.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "seseorang, unduk-unduk       —>             - , wanita penari ronggeng: lagee",
+   "confidence": "low"
+  }
+ ]
+}

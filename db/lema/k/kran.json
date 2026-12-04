@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B174-0010",
+ "berkas": "k/kran.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "kran",
+ "headword_verified": "kran",
+ "search_form": "kran",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 473, baris 19; kutipan mentah: kran n keran, anglo, dapur masam,            atau sesuatu yg telah dijemur, ki J1 PDF layout verification (layout_exact_or_normalized); source page 473.",
+ "jawi": "کران",
+ "halaman": {
+  "mulai": 473.0,
+  "selesai": 473.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kran n keran, anglo, dapur masam,            atau sesuatu yg telah dijemur, ki",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

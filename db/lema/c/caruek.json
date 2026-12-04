@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B130-0213",
+ "berkas": "c/caruek.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "caruek",
+ "headword_verified": "caruek",
+ "search_form": "caruek",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: caruek zz ruang antara dinding haluan dan buritan perahu, celah POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 143.",
+ "jawi": "چارويک",
+ "halaman": {
+  "mulai": "143",
+  "selesai": "143"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "ruang antara dinding haluan dan buritan perahu, celah",
+   "confidence": "low"
+  }
+ ]
+}

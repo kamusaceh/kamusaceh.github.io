@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B208-0063",
+ "berkas": "s/seut.json",
+ "volume_id": "J2",
+ "section_id": "B208",
+ "headword_original": "seut",
+ "headword_verified": "seut",
+ "search_form": "seut",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 319, baris 61; unit 311-320; kutipan mentah: seut, v s'eut (lebih lazim) menampi; Visual check PDF halaman 319: lema \"seut\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيوت",
+ "halaman": {
+  "mulai": 319.0,
+  "selesai": 319.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "seut, v s'eut (lebih lazim) menampi;",
+   "confidence": "low"
+  }
+ ]
+}

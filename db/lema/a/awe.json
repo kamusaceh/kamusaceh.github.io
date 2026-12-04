@@ -1,0 +1,34 @@
+{
+ "id": "J1-E-A-0390",
+ "berkas": "a/awe.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "awe",
+ "headword_verified": "awe",
+ "search_form": "awe",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 64.",
+ "jawi": "اوي",
+ "halaman": {
+  "mulai": "64",
+  "selesai": "65"
+ },
+ "makna": [
+  {
+   "definition_raw": "rotan: — beuneung, rotan pengikat; — beuto, rotan utk membuat kursi; — bue, rotan pengikat pagar; — breueh, — deuku, — jeureunang, — duek, — euntok, — kawan, — kawan, — lilen, rotan pengikat; — si maneh, — mulam, — udeueng, — pasi, — peurade, — rangkileueb, — rieb-rieb, — rimbôi, — sabot, — sago, — samnoe blong, — seukeuem, rotan kecil utk pengikat; — seumuling, — soh, — tabeue, rotan utk tongkat, gagang; — teubee, — cakree, — ceng, — cut, rotan utk pembuat bakul; meu —, mencari; rotan; meu — siblah, spt rotan sebelah; peu —, memukul dng rotan",
+   "confidence": "medium",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0149",
+     "example_raw": "— beuneung, rotan pengikat",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "false"
+    }
+   ]
+  }
+ ]
+}

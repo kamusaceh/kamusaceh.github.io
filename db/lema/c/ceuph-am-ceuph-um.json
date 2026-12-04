@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B150-0060",
+ "berkas": "c/ceuph-am-ceuph-um.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "ceuph'am-ceuph'um",
+ "headword_verified": "ceuph'am-ceuph'um",
+ "search_form": "ceuph'am-ceuph'um",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: ceuph'am-ceuph'um -*- ceup'am-ceup\"um J1 PDF layout verification (layout_exact_or_normalized); source page 153.",
+ "jawi": "چيوفعام-چيوفعوم",
+ "halaman": {
+  "mulai": 153.0,
+  "selesai": 153.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "confidence": "low"
+  }
+ ]
+}

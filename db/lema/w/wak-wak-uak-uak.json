@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B227-0009",
+ "berkas": "w/wak-wak-uak-uak.json",
+ "volume_id": "J2",
+ "section_id": "B227",
+ "headword_original": "wak-wak, uak-uak",
+ "headword_verified": "wak-wak, uak-uak",
+ "search_form": "wak-wak, uak-uak",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 506, baris 12; unit 501-510; kutipan mentah: wak-wak, uak-uak n suara sejenis bu-      gelar buaya atau kancil: Ion - Visual check PDF halaman 506: lema \"wak-wak, uak-uak\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "واک-واک, واک-واک",
+ "halaman": {
+  "mulai": 506.0,
+  "selesai": 506.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "wak-wak, uak-uak n suara sejenis bu-      gelar buaya atau kancil: Ion -",
+   "confidence": "low"
+  }
+ ]
+}

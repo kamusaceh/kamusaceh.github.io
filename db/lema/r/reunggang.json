@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B201-0006",
+ "berkas": "r/reunggang.json",
+ "volume_id": "J2",
+ "section_id": "B201",
+ "headword_original": "reunggang",
+ "headword_verified": "reunggang",
+ "search_form": "reunggang",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 242, baris 18; unit 241-250; kutipan mentah: reunggang a renggang, tidak rapat,          reunggot v membungkukkan, (ter- Visual check PDF halaman 242: lema \"reunggang\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ريوڠگاڠ",
+ "halaman": {
+  "mulai": 242.0,
+  "selesai": 242.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "reunggang a renggang, tidak rapat,          reunggot v membungkukkan, (ter-",
+   "confidence": "low"
+  }
+ ]
+}

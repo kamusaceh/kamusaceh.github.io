@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B170-0083",
+ "berkas": "h/hadiah.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "hadiah",
+ "headword_verified": "hadiah",
+ "search_form": "hadiah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 296, baris 19; kutipan mentah: hadiah zz hadiah, pemberian: padum         kdom taeu meu —, meu -, ban J1 PDF layout verification (layout_exact_or_normalized); source page 296.",
+ "jawi": "هادياه",
+ "halaman": {
+  "mulai": 296.0,
+  "selesai": 296.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "hadiah zz hadiah, pemberian: padum         kdom taeu meu —, meu -, ban",
+   "confidence": "low"
+  }
+ ]
+}

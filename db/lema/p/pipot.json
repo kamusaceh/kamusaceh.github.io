@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B194-0007",
+ "berkas": "p/pipot.json",
+ "volume_id": "J2",
+ "section_id": "B194",
+ "headword_original": "pipot",
+ "headword_verified": "pipot",
+ "search_form": "pipot",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 172, baris 17; unit 171-180; kutipan mentah: pipot -> pipït. Visual check PDF halaman 172: lema \"pipot\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤيڤوت",
+ "halaman": {
+  "mulai": 172.0,
+  "selesai": 172.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pipot -> pipït.",
+   "confidence": "low"
+  }
+ ]
+}

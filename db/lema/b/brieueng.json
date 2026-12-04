@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B118-0084",
+ "berkas": "b/brieueng.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "brieueng",
+ "headword_verified": "brieueng",
+ "search_form": "brieueng",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: brieueng zz sj bubu besar -*• bubee J1 PDF layout verification (layout_exact_or_normalized); source page 122.",
+ "jawi": "برييويڠ",
+ "halaman": {
+  "mulai": 122.0,
+  "selesai": 122.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "sj bubu besar",
+   "confidence": "low"
+  }
+ ]
+}

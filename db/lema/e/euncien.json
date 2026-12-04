@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B169-0018",
+ "berkas": "e/euncien.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "euncien",
+ "headword_verified": "euncien",
+ "search_form": "euncien",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 223, baris 20; kutipan mentah: euncien zz cicin: - mumata, cincin        eundru v memukul kuatkuat: pakon J1 PDF layout verification (layout_exact_or_normalized); source page 223.",
+ "jawi": "يونچيين",
+ "halaman": {
+  "mulai": 223.0,
+  "selesai": 223.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "euncien zz cicin: - mumata, cincin        eundru v memukul kuatkuat: pakon",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B172-0158",
+ "berkas": "k/keubon.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "keubon",
+ "headword_verified": "keubon",
+ "search_form": "keubon",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 416, baris 31; kutipan mentah: keubon n kebun, (dl hik) tempat            susah payah. Pewe fame - -? J1 PDF layout verification (layout_exact_or_normalized); source page 416.",
+ "jawi": "کيوبون",
+ "halaman": {
+  "mulai": 416.0,
+  "selesai": 416.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "keubon n kebun, (dl hik) tempat            susah payah. Pewe fame - -?",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

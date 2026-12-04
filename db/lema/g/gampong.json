@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B169-0054",
+ "berkas": "g/gampong.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "gampong",
+ "headword_verified": "gampong",
+ "search_form": "gampong",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 236, baris 42; kutipan mentah: gampong zz kampung: woe u -, J1 PDF layout verification (layout_exact_or_normalized); source page 236.",
+ "jawi": "گامڤوڠ",
+ "halaman": {
+  "mulai": 236.0,
+  "selesai": 236.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "gampong zz kampung: woe u -,",
+   "confidence": "low"
+  }
+ ]
+}

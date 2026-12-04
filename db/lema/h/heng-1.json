@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B170-0134",
+ "berkas": "h/heng-1.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "heng",
+ "headword_verified": "heng",
+ "search_form": "heng",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 311, baris 21; kutipan mentah: heng v memperlihatkan gigi seri, me-        —, Mereka mengepung kami se- J1 PDF layout verification (layout_exact_or_normalized); source page 311.",
+ "jawi": "هيڠ",
+ "halaman": {
+  "mulai": 311.0,
+  "selesai": 311.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "heng v memperlihatkan gigi seri, me-        —, Mereka mengepung kami se-",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

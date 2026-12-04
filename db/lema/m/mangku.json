@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B178-0070",
+ "berkas": "m/mangku.json",
+ "volume_id": "J2",
+ "section_id": "B178",
+ "headword_original": "mangku",
+ "headword_verified": "mangku",
+ "search_form": "mangku",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 20, baris 35; batch evaluasi 10 halaman; kutipan mentah: mangku -> manggu. Visual check PDF halaman 20: lema \"mangku\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ماڠکو",
+ "halaman": {
+  "mulai": 20.0,
+  "selesai": 20.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "mangku -> manggu.",
+   "confidence": "low"
+  }
+ ]
+}

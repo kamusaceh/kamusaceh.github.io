@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B195-0028",
+ "berkas": "p/priek.json",
+ "volume_id": "J2",
+ "section_id": "B195",
+ "headword_original": "priek",
+ "headword_verified": "priek",
+ "search_form": "priek",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 186, baris 22; unit 181-190; kutipan mentah: priek v merobek, mengoyakkan, me-         pr'ing n bunyi gemeletar pd logam Visual check PDF halaman 186: lema \"priek\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤرييک",
+ "halaman": {
+  "mulai": 186.0,
+  "selesai": 186.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "priek v merobek, mengoyakkan, me-         pr'ing n bunyi gemeletar pd logam",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B207-0001",
+ "berkas": "s/seudit.json",
+ "volume_id": "J2",
+ "section_id": "B207",
+ "headword_original": "seudit",
+ "headword_verified": "seudit",
+ "search_form": "seudit",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 301, baris 4; unit 301-310; kutipan mentah: seudit —> teuseudit Visual check PDF halaman 301: lema \"seudit\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيوديت",
+ "halaman": {
+  "mulai": 301.0,
+  "selesai": 301.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "seudit —> teuseudit",
+   "confidence": "low"
+  }
+ ]
+}

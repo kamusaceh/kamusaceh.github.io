@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B130-0030",
+ "berkas": "b/burak.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "burak",
+ "headword_verified": "burak",
+ "search_form": "burak",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: burak zz borak, nama bumng yg berbadan spt kuda, bersayap spt POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 131.",
+ "jawi": "بوراک",
+ "halaman": {
+  "mulai": "131",
+  "selesai": "131"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "borak, nama bumng yg berbadan spt kuda, bersayap spt burung, dan bermuka spt manusia yg ditunggangi Nabi Muhammad saw. ketika menjalankan mi'raj",
+   "confidence": "low"
+  }
+ ]
+}

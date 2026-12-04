@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B197-0019",
+ "berkas": "r/rabe.json",
+ "volume_id": "J2",
+ "section_id": "B197",
+ "headword_original": "rabe",
+ "headword_verified": "rabe",
+ "search_form": "rabe",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 207, baris 12; unit 201-210; kutipan mentah: rabe v mengembarakan, ki menguasai:       kelopak atau pangkal pelepah Visual check PDF halaman 207: lema \"rabe\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "رابي",
+ "halaman": {
+  "mulai": 207.0,
+  "selesai": 207.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "rabe v mengembarakan, ki menguasai:       kelopak atau pangkal pelepah",
+   "confidence": "low"
+  }
+ ]
+}

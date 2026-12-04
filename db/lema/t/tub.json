@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B173-0069",
+ "berkas": "t/tub.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "tub",
+ "headword_verified": "tub",
+ "search_form": "tub",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 438, baris 9; kutipan mentah: tub zz bunyi gemertuk krn mengu-     keureut'ang-keureut'ing, kreut'ang- J1 PDF layout verification (layout_exact_or_normalized); source page 438.",
+ "jawi": "توب",
+ "halaman": {
+  "mulai": 438.0,
+  "selesai": 438.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tub zz bunyi gemertuk krn mengu-     keureut'ang-keureut'ing, kreut'ang-",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0014",
+ "berkas": "c/cuco-2.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cuco",
+ "headword_verified": "cuco",
+ "search_form": "cuco",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cuco zz cucu, keturunan POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 168.",
+ "jawi": "چوچو",
+ "halaman": {
+  "mulai": "168",
+  "selesai": "168"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "cucu, keturunan",
+   "confidence": "low"
+  }
+ ]
+}

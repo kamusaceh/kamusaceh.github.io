@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B180-0003",
+ "berkas": "m/mensa.json",
+ "volume_id": "J2",
+ "section_id": "B180",
+ "headword_original": "mensa",
+ "headword_verified": "mensa",
+ "search_form": "mensa",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 31, baris 9; unit 31-40; kutipan mentah: mensa n nama sebuah irama dike,             manyak, Tidak baik memuji-muji Visual check PDF halaman 31: lema \"mensa\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "مينسا",
+ "halaman": {
+  "mulai": 31.0,
+  "selesai": 31.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "mensa n nama sebuah irama dike,             manyak, Tidak baik memuji-muji",
+   "confidence": "low"
+  }
+ ]
+}

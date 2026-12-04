@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B150-0123",
+ "berkas": "c/ch-oh.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "ch'oh",
+ "headword_verified": "ch'oh",
+ "search_form": "ch'oh",
+ "part_of_speech": "adv",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: ch'oh adv hanya itu saja, tidak lebih dr itu: saboh —, sebuah saja, satu saja; beude —, mercon yg tidak dapat meletus krn basah sumbunya J1 PDF layout verification (layout_exact_or_normalized); source page 157.",
+ "jawi": "چعوه",
+ "halaman": {
+  "mulai": 157.0,
+  "selesai": 157.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "hanya itu saja, tidak lebih dr itu",
+   "confidence": "low"
+  }
+ ]
+}

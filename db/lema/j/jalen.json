@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B171-0079",
+ "berkas": "j/jalen.json",
+ "volume_id": "J1",
+ "section_id": "B171",
+ "headword_original": "jalen",
+ "headword_verified": "jalen",
+ "search_form": "jalen",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 346, baris 25; kutipan mentah: jalen zz lantai bambu atau kayu yg        kali, tajam ujung dan belakangnya J1 PDF layout verification (layout_exact_or_normalized); source page 346.",
+ "jawi": "جالين",
+ "halaman": {
+  "mulai": 346.0,
+  "selesai": 346.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "jalen zz lantai bambu atau kayu yg        kali, tajam ujung dan belakangnya",
+   "confidence": "low"
+  }
+ ]
+}

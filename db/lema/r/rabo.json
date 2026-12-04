@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B197-0017",
+ "berkas": "r/rabo.json",
+ "volume_id": "J2",
+ "section_id": "B197",
+ "headword_original": "rabo",
+ "headword_verified": "rabo",
+ "search_form": "rabo",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 207, baris 3; unit 201-210; kutipan mentah: rabo n gelagah, (Lt Saccharum Visual check PDF halaman 207: lema \"rabo\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "رابو",
+ "halaman": {
+  "mulai": 207.0,
+  "selesai": 207.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "rabo n gelagah, (Lt Saccharum",
+   "confidence": "low"
+  }
+ ]
+}

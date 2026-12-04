@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B223-0028",
+ "berkas": "t/tuto.json",
+ "volume_id": "J2",
+ "section_id": "B223",
+ "headword_original": "tuto",
+ "headword_verified": "tuto",
+ "search_form": "tuto",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 467, baris 33; unit 461-470; kutipan mentah: tuto v bertutur, berkata-kata, menge-      meu - = tutot; ek meu- teu, Kita Visual check PDF halaman 467: lema \"tuto\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "توتو",
+ "halaman": {
+  "mulai": 467.0,
+  "selesai": 467.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tuto v bertutur, berkata-kata, menge-      meu - = tutot; ek meu- teu, Kita",
+   "confidence": "low"
+  }
+ ]
+}

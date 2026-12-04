@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B176-0025",
+ "berkas": "l/lubeueng-leubeueng.json",
+ "volume_id": "J1",
+ "section_id": "B176",
+ "headword_original": "lubeueng, leubeueng",
+ "headword_verified": "lubeueng, leubeueng",
+ "search_form": "lubeueng, leubeueng",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 578, baris 39; kutipan mentah: lubeueng, leubeueng zz lubang kotor-         tercecer:    ZjeZc  -  that  tadong  bak J1 PDF layout verification (layout_exact_or_normalized); source page 578.",
+ "jawi": "لوبيويڠ, ليوبيويڠ",
+ "halaman": {
+  "mulai": 578.0,
+  "selesai": 578.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lubeueng, leubeueng zz lubang kotor-         tercecer:    ZjeZc  -  that  tadong  bak",
+   "confidence": "low"
+  }
+ ]
+}

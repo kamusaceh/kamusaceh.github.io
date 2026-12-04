@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B210-0019",
+ "berkas": "s/sirat.json",
+ "volume_id": "J2",
+ "section_id": "B210",
+ "headword_original": "sirat",
+ "headword_verified": "sirat",
+ "search_form": "sirat",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 334, baris 17; unit 331-340; kutipan mentah: 1 sirat n tepi, pinggiran di: - gigoe, Visual check PDF halaman 334: lema \"sirat\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيرات",
+ "halaman": {
+  "mulai": 334.0,
+  "selesai": 334.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "1 sirat n tepi, pinggiran di: - gigoe,",
+   "confidence": "low"
+  }
+ ]
+}

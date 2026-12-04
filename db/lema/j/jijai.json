@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B171-0163",
+ "berkas": "j/jijai.json",
+ "volume_id": "J1",
+ "section_id": "B171",
+ "headword_original": "jijai",
+ "headword_verified": "jijai",
+ "search_form": "jijai",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 368, baris 27; kutipan mentah: jijai v menjejal, mengisi sampai pe-           kan y        droeneu, gobnyan, po J1 PDF layout verification (layout_exact_or_normalized); source page 368.",
+ "jawi": "جيجاي",
+ "halaman": {
+  "mulai": 368.0,
+  "selesai": 368.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "jijai v menjejal, mengisi sampai pe-           kan y        droeneu, gobnyan, po",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

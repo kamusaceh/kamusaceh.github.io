@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B225-0007",
+ "berkas": "u/umang.json",
+ "volume_id": "J2",
+ "section_id": "B225",
+ "headword_original": "umang",
+ "headword_verified": "umang",
+ "search_form": "umang",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 484, baris 17; unit 481-490; kutipan mentah: umang n getaran udara akibat pa- umbi, umi n umbi, bahagian bawah Visual check PDF halaman 484: lema \"umang\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "وماڠ",
+ "halaman": {
+  "mulai": 484.0,
+  "selesai": 484.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "umang n getaran udara akibat pa- umbi, umi n umbi, bahagian bawah",
+   "confidence": "low"
+  }
+ ]
+}

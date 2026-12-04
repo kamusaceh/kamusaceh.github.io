@@ -1,0 +1,35 @@
+{
+ "id": "J1-E-B-0037",
+ "berkas": "b/bageue.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bageue",
+ "headword_verified": "bageue",
+ "search_form": "bageue",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Koma sesudah headword adalah tanda baca; nujum — dan gloss kahin dipisahkan sebagai contoh. J1 PDF layout verification (layout_exact_or_normalized); source page 70.",
+ "jawi": "باگيوي",
+ "halaman": {
+  "mulai": "70",
+  "selesai": "70"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "(hanya dl)",
+   "confidence": "high",
+   "contoh": [
+    {
+     "example_id": "J1-EX-B-0072",
+     "example_raw": "nujum —",
+     "translation_raw": "n kahin yg tanggung ilmunya",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    }
+   ]
+  }
+ ]
+}

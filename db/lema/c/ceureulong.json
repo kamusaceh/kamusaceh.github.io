@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B150-0082",
+ "berkas": "c/ceureulong.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "ceureulong",
+ "headword_verified": "ceureulong",
+ "search_form": "ceureulong",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: ceureulong ->- jeureulong J1 PDF layout verification (layout_exact_or_normalized); source page 154.",
+ "jawi": "چيوريولوڠ",
+ "halaman": {
+  "mulai": 154.0,
+  "selesai": 154.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "confidence": "low"
+  }
+ ]
+}

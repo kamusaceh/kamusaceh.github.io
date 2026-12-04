@@ -1,0 +1,19 @@
+{
+ "id": "J2-RECON-M-0001",
+ "berkas": "m/masose-bid.json",
+ "volume_id": "J2",
+ "section_id": "M",
+ "headword_original": "masose (Bid)",
+ "headword_verified": "masose (Bid)",
+ "search_form": "masose (Bid)",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Rekonsiliasi independen PDF J2, halaman 25; lema terbaca eksplisit pada layout PDF dan tidak ditemukan pada DB sebelum penambahan. Jawi transliterasi heuristik otomatis, bukan validasi ahli.",
+ "jawi": "ماسوسه (بيد)",
+ "halaman": {
+  "mulai": "25",
+  "selesai": "25"
+ }
+}

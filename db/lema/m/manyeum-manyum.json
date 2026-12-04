@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B179-0016",
+ "berkas": "m/manyeum-manyum.json",
+ "volume_id": "J2",
+ "section_id": "B179",
+ "headword_original": "manyeum, manyum",
+ "headword_verified": "manyeum, manyum",
+ "search_form": "manyeum, manyum",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 23, baris 8; unit 21-30; kutipan mentah: manyeum, manyum v menganyam:               jitak gobnyan, hana cit mu -, Visual check PDF halaman 23: lema \"manyeum, manyum\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ماڽيوم, ماڽوم",
+ "halaman": {
+  "mulai": 23.0,
+  "selesai": 23.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "manyeum, manyum v menganyam:               jitak gobnyan, hana cit mu -,",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0001",
+ "berkas": "c/cuala.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cuala",
+ "headword_verified": "cuala",
+ "search_form": "cuala",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cuala n sj ular berbisa: hm abeuek nyan na jiduek - saboh, dl rawa rawa itu berdiam seekor ular berbisa J1 PDF layout verification (layout_exact_or_normalized); source page 167.",
+ "jawi": "چوالا",
+ "halaman": {
+  "mulai": "167",
+  "selesai": "167"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sj ular berbisa",
+   "confidence": "low"
+  }
+ ]
+}

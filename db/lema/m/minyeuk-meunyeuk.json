@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B182-0011",
+ "berkas": "m/minyeuk-meunyeuk.json",
+ "volume_id": "J2",
+ "section_id": "B182",
+ "headword_original": "minyeuk, meunyeuk",
+ "headword_verified": "minyeuk, meunyeuk",
+ "search_form": "minyeuk, meunyeuk",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 52, baris 28; unit 51-60; kutipan mentah: minyeuk, meunyeuk n minyak: -            peram (piu) yg dipisahkan se- Visual check PDF halaman 52: lema \"minyeuk, meunyeuk\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ميڽيوک, ميوڽيوک",
+ "halaman": {
+  "mulai": 52.0,
+  "selesai": 52.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "minyeuk, meunyeuk n minyak: -            peram (piu) yg dipisahkan se-",
+   "confidence": "low"
+  }
+ ]
+}

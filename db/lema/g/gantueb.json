@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B169-0074",
+ "berkas": "g/gantueb.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "gantueb",
+ "headword_verified": "gantueb",
+ "search_form": "gantueb",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 240, baris 17; kutipan mentah: gantueb zz ikan biji nangka, sj ikan la-      muk; pew - , membuat berlemak; J1 PDF layout verification (layout_exact_or_normalized); source page 240.",
+ "jawi": "گانتويب",
+ "halaman": {
+  "mulai": 240.0,
+  "selesai": 240.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "gantueb zz ikan biji nangka, sj ikan la-      muk; pew - , membuat berlemak;",
+   "confidence": "low"
+  }
+ ]
+}

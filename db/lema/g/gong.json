@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B170-0017",
+ "berkas": "g/gong.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "gong",
+ "headword_verified": "gong",
+ "search_form": "gong",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 276, baris 32; kutipan mentah: gong zz gong: jipeh -, ia menabuh         got-got n (rumoh) sj labah-labah yg J1 PDF layout verification (layout_exact_or_normalized); source page 276.",
+ "jawi": "گوڠ",
+ "halaman": {
+  "mulai": 276.0,
+  "selesai": 276.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "gong zz gong: jipeh -, ia menabuh         got-got n (rumoh) sj labah-labah yg",
+   "confidence": "low"
+  }
+ ]
+}

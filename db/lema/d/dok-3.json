@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B199-0004",
+ "berkas": "d/dok-3.json",
+ "volume_id": "J2",
+ "section_id": "B199",
+ "headword_original": "dok",
+ "headword_verified": "dok",
+ "search_form": "dok",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 221, baris 20; unit 221-230; kutipan mentah: dok n kambing jantan yg tidak di-          (kawe -) — > kawe Visual check PDF halaman 221: lema \"dok\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "دوک",
+ "halaman": {
+  "mulai": 221.0,
+  "selesai": 221.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "dok n kambing jantan yg tidak di-          (kawe -) — > kawe",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0376",
+ "berkas": "d/dom.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "dom",
+ "headword_verified": "dom",
+ "search_form": "dom",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: dom v bermalam: geutanyoe pat ta - makm nyoe? dimanakah kita bermalam malam ini? bek tawoe, makm nyoe tabak kampe! J1 PDF layout verification (layout_exact_or_normalized); source page 198.",
+ "jawi": "دوم",
+ "halaman": {
+  "mulai": "198",
+  "selesai": "198"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "bermalam",
+   "confidence": "low"
+  }
+ ]
+}

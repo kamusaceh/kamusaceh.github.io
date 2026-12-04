@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B209-0058",
+ "berkas": "s/sila.json",
+ "volume_id": "J2",
+ "section_id": "B209",
+ "headword_original": "2sila",
+ "headword_verified": "2sila",
+ "search_form": "2sila",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 327, baris 12; unit 321-330; kutipan mentah: 2sila v silakan, mempersilakan; neu        Isilap v silap, kelim, salah lupa: - Visual check PDF halaman 327: lema \"2sila\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "2سيلا",
+ "halaman": {
+  "mulai": 327.0,
+  "selesai": 327.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "2sila v silakan, mempersilakan; neu        Isilap v silap, kelim, salah lupa: -",
+   "confidence": "low"
+  }
+ ]
+}

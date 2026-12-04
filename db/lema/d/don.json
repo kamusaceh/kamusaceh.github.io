@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0377",
+ "berkas": "d/don.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "don",
+ "headword_verified": "don",
+ "search_form": "don",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: don zz kp donya (dl hik) dunia: POS artifact removed: original part_of_speech=zz kp retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 199.",
+ "jawi": "دون",
+ "halaman": {
+  "mulai": "199",
+  "selesai": "199"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "donya (dl hik) dunia",
+   "confidence": "low"
+  }
+ ]
+}

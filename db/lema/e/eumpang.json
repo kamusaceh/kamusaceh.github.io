@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B169-0006",
+ "berkas": "e/eumpang.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "eumpang",
+ "headword_verified": "eumpang",
+ "search_form": "eumpang",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 221, baris 19; kutipan mentah: eumpang n empang, sumpit daun ibo-      gas: kawe gata hana tabdh — J1 PDF layout verification (layout_exact_or_normalized); source page 221.",
+ "jawi": "يومڤاڠ",
+ "halaman": {
+  "mulai": 221.0,
+  "selesai": 221.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "eumpang n empang, sumpit daun ibo-      gas: kawe gata hana tabdh —",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

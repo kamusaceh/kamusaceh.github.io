@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B173-0153",
+ "berkas": "k/kiweue.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "kiweue",
+ "headword_verified": "kiweue",
+ "search_form": "kiweue",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 459, baris 8; kutipan mentah: kiweue v mengejar, menuntut, berbu-            nebang dng sama? pew           droe, J1 PDF layout verification (layout_exact_or_normalized); source page 459.",
+ "jawi": "کيويوي",
+ "halaman": {
+  "mulai": 459.0,
+  "selesai": 459.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kiweue v mengejar, menuntut, berbu-            nebang dng sama? pew           droe,",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

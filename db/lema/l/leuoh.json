@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B175-0127",
+ "berkas": "l/leuoh.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "leuoh",
+ "headword_verified": "leuoh",
+ "search_form": "leuoh",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 552, baris 35; kutipan mentah: leuoh n sj ikan laut sebesar telapak    moe     nibak bahya nyoe, Ya Tu- J1 PDF layout verification (layout_exact_or_normalized); source page 552.",
+ "jawi": "ليووه",
+ "halaman": {
+  "mulai": 552.0,
+  "selesai": 552.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "leuoh n sj ikan laut sebesar telapak    moe     nibak bahya nyoe, Ya Tu-",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

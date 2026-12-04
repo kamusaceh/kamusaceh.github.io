@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B169-0053",
+ "berkas": "g/gameum.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "gameum",
+ "headword_verified": "gameum",
+ "search_form": "gameum",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 236, baris 32; kutipan mentah: gameum a bingung: fin - that uroe           Saya memintal sutera; putroe ji J1 PDF layout verification (layout_exact_or_normalized); source page 236.",
+ "jawi": "گاميوم",
+ "halaman": {
+  "mulai": 236.0,
+  "selesai": 236.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "gameum a bingung: fin - that uroe           Saya memintal sutera; putroe ji",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

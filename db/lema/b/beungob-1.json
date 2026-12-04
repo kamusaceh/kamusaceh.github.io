@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B-0208",
+ "berkas": "b/beungob-1.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "beungob",
+ "headword_verified": "beungob",
+ "search_form": "beungob",
+ "part_of_speech": "adv",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Candidate otomatis dari raw OCR; belum dipisahkan sempurna dari kolom; perlu visual check; tidak final. Visual PDF98 300dpi dikonfirmasi; record kanonik dipertahankan; tetap staging. J1 PDF layout verification (layout_exact_or_normalized); source page 98.",
+ "jawi": "بيوڠوب",
+ "halaman": {
+  "mulai": "98",
+  "selesai": "98"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "beungob adv pagi hari, pagi-pagi,                 malasan, pw-, menjadikan malas,",
+   "definition_verified": "beungob adv pagi hari, pagi-pagi,                 malasan, pw-, menjadikan malas,",
+   "confidence": "low"
+  }
+ ]
+}

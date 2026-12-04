@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B173-0164",
+ "berkas": "k/kleb-klob.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "kleb-klob",
+ "headword_verified": "kleb-klob",
+ "search_form": "kleb-klob",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 462, baris 5; kutipan mentah: kleb-klob zz bunyi berkelap-kelap mu-       dia; pisang abee -, pisang abee J1 PDF layout verification (layout_exact_or_normalized); source page 462.",
+ "jawi": "کليب-کلوب",
+ "halaman": {
+  "mulai": 462.0,
+  "selesai": 462.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kleb-klob zz bunyi berkelap-kelap mu-       dia; pisang abee -, pisang abee",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B169-0007",
+ "berkas": "e/eumpee-mpee.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "eumpee, mpee",
+ "headword_verified": "eumpee, mpee",
+ "search_form": "eumpee, mpee",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 221, baris 30; kutipan mentah: eumpee, mpee zz nenek, orang tua:     ung bacut, spt menuang ah di atas J1 PDF layout verification (layout_exact_or_normalized); source page 221.",
+ "jawi": "يومڤيي, مڤيي",
+ "halaman": {
+  "mulai": 221.0,
+  "selesai": 221.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "eumpee, mpee zz nenek, orang tua:     ung bacut, spt menuang ah di atas",
+   "confidence": "low"
+  }
+ ]
+}

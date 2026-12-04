@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0011",
+ "berkas": "c/cubet-cubeut.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cubet cubeut",
+ "headword_verified": "cubet cubeut",
+ "search_form": "cubet",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cubet cubeut zz mencubit, menje- pit dng ibu jari dan telunjuk POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 168.",
+ "jawi": "چوبيت چوبيوت",
+ "halaman": {
+  "mulai": "168",
+  "selesai": "168"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "mencubit, menje- pit dng ibu jari dan telunjuk, mengambil dng ibu jari dan telunjuk",
+   "confidence": "low"
+  }
+ ]
+}

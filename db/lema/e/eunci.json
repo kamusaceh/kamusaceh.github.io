@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B169-0016",
+ "berkas": "e/eunci.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "eunci",
+ "headword_verified": "eunci",
+ "search_form": "eunci",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 223, baris 16; kutipan mentah: eunci zz inci, ukuran panjang 2,54cm:        menggenangi -+• deumab,du,lu- J1 PDF layout verification (layout_exact_or_normalized); source page 223.",
+ "jawi": "يونچي",
+ "halaman": {
+  "mulai": 223.0,
+  "selesai": 223.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "eunci zz inci, ukuran panjang 2,54cm:        menggenangi -+• deumab,du,lu-",
+   "confidence": "low"
+  }
+ ]
+}

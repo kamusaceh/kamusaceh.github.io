@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B199-0020",
+ "berkas": "r/raseule.json",
+ "volume_id": "J2",
+ "section_id": "B199",
+ "headword_original": "raseule",
+ "headword_verified": "raseule",
+ "search_form": "raseule",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 227, baris 9; unit 221-230; kutipan mentah: raseule n logam yg berbentuk wajib           merahasiakan, membukakan raha- Visual check PDF halaman 227: lema \"raseule\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "راسيولي",
+ "halaman": {
+  "mulai": 227.0,
+  "selesai": 227.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "raseule n logam yg berbentuk wajib           merahasiakan, membukakan raha-",
+   "confidence": "low"
+  }
+ ]
+}

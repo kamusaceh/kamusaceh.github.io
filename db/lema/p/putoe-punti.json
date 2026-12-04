@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B196-0035",
+ "berkas": "p/putoe-punti.json",
+ "volume_id": "J2",
+ "section_id": "B196",
+ "headword_original": "putoe, punti",
+ "headword_verified": "putoe, punti",
+ "search_form": "putoe, punti",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 198, baris 33; unit 191-200; kutipan mentah: putoe, punti n sj batang, berbuah           Saya cubit paha Anda (nanti)! Visual check PDF halaman 198: lema \"putoe, punti\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤوتوي, ڤونتي",
+ "halaman": {
+  "mulai": 198.0,
+  "selesai": 198.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "putoe, punti n sj batang, berbuah           Saya cubit paha Anda (nanti)!",
+   "confidence": "low"
+  }
+ ]
+}

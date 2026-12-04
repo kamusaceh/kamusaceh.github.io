@@ -1,0 +1,19 @@
+{
+ "id": "J2-RECON-P-0002",
+ "berkas": "p/paset-ar.json",
+ "volume_id": "J2",
+ "section_id": "P",
+ "headword_original": "pasét (Ar)",
+ "headword_verified": "pasét (Ar)",
+ "search_form": "pasét (Ar)",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Rekonsiliasi independen PDF J2, halaman 126; lema terbaca eksplisit pada layout PDF dan tidak ditemukan pada DB sebelum penambahan. Jawi transliterasi heuristik otomatis, bukan validasi ahli.",
+ "jawi": "ڤاسيت (عر)",
+ "halaman": {
+  "mulai": "126",
+  "selesai": "126"
+ }
+}

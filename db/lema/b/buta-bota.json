@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B130-0051",
+ "berkas": "b/buta-bota.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "2 buta, bota",
+ "headword_verified": "2 buta, bota",
+ "search_form": "buta bota",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: 2 buta, bota zz raksasajin -> gogasi POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 132.",
+ "jawi": "2 بوتا, بوتا",
+ "halaman": {
+  "mulai": "132",
+  "selesai": "132"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "raksasajin",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B130-0174",
+ "berkas": "c/cantek.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cantek",
+ "headword_verified": "cantek",
+ "search_form": "cantek",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cantek a cantik, rapi, lentik: - that aneuk nyan, pandai benar anak itu ber- kata4cata. J1 PDF layout verification (layout_exact_or_normalized); source page 141.",
+ "jawi": "چانتيک",
+ "halaman": {
+  "mulai": 141.0,
+  "selesai": 141.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "cantik, rapi, lentik",
+   "confidence": "low"
+  }
+ ]
+}

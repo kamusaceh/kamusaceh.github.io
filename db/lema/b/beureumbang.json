@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B-0258",
+ "berkas": "b/beureumbang.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "beureumbang",
+ "headword_verified": "beureumbang",
+ "search_form": "beureumbang",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Visual PDF100 300dpi dikonfirmasi; tetap staging. J1 PDF layout verification (layout_exact_or_normalized); source page 100.",
+ "jawi": "بيوريومباڠ",
+ "halaman": {
+  "mulai": "100",
+  "selesai": "100"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pohon berembang; mu-, ditumbuhi pohon-pohon berembang",
+   "definition_verified": "pohon berembang; mu-, ditumbuhi pohon-pohon berembang",
+   "confidence": "high"
+  }
+ ]
+}

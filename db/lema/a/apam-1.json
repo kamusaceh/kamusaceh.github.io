@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-A-0280",
+ "berkas": "a/apam-1.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "apam",
+ "headword_verified": "apam",
+ "search_form": "apam",
+ "homonym_no": "1",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 53.",
+ "jawi": "اڤام",
+ "halaman": {
+  "mulai": "53",
+  "selesai": "53"
+ },
+ "makna": [
+  {
+   "definition_raw": "apam (sj kue yg dikukus): - balon, apam yg digulung; - buleuen, apam yang berbentuk spt bulan; meunyo tapejoh - beuna seurawa, jika Anda makan apam hams ada kuwahnya. - maneh, apam manis; seurabe, serabi (apam tidak bergula, dimakan dengan manisan); meu-, memiliki apam",
+   "confidence": "medium"
+  }
+ ]
+}

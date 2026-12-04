@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B173-0159",
+ "berkas": "k/klambe.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "klambe",
+ "headword_verified": "klambe",
+ "search_form": "klambe",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 461, baris 14; kutipan mentah: klambe zz kelapa (dl hik): boh - J1 PDF layout verification (layout_exact_or_normalized); source page 461.",
+ "jawi": "کلامبي",
+ "halaman": {
+  "mulai": 461.0,
+  "selesai": 461.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "klambe zz kelapa (dl hik): boh -",
+   "confidence": "low"
+  }
+ ]
+}

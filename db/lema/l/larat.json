@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B175-0027",
+ "berkas": "l/larat.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "larat",
+ "headword_verified": "larat",
+ "search_form": "larat",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 529, baris 4; kutipan mentah: larat a larat, berpindah-pindab, me-          rumoh si -, mmah selari, mmah J1 PDF layout verification (layout_exact_or_normalized); source page 529.",
+ "jawi": "لارات",
+ "halaman": {
+  "mulai": 529.0,
+  "selesai": 529.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "larat a larat, berpindah-pindab, me-          rumoh si -, mmah selari, mmah",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

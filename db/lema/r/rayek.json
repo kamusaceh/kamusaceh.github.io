@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B200-0004",
+ "berkas": "r/rayek.json",
+ "volume_id": "J2",
+ "section_id": "B200",
+ "headword_original": "rayek",
+ "headword_verified": "rayek",
+ "search_form": "rayek",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 232, baris 34; unit 231-240; kutipan mentah: rayek a besar, dewasa,/:/ penting, ter-       han yg besar atau berat): bangke Visual check PDF halaman 232: lema \"rayek\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "راييک",
+ "halaman": {
+  "mulai": 232.0,
+  "selesai": 232.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "rayek a besar, dewasa,/:/ penting, ter-       han yg besar atau berat): bangke",
+   "confidence": "low"
+  }
+ ]
+}

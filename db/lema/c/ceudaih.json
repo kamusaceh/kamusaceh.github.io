@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B130-0289",
+ "berkas": "c/ceudaih.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "ceudaih",
+ "headword_verified": "ceudaih",
+ "search_form": "ceudaih",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: ceudaih a ahh, berpengalaman, cakap (tt rupa dan budi), jelita, cantik, bagus (tt benda): z'zzozzg —, wanita cantik; pew droe, berlaku demikian rupa sehingga tampak cantik; Bd carong J1 PDF layout verification (layout_exact_or_normalized); source page 148.",
+ "jawi": "چيودايه",
+ "halaman": {
+  "mulai": 148.0,
+  "selesai": 148.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "ahh, berpengalaman, cakap (tt rupa dan budi), jelita, cantik, bagus (tt benda):",
+   "confidence": "low"
+  }
+ ]
+}

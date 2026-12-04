@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B98-0051",
+ "berkas": "b/beureusen-2.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "beureusen",
+ "headword_verified": "beureusen",
+ "search_form": "beureusen",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: beureusen zz bersin: 'oh ta - bak na takheun alhamduklah, Jika bersih, Anda hendaklah mengata-kan alhamdulillah. pw- droe J1 PDF layout verification (layout_exact_or_normalized); source page 100.",
+ "jawi": "بيوريوسين",
+ "halaman": {
+  "mulai": 100.0,
+  "selesai": 100.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "bersin",
+   "confidence": "low"
+  }
+ ]
+}

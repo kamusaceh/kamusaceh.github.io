@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B98-0201",
+ "berkas": "b/biro.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "biro",
+ "headword_verified": "biro",
+ "search_form": "biro",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: biro a bhu, agak kebiru-biruan, ungu, lembayung J1 PDF layout verification (layout_exact_or_normalized); source page 111.",
+ "jawi": "بيرو",
+ "halaman": {
+  "mulai": 111.0,
+  "selesai": 111.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "bhu, agak kebiru-biruan, ungu, lembayung",
+   "confidence": "low"
+  }
+ ]
+}

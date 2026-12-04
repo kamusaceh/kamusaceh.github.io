@@ -1,0 +1,44 @@
+{
+ "id": "J1-E-A-0126",
+ "berkas": "a/akibat.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "akibat",
+ "headword_verified": "akibat",
+ "search_form": "akibat",
+ "part_of_speech": "adv",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 37.",
+ "jawi": "اکيبات",
+ "halaman": {
+  "mulai": "37",
+  "selesai": "37"
+ },
+ "makna": [
+  {
+   "definition_raw": "akibat, akhirnya, hasil perbuatan",
+   "confidence": "high",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0057",
+     "example_raw": "bek tapeulaku manan, hana get -jih",
+     "translation_raw": "Jangan Anda berbuat begitu, akibatnya tidak baik.",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    }
+   ]
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P037-004",
+   "target_text": "saba",
+   "relation": "see",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 37; target belum dicocokkan."
+  }
+ ]
+}

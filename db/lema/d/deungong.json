@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0295",
+ "berkas": "d/deungong.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "deungong",
+ "headword_verified": "deungong",
+ "search_form": "deungong",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: deungong n dengung, sesuatu yg berdengung: meu—, berdengung J1 PDF layout verification (layout_exact_or_normalized); source page 191.",
+ "jawi": "ديوڠوڠ",
+ "halaman": {
+  "mulai": "191",
+  "selesai": "191"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "dengung, sesuatu yg berdengung: meu—, berdengung",
+   "confidence": "low"
+  }
+ ]
+}

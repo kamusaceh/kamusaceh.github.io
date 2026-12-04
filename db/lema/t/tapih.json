@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B215-0023",
+ "berkas": "t/tapih.json",
+ "volume_id": "J2",
+ "section_id": "B215",
+ "headword_original": "tapih",
+ "headword_verified": "tapih",
+ "search_form": "tapih",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 388, baris 12; unit 381-390; kutipan mentah: tapih v menepis, menangkis: - jaroe,     ada   yg setara dng itu; nyang si — Visual check PDF halaman 388: lema \"tapih\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تاڤيه",
+ "halaman": {
+  "mulai": 388.0,
+  "selesai": 388.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tapih v menepis, menangkis: - jaroe,     ada   yg setara dng itu; nyang si —",
+   "confidence": "low"
+  }
+ ]
+}

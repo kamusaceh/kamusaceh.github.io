@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B217-0029",
+ "berkas": "t/teumeulee.json",
+ "volume_id": "J2",
+ "section_id": "B217",
+ "headword_original": "teumeulee",
+ "headword_verified": "teumeulee",
+ "search_form": "teumeulee",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 408, baris 22; unit 401-410; kutipan mentah: teumeulee -> lho Visual check PDF halaman 408: lema \"teumeulee\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تيوميوليي",
+ "halaman": {
+  "mulai": 408.0,
+  "selesai": 408.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "teumeulee -> lho",
+   "confidence": "low"
+  }
+ ]
+}

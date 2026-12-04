@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-A-0010",
+ "berkas": "a/abat.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "abat",
+ "headword_verified": "abat",
+ "search_form": "abat",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "jawi": "ابات",
+ "halaman": {
+  "mulai": "25",
+  "selesai": "25"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "nasib, peruntungan",
+   "definition_verified": "nasib, peruntungan",
+   "confidence": "high"
+  }
+ ]
+}

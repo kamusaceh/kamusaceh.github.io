@@ -1,0 +1,52 @@
+{
+ "id": "J1-E-B-0025",
+ "berkas": "b/badeuek.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "badeuek",
+ "headword_verified": "badeuek",
+ "search_form": "badeuek",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Scan mengonfirmasi contoh pertama sumbu — (sumu —); contoh kedua bak simu — (bak simbu —); teks ak-i dipertahankan sesuai cetakan. J1 PDF layout verification (layout_exact_or_normalized); source page 70.",
+ "jawi": "باديويک",
+ "halaman": {
+  "mulai": "70",
+  "selesai": "70"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "badak",
+   "confidence": "high",
+   "contoh": [
+    {
+     "example_id": "J1-EX-B-0051",
+     "example_raw": "sumbu — (sumu —)",
+     "translation_raw": "cula badak",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0052",
+     "example_raw": "bak simu — (bak simbu —)",
+     "translation_raw": "sj tebu yg tinggi batangnya",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0053",
+     "example_raw": "ak-i lagee akai —",
+     "translation_raw": "akai spt akai badak (=tidak baik)",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    }
+   ]
+  }
+ ]
+}

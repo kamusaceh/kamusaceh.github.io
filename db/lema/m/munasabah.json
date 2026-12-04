@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B183-0020",
+ "berkas": "m/munasabah.json",
+ "volume_id": "J2",
+ "section_id": "B183",
+ "headword_original": "munasabah",
+ "headword_verified": "munasabah",
+ "search_form": "munasabah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 64, baris 17; unit 61-70; kutipan mentah: munasabah -> meunasabat Visual check PDF halaman 64: lema \"munasabah\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "موناساباه",
+ "halaman": {
+  "mulai": 64.0,
+  "selesai": 64.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "munasabah -> meunasabat",
+   "confidence": "low"
+  }
+ ]
+}

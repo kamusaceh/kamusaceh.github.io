@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0192",
+ "berkas": "d/dar-ih.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "dar-ih",
+ "headword_verified": "dar-ih",
+ "search_form": "dar-ih",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: dar-ih cak pinto ret, pinto pageue POS artifact removed: original part_of_speech=cak retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 183.",
+ "jawi": "دار-يه",
+ "halaman": {
+  "mulai": "183",
+  "selesai": "183"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pinto ret, pinto pageue",
+   "confidence": "low"
+  }
+ ]
+}

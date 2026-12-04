@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B173-0148",
+ "berkas": "k/kiripet.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "kiripet",
+ "headword_verified": "kiripet",
+ "search_form": "kiripet",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 457, baris 37; kutipan mentah: kiripet -> keuripet J1 PDF layout verification (layout_exact_or_normalized); source page 457.",
+ "jawi": "کيريڤيت",
+ "halaman": {
+  "mulai": 457.0,
+  "selesai": 457.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kiripet -> keuripet",
+   "confidence": "low"
+  }
+ ]
+}

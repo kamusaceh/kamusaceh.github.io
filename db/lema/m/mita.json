@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B182-0018",
+ "berkas": "m/mita.json",
+ "volume_id": "J2",
+ "section_id": "B182",
+ "headword_original": "mita",
+ "headword_verified": "mita",
+ "search_form": "mita",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 54, baris 14; unit 51-60; kutipan mentah: mita v mencari, berusaha mencari             dikawinkan dan tertawa pura-pu- Visual check PDF halaman 54: lema \"mita\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ميتا",
+ "halaman": {
+  "mulai": 54.0,
+  "selesai": 54.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "mita v mencari, berusaha mencari             dikawinkan dan tertawa pura-pu-",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B224-0010",
+ "berkas": "u/udehta.json",
+ "volume_id": "J2",
+ "section_id": "B224",
+ "headword_original": "udehta",
+ "headword_verified": "udehta",
+ "search_form": "udehta",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 473, baris 12; unit 471-480; kutipan mentah: udehta -> udeh Visual check PDF halaman 473: lema \"udehta\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "وديهتا",
+ "halaman": {
+  "mulai": 473.0,
+  "selesai": 473.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "udehta -> udeh",
+   "confidence": "low"
+  }
+ ]
+}

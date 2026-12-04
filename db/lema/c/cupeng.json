@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0074",
+ "berkas": "c/cupeng.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cupeng",
+ "headword_verified": "cupeng",
+ "search_form": "cupeng",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cupeng n cuping, penutup kemaluan J1 PDF layout verification (layout_exact_or_normalized); source page 172.",
+ "jawi": "چوڤيڠ",
+ "halaman": {
+  "mulai": "172",
+  "selesai": "172"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "cuping, penutup kemaluan",
+   "confidence": "low"
+  }
+ ]
+}

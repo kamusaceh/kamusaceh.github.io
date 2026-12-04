@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0278",
+ "berkas": "d/deumah.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "deumah",
+ "headword_verified": "deumah",
+ "search_form": "deumah",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: deumah v meromok spt ikan pari terkena pancing: J1 PDF layout verification (layout_exact_or_normalized); source page 189.",
+ "jawi": "ديوماه",
+ "halaman": {
+  "mulai": "189",
+  "selesai": "189"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "meromok spt ikan pari terkena pancing: famew - bak jab bak tanoh, aneuk beude h-gee ujeuen, tiaraplah rapat-rapat ke tanah, pelor spt hujan; pew ji — mie nyan? apa yg diromok oleh kucing itu? meu-, beromok; soe duek meu ) di yub? siapa yg duduk beromok di bawah? peu—, membuat dl keadaan beromok -> ndab,du",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B171-0071",
+ "berkas": "j/jaheuek.json",
+ "volume_id": "J1",
+ "section_id": "B171",
+ "headword_original": "jaheuek",
+ "headword_verified": "jaheuek",
+ "search_form": "jaheuek",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 344, baris 30; kutipan mentah: jaheuek a dilahirkan dengan terlebih          ) bak gata, Pada Anda banyak J1 PDF layout verification (layout_exact_or_normalized); source page 344.",
+ "jawi": "جاهيويک",
+ "halaman": {
+  "mulai": 344.0,
+  "selesai": 344.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "jaheuek a dilahirkan dengan terlebih          ) bak gata, Pada Anda banyak",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

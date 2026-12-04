@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-A-0164",
+ "berkas": "a/aleuhamdu.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "aleuhamdu",
+ "headword_verified": "aleuhamdu",
+ "search_form": "aleuhamdu",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 41.",
+ "jawi": "اليوهامدو",
+ "halaman": {
+  "mulai": "41",
+  "selesai": "41"
+ },
+ "makna": [
+  {
+   "definition_raw": "aleuhamdu lillah, segala puja, sanjung, dan puji adalah bagi pencipta sekalian alam",
+   "confidence": "high"
+  }
+ ]
+}

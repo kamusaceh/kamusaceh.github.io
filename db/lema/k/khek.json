@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B173-0101",
+ "berkas": "k/khek.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "khek",
+ "headword_verified": "khek",
+ "search_form": "khek",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 447, baris 3; kutipan mentah: khek a miskin, papa, sangat melarat         Zcwfa Alam that kharolah, MA sa- J1 PDF layout verification (layout_exact_or_normalized); source page 447.",
+ "jawi": "خيک",
+ "halaman": {
+  "mulai": 447.0,
+  "selesai": 447.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "khek a miskin, papa, sangat melarat         Zcwfa Alam that kharolah, MA sa-",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B171-0155",
+ "berkas": "j/jurang.json",
+ "volume_id": "J1",
+ "section_id": "B171",
+ "headword_original": "jurang",
+ "headword_verified": "jurang",
+ "search_form": "jurang",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 366, baris 30; kutipan mentah: jurang -> peureulong, reulong,         jeureungong a berah, cah sekah, gu- J1 PDF layout verification (layout_exact_or_normalized); source page 366.",
+ "jawi": "جوراڠ",
+ "halaman": {
+  "mulai": 366.0,
+  "selesai": 366.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "jurang -> peureulong, reulong,         jeureungong a berah, cah sekah, gu-",
+   "confidence": "low"
+  }
+ ]
+}

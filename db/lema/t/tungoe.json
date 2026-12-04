@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B223-0005",
+ "berkas": "t/tungoe.json",
+ "volume_id": "J2",
+ "section_id": "B223",
+ "headword_original": "tungoe",
+ "headword_verified": "tungoe",
+ "search_form": "tungoe",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 462, baris 19; unit 461-470; kutipan mentah: tungoe n potongan kayu yg sebagai-              dum go - ujeuen uroe nyoe? Be- Visual check PDF halaman 462: lema \"tungoe\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "توڠوي",
+ "halaman": {
+  "mulai": 462.0,
+  "selesai": 462.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tungoe n potongan kayu yg sebagai-              dum go - ujeuen uroe nyoe? Be-",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B193-0006",
+ "berkas": "p/philah.json",
+ "volume_id": "J2",
+ "section_id": "B193",
+ "headword_original": "philah",
+ "headword_verified": "philah",
+ "search_form": "philah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 162, baris 4; unit 161-170; kutipan mentah: philah n perak, terbuat dr perak (dl         ging kerbau busuk dan tidak Visual check PDF halaman 162: lema \"philah\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "فيلاه",
+ "halaman": {
+  "mulai": 162.0,
+  "selesai": 162.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "philah n perak, terbuat dr perak (dl         ging kerbau busuk dan tidak",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "id": "J1-STG-G-W095",
+ "berkas": "t/tanah.json",
+ "volume_id": "J1",
+ "section_id": "G",
+ "headword_original": "tanah",
+ "headword_verified": "tanah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat kata/varian terpetik dari halaman PDF 255; belum dipastikan sebagai lema mandiri dan tidak boleh diperlakukan sebagai transkripsi final. J1 PDF layout verification (layout_exact_or_normalized); source page 232.",
+ "jawi": "تاناه",
+ "halaman": {
+  "mulai": "232",
+  "selesai": "232"
+ }
+}

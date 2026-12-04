@@ -1,0 +1,65 @@
+{
+ "id": "J1-E-A-0071",
+ "berkas": "a/adueen.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "adueen",
+ "headword_verified": "adueen",
+ "search_form": "adueen",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 31.",
+ "jawi": "ادويين",
+ "halaman": {
+  "mulai": "31",
+  "selesai": "31"
+ },
+ "makna": [
+  {
+   "definition_raw": "abang dl bentuk orang ketiga; dl bentuk orang kedua: dalem, lem atau cut bang, sebutan kpd pemain sadati oleh anak sadati; - Ion hana geuwoe lorn bak sikula, abang saya belum pulang dr sekolah",
+   "confidence": "medium",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0023",
+     "example_raw": "Ion hana geuwoe lorn bak sikula",
+     "translation_raw": "abang saya belum pulang dr sekolah",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "true"
+    }
+   ]
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P031-031",
+   "target_text": "abang",
+   "relation": "see",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 31; target belum dicocokkan."
+  },
+  {
+   "reference_id": "J1-REF-P031-032",
+   "target_text": "bang dalem",
+   "relation": "see",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 31; target belum dicocokkan."
+  },
+  {
+   "reference_id": "J1-REF-P031-033",
+   "target_text": "keukanda",
+   "relation": "see",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 31; target belum dicocokkan."
+  },
+  {
+   "reference_id": "J1-REF-P031-034",
+   "target_text": "lem",
+   "relation": "see",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 31; target belum dicocokkan."
+  }
+ ]
+}

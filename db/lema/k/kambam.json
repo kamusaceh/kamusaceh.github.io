@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B172-0085",
+ "berkas": "k/kambam.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "kambam",
+ "headword_verified": "kambam",
+ "search_form": "kambam",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 393, baris 12; kutipan mentah: kambam v mengamban, mengikat la- J1 PDF layout verification (layout_exact_or_normalized); source page 393.",
+ "jawi": "کامبام",
+ "halaman": {
+  "mulai": 393.0,
+  "selesai": 393.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kambam v mengamban, mengikat la-",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

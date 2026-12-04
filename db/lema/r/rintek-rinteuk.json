@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B202-0034",
+ "berkas": "r/rintek-rinteuk.json",
+ "volume_id": "J2",
+ "section_id": "B202",
+ "headword_original": "rintek-rinteuk",
+ "headword_verified": "rintek-rinteuk",
+ "search_form": "rintek-rinteuk",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 257, baris 16; unit 251-260; kutipan mentah: rintek-rinteuk —> rantek-rantuek        risa, atau boh risa n kutil yg mem- Visual check PDF halaman 257: lema \"rintek-rinteuk\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "رينتيک-رينتيوک",
+ "halaman": {
+  "mulai": 257.0,
+  "selesai": 257.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "rintek-rinteuk —> rantek-rantuek        risa, atau boh risa n kutil yg mem-",
+   "confidence": "low"
+  }
+ ]
+}

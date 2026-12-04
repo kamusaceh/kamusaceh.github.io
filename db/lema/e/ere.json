@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B150-0255",
+ "berkas": "e/ere.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "ere",
+ "headword_verified": "ere",
+ "search_form": "ere",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: ere v menceraikan, memisahkan, pergi, berpahng, meninggalkan, berangkat J1 PDF layout verification (layout_exact_or_normalized); source page 164.",
+ "jawi": "يري",
+ "halaman": {
+  "mulai": 164.0,
+  "selesai": 164.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "menceraikan, memisahkan, pergi, berpahng, meninggalkan, berangkat: kamoe hana torn — ngon gobnyan, kami tidak pernah bercerai dengannya; geu - nanggroe geujak tuntut eleumee, Ia meninggalkan negerinya utk menuntut ilmu; si Pulan ka -; jimeu - zzgozz inongjih, si Polan telah bercerai dng istrinya; — bre, cerai-berai; mew —, bercerai; pew —, menceraikan",
+   "confidence": "low"
+  }
+ ]
+}

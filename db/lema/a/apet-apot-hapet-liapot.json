@@ -1,0 +1,41 @@
+{
+ "id": "J1-E-A-0284",
+ "berkas": "a/apet-apot-hapet-liapot.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "apet-apot, hapet-liapot",
+ "headword_verified": "apet-apot, hapet-liapot",
+ "search_form": "apet-apot",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 54.",
+ "jawi": "اڤيت-اڤوت, هاڤيت-لياڤوت",
+ "halaman": {
+  "mulai": "54",
+  "selesai": "54"
+ },
+ "makna": [
+  {
+   "definition_raw": "gelisah, tidak tenang; pakon jieh aneuk nyoe - that, saleh mangat asoejih? mengapa anak ini tidak gelisah sekali, barangkali kurang enak badannya? Ion - that ate, Hati saya gelisah sekali; peu-, membuat gelisah; gata bek tapeu - Ion, taweh keu d'eh, janganlah Anda menyusahkan saya, pergilah ke sana. → apoh-apah, palet-palot",
+   "confidence": "medium"
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P054-006",
+   "target_text": "apoh-apah",
+   "relation": "see_also",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 54; target belum dicocokkan."
+  },
+  {
+   "reference_id": "J1-REF-P054-007",
+   "target_text": "palet-palot",
+   "relation": "see_also",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 54; target belum dicocokkan."
+  }
+ ]
+}

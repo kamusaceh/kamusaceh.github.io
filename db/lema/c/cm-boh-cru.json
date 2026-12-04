@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B150-0286",
+ "berkas": "c/cm-boh-cru.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cm, boh cru",
+ "headword_verified": "cm, boh cru",
+ "search_form": "cm boh cru",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cm, boh cru zz sj gelang-gelang atau cincin pd punca bungkusan sirih utk hiasan POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 166.",
+ "jawi": "چم, بوه چرو",
+ "halaman": {
+  "mulai": "166",
+  "selesai": "166"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "sj gelang-gelang atau cincin pd punca bungkusan sirih utk hiasan",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B169-0017",
+ "berkas": "e/eundram.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "eundram",
+ "headword_verified": "eundram",
+ "search_form": "eundram",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 223, baris 19; kutipan mentah: eundram ->• reundam J1 PDF layout verification (layout_exact_or_normalized); source page 223.",
+ "jawi": "يوندرام",
+ "halaman": {
+  "mulai": 223.0,
+  "selesai": 223.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "eundram ->• reundam",
+   "confidence": "low"
+  }
+ ]
+}

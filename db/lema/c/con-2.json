@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B150-0225",
+ "berkas": "c/con-2.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "con",
+ "headword_verified": "con",
+ "search_form": "con",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: con a muram, suram, murung, ma- sam, tidak ramah, marah J1 PDF layout verification (layout_exact_or_normalized); source page 163.",
+ "jawi": "چون",
+ "halaman": {
+  "mulai": 163.0,
+  "selesai": 163.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "muram, suram, murung, ma- sam, tidak ramah, marah",
+   "confidence": "low"
+  }
+ ]
+}

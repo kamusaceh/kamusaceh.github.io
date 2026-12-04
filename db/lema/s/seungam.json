@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B208-0006",
+ "berkas": "s/seungam.json",
+ "volume_id": "J2",
+ "section_id": "B208",
+ "headword_original": "seungam",
+ "headword_verified": "seungam",
+ "search_form": "seungam",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 311, baris 23; unit 311-320; kutipan mentah: seungam a bau wangi yang aneh pada Visual check PDF halaman 311: lema \"seungam\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيوڠام",
+ "halaman": {
+  "mulai": 311.0,
+  "selesai": 311.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "seungam a bau wangi yang aneh pada",
+   "confidence": "low"
+  }
+ ]
+}

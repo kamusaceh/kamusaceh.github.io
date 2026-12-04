@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B150-0097",
+ "berkas": "c/ch-a-meuch-a-ch-a.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "ch'a, meuch'a-ch'a",
+ "headword_verified": "ch'a, meuch'a-ch'a",
+ "search_form": "ch'a meuch'a-ch'a",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: ch'a, meuch'a-ch'a a memancar, bersemburan, bercururan (tt da- rah atau ah) J1 PDF layout verification (layout_exact_or_normalized); source page 155.",
+ "jawi": "چعا, ميوچعا-چعا",
+ "halaman": {
+  "mulai": 155.0,
+  "selesai": 155.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "memancar, bersemburan, bercururan (tt darah atau ah)",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B220-0001",
+ "berkas": "t/timphan.json",
+ "volume_id": "J2",
+ "section_id": "B220",
+ "headword_original": "timphan",
+ "headword_verified": "timphan",
+ "search_form": "timphan",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 431, baris 8; unit 431-440; kutipan mentah: timphan -> jeumphan Visual check PDF halaman 431: lema \"timphan\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تيمفان",
+ "halaman": {
+  "mulai": 431.0,
+  "selesai": 431.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "timphan -> jeumphan",
+   "confidence": "low"
+  }
+ ]
+}

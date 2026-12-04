@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B186-0023",
+ "berkas": "p/pab.json",
+ "volume_id": "J2",
+ "section_id": "B186",
+ "headword_original": "pab",
+ "headword_verified": "pab",
+ "search_form": "pab",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 98, baris 3; unit 91-100; kutipan mentah: pab v (kasar utk) bersetubuh: si                nyan, dumsoe jijeuet ék, Rumah Visual check PDF halaman 98: lema \"pab\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤاب",
+ "halaman": {
+  "mulai": 98.0,
+  "selesai": 98.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pab v (kasar utk) bersetubuh: si                nyan, dumsoe jijeuet ék, Rumah",
+   "confidence": "low"
+  }
+ ]
+}

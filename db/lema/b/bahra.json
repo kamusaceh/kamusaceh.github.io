@@ -1,0 +1,34 @@
+{
+ "id": "J1-E-B-0050",
+ "berkas": "b/bahra.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bahra",
+ "headword_verified": "bahra",
+ "search_form": "bahra",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Printed redirect-only headword bahra → bara; target retained unresolved pending matching. Staging. J1 PDF layout verification (layout_exact_or_normalized); source page 72.",
+ "jawi": "باهرا",
+ "halaman": {
+  "mulai": "72",
+  "selesai": "72"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "→ bara",
+   "confidence": "high"
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P072-007",
+   "target_text": "bara",
+   "relation": "redirect",
+   "resolution_status": "unresolved_target",
+   "notes": "Printed arrow redirect preserved from the scan; target not yet matched to a verified entry."
+  }
+ ]
+}

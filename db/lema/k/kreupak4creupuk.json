@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B174-0026",
+ "berkas": "k/kreupak4creupuk.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "kreupak4creupuk",
+ "headword_verified": "kreupak4creupuk",
+ "search_form": "kreupak4creupuk",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 477, baris 3; kutipan mentah: kreupak4creupuk -> keureupak-keu-          menentukan caranya, mengatur; J1 PDF layout verification (layout_exact_or_normalized); source page 477.",
+ "jawi": "کريوڤاک4چريوڤوک",
+ "halaman": {
+  "mulai": 477.0,
+  "selesai": 477.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kreupak4creupuk -> keureupak-keu-          menentukan caranya, mengatur;",
+   "confidence": "low"
+  }
+ ]
+}

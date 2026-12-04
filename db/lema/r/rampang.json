@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B198-0039",
+ "berkas": "r/rampang.json",
+ "volume_id": "J2",
+ "section_id": "B198",
+ "headword_original": "rampang",
+ "headword_verified": "rampang",
+ "search_form": "rampang",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 218, baris 36; unit 211-220; kutipan mentah: rampang a rapuh, mudah pecah,             jah. Ranjau-ranjau menjadi patah Visual check PDF halaman 218: lema \"rampang\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "رامڤاڠ",
+ "halaman": {
+  "mulai": 218.0,
+  "selesai": 218.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "rampang a rapuh, mudah pecah,             jah. Ranjau-ranjau menjadi patah",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B216-0014",
+ "berkas": "t/tek.json",
+ "volume_id": "J2",
+ "section_id": "B216",
+ "headword_original": "tek",
+ "headword_verified": "tek",
+ "search_form": "tek",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 397, baris 16; unit 391-400; kutipan mentah: tek n tetek, buah dada wanita atau Visual check PDF halaman 397: lema \"tek\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تيک",
+ "halaman": {
+  "mulai": 397.0,
+  "selesai": 397.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tek n tetek, buah dada wanita atau",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B182-0007",
+ "berkas": "m/mindra-meundra.json",
+ "volume_id": "J2",
+ "section_id": "B182",
+ "headword_original": "mindra, meundra",
+ "headword_verified": "mindra, meundra",
+ "search_form": "mindra, meundra",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 52, baris 8; unit 51-60; kutipan mentah: mindra, meundra n mendera, sj            al utk mengobati luka; — siribu Visual check PDF halaman 52: lema \"mindra, meundra\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ميندرا, ميوندرا",
+ "halaman": {
+  "mulai": 52.0,
+  "selesai": 52.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "mindra, meundra n mendera, sj            al utk mengobati luka; — siribu",
+   "confidence": "low"
+  }
+ ]
+}

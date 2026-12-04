@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B201-0007",
+ "berkas": "r/reungget-ringget.json",
+ "volume_id": "J2",
+ "section_id": "B201",
+ "headword_original": "reungget, ringget",
+ "headword_verified": "reungget, ringget",
+ "search_form": "reungget, ringget",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 242, baris 33; unit 241-250; kutipan mentah: reungget, ringget n mata uang ringgit,         nggang, Orang itu tinggi sekali, Visual check PDF halaman 242: lema \"reungget, ringget\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ريوڠگيت, ريڠگيت",
+ "halaman": {
+  "mulai": 242.0,
+  "selesai": 242.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "reungget, ringget n mata uang ringgit,         nggang, Orang itu tinggi sekali,",
+   "confidence": "low"
+  }
+ ]
+}

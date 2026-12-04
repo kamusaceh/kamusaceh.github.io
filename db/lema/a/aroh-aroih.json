@@ -1,0 +1,33 @@
+{
+ "id": "J1-E-A-0342",
+ "berkas": "a/aroh-aroih.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "aroh, aroih",
+ "headword_verified": "aroh, aroih",
+ "search_form": "aroh aroih",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 58.",
+ "jawi": "اروه, ارويه",
+ "halaman": {
+  "mulai": "58",
+  "selesai": "58"
+ },
+ "makna": [
+  {
+   "definition_raw": "arus laut, tanah genting; raya, arus yg terletak antara Pulo Deudab atau Nasi Besar dan Pulo Batee; cut, arus di antara Pulo Batee dan Gle Pancu; km Puyang, arus di antara Pulo Lam Puyang atau Pulo Breueh dan Pulo Deudab; keureusek, arus di antara Pulo Keureusek atau Nasi Kecil dan Pulo Lam Puyang; pulo We, arus di antara Pulo We dan Lam Puyang",
+   "confidence": "medium"
+  }
+ ],
+ "varian": [
+  {
+   "variant_id": "J1-VAR-A-0036",
+   "variant_original": "aroih",
+   "variant_type": "orthographic_variant",
+   "confidence": "medium"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B193-0016",
+ "berkas": "p/p-ieb-pueb.json",
+ "volume_id": "J2",
+ "section_id": "B193",
+ "headword_original": "p'ieb, pueb",
+ "headword_verified": "p'ieb, pueb",
+ "search_form": "p'ieb, pueb",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 164, baris 6; unit 161-170; kutipan mentah: p'ieb, pueb v mengisap: ie kaji- lé       ho, geukheun, logée ureueng - tan Visual check PDF halaman 164: lema \"p'ieb, pueb\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤعييب, ڤويب",
+ "halaman": {
+  "mulai": 164.0,
+  "selesai": 164.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "p'ieb, pueb v mengisap: ie kaji- lé       ho, geukheun, logée ureueng - tan",
+   "confidence": "low"
+  }
+ ]
+}

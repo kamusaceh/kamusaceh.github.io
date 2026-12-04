@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B174-0112",
+ "berkas": "l/labang.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "labang",
+ "headword_verified": "labang",
+ "search_form": "labang",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 503, baris 10; kutipan mentah: labang zz paku, memaku: — pay ong,            mew - , cara atau hasil —;get that J1 PDF layout verification (layout_exact_or_normalized); source page 503.",
+ "jawi": "لاباڠ",
+ "halaman": {
+  "mulai": 503.0,
+  "selesai": 503.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "labang zz paku, memaku: — pay ong,            mew - , cara atau hasil —;get that",
+   "confidence": "low"
+  }
+ ]
+}

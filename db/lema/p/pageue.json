@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B187-0010",
+ "berkas": "p/pageue.json",
+ "volume_id": "J2",
+ "section_id": "B187",
+ "headword_original": "pageue",
+ "headword_verified": "pageue",
+ "search_form": "pageue",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 104, baris 40; unit 101-110; kutipan mentah: pageue n pagar, suat u ruang yg dipa- pahit bagaimanakali keadaannya? be- Visual check PDF halaman 104: lema \"pageue\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤاگيوي",
+ "halaman": {
+  "mulai": 104.0,
+  "selesai": 104.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pageue n pagar, suat u ruang yg dipa- pahit bagaimanakali keadaannya? be-",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B218-0001",
+ "berkas": "t/teunggeut.json",
+ "volume_id": "J2",
+ "section_id": "B218",
+ "headword_original": "teunggeut",
+ "headword_verified": "teunggeut",
+ "search_form": "teunggeut",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 411, baris 17; unit 411-420; kutipan mentah: teunggeut a tidur, mengantuk, ingin Visual check PDF halaman 411: lema \"teunggeut\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تيوڠگيوت",
+ "halaman": {
+  "mulai": 411.0,
+  "selesai": 411.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "teunggeut a tidur, mengantuk, ingin",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "id": "J1-RECON-C-0001",
+ "berkas": "a/abdo.json",
+ "volume_id": "J1",
+ "section_id": "C",
+ "headword_original": "abdo",
+ "headword_verified": "abdo",
+ "search_form": "abdo",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Rekonsiliasi independen PDF J1, halaman 25; lema terbaca eksplisit pada layout PDF dan tidak ditemukan pada DB sebelum penambahan. Jawi adalah transliterasi heuristik otomatis, bukan validasi ahli.",
+ "jawi": "عبد و",
+ "halaman": {
+  "mulai": "25",
+  "selesai": "25"
+ }
+}

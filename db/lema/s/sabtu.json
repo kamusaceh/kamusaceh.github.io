@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B204-0031",
+ "berkas": "s/sabtu.json",
+ "volume_id": "J2",
+ "section_id": "B204",
+ "headword_original": "sabtu",
+ "headword_verified": "sabtu",
+ "search_form": "sabtu",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 277, baris 32; unit 271-280; kutipan mentah: sabtu n sabtu: uroe -, hari Sabtu        2sadek suka bergaya dng baju atau Visual check PDF halaman 277: lema \"sabtu\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سابتو",
+ "halaman": {
+  "mulai": 277.0,
+  "selesai": 277.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sabtu n sabtu: uroe -, hari Sabtu        2sadek suka bergaya dng baju atau",
+   "confidence": "low"
+  }
+ ]
+}

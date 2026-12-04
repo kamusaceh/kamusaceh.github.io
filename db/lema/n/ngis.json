@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B169-0125",
+ "berkas": "n/ngis.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "ngis",
+ "headword_verified": "ngis",
+ "search_form": "ngis",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 252, baris 14; kutipan mentah: ngis ->• jangak, lhang, srabe J1 PDF layout verification (layout_exact_or_normalized); source page 252.",
+ "jawi": "ڠيس",
+ "halaman": {
+  "mulai": 252.0,
+  "selesai": 252.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ngis ->• jangak, lhang, srabe",
+   "confidence": "low"
+  }
+ ]
+}

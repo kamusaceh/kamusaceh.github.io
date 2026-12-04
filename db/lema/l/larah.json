@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B175-0024",
+ "berkas": "l/larah.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "larah",
+ "headword_verified": "larah",
+ "search_form": "larah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 528, baris 15; kutipan mentah: larah zz kali-kali, tenung, sangat,          berlagu; mangat that jimeu— atau J1 PDF layout verification (layout_exact_or_normalized); source page 528.",
+ "jawi": "لاراه",
+ "halaman": {
+  "mulai": 528.0,
+  "selesai": 528.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "larah zz kali-kali, tenung, sangat,          berlagu; mangat that jimeu— atau",
+   "confidence": "low"
+  }
+ ]
+}

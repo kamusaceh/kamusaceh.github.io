@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B182-0019",
+ "berkas": "m/moihtajeueb.json",
+ "volume_id": "J2",
+ "section_id": "B182",
+ "headword_original": "moihtajeueb",
+ "headword_verified": "moihtajeueb",
+ "search_form": "moihtajeueb",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 55, baris 3; unit 51-60; kutipan mentah: moihtajeueb -> moseutajeueb.               iman kpd Allah Yang Gaib dan Visual check PDF halaman 55: lema \"moihtajeueb\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "مويهتاجيويب",
+ "halaman": {
+  "mulai": 55.0,
+  "selesai": 55.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "moihtajeueb -> moseutajeueb.               iman kpd Allah Yang Gaib dan",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B180-0009",
+ "berkas": "m/meuceuhu-meuseuhu.json",
+ "volume_id": "J2",
+ "section_id": "B180",
+ "headword_original": "meuceuhu, meuseuhu",
+ "headword_verified": "meuceuhu, meuseuhu",
+ "search_form": "meuceuhu, meuseuhu",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 34, baris 20; unit 31-40; kutipan mentah: meuceuhu, meuseuhu a masyhur, ter-         itu, demikian: - pi jeuet, meunoe Visual check PDF halaman 34: lema \"meuceuhu, meuseuhu\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ميوچيوهو, ميوسيوهو",
+ "halaman": {
+  "mulai": 34.0,
+  "selesai": 34.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "meuceuhu, meuseuhu a masyhur, ter-         itu, demikian: - pi jeuet, meunoe",
+   "confidence": "low"
+  }
+ ]
+}

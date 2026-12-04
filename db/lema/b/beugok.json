@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B-0179",
+ "berkas": "b/beugok.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "beugok",
+ "headword_verified": "beugok",
+ "search_form": "beugok",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Candidate otomatis dari raw OCR; belum dipisahkan sempurna dari kolom; perlu visual check; tidak final. J1 PDF layout verification (layout_exact_or_normalized); source page 94.",
+ "jawi": "بيوگوک",
+ "halaman": {
+  "mulai": "94",
+  "selesai": "94"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "beugok a besar dan gemukjon kata-",
+   "definition_verified": "beugok a besar dan gemukjon kata-",
+   "confidence": "low"
+  }
+ ]
+}

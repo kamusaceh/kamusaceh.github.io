@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B170-0118",
+ "berkas": "h/hareukat.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "hareukat",
+ "headword_verified": "hareukat",
+ "search_form": "hareukat",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 306, baris 16; kutipan mentah: hareukat zz gerak, (dl hik), men-          jelaskan arti suatu maksud; dum- J1 PDF layout verification (layout_exact_or_normalized); source page 306.",
+ "jawi": "هاريوکات",
+ "halaman": {
+  "mulai": 306.0,
+  "selesai": 306.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "hareukat zz gerak, (dl hik), men-          jelaskan arti suatu maksud; dum-",
+   "confidence": "low"
+  }
+ ]
+}

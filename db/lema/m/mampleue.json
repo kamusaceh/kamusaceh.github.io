@@ -1,0 +1,27 @@
+{
+ "id": "J2-E-B178-0055",
+ "berkas": "m/mampleue.json",
+ "volume_id": "J2",
+ "section_id": "B178",
+ "headword_original": "mampleue",
+ "headword_verified": "mampleue",
+ "search_form": "mampleue",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 18, baris 8; batch evaluasi 10 halaman; kutipan mentah: mampleue n mempelai, mengarak pe-        jitoh ek bak ret gob jak, Perbuat- Visual check PDF halaman 18: lema \"mampleue\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "مامڤليوي",
+ "halaman": {
+  "mulai": 18.0,
+  "selesai": 18.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "mampleue n mempelai, mengarak pe-        jitoh ek bak ret gob jak, Perbuat-",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

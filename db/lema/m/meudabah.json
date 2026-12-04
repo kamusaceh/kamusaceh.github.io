@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B180-0007",
+ "berkas": "m/meudabah.json",
+ "volume_id": "J2",
+ "section_id": "B180",
+ "headword_original": "meudabah",
+ "headword_verified": "meudabah",
+ "search_form": "meudabah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 34, baris 6; unit 31-40; kutipan mentah: meudabah n sj ikan laut Visual check PDF halaman 34: lema \"meudabah\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ميوداباه",
+ "halaman": {
+  "mulai": 34.0,
+  "selesai": 34.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "meudabah n sj ikan laut",
+   "confidence": "low"
+  }
+ ]
+}

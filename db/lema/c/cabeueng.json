@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B130-0073",
+ "berkas": "c/cabeueng.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cabeueng",
+ "headword_verified": "cabeueng",
+ "search_form": "cabeueng",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cabeueng zz dahan, cabang, pembe- lahan, pembagian: kayee nyan cacak v hana —, kayu itu tidak bercabang POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 135.",
+ "jawi": "چابيويڠ",
+ "halaman": {
+  "mulai": "135",
+  "selesai": "135"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "dahan, cabang, pembelahan, pembagian",
+   "confidence": "low"
+  }
+ ]
+}

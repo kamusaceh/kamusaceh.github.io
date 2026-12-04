@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B173-0070",
+ "berkas": "k/keureutaih.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "keureutaih",
+ "headword_verified": "keureutaih",
+ "search_form": "keureutaih",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 438, baris 16; kutipan mentah: keureutaih zz kertas: - Arab, kertas    keureutoih (Bid) zz kelongsong pelu- J1 PDF layout verification (layout_exact_or_normalized); source page 438.",
+ "jawi": "کيوريوتايه",
+ "halaman": {
+  "mulai": 438.0,
+  "selesai": 438.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "keureutaih zz kertas: - Arab, kertas    keureutoih (Bid) zz kelongsong pelu-",
+   "confidence": "low"
+  }
+ ]
+}

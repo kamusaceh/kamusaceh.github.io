@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B209-0030",
+ "berkas": "s/sigandawahet.json",
+ "volume_id": "J2",
+ "section_id": "B209",
+ "headword_original": "sigandawahet",
+ "headword_verified": "sigandawahet",
+ "search_form": "sigandawahet",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 324, baris 35; unit 321-330; kutipan mentah: sigandawahet -> gandawatra Visual check PDF halaman 324: lema \"sigandawahet\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيگانداواهيت",
+ "halaman": {
+  "mulai": 324.0,
+  "selesai": 324.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sigandawahet -> gandawatra",
+   "confidence": "low"
+  }
+ ]
+}

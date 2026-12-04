@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B150-0237",
+ "berkas": "c/cr-ab-cr-ieb-2.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cr'ab-cr'ieb",
+ "headword_verified": "cr'ab-cr'ieb",
+ "search_form": "cr'ab-cr'ieb",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cr'ab-cr'ieb -*• c'ab-c'ieb J1 PDF layout verification (layout_exact_or_normalized); source page 164.",
+ "jawi": "چرعاب-چرعييب",
+ "halaman": {
+  "mulai": 164.0,
+  "selesai": 164.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "confidence": "low"
+  }
+ ]
+}

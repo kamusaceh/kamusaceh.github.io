@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B174-0117",
+ "berkas": "l/lacab.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "lacab",
+ "headword_verified": "lacab",
+ "search_form": "lacab",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 504, baris 35; kutipan mentah: lacab a cepat laku, laris, cepat menge-  tampaknya       spt orang hendak me- J1 PDF layout verification (layout_exact_or_normalized); source page 504.",
+ "jawi": "لاچاب",
+ "halaman": {
+  "mulai": 504.0,
+  "selesai": 504.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lacab a cepat laku, laris, cepat menge-  tampaknya       spt orang hendak me-",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

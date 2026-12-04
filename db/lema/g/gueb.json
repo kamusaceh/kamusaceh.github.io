@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B170-0041",
+ "berkas": "g/gueb.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "gueb",
+ "headword_verified": "gueb",
+ "search_form": "gueb",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 283, baris 22; kutipan mentah: gueb zz lembaga buah kelapa yg be-           junya serta mengobtak-abrik ram- J1 PDF layout verification (layout_exact_or_normalized); source page 283.",
+ "jawi": "گويب",
+ "halaman": {
+  "mulai": 283.0,
+  "selesai": 283.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "gueb zz lembaga buah kelapa yg be-           junya serta mengobtak-abrik ram-",
+   "confidence": "low"
+  }
+ ]
+}

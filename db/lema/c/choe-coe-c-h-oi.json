@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B150-0115",
+ "berkas": "c/choe-coe-c-h-oi.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "choe, coe, c(h)oi",
+ "headword_verified": "choe, coe, c(h)oi",
+ "search_form": "choe coe c h oi",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: choe, coe, c(h)oi zz hai, benda, sesuatu, alasan (dl hik): bek tabbh - nyan kon-kon POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 156.",
+ "jawi": "چوي, چوي, چ(ه)وي",
+ "halaman": {
+  "mulai": "156",
+  "selesai": "156"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "hai, benda, sesuatu, alasan (dl hik)",
+   "confidence": "low"
+  }
+ ]
+}

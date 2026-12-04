@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0457",
+ "berkas": "e/e-o.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "'e-'o",
+ "headword_verified": "'e-'o",
+ "search_form": "'e-'o",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: 'e-'o campuran bunyi berbagai-ba- gai alat musik tiup J1 PDF layout verification (layout_exact_or_normalized); source page 212.",
+ "jawi": "عي-عو",
+ "halaman": {
+  "mulai": "212",
+  "selesai": "212"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "campuran bunyi berbagai-ba-gai alat musik tiup",
+   "confidence": "low"
+  }
+ ]
+}

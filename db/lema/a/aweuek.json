@@ -1,0 +1,44 @@
+{
+ "id": "J1-E-A-0392",
+ "berkas": "a/aweuek.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "aweuek",
+ "headword_verified": "aweuek",
+ "search_form": "aweuek",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 65.",
+ "jawi": "اويويک",
+ "halaman": {
+  "mulai": "65",
+  "selesai": "65"
+ },
+ "makna": [
+  {
+   "definition_raw": "ims, sendok batok kelapa: —' bu, sendok nasi; — jaroe, lengan; meu -, menyempai ims; peu —, membubuhi ims, —• camca",
+   "confidence": "medium",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0151",
+     "example_raw": "—' bu, sendok nasi; — jaroe, lengan",
+     "translation_raw": "sendok nasi; lengan",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "true"
+    }
+   ]
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P065-003",
+   "target_text": "camca",
+   "relation": "see_also",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 65; target belum dicocokkan."
+  }
+ ]
+}

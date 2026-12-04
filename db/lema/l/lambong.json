@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B174-0159",
+ "berkas": "l/lambong.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "lambong",
+ "headword_verified": "lambong",
+ "search_form": "lambong",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 517, baris 34; kutipan mentah: lambong v melambungkan, melem-              kata kerja masa lalu, katakanlah J1 PDF layout verification (layout_exact_or_normalized); source page 517.",
+ "jawi": "لامبوڠ",
+ "halaman": {
+  "mulai": 517.0,
+  "selesai": 517.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lambong v melambungkan, melem-              kata kerja masa lalu, katakanlah",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

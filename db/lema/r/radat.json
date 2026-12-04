@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B197-0024",
+ "berkas": "r/radat.json",
+ "volume_id": "J2",
+ "section_id": "B197",
+ "headword_original": "radat",
+ "headword_verified": "radat",
+ "search_form": "radat",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 209, baris 2; unit 201-210; kutipan mentah: radat n orang yg selalu membacakan           ranjang bertutup; - eungkot, ke- Visual check PDF halaman 209: lema \"radat\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "رادات",
+ "halaman": {
+  "mulai": 209.0,
+  "selesai": 209.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "radat n orang yg selalu membacakan           ranjang bertutup; - eungkot, ke-",
+   "confidence": "low"
+  }
+ ]
+}

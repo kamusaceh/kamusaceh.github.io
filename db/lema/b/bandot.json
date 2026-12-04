@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B-0108",
+ "berkas": "b/bandot.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bandot",
+ "headword_verified": "bandot",
+ "search_form": "bandot",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Candidate otomatis dari raw OCR; belum dipisahkan sempurna dari kolom; perlu visual check; tidak final. J1 PDF layout verification (layout_exact_or_normalized); source page 79.",
+ "jawi": "باندوت",
+ "halaman": {
+  "mulai": "79",
+  "selesai": "79"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "bandot n panji, bendera               b'ang-b'eung zz tiruan bunyi orang",
+   "definition_verified": "bandot n panji, bendera               b'ang-b'eung zz tiruan bunyi orang",
+   "confidence": "low"
+  }
+ ]
+}

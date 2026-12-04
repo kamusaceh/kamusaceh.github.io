@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B173-0042",
+ "berkas": "k/ktumuneng.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "ktumuneng",
+ "headword_verified": "ktumuneng",
+ "search_form": "ktumuneng",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 429, baris 9; kutipan mentah: ktumuneng zz kemuning, sj pohon,        arang    damar,   (jika dicampur dng J1 PDF layout verification (layout_exact_or_normalized); source page 429.",
+ "jawi": "کتومونيڠ",
+ "halaman": {
+  "mulai": 429.0,
+  "selesai": 429.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ktumuneng zz kemuning, sj pohon,        arang    damar,   (jika dicampur dng",
+   "confidence": "low"
+  }
+ ]
+}

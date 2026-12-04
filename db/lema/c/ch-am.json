@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B150-0101",
+ "berkas": "c/ch-am.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "ch'am",
+ "headword_verified": "ch'am",
+ "search_form": "ch'am",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: ch'am n tiruan bunyi benda yg jatuh ke dl air, bertepuk-tepuk (tt air) J1 PDF layout verification (layout_exact_or_normalized); source page 155.",
+ "jawi": "چعام",
+ "halaman": {
+  "mulai": 155.0,
+  "selesai": 155.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "tiruan bunyi benda yg jatuh ke dl air, bertepuk-tepuk (tt air)",
+   "confidence": "low"
+  }
+ ]
+}

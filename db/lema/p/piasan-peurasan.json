@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B193-0014",
+ "berkas": "p/piasan-peurasan.json",
+ "volume_id": "J2",
+ "section_id": "B193",
+ "headword_original": "piasan, peurasan",
+ "headword_verified": "piasan, peurasan",
+ "search_form": "piasan, peurasan",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 163, baris 30; unit 161-170; kutipan mentah: piasan, peurasan n perhiasan (hik),       pidie n nama sebuah daerah kabupa- Visual check PDF halaman 163: lema \"piasan, peurasan\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤياسان, ڤيوراسان",
+ "halaman": {
+  "mulai": 163.0,
+  "selesai": 163.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "piasan, peurasan n perhiasan (hik),       pidie n nama sebuah daerah kabupa-",
+   "confidence": "low"
+  }
+ ]
+}

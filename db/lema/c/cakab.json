@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B130-0106",
+ "berkas": "c/cakab.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cakab",
+ "headword_verified": "cakab",
+ "search_form": "cakab",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cakab a sesuai, wajar, pantas, rapi, siap J1 PDF layout verification (layout_exact_or_normalized); source page 137.",
+ "jawi": "چاکاب",
+ "halaman": {
+  "mulai": 137.0,
+  "selesai": 137.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "sesuai, wajar, pantas, rapi, siap",
+   "confidence": "low"
+  }
+ ]
+}

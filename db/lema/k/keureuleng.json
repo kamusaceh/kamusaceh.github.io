@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B173-0065",
+ "berkas": "k/keureuleng.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "keureuleng",
+ "headword_verified": "keureuleng",
+ "search_form": "keureuleng",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 436, baris 20; kutipan mentah: keureuleng v mengerling, melirik,           hulu sungai J1 PDF layout verification (layout_exact_or_normalized); source page 436.",
+ "jawi": "کيوريوليڠ",
+ "halaman": {
+  "mulai": 436.0,
+  "selesai": 436.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "keureuleng v mengerling, melirik,           hulu sungai",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

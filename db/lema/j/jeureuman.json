@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B171-0157",
+ "berkas": "j/jeureuman.json",
+ "volume_id": "J1",
+ "section_id": "B171",
+ "headword_original": "jeureuman",
+ "headword_verified": "jeureuman",
+ "search_form": "jeureuman",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 366, baris 33; kutipan mentah: jeureuman n jerman: nanggroe—, ne-             hana get jitaguen! Sayur ini encer J1 PDF layout verification (layout_exact_or_normalized); source page 366.",
+ "jawi": "جيوريومان",
+ "halaman": {
+  "mulai": 366.0,
+  "selesai": 366.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "jeureuman n jerman: nanggroe—, ne-             hana get jitaguen! Sayur ini encer",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B175-0139",
+ "berkas": "l/leupdng.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "leupdng",
+ "headword_verified": "leupdng",
+ "search_form": "leupdng",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 555, baris 24; kutipan mentah: leupdng -> seuleupdng. J1 PDF layout verification (layout_exact_or_normalized); source page 555.",
+ "jawi": "ليوڤدڠ",
+ "halaman": {
+  "mulai": 555.0,
+  "selesai": 555.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "leupdng -> seuleupdng.",
+   "confidence": "low"
+  }
+ ]
+}

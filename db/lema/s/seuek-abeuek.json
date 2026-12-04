@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B207-0010",
+ "berkas": "s/seuek-abeuek.json",
+ "volume_id": "J2",
+ "section_id": "B207",
+ "headword_original": "seuek-abeuek",
+ "headword_verified": "seuek-abeuek",
+ "search_form": "seuek-abeuek",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 302, baris 3; unit 301-310; kutipan mentah: seuek-abeuek —> seue-abeue                 enggan; - that asoe Ion, Badan Visual check PDF halaman 302: lema \"seuek-abeuek\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيويک-ابيويک",
+ "halaman": {
+  "mulai": 302.0,
+  "selesai": 302.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "seuek-abeuek —> seue-abeue                 enggan; - that asoe Ion, Badan",
+   "confidence": "low"
+  }
+ ]
+}

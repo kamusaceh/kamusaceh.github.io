@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0226",
+ "berkas": "d/daya-n.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "daya n",
+ "headword_verified": "daya n",
+ "search_form": "daya",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: daya n (dl hik) tipu-daya, cara atau usaha penipuan; v membohongi, menipu; tipee —, tipu-daya; bek ta - fin, janganlah Anda mem-perdayakan saya J1 PDF layout verification (layout_exact_or_normalized); source page 185.",
+ "jawi": "دايا ن",
+ "halaman": {
+  "mulai": "185",
+  "selesai": "185"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "(dl hik) tipu-daya, cara atau usaha penipuan; v membohongi, menipu",
+   "confidence": "low"
+  }
+ ]
+}

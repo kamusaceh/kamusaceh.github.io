@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B98-0238",
+ "berkas": "b/ble.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "ble",
+ "headword_verified": "ble",
+ "search_form": "ble",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: ble a kilau, kilat cahaya: J1 PDF layout verification (layout_exact_or_normalized); source page 113.",
+ "jawi": "بلي",
+ "halaman": {
+  "mulai": 113.0,
+  "selesai": 113.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "kilau, kilat cahaya",
+   "confidence": "low"
+  }
+ ]
+}

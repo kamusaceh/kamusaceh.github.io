@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B169-0141",
+ "berkas": "g/geureubak-geureubuk-1.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "geureubak-geureubuk",
+ "headword_verified": "geureubak-geureubuk",
+ "search_form": "geureubak-geureubuk",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 256, baris 23; kutipan mentah: geureubak-geureubuk a berkalikali            wah; Bd eunchok J1 PDF layout verification (layout_exact_or_normalized); source page 256.",
+ "jawi": "گيوريوباک-گيوريوبوک",
+ "halaman": {
+  "mulai": 256.0,
+  "selesai": 256.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "geureubak-geureubuk a berkalikali            wah; Bd eunchok",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

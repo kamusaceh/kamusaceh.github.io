@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B190-0018",
+ "berkas": "p/p-eng-p-ong.json",
+ "volume_id": "J2",
+ "section_id": "B190",
+ "headword_original": "p'eng-p'ong",
+ "headword_verified": "p'eng-p'ong",
+ "search_form": "p'eng-p'ong",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 136, baris 15; unit 131-140; kutipan mentah: p'eng-p'ong n suara uik katak, Visual check PDF halaman 136: lema \"p'eng-p'ong\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤعيڠ-ڤعوڠ",
+ "halaman": {
+  "mulai": 136.0,
+  "selesai": 136.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "p'eng-p'ong n suara uik katak,",
+   "confidence": "low"
+  }
+ ]
+}

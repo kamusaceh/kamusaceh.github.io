@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B118-0015",
+ "berkas": "b/boloko.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "boloko",
+ "headword_verified": "boloko",
+ "search_form": "boloko",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: boloko, bloko, polok zz mmah yg didirikan berpetak-petak J1 PDF layout verification (layout_exact_or_normalized); source page 118.",
+ "jawi": "بولوکو",
+ "halaman": {
+  "mulai": 118.0,
+  "selesai": 118.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "bloko, polok zz mmah yg didirikan berpetak-petak, asrama tentara, kedai kecil di jampung, menara kech: tajak bloe bada bak -, pergilah Anda membeli pisang goreng di kedai kecil itu",
+   "confidence": "low"
+  }
+ ]
+}

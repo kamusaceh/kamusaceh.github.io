@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B98-0205",
+ "berkas": "b/bisek.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bisek",
+ "headword_verified": "bisek",
+ "search_form": "bisek",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bisek n pembicaraan yg hati-hati se^ kali (dl hai suatu perkawinan); pembicaraan yg mengandung ke- J1 PDF layout verification (layout_exact_or_normalized); source page 111.",
+ "jawi": "بيسيک",
+ "halaman": {
+  "mulai": 111.0,
+  "selesai": 111.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "pembicaraan yg hati-hati sekali (dl hai suatu perkawinan); pembicaraan yg mengandung ke-",
+   "confidence": "low"
+  }
+ ]
+}

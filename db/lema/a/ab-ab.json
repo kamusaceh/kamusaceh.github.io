@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-A-0004",
+ "berkas": "a/ab-ab.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "’ab-’ab",
+ "headword_verified": "’ab-’ab",
+ "search_form": "ab-ab",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "tanda apostrof dipertahankan",
+ "jawi": "عاب-عاب",
+ "halaman": {
+  "mulai": "24",
+  "selesai": "24"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "tiruan suara itik",
+   "definition_verified": "tiruan suara itik",
+   "confidence": "high"
+  }
+ ]
+}

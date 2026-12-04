@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B218-0012",
+ "berkas": "t/teupeuse.json",
+ "volume_id": "J2",
+ "section_id": "B218",
+ "headword_original": "teupeuse",
+ "headword_verified": "teupeuse",
+ "search_form": "teupeuse",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 415, baris 19; unit 411-420; kutipan mentah: teupeuse -> tapeuse Visual check PDF halaman 415: lema \"teupeuse\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تيوڤيوسي",
+ "halaman": {
+  "mulai": 415.0,
+  "selesai": 415.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "teupeuse -> tapeuse",
+   "confidence": "low"
+  }
+ ]
+}

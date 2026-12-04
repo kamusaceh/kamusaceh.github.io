@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B174-0102",
+ "berkas": "k/kutep.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "kutep",
+ "headword_verified": "kutep",
+ "search_form": "kutep",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 500, baris 5; kutipan mentah: kutep v mengutip, mencubit, meme-                get? Pabilakah waktu yg baik? sw- J1 PDF layout verification (layout_exact_or_normalized); source page 500.",
+ "jawi": "کوتيڤ",
+ "halaman": {
+  "mulai": 500.0,
+  "selesai": 500.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kutep v mengutip, mencubit, meme-                get? Pabilakah waktu yg baik? sw-",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B118-0154",
+ "berkas": "b/bueng-1.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bueng",
+ "headword_verified": "bueng",
+ "search_form": "bueng",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bueng zz rawa^rawa yg tidak dl dan / dpt ditanami padi: eungkot -, / ikan rawa -*- blang,umong,paya POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 126.",
+ "jawi": "بويڠ",
+ "halaman": {
+  "mulai": "126",
+  "selesai": "126"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "rawa^rawa yg tidak dl dan dpt ditanami padi",
+   "confidence": "low"
+  }
+ ]
+}

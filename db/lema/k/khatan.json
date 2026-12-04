@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B173-0100",
+ "berkas": "k/khatan.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "khatan",
+ "headword_verified": "khatan",
+ "search_form": "khatan",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 446, baris 31; kutipan mentah: khatan zz pengkhatanan, penyunatan,       hidung seseorang: soe - toi ru- J1 PDF layout verification (layout_exact_or_normalized); source page 446.",
+ "jawi": "خاتان",
+ "halaman": {
+  "mulai": 446.0,
+  "selesai": 446.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "khatan zz pengkhatanan, penyunatan,       hidung seseorang: soe - toi ru-",
+   "confidence": "low"
+  }
+ ]
+}

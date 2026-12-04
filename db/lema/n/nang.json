@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B184-0018",
+ "berkas": "n/nang.json",
+ "volume_id": "J2",
+ "section_id": "B184",
+ "headword_original": "nang",
+ "headword_verified": "nang",
+ "search_form": "nang",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 74, baris 19; unit 71-80; kutipan mentah: nang n induk (biasanya diperguna-         aminya, meunyo h'an êk tajdk Visual check PDF halaman 74: lema \"nang\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ناڠ",
+ "halaman": {
+  "mulai": 74.0,
+  "selesai": 74.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "nang n induk (biasanya diperguna-         aminya, meunyo h'an êk tajdk",
+   "confidence": "low"
+  }
+ ]
+}

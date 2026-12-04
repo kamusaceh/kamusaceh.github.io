@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B188-0027",
+ "berkas": "p/panjek-panjet-panyek-panyet.json",
+ "volume_id": "J2",
+ "section_id": "B188",
+ "headword_original": "panjek, panjet, panyek, panyet",
+ "headword_verified": "panjek, panjet, panyek, panyet",
+ "search_form": "panjek, panjet, panyek, panyet",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 118, baris 13; unit 111-120; kutipan mentah: panjek, panjet, panyek, panyet v             geulima mu        , Buah delima me- Visual check PDF halaman 118: lema \"panjek, panjet, panyek, panyet\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤانجيک, ڤانجيت, ڤاڽيک, ڤاڽيت",
+ "halaman": {
+  "mulai": 118.0,
+  "selesai": 118.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "panjek, panjet, panyek, panyet v             geulima mu        , Buah delima me-",
+   "confidence": "low"
+  }
+ ]
+}

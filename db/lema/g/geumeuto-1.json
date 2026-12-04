@@ -1,0 +1,17 @@
+{
+ "id": "J1-STG-G-0252",
+ "berkas": "g/geumeuto-1.json",
+ "volume_id": "J1",
+ "section_id": "G",
+ "headword_original": "geumeuto",
+ "headword_verified": "geumeuto",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Halaman 252; marker awal halaman; kesinambungan entri akhir perlu verifikasi halaman berikutnya. Last visible headword candidate: geunap. J1 PDF layout verification (layout_global_match); source page 229.",
+ "jawi": "گيوميوتو",
+ "halaman": {
+  "mulai": "229",
+  "selesai": "229"
+ }
+}

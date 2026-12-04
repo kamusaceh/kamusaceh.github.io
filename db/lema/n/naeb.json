@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B184-0007",
+ "berkas": "n/naeb.json",
+ "volume_id": "J2",
+ "section_id": "B184",
+ "headword_original": "naeb",
+ "headword_verified": "naeb",
+ "search_form": "naeb",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 71, baris 51; unit 71-80; kutipan mentah: naeb n naib, wakil pengganti, yg      kan orang-orang yg congkak, ilmu Visual check PDF halaman 71: lema \"naeb\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "نايب",
+ "halaman": {
+  "mulai": 71.0,
+  "selesai": 71.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "naeb n naib, wakil pengganti, yg      kan orang-orang yg congkak, ilmu",
+   "confidence": "low"
+  }
+ ]
+}

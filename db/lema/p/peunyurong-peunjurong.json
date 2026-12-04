@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B192-0009",
+ "berkas": "p/peunyurong-peunjurong.json",
+ "volume_id": "J2",
+ "section_id": "B192",
+ "headword_original": "peunyurong, peunjurong",
+ "headword_verified": "peunyurong, peunjurong",
+ "search_form": "peunyurong, peunjurong",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 151, baris 37; unit 151-160; kutipan mentah: peunyurong, peunjurong n ujung, Visual check PDF halaman 151: lema \"peunyurong, peunjurong\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤيوڽوروڠ, ڤيونجوروڠ",
+ "halaman": {
+  "mulai": 151.0,
+  "selesai": 151.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "peunyurong, peunjurong n ujung,",
+   "confidence": "low"
+  }
+ ]
+}

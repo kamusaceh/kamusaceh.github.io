@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-A-0268",
+ "berkas": "a/antara.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "antara",
+ "headword_verified": "antara",
+ "search_form": "antara",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Sambungan PDF 53 tampak terpotong pada “geure-”; kandidat lanjutan yang tidak terlihat tidak dimasukkan. J1 PDF layout verification (layout_exact_or_normalized); source page 52.",
+ "jawi": "انتارا",
+ "halaman": {
+  "mulai": "52",
+  "selesai": "53"
+ },
+ "makna": [
+  {
+   "definition_raw": "antara: — ret nyoe ngon ret jeh, antara jalan ini dng jalan sana; - poh dua ngon poh lhee, antara pukul dua dng pukul tiga; - get ngon jheut, geutanyoe santeut tameuseuth, bila dl keadaan baik atau buruk kita hams sama-sama setia, ni—, angkasa (antara langit dan bumi);; geure-",
+   "confidence": "medium"
+  }
+ ]
+}

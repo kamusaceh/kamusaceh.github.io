@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B130-0204",
+ "berkas": "c/cari-at-2.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cari'at",
+ "headword_verified": "cari'at",
+ "search_form": "cari'at",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cari'at zz syari'at, hukum atau peraturan-peraturan dl agama Islam: hukom -, hukum syari'at; mew - POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 142.",
+ "jawi": "چاريعات",
+ "halaman": {
+  "mulai": "142",
+  "selesai": "142"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "syari'at, hukum atau peraturan-peraturan dl agama Islam",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B176-0057",
+ "berkas": "l/lusen.json",
+ "volume_id": "J1",
+ "section_id": "B176",
+ "headword_original": "lusen",
+ "headword_verified": "lusen",
+ "search_form": "lusen",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 585, baris 14; kutipan mentah: lusen -> dusen. J1 PDF layout verification (layout_exact_or_normalized); source page 585.",
+ "jawi": "لوسين",
+ "halaman": {
+  "mulai": 585.0,
+  "selesai": 585.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lusen -> dusen.",
+   "confidence": "low"
+  }
+ ]
+}

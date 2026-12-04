@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B195-0030",
+ "berkas": "p/pr-ien.json",
+ "volume_id": "J2",
+ "section_id": "B195",
+ "headword_original": "pr'ien",
+ "headword_verified": "pr'ien",
+ "search_form": "pr'ien",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 186, baris 30; unit 181-190; kutipan mentah: pr'ien a tetap kerdil, tidak mau              tentu pd rapai, memperdengarkan Visual check PDF halaman 186: lema \"pr'ien\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤرعيين",
+ "halaman": {
+  "mulai": 186.0,
+  "selesai": 186.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pr'ien a tetap kerdil, tidak mau              tentu pd rapai, memperdengarkan",
+   "confidence": "low"
+  }
+ ]
+}

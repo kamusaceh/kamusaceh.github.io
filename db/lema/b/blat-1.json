@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B98-0235",
+ "berkas": "b/blat-1.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "blat",
+ "headword_verified": "blat",
+ "search_form": "blat",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: blat n belat, sj alat penangkap ikan di laut yg terbuat dr bambu J1 PDF layout verification (layout_exact_or_normalized); source page 113.",
+ "jawi": "بلات",
+ "halaman": {
+  "mulai": 113.0,
+  "selesai": 113.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "belat, sj alat penangkap ikan di laut yg terbuat dr bambu atau rotan",
+   "confidence": "low"
+  }
+ ]
+}

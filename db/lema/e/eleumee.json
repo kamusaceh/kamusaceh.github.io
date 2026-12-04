@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B98-0063",
+ "berkas": "e/eleumee.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "eleumee",
+ "headword_verified": "eleumee",
+ "search_form": "eleumee",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: eleumee —, ilmu sihir J1 PDF layout verification (layout_exact_or_normalized); source page 101.",
+ "jawi": "يليوميي",
+ "halaman": {
+  "mulai": 101.0,
+  "selesai": 101.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "ilmu sihir",
+   "confidence": "low"
+  }
+ ]
+}

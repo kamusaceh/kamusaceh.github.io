@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B169-0010",
+ "berkas": "e/eumpie-mpie.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "eumpie, mpie",
+ "headword_verified": "eumpie, mpie",
+ "search_form": "eumpie, mpie",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 222, baris 14; kutipan mentah: eumpie, mpie zz senama (utk orang J1 PDF layout verification (layout_exact_or_normalized); source page 222.",
+ "jawi": "يومڤيي, مڤيي",
+ "halaman": {
+  "mulai": 222.0,
+  "selesai": 222.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "eumpie, mpie zz senama (utk orang",
+   "confidence": "low"
+  }
+ ]
+}

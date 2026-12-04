@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B185-0024",
+ "berkas": "n/niran.json",
+ "volume_id": "J2",
+ "section_id": "B185",
+ "headword_original": "niran",
+ "headword_verified": "niran",
+ "search_form": "niran",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 86, baris 19; unit 81-90; kutipan mentah: niran n api neraka yg menghanguskan           ujungnya atau pun dihiasi mah- Visual check PDF halaman 86: lema \"niran\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "نيران",
+ "halaman": {
+  "mulai": 86.0,
+  "selesai": 86.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "niran n api neraka yg menghanguskan           ujungnya atau pun dihiasi mah-",
+   "confidence": "low"
+  }
+ ]
+}

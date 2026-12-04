@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B175-0152",
+ "berkas": "l/lheue.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "lheue",
+ "headword_verified": "lheue",
+ "search_form": "lheue",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 558, baris 12; kutipan mentah: lheue zz pesemaian, tempat menye- J1 PDF layout verification (layout_exact_or_normalized); source page 558.",
+ "jawi": "لهيوي",
+ "halaman": {
+  "mulai": 558.0,
+  "selesai": 558.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lheue zz pesemaian, tempat menye-",
+   "confidence": "low"
+  }
+ ]
+}

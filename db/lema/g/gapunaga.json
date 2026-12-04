@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B169-0080",
+ "berkas": "g/gapunaga.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "gapunaga",
+ "headword_verified": "gapunaga",
+ "search_form": "gapunaga",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 241, baris 35; kutipan mentah: gapunaga -> gapulaga J1 PDF layout verification (layout_exact_or_normalized); source page 241.",
+ "jawi": "گاڤوناگا",
+ "halaman": {
+  "mulai": 241.0,
+  "selesai": 241.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "gapunaga -> gapulaga",
+   "confidence": "low"
+  }
+ ]
+}

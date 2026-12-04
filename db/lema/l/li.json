@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B175-0161",
+ "berkas": "l/li.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "li",
+ "headword_verified": "li",
+ "search_form": "li",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 563, baris 34; kutipan mentah: li v bembah, pudar: lama ka —, J1 PDF layout verification (layout_exact_or_normalized); source page 563.",
+ "jawi": "لي",
+ "halaman": {
+  "mulai": 563.0,
+  "selesai": 563.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "li v bembah, pudar: lama ka —,",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

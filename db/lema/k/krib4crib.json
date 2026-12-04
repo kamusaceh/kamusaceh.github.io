@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B174-0028",
+ "berkas": "k/krib4crib.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "krib4crib",
+ "headword_verified": "krib4crib",
+ "search_form": "krib4crib",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 478, baris 19; kutipan mentah: krib4crib zz suara cengkrik yg sangat         orang penjaga mesjid diMadinah), J1 PDF layout verification (layout_exact_or_normalized); source page 478.",
+ "jawi": "کريب4چريب",
+ "halaman": {
+  "mulai": 478.0,
+  "selesai": 478.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "krib4crib zz suara cengkrik yg sangat         orang penjaga mesjid diMadinah),",
+   "confidence": "low"
+  }
+ ]
+}

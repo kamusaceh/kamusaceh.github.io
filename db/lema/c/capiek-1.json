@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B130-0190",
+ "berkas": "c/capiek-1.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "capiek",
+ "headword_verified": "capiek",
+ "search_form": "capiek",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: capiek tempat ikatan sbg penutup; meww —, bercaping; peuraho meu -, perahu dng dua buah kemudi pd kedua sisi bagian belakang J1 PDF layout verification (layout_exact_or_normalized); source page 142.",
+ "jawi": "چاڤييک",
+ "halaman": {
+  "mulai": 142.0,
+  "selesai": 142.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "tempat ikatan sbg penutup; meww —, bercaping; peuraho meu -, perahu dng dua buah kemudi pd kedua sisi bagian belakang",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B172-0021",
+ "berkas": "j/juem.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "juem",
+ "headword_verified": "juem",
+ "search_form": "juem",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 375, baris 22; kutipan mentah: juem a lembab, agak basah, kendi yg          'adi ngon —, tamtama dan perwi- J1 PDF layout verification (layout_exact_or_normalized); source page 375.",
+ "jawi": "جويم",
+ "halaman": {
+  "mulai": 375.0,
+  "selesai": 375.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "juem a lembab, agak basah, kendi yg          'adi ngon —, tamtama dan perwi-",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

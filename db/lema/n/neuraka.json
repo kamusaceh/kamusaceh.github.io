@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B184-0039",
+ "berkas": "n/neuraka.json",
+ "volume_id": "J2",
+ "section_id": "B184",
+ "headword_original": "neuraka",
+ "headword_verified": "neuraka",
+ "search_form": "neuraka",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 80, baris 9; unit 71-80; kutipan mentah: neuraka -> nuraka Visual check PDF halaman 80: lema \"neuraka\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "نيوراکا",
+ "halaman": {
+  "mulai": 80.0,
+  "selesai": 80.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "neuraka -> nuraka",
+   "confidence": "low"
+  }
+ ]
+}

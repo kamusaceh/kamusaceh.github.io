@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B175-0102",
+ "berkas": "l/leumah.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "leumah",
+ "headword_verified": "leumah",
+ "search_form": "leumah",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 546, baris 30; kutipan mentah: leumah v tampak, dapat dilihat: dew-          tungan yg sebanyak-banyaknya. J1 PDF layout verification (layout_exact_or_normalized); source page 546.",
+ "jawi": "ليوماه",
+ "halaman": {
+  "mulai": 546.0,
+  "selesai": 546.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "leumah v tampak, dapat dilihat: dew-          tungan yg sebanyak-banyaknya.",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

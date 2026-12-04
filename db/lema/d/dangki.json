@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0180",
+ "berkas": "d/dangki.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "dangki",
+ "headword_verified": "dangki",
+ "search_form": "dangki",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: dangki zz (dl hik) janggi, orang hitam, sj makhluk angkasa yg menyeru- pai kuda dan sangat cepat ter- bangkannya J1 PDF layout verification (layout_exact_or_normalized); source page 182.",
+ "jawi": "داڠکي",
+ "halaman": {
+  "mulai": "182",
+  "selesai": "182"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "(dl hik) janggi, orang hitam, sj makhluk angkasa yg menyerupai kuda dan sangat cepat terbangkannya",
+   "confidence": "low"
+  }
+ ]
+}

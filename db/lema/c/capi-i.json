@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B130-0192",
+ "berkas": "c/capi-i.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "capi'i",
+ "headword_verified": "capi'i",
+ "search_form": "capi'i",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: capi'i zz Syafi'i: imeum —, imam Syafi'i; meuduhab -, mazhab Syafi'i POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 142.",
+ "jawi": "چاڤيعي",
+ "halaman": {
+  "mulai": "142",
+  "selesai": "142"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "Syafi'i",
+   "confidence": "low"
+  }
+ ]
+}

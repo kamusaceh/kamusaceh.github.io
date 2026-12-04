@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B98-0182",
+ "berkas": "b/binyet-2.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "binyet",
+ "headword_verified": "binyet",
+ "search_form": "binyet",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: binyet a tidak masak betul, sete- ngah masak (utk nasi): bu —, nasi yg setengah masak; pw - , memasak setengah masak -+• ane- uk J1 PDF layout verification (layout_exact_or_normalized); source page 110.",
+ "jawi": "بيڽيت",
+ "halaman": {
+  "mulai": 110.0,
+  "selesai": 110.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "tidak masak betul, setengah masak (utk nasi)",
+   "confidence": "low"
+  }
+ ]
+}

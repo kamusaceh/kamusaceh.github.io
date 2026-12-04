@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B175-0004",
+ "berkas": "l/laneng.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "laneng",
+ "headword_verified": "laneng",
+ "search_form": "laneng",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 521, baris 31; kutipan mentah: laneng n sj penyengat yg membuat            langkumang -> tangkumang J1 PDF layout verification (layout_exact_or_normalized); source page 521.",
+ "jawi": "لانيڠ",
+ "halaman": {
+  "mulai": 521.0,
+  "selesai": 521.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "laneng n sj penyengat yg membuat            langkumang -> tangkumang",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

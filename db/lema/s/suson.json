@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B212-0042",
+ "berkas": "s/suson.json",
+ "volume_id": "J2",
+ "section_id": "B212",
+ "headword_original": "suson",
+ "headword_verified": "suson",
+ "search_form": "suson",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 359, baris 3; unit 351-360; kutipan mentah: suson v menyusun, merangkai, meng-           terlepas Visual check PDF halaman 359: lema \"suson\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سوسون",
+ "halaman": {
+  "mulai": 359.0,
+  "selesai": 359.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "suson v menyusun, merangkai, meng-           terlepas",
+   "confidence": "low"
+  }
+ ]
+}

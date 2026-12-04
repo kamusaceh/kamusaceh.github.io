@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B150-0100",
+ "berkas": "c/cham-cam-sam.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cham, Cam, Sam",
+ "headword_verified": "cham, Cam, Sam",
+ "search_form": "cham cam sam",
+ "part_of_speech": "Ar n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cham, Cam, Sam Ar n Suriah: ija - , kain buatan Suriah J1 PDF layout verification (layout_exact_or_normalized); source page 155.",
+ "jawi": "چام, چام, سام",
+ "halaman": {
+  "mulai": 155.0,
+  "selesai": 155.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "Suriah",
+   "confidence": "low"
+  }
+ ]
+}

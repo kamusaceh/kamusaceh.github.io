@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B223-0029",
+ "berkas": "t/tutoh.json",
+ "volume_id": "J2",
+ "section_id": "B223",
+ "headword_original": "tutoh",
+ "headword_verified": "tutoh",
+ "search_form": "tutoh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 467, baris 44; unit 461-470; kutipan mentah: tutoh -> toh, tu Visual check PDF halaman 467: lema \"tutoh\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "توتوه",
+ "halaman": {
+  "mulai": 467.0,
+  "selesai": 467.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tutoh -> toh, tu",
+   "confidence": "low"
+  }
+ ]
+}

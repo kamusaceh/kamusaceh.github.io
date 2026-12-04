@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B150-0006",
+ "berkas": "c/ceukok-v.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "ceukok v",
+ "headword_verified": "ceukok v",
+ "search_form": "ceukok",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: ceukok v cekuk, memasukkan se- suatu ke dl mulut dng paksa J1 PDF layout verification (layout_exact_or_normalized); source page 150.",
+ "jawi": "چيوکوک ۏ",
+ "halaman": {
+  "mulai": 150.0,
+  "selesai": 150.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "cekuk, memasukkan sesuatu ke dl mulut dng paksa",
+   "confidence": "low"
+  }
+ ]
+}

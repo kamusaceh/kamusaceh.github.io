@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B130-0253",
+ "berkas": "c/ceh-meuceh.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "ceh, meuceh",
+ "headword_verified": "ceh, meuceh",
+ "search_form": "ceh meuceh",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: ceh, meuceh a dapat dibedakan, da- pat dikenal, tertentu, jelas terli- hat, tanda, pemilih: J1 PDF layout verification (layout_exact_or_normalized); source page 146.",
+ "jawi": "چيه, ميوچيه",
+ "halaman": {
+  "mulai": 146.0,
+  "selesai": 146.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "dapat dibedakan, dapat dikenal, tertentu, jelas terlihat, tanda, pemilih: bak bajee panith geuboh ~ , pd baju panitia diberi tanda (pengenal); mew - that jih, meung kon sie manok h'an let, ia pemilih sekah, kalau bukan daging ayam ia tak mau makan; hana meu ~ meunan, tidak hams atau tidak mesti begitu; pew ~ , menjelaskan perbedaannya",
+   "confidence": "low"
+  }
+ ]
+}

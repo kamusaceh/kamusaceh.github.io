@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B175-0142",
+ "berkas": "l/leupuk.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "leupuk",
+ "headword_verified": "leupuk",
+ "search_form": "leupuk",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 555, baris 37; kutipan mentah: leupuk zz bunyi debup akibat tum-            menumbuk sirih; tutbb -, sj ikan J1 PDF layout verification (layout_exact_or_normalized); source page 555.",
+ "jawi": "ليوڤوک",
+ "halaman": {
+  "mulai": 555.0,
+  "selesai": 555.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "leupuk zz bunyi debup akibat tum-            menumbuk sirih; tutbb -, sj ikan",
+   "confidence": "low"
+  }
+ ]
+}

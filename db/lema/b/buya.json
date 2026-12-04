@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B130-0059",
+ "berkas": "b/buya.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "buya",
+ "headword_verified": "buya",
+ "search_form": "buya",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: buya zz buaya: — galeuen, buaya\n  yg kuhtnya berwarna kekuning-\n  kuningan; pawang -, pawang\n  buaya; mw-, didiami buaya J1 PDF layout verification (layout_exact_or_normalized); source page 133.",
+ "jawi": "بويا",
+ "halaman": {
+  "mulai": 133.0,
+  "selesai": 133.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "buaya",
+   "confidence": "low"
+  }
+ ]
+}

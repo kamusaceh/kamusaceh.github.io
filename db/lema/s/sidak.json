@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B209-0016",
+ "berkas": "s/sidak.json",
+ "volume_id": "J2",
+ "section_id": "B209",
+ "headword_original": "sidak",
+ "headword_verified": "sidak",
+ "search_form": "sidak",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 323, baris 12; unit 321-330; kutipan mentah: sidak, n sedak, tali rotan untuk me-           miring; peu - , memiringkan; ta- Visual check PDF halaman 323: lema \"sidak\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيداک",
+ "halaman": {
+  "mulai": 323.0,
+  "selesai": 323.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sidak, n sedak, tali rotan untuk me-           miring; peu - , memiringkan; ta-",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B201-0038",
+ "berkas": "m/meutu-terkenal-dikenal-me.json",
+ "volume_id": "J2",
+ "section_id": "B201",
+ "headword_original": "meutu-, terkenal, dikenal, me-",
+ "headword_verified": "meutu-, terkenal, dikenal, me-",
+ "search_form": "meutu-, terkenal, dikenal, me-",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 250, baris 29; unit 241-250; kutipan mentah: meutu-, terkenal, dikenal, me-          —> leumueng Visual check PDF halaman 250: lema \"meutu-, terkenal, dikenal, me-\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ميوتو-, تيرکينال, ديکينال, مي-",
+ "halaman": {
+  "mulai": 250.0,
+  "selesai": 250.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "meutu-, terkenal, dikenal, me-          —> leumueng",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0464",
+ "berkas": "e/eewalat.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "eewalat",
+ "headword_verified": "eewalat",
+ "search_form": "eewalat",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: eewalat zz sifat atau watak seseorang atau binatang J1 PDF layout verification (layout_exact_or_normalized); source page 213.",
+ "jawi": "ييوالات",
+ "halaman": {
+  "mulai": "213",
+  "selesai": "213"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "zz sifat atau watak seseorang atau binatang: - nibak mie ceu-mukeh, Sifat kucing suka mencu-il (dikatakan thp seseorang yg su-ka sekah mengganggu orang spy orang memperhatikannya). - zzz-bak guda seumipak, Sifat kuda menyepak (dikatakan thp seseo-rang yg cepat-cepat mau menye-pak). - nibak asee meuk 'eng bak marit, Sifat anjingjika menya-lak melengking (dikatakan thp seseorang yg melengking suaranya jika berkata kata)",
+   "confidence": "low"
+  }
+ ]
+}

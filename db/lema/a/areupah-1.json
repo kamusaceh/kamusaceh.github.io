@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-A-0336",
+ "berkas": "a/areupah-1.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "areupah",
+ "headword_verified": "areupah",
+ "search_form": "areupah",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "boundary_uncertain: teks yang terlihat berlanjut ‘padang putusa asa’; batas persis dari entri tidak jelas. J1 PDF layout verification (layout_exact_or_normalized); source page 58.",
+ "jawi": "اريوڤاه",
+ "halaman": {
+  "mulai": "58",
+  "selesai": "58"
+ },
+ "makna": [
+  {
+   "definition_raw": "arafah: blang areupah, padang putusa asa",
+   "confidence": "medium"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B174-0086",
+ "berkas": "k/kupek.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "kupek",
+ "headword_verified": "kupek",
+ "search_form": "kupek",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 495, baris 12; kutipan mentah: kupek a kendor, bergantungan, me-        kupiah zz kopiah, topi, temtama ku- J1 PDF layout verification (layout_exact_or_normalized); source page 495.",
+ "jawi": "کوڤيک",
+ "halaman": {
+  "mulai": 495.0,
+  "selesai": 495.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kupek a kendor, bergantungan, me-        kupiah zz kopiah, topi, temtama ku-",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

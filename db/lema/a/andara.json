@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-A-0232",
+ "berkas": "a/andara.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "andara",
+ "headword_verified": "andara",
+ "search_form": "andara",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Printed pointer appears as andara → andara; retained as seen. J1 PDF layout verification (layout_exact_or_normalized); source page 49.",
+ "jawi": "اندارا",
+ "halaman": {
+  "mulai": "49",
+  "selesai": "49"
+ },
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P049-001",
+   "target_text": "andara",
+   "relation": "redirect",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 49; target belum dicocokkan."
+  }
+ ]
+}

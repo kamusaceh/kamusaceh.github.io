@@ -1,0 +1,34 @@
+{
+ "id": "J1-E-A-0237",
+ "berkas": "a/aneuih.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "aneuih",
+ "headword_verified": "aneuih",
+ "search_form": "aneuih",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 50.",
+ "jawi": "انيويه",
+ "halaman": {
+  "mulai": "50",
+  "selesai": "50"
+ },
+ "makna": [
+  {
+   "definition_raw": "nenas; boh -, buah nenas; beuneung -, serat nenas",
+   "confidence": "high",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0113",
+     "example_raw": "boh -, buah nenas; beuneung -, serat nenas",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    }
+   ]
+  }
+ ]
+}

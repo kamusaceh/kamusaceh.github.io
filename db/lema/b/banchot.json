@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B-0101",
+ "berkas": "b/banchot.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "banchot",
+ "headword_verified": "banchot",
+ "search_form": "banchot",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Candidate otomatis dari raw OCR; belum dipisahkan sempurna dari kolom; perlu visual check; tidak final. J1 PDF layout verification (layout_exact_or_normalized); source page 78.",
+ "jawi": "بانچوت",
+ "halaman": {
+  "mulai": "78",
+  "selesai": "78"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "banchot v menjungkit; bek that",
+   "definition_verified": "banchot v menjungkit; bek that",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B204-0054",
+ "berkas": "s/sakban.json",
+ "volume_id": "J2",
+ "section_id": "B204",
+ "headword_original": "sakban",
+ "headword_verified": "sakban",
+ "search_form": "sakban",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 280, baris 36; unit 271-280; kutipan mentah: sakban -> cakban Visual check PDF halaman 280: lema \"sakban\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ساکبان",
+ "halaman": {
+  "mulai": 280.0,
+  "selesai": 280.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sakban -> cakban",
+   "confidence": "low"
+  }
+ ]
+}

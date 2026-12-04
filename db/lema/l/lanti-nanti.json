@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B175-0017",
+ "berkas": "l/lanti-nanti.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "lanti, nanti",
+ "headword_verified": "lanti, nanti",
+ "search_form": "lanti, nanti",
+ "part_of_speech": "adv",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 525, baris 24; kutipan mentah: lanti, nanti adv nanti, menunggu (dl J1 PDF layout verification (layout_exact_or_normalized); source page 525.",
+ "jawi": "لانتي, نانتي",
+ "halaman": {
+  "mulai": 525.0,
+  "selesai": 525.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lanti, nanti adv nanti, menunggu (dl",
+   "label": "adv",
+   "confidence": "low"
+  }
+ ]
+}

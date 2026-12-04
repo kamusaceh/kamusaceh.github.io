@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B219-0007",
+ "berkas": "t/thok.json",
+ "volume_id": "J2",
+ "section_id": "B219",
+ "headword_original": "thok",
+ "headword_verified": "thok",
+ "search_form": "thok",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 424, baris 7; unit 421-430; kutipan mentah: thok v membenamkan, melantak, Visual check PDF halaman 424: lema \"thok\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "توک",
+ "halaman": {
+  "mulai": 424.0,
+  "selesai": 424.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "thok v membenamkan, melantak,",
+   "confidence": "low"
+  }
+ ]
+}

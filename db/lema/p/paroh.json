@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B189-0012",
+ "berkas": "p/paroh.json",
+ "volume_id": "J2",
+ "section_id": "B189",
+ "headword_original": "paroh",
+ "headword_verified": "paroh",
+ "search_form": "paroh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 124, baris 34; unit 121-130; kutipan mentah: paroh v mengusir, menghalau, men-       paruek, paruek kawé n kumparan Visual check PDF halaman 124: lema \"paroh\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤاروه",
+ "halaman": {
+  "mulai": 124.0,
+  "selesai": 124.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "paroh v mengusir, menghalau, men-       paruek, paruek kawé n kumparan",
+   "confidence": "low"
+  }
+ ]
+}

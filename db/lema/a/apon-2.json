@@ -1,0 +1,43 @@
+{
+ "id": "J1-E-A-0307",
+ "berkas": "a/apon-2.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "apon",
+ "headword_verified": "apon",
+ "search_form": "apon",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "The opening line above the headword appears to be a continuation from the preceding page (sal—y teuka, teukeubi) and is not treated as an entry beginning here. POS artifact removed: original part_of_speech=V retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 56.",
+ "jawi": "اڤون",
+ "halaman": {
+  "mulai": "56",
+  "selesai": "56"
+ },
+ "makna": [
+  {
+   "definition_raw": "mengharapkan sesuatu dng sia-sia, merindukan sesuatu yg tidak akan kunjung tiba, menyesali sesuatu yg diharapkan",
+   "confidence": "medium",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0119",
+     "example_raw": "lon keu ranub, saya dng sia-sia mengharapkan sekapus sirih; Alhh,— lon that hanameuteumee peukawen lon, teungoh jroh-jroh ka mate; ureueng gasien mate—, ureueng kaya mateasa,— (pb); — jaroe; peu-, membiarkan apon: pakon tapeu-goh?",
+     "translation_raw": "saya dengan sia-sia mengharapkan sekapur sirih; Allah, saya sangat menyesal tidak dapat mengawinkan anak saya karena selagi masih remaja ia sudah meninggal; (peribahasa) orang miskin mati karena tidak terpenuhi keinginannya, orang kaya mati karena tidak terpenuhi pengharapannya; menyesal karena tidak memperoleh sesuatu yg diharapkan; mengapa Anda mengecewakan orang?",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "true"
+    }
+   ]
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P056-001",
+   "target_text": "Bd asa",
+   "relation": "see_also",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 56; target belum dicocokkan."
+  }
+ ]
+}

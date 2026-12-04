@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B183-0036",
+ "berkas": "b/bersujud.json",
+ "volume_id": "J2",
+ "section_id": "B183",
+ "headword_original": "bersujud",
+ "headword_verified": "bersujud",
+ "search_form": "bersujud",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 67, baris 5; unit 61-70; kutipan mentah: bersujud -> sujadah Visual check PDF halaman 67: lema \"bersujud\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "بيرسوجود",
+ "halaman": {
+  "mulai": 67.0,
+  "selesai": 67.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "bersujud -> sujadah",
+   "confidence": "low"
+  }
+ ]
+}

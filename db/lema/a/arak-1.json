@@ -1,0 +1,36 @@
+{
+ "id": "J1-E-A-0318",
+ "berkas": "a/arak-1.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "arak",
+ "headword_verified": "arak",
+ "search_form": "arak",
+ "homonym_no": "1",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Homonim 1 (v); entri terpotong di akhir PDF 56 dan berlanjut pada PDF 57. J1 PDF layout verification (layout_exact_or_normalized); source page 56.",
+ "jawi": "اراک",
+ "halaman": {
+  "mulai": "56",
+  "selesai": "57"
+ },
+ "makna": [
+  {
+   "definition_raw": "arak, berjalan beramai-ramai, mengantarkan, beriring-iring",
+   "confidence": "medium",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0126",
+     "example_raw": "linto ngon dara baro geu- ... gam-pong, penganten laki-laki dan perempuan diarak di kampungnya; meu—, berarak. awan meu-, awan berarak",
+     "translation_raw": "pengantin laki-laki dan pengantin perempuan diarak beramai-ramai mengelilingi kampung",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "true"
+    }
+   ]
+  }
+ ]
+}

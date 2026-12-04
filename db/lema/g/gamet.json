@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B169-0052",
+ "berkas": "g/gamet.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "gamet",
+ "headword_verified": "gamet",
+ "search_form": "gamet",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 236, baris 20; kutipan mentah: gamet v menggamit, membuat isya-          eumpang J1 PDF layout verification (layout_exact_or_normalized); source page 236.",
+ "jawi": "گاميت",
+ "halaman": {
+  "mulai": 236.0,
+  "selesai": 236.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "gamet v menggamit, membuat isya-          eumpang",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B182-0016",
+ "berkas": "m/meuseng.json",
+ "volume_id": "J2",
+ "section_id": "B182",
+ "headword_original": "meuséng",
+ "headword_verified": "meuséng",
+ "search_form": "meuséng",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 53, baris 39; unit 51-60; kutipan mentah: meuséng n misal, umpama, peri-       atau membiarkan tumbuh kumis Visual check PDF halaman 53: lema \"meuséng\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ميوسيڠ",
+ "halaman": {
+  "mulai": 53.0,
+  "selesai": 53.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "meuséng n misal, umpama, peri-       atau membiarkan tumbuh kumis",
+   "confidence": "low"
+  }
+ ]
+}

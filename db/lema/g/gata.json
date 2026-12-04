@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B169-0089",
+ "berkas": "g/gata.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "gata",
+ "headword_verified": "gata",
+ "search_form": "gata",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 244, baris 8; kutipan mentah: gata zz kata ganti orang kedua (tung-     rning, bhg bawah kaki kambing; J1 PDF layout verification (layout_exact_or_normalized); source page 244.",
+ "jawi": "گاتا",
+ "halaman": {
+  "mulai": 244.0,
+  "selesai": 244.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "gata zz kata ganti orang kedua (tung-     rning, bhg bawah kaki kambing;",
+   "confidence": "low"
+  }
+ ]
+}

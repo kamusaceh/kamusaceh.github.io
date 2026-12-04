@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B-0167",
+ "berkas": "b/beu-1.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "beu",
+ "headword_verified": "beu",
+ "search_form": "beu",
+ "part_of_speech": "p",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Candidate otomatis dari raw OCR; belum dipisahkan sempurna dari kolom; perlu visual check; tidak final. J1 PDF layout verification (layout_exact_or_normalized); source page 92.",
+ "jawi": "بيو",
+ "halaman": {
+  "mulai": "92",
+  "selesai": "92"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "beu p bentuk bab atau bak yg",
+   "definition_verified": "beu p bentuk bab atau bak yg",
+   "confidence": "low"
+  }
+ ]
+}

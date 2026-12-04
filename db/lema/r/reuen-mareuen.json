@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B200-0024",
+ "berkas": "r/reuen-mareuen.json",
+ "volume_id": "J2",
+ "section_id": "B200",
+ "headword_original": "reuen-mareuen",
+ "headword_verified": "reuen-mareuen",
+ "search_form": "reuen-mareuen",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 237, baris 30; unit 231-240; kutipan mentah: reuen-mareuen a berbagai-bagai, ber-       meu-, melakukan reugam, saling Visual check PDF halaman 237: lema \"reuen-mareuen\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ريوين-ماريوين",
+ "halaman": {
+  "mulai": 237.0,
+  "selesai": 237.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "reuen-mareuen a berbagai-bagai, ber-       meu-, melakukan reugam, saling",
+   "confidence": "low"
+  }
+ ]
+}

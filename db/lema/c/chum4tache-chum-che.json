@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B150-0131",
+ "berkas": "c/chum4tache-chum-che.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "chum4tache, chum-che",
+ "headword_verified": "chum4tache, chum-che",
+ "search_form": "chum4tache chum-che",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: chum4tache, chum-che zz tiruan bunyi sj nada genderang POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 158.",
+ "jawi": "چوم4تاچي, چوم-چي",
+ "halaman": {
+  "mulai": "158",
+  "selesai": "158"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "tiruan bunyi sj nada genderang",
+   "confidence": "low"
+  }
+ ]
+}

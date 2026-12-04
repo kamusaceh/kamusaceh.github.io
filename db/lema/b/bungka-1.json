@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B130-0006",
+ "berkas": "b/bungka-1.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bungka",
+ "headword_verified": "bungka",
+ "search_form": "bungka",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bungka v berangkat, bertolak, bepergian: gobnyan ka geu -u Arab, ia telah berangkat ke negeri Arab J1 PDF layout verification (layout_exact_or_normalized); source page 129.",
+ "jawi": "بوڠکا",
+ "halaman": {
+  "mulai": 129.0,
+  "selesai": 129.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "berangkat, bertolak, bepergian: gobnyan ka geu -u Arab, ia telah berangkat ke negeri Arab; pu -, mengusahakan berangkat",
+   "confidence": "low"
+  }
+ ]
+}

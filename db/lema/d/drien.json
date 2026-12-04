@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0394",
+ "berkas": "d/drien.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "drien",
+ "headword_verified": "drien",
+ "search_form": "drien",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: drien, deureuyan n durian: bak —, pohon durian J1 PDF layout verification (layout_exact_or_normalized); source page 201.",
+ "jawi": "دريين",
+ "halaman": {
+  "mulai": "201",
+  "selesai": "201"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "durian: bak —, pohon durian; boh - Blanda, buah durian belanda, sirsak; halua -, -*• halus",
+   "confidence": "low"
+  }
+ ]
+}

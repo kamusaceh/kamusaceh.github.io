@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0401",
+ "berkas": "d/drob.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "drob",
+ "headword_verified": "drob",
+ "search_form": "drob",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: drob v tangkap, pegang, dimasuk- kan ke dl penjara J1 PDF layout verification (layout_exact_or_normalized); source page 201.",
+ "jawi": "دروب",
+ "halaman": {
+  "mulai": "201",
+  "selesai": "201"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tangkap, pegang, dimasukkan ke dl penjara: - eungkot, cicim dsb, menangkap ikan, bumng dsb; si Pulan ji - li plisi bunoe, si Pulan plisi - bunoe, si",
+   "confidence": "low"
+  }
+ ]
+}

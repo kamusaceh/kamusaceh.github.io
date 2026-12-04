@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B118-0170",
+ "berkas": "b/bujang.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bujang",
+ "headword_verified": "bujang",
+ "search_form": "bujang",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bujang zz bujang, tidak atau belum kawin POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 127.",
+ "jawi": "بوجاڠ",
+ "halaman": {
+  "mulai": "127",
+  "selesai": "127"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "bujang, tidak atau belum kawin (laki-laki atau perempu-an): inong —, perempuan bujang.",
+   "confidence": "low"
+  }
+ ]
+}

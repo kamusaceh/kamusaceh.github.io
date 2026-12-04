@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B199-0005",
+ "berkas": "r/ranggong.json",
+ "volume_id": "J2",
+ "section_id": "B199",
+ "headword_original": "2ranggong",
+ "headword_verified": "2ranggong",
+ "search_form": "2ranggong",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 221, baris 22; unit 221-230; kutipan mentah: 2ranggong a besar (keadaannya)': /ku- Visual check PDF halaman 221: lema \"2ranggong\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "2راڠگوڠ",
+ "halaman": {
+  "mulai": 221.0,
+  "selesai": 221.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "2ranggong a besar (keadaannya)': /ku-",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B-0163",
+ "berkas": "b/bengbehg.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bengbehg",
+ "headword_verified": "bengbehg",
+ "search_form": "bengbehg",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Candidate otomatis dari raw OCR; belum dipisahkan sempurna dari kolom; perlu visual check; tidak final. J1 PDF layout verification (layout_exact_or_normalized); source page 92.",
+ "jawi": "بيڠبيهگ",
+ "halaman": {
+  "mulai": "92",
+  "selesai": "92"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "bengbehg v mengoyak-ngoyakkan;           beseunu zz Wisnu atau Bisnu (nama",
+   "definition_verified": "bengbehg v mengoyak-ngoyakkan;           beseunu zz Wisnu atau Bisnu (nama",
+   "confidence": "low"
+  }
+ ]
+}

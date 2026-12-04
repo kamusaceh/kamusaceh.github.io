@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B213-0017",
+ "berkas": "t/taheule-tahle.json",
+ "volume_id": "J2",
+ "section_id": "B213",
+ "headword_original": "taheule, tahle",
+ "headword_verified": "taheule, tahle",
+ "search_form": "taheule, tahle",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 364, baris 9; unit 361-370; kutipan mentah: taheule, tahle n tahlil, berkali-kali      tahyeuet n tahyat, penghormatan: Visual check PDF halaman 364: lema \"taheule, tahle\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تاهيولي, تاهلي",
+ "halaman": {
+  "mulai": 364.0,
+  "selesai": 364.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "taheule, tahle n tahlil, berkali-kali      tahyeuet n tahyat, penghormatan:",
+   "confidence": "low"
+  }
+ ]
+}

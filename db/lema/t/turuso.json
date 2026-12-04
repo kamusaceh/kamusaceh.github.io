@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B223-0024",
+ "berkas": "t/turuso.json",
+ "volume_id": "J2",
+ "section_id": "B223",
+ "headword_original": "turuso",
+ "headword_verified": "turuso",
+ "search_form": "turuso",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 466, baris 28; unit 461-470; kutipan mentah: turuso -> teuruso Visual check PDF halaman 466: lema \"turuso\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "توروسو",
+ "halaman": {
+  "mulai": 466.0,
+  "selesai": 466.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "turuso -> teuruso",
+   "confidence": "low"
+  }
+ ]
+}

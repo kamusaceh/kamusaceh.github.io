@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B227-0014",
+ "berkas": "w/wal-ak.json",
+ "volume_id": "J2",
+ "section_id": "B227",
+ "headword_original": "wal'ak",
+ "headword_verified": "wal'ak",
+ "search_form": "wal'ak",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 507, baris 22; unit 501-510; kutipan mentah: wal'ak v mempercayakan, menentu-        sesuatu         halangan,     saudara     laki- Visual check PDF halaman 507: lema \"wal'ak\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "والعاک",
+ "halaman": {
+  "mulai": 507.0,
+  "selesai": 507.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "wal'ak v mempercayakan, menentu-        sesuatu         halangan,     saudara     laki-",
+   "confidence": "low"
+  }
+ ]
+}

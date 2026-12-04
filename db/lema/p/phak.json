@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B192-0053",
+ "berkas": "p/phak.json",
+ "volume_id": "J2",
+ "section_id": "B192",
+ "headword_original": "phak",
+ "headword_verified": "phak",
+ "search_form": "phak",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 160, baris 31; unit 151-160; kutipan mentah: phak n bunyi sesuatu pukulan;mu              memusnahkan Visual check PDF halaman 160: lema \"phak\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "فاک",
+ "halaman": {
+  "mulai": 160.0,
+  "selesai": 160.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "phak n bunyi sesuatu pukulan;mu              memusnahkan",
+   "confidence": "low"
+  }
+ ]
+}

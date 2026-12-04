@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B171-0030",
+ "berkas": "i/ileh.json",
+ "volume_id": "J1",
+ "section_id": "B171",
+ "headword_original": "ileh",
+ "headword_verified": "ileh",
+ "search_form": "ileh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 333, baris 4; kutipan mentah: ileh zz ikan belut besar: fz'mozz - , J1 PDF layout verification (layout_exact_or_normalized); source page 333.",
+ "jawi": "يليه",
+ "halaman": {
+  "mulai": 333.0,
+  "selesai": 333.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ileh zz ikan belut besar: fz'mozz - ,",
+   "confidence": "low"
+  }
+ ]
+}

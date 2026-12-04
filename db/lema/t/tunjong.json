@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B223-0006",
+ "berkas": "t/tunjong.json",
+ "volume_id": "J2",
+ "section_id": "B223",
+ "headword_original": "tunjong",
+ "headword_verified": "tunjong",
+ "search_form": "tunjong",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 462, baris 30; unit 461-470; kutipan mentah: tunjong n tunjung, sj bunga seroja (di Visual check PDF halaman 462: lema \"tunjong\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تونجوڠ",
+ "halaman": {
+  "mulai": 462.0,
+  "selesai": 462.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tunjong n tunjung, sj bunga seroja (di",
+   "confidence": "low"
+  }
+ ]
+}

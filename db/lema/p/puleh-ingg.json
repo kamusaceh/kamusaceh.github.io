@@ -1,0 +1,19 @@
+{
+ "id": "J2-RECON-P-0007",
+ "berkas": "p/puleh-ingg.json",
+ "volume_id": "J2",
+ "section_id": "P",
+ "headword_original": "puléh (Ingg)",
+ "headword_verified": "puléh (Ingg)",
+ "search_form": "puléh (Ingg)",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Rekonsiliasi independen PDF J2, halaman 195; lema terbaca eksplisit pada layout PDF dan tidak ditemukan pada DB sebelum penambahan. Jawi transliterasi heuristik otomatis, bukan validasi ahli.",
+ "jawi": "ڤوليه (اڠݢ)",
+ "halaman": {
+  "mulai": "195",
+  "selesai": "195"
+ }
+}

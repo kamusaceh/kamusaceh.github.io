@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B174-0038",
+ "berkas": "k/kuaihkuaih-meukuaih-kuaih.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "kuaihkuaih, meukuaih-kuaih",
+ "headword_verified": "kuaihkuaih, meukuaih-kuaih",
+ "search_form": "kuaihkuaih, meukuaih-kuaih",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 480, baris 23; kutipan mentah: kuaihkuaih, meukuaih-kuaih a ber-        kuah, kuali beusoe zz kuah besi tanpa J1 PDF layout verification (layout_exact_or_normalized); source page 480.",
+ "jawi": "کوايهکوايه, ميوکوايه-کوايه",
+ "halaman": {
+  "mulai": 480.0,
+  "selesai": 480.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kuaihkuaih, meukuaih-kuaih a ber-        kuah, kuali beusoe zz kuah besi tanpa",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

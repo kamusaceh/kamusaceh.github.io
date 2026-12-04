@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B170-0011",
+ "berkas": "g/gob.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "gob",
+ "headword_verified": "gob",
+ "search_form": "gob",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 273, baris 44; kutipan mentah: gob zz orang, seseorang, terhadap diri   gobnyan zz dia, ia mereka, sebutan J1 PDF layout verification (layout_exact_or_normalized); source page 273.",
+ "jawi": "گوب",
+ "halaman": {
+  "mulai": 273.0,
+  "selesai": 273.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "gob zz orang, seseorang, terhadap diri   gobnyan zz dia, ia mereka, sebutan",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B172-0147",
+ "berkas": "k/keb-keh.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "keb, keh",
+ "headword_verified": "keb, keh",
+ "search_form": "keb, keh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 412, baris 33; kutipan mentah: keb, keh zz kantong; - bajee, kan-        nyak mengemukakan alasan jika J1 PDF layout verification (layout_exact_or_normalized); source page 412.",
+ "jawi": "کيب, کيه",
+ "halaman": {
+  "mulai": 412.0,
+  "selesai": 412.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "keb, keh zz kantong; - bajee, kan-        nyak mengemukakan alasan jika",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B193-0028",
+ "berkas": "p/pindoe.json",
+ "volume_id": "J2",
+ "section_id": "B193",
+ "headword_original": "pindoe",
+ "headword_verified": "pindoe",
+ "search_form": "pindoe",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 168, baris 52; unit 161-170; kutipan mentah: pindoe a ganas, jahat, buruk, bang- Visual check PDF halaman 168: lema \"pindoe\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤيندوي",
+ "halaman": {
+  "mulai": 168.0,
+  "selesai": 168.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pindoe a ganas, jahat, buruk, bang-",
+   "confidence": "low"
+  }
+ ]
+}

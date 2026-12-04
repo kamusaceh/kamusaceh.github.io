@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B189-0028",
+ "berkas": "p/patikah.json",
+ "volume_id": "J2",
+ "section_id": "B189",
+ "headword_original": "patikah",
+ "headword_verified": "patikah",
+ "search_form": "patikah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 130, baris 28; unit 121-130; kutipan mentah: patikah n sj tumbuh-tumbuhan,               golongan salék kpd orang-orang Visual check PDF halaman 130: lema \"patikah\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤاتيکاه",
+ "halaman": {
+  "mulai": 130.0,
+  "selesai": 130.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "patikah n sj tumbuh-tumbuhan,               golongan salék kpd orang-orang",
+   "confidence": "low"
+  }
+ ]
+}

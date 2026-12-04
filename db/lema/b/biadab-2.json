@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B98-0106",
+ "berkas": "b/biadab-2.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "biadab",
+ "headword_verified": "biadab",
+ "search_form": "biadab",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; Evidence: biadab a biadab, tidak sopan, ku- rang ajar J1 PDF layout verification (layout_exact_or_normalized); source page 103.",
+ "jawi": "بياداب",
+ "halaman": {
+  "mulai": 103.0,
+  "selesai": 103.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "biadab, tidak sopan, kurang ajar",
+   "confidence": "low"
+  }
+ ]
+}

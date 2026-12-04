@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B176-0053",
+ "berkas": "l/luntie.json",
+ "volume_id": "J1",
+ "section_id": "B176",
+ "headword_original": "luntie",
+ "headword_verified": "luntie",
+ "search_form": "luntie",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 584, baris 22; kutipan mentah: luntie zz sj kelelawar kecil yg ber-       lurong v membenarkan, meluluskan J1 PDF layout verification (layout_exact_or_normalized); source page 584.",
+ "jawi": "لونتيي",
+ "halaman": {
+  "mulai": 584.0,
+  "selesai": 584.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "luntie zz sj kelelawar kecil yg ber-       lurong v membenarkan, meluluskan",
+   "confidence": "low"
+  }
+ ]
+}

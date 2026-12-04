@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B176-0024",
+ "berkas": "l/luat.json",
+ "volume_id": "J1",
+ "section_id": "B176",
+ "headword_original": "luat",
+ "headword_verified": "luat",
+ "search_form": "luat",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 578, baris 29; kutipan mentah: luat a jijik, muak: ek - teu meung-      lubo, jubo, dub6 (ja 131 ^) \" d u b u r > J1 PDF layout verification (layout_exact_or_normalized); source page 578.",
+ "jawi": "لوات",
+ "halaman": {
+  "mulai": 578.0,
+  "selesai": 578.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "luat a jijik, muak: ek - teu meung-      lubo, jubo, dub6 (ja 131 ^) \" d u b u r >",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

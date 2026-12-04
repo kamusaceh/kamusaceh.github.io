@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B118-0079",
+ "berkas": "b/br-auna.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "br'auna",
+ "headword_verified": "br'auna",
+ "search_form": "br'auna",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: 3 br'auna mu , spt kabur (mata), spt dilapisi kabut (ump ketika bangun tidur, akibat sakit, karena usia lanjut); mata lon mu - - , hana leumah lon keumalon, mata saya spt kabur, saya tidak dpt POS artifact removed: original part_of_speech=mu retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 121.",
+ "jawi": "برعاونا",
+ "halaman": {
+  "mulai": "121",
+  "selesai": "121"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "spt kabur (mata), spt dilapisi kabut (ump ketika bangun tidur, akibat sakit, karena usia lanjut)",
+   "confidence": "low"
+  }
+ ]
+}

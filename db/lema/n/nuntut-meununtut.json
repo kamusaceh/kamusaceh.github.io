@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B185-0041",
+ "berkas": "n/nuntut-meununtut.json",
+ "volume_id": "J2",
+ "section_id": "B185",
+ "headword_original": "nuntut, meununtut",
+ "headword_verified": "nuntut, meununtut",
+ "search_form": "nuntut, meununtut",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 88, baris 36; unit 81-90; kutipan mentah: nuntut, meununtut v menuntut, me- Visual check PDF halaman 88: lema \"nuntut, meununtut\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "نونتوت, ميونونتوت",
+ "halaman": {
+  "mulai": 88.0,
+  "selesai": 88.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "nuntut, meununtut v menuntut, me-",
+   "confidence": "low"
+  }
+ ]
+}

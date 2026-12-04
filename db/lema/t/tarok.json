@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B216-0001",
+ "berkas": "t/tarok.json",
+ "volume_id": "J2",
+ "section_id": "B216",
+ "headword_original": "tarok",
+ "headword_verified": "tarok",
+ "search_form": "tarok",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 391, baris 12; unit 391-400; kutipan mentah: tarok n taruk, tunas (pd phon):               bersesak-sesak di tempat itu. Bd Visual check PDF halaman 391: lema \"tarok\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تاروک",
+ "halaman": {
+  "mulai": 391.0,
+  "selesai": 391.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tarok n taruk, tunas (pd phon):               bersesak-sesak di tempat itu. Bd",
+   "confidence": "low"
+  }
+ ]
+}

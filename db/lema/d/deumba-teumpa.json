@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0280",
+ "berkas": "d/deumba-teumpa.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "deumba, teumpa",
+ "headword_verified": "deumba, teumpa",
+ "search_form": "deumba, teumpa",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: deumba, teumpa v mendamba, meng-\ninginkan, menoleh kpd J1 PDF layout verification (layout_exact_or_normalized); source page 190.",
+ "jawi": "ديومبا, تيومڤا",
+ "halaman": {
+  "mulai": "190",
+  "selesai": "190"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "mendamba, meng-inginkan, menoleh kpd",
+   "confidence": "low"
+  }
+ ]
+}

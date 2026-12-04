@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B174-0039",
+ "berkas": "k/kuat-kuyak.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "kuat, kuyak",
+ "headword_verified": "kuat, kuyak",
+ "search_form": "kuat, kuyak",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 480, baris 30; kutipan mentah: kuat, kuyak v menguak (ump kedua kuanan -» cuanam J1 PDF layout verification (layout_exact_or_normalized); source page 480.",
+ "jawi": "کوات, کوياک",
+ "halaman": {
+  "mulai": 480.0,
+  "selesai": 480.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kuat, kuyak v menguak (ump kedua kuanan -» cuanam",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

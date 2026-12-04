@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0230",
+ "berkas": "d/daya-zz-nama-sebuah-negeri.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "daya zz nama sebuah negeri",
+ "headword_verified": "daya zz nama sebuah negeri",
+ "search_form": "daya",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: daya zz nama sebuah negeri di\n pantai barat Aceh yg pd masa\n dahulu merupakan sebuah keraja-\n an J1 PDF layout verification (layout_exact_or_normalized); source page 186.",
+ "jawi": "دايا زز ناما سيبواه نيگيري",
+ "halaman": {
+  "mulai": "186",
+  "selesai": "186"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "nama sebuah negeri di pantai barat Aceh yg pd masa dahulu merupakan sebuah kerajaan",
+   "confidence": "low"
+  }
+ ]
+}

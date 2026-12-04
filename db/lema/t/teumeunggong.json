@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B217-0030",
+ "berkas": "t/teumeunggong.json",
+ "volume_id": "J2",
+ "section_id": "B217",
+ "headword_original": "teumeunggong",
+ "headword_verified": "teumeunggong",
+ "search_form": "teumeunggong",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 408, baris 28; unit 401-410; kutipan mentah: teumeunggong n luka besar yg di dan Visual check PDF halaman 408: lema \"teumeunggong\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تيوميوڠگوڠ",
+ "halaman": {
+  "mulai": 408.0,
+  "selesai": 408.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "teumeunggong n luka besar yg di dan",
+   "confidence": "low"
+  }
+ ]
+}

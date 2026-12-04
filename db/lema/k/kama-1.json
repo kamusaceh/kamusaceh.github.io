@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B172-0086",
+ "berkas": "k/kama-1.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "1kama",
+ "headword_verified": "1kama",
+ "search_form": "1kama",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 393, baris 13; kutipan mentah: 1kama zz bulan (dl hik) J1 PDF layout verification (layout_exact_or_normalized); source page 393.",
+ "jawi": "1کاما",
+ "halaman": {
+  "mulai": 393.0,
+  "selesai": 393.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "1kama zz bulan (dl hik)",
+   "confidence": "low"
+  }
+ ]
+}

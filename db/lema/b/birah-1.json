@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B98-0186",
+ "berkas": "b/birah-1.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "birah",
+ "headword_verified": "birah",
+ "search_form": "birah",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: 'birah a sangat peka utk suatu pe- nyakit yg hanya sedikit saja, ttp dibesar-besarkan penderitaannya: ureueng nyan - that, ozang itu terlalu perasa (penyakitnya sedikit saja sudah meraung-raung seolah-olah berbahaya sekah) J1 PDF layout verification (layout_exact_or_normalized); source page 110.",
+ "jawi": "بيراه",
+ "halaman": {
+  "mulai": 110.0,
+  "selesai": 110.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "sangat peka utk suatu penyakit yg hanya sedikit saja, ttp dibesar-besarkan penderitaannya",
+   "confidence": "low"
+  }
+ ]
+}

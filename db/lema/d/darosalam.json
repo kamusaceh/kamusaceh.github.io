@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0202",
+ "berkas": "d/darosalam.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "darosalam",
+ "headword_verified": "darosalam",
+ "search_form": "darosalam",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: darosalam zz negeri yg sejahtera, nama negeri Aceh pd masa d-hulu: J1 PDF layout verification (layout_exact_or_normalized); source page 184.",
+ "jawi": "داروسالام",
+ "halaman": {
+  "mulai": "184",
+  "selesai": "184"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "negeri yg sejahtera, nama negeri Aceh pd masa d-hulu",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B174-0134",
+ "berkas": "l/lak-lak-meulak-meulak.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "1lak-lak, meulak-meulak",
+ "headword_verified": "1lak-lak, meulak-meulak",
+ "search_form": "1lak-lak, meulak-meulak",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 510, baris 33; kutipan mentah: 1lak-lak, meulak-meulak a selalu               - nama, Ia digelarkan TIP. soe J1 PDF layout verification (layout_exact_or_normalized); source page 510.",
+ "jawi": "1لاک-لاک, ميولاک-ميولاک",
+ "halaman": {
+  "mulai": 510.0,
+  "selesai": 510.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "1lak-lak, meulak-meulak a selalu               - nama, Ia digelarkan TIP. soe",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

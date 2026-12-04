@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B209-0080",
+ "berkas": "i/isimpe.json",
+ "volume_id": "J2",
+ "section_id": "B209",
+ "headword_original": "Isimpè",
+ "headword_verified": "Isimpè",
+ "search_form": "isimpè",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 330, baris 12; unit 321-330; kutipan mentah: Isimpè n go simpè gagang yang ter-          badeuek sj ilalang -> sumbu Visual check PDF halaman 330: lema \"Isimpè\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "يسيمڤي",
+ "halaman": {
+  "mulai": 330.0,
+  "selesai": 330.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "Isimpè n go simpè gagang yang ter-          badeuek sj ilalang -> sumbu",
+   "confidence": "low"
+  }
+ ]
+}

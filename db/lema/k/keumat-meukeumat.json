@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B173-0030",
+ "berkas": "k/keumat-meukeumat.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "keumat, meukeumat",
+ "headword_verified": "keumat, meukeumat",
+ "search_form": "keumat, meukeumat",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 425, baris 29; kutipan mentah: keumat, meukeumat v melekat, leng-        pisang, pinang kembar, (menurut J1 PDF layout verification (layout_exact_or_normalized); source page 425.",
+ "jawi": "کيومات, ميوکيومات",
+ "halaman": {
+  "mulai": 425.0,
+  "selesai": 425.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "keumat, meukeumat v melekat, leng-        pisang, pinang kembar, (menurut",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

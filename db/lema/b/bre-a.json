@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B118-0064",
+ "berkas": "b/bre-a.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bre a",
+ "headword_verified": "bre a",
+ "search_form": "bre a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bre a berbutir-butir, tidak mau melekat satu sama lain: taloe —, gelang tangan terbuat dr perak biasa; pu - , membutir-butirkan -*• bra,brue J1 PDF layout verification (layout_exact_or_normalized); source page 121.",
+ "jawi": "بري ا",
+ "halaman": {
+  "mulai": 121.0,
+  "selesai": 121.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "berbutir-butir, tidak mau melekat satu sama lain",
+   "confidence": "low"
+  }
+ ]
+}

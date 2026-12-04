@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B169-0062",
+ "berkas": "g/gandarusa.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "gandarusa",
+ "headword_verified": "gandarusa",
+ "search_form": "gandarusa",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 238, baris 9; kutipan mentah: gandarusa n gandarusa, sj tumbuh-         tepung gandum; Si -, nama wa- J1 PDF layout verification (layout_exact_or_normalized); source page 238.",
+ "jawi": "گانداروسا",
+ "halaman": {
+  "mulai": 238.0,
+  "selesai": 238.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "gandarusa n gandarusa, sj tumbuh-         tepung gandum; Si -, nama wa-",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B174-0092",
+ "berkas": "k/kurap.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "kurap",
+ "headword_verified": "kurap",
+ "search_form": "kurap",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 496, baris 21; kutipan mentah: kurap zz kurap, sj penyakit kuht yg       dgn sengaja; keumurek, melaku- J1 PDF layout verification (layout_exact_or_normalized); source page 496.",
+ "jawi": "کوراڤ",
+ "halaman": {
+  "mulai": 496.0,
+  "selesai": 496.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kurap zz kurap, sj penyakit kuht yg       dgn sengaja; keumurek, melaku-",
+   "confidence": "low"
+  }
+ ]
+}

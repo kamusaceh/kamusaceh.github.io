@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B203-0015",
+ "berkas": "r/ruet.json",
+ "volume_id": "J2",
+ "section_id": "B203",
+ "headword_original": "ruet",
+ "headword_verified": "ruet",
+ "search_form": "ruet",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 264, baris 24; unit 261-270; kutipan mentah: ruet v mengikat kuat-kuat, mengena-           meung tamong atau teubiet, La- Visual check PDF halaman 264: lema \"ruet\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "رويت",
+ "halaman": {
+  "mulai": 264.0,
+  "selesai": 264.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ruet v mengikat kuat-kuat, mengena-           meung tamong atau teubiet, La-",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B173-0107",
+ "berkas": "k/kh-ieng-keuh-ieng.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "kh'ieng, keuh'ieng",
+ "headword_verified": "kh'ieng, keuh'ieng",
+ "search_form": "kh'ieng, keuh'ieng",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 449, baris 6; kutipan mentah: kh'ieng, keuh'ieng a berbau busuk           di bawah tudung saji. pinto -, J1 PDF layout verification (layout_exact_or_normalized); source page 449.",
+ "jawi": "خعييڠ, کيوهعييڠ",
+ "halaman": {
+  "mulai": 449.0,
+  "selesai": 449.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kh'ieng, keuh'ieng a berbau busuk           di bawah tudung saji. pinto -,",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

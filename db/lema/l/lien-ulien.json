@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B225-0004",
+ "berkas": "l/lien-ulien.json",
+ "volume_id": "J2",
+ "section_id": "B225",
+ "headword_original": "lien-ulien",
+ "headword_verified": "lien-ulien",
+ "search_form": "lien-ulien",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 482, baris 30; unit 481-490; kutipan mentah: lien-ulien a terus-menerus, tiada      lomba-lomba (di arti kata yg tidak Visual check PDF halaman 482: lema \"lien-ulien\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ليين-وليين",
+ "halaman": {
+  "mulai": 482.0,
+  "selesai": 482.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lien-ulien a terus-menerus, tiada      lomba-lomba (di arti kata yg tidak",
+   "confidence": "low"
+  }
+ ]
+}

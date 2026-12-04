@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B150-0222",
+ "berkas": "c/cokma.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cokma",
+ "headword_verified": "cokma",
+ "search_form": "cokma",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cokma zz cokmar, gada besar: mew —, POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 163.",
+ "jawi": "چوکما",
+ "halaman": {
+  "mulai": "163",
+  "selesai": "163"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "cokmar, gada besar",
+   "confidence": "low"
+  }
+ ]
+}

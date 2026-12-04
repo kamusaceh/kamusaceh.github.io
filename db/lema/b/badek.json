@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B-0024",
+ "berkas": "b/badek.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "badék",
+ "headword_verified": "badék",
+ "search_form": "badek",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Aksen akut pada é terkonfirmasi; pemenggalan ber- / mata disatukan. J1 PDF layout verification (layout_exact_or_normalized); source page 70.",
+ "jawi": "باديک",
+ "halaman": {
+  "mulai": "70",
+  "selesai": "70"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "badik, pisau bengkok bermata sebelah",
+   "confidence": "high"
+  }
+ ]
+}

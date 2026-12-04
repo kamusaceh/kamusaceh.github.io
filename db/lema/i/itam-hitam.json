@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B171-0058",
+ "berkas": "i/itam-hitam.json",
+ "volume_id": "J1",
+ "section_id": "B171",
+ "headword_original": "itam, hitam",
+ "headword_verified": "itam, hitam",
+ "search_form": "itam, hitam",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 340, baris 15; kutipan mentah: itam, hitam a hitam, gelap, kotor:         berhitung; itongan, hitungan, per- J1 PDF layout verification (layout_exact_or_normalized); source page 340.",
+ "jawi": "يتام, هيتام",
+ "halaman": {
+  "mulai": 340.0,
+  "selesai": 340.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "itam, hitam a hitam, gelap, kotor:         berhitung; itongan, hitungan, per-",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

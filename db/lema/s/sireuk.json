@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B210-0023",
+ "berkas": "s/sireuk.json",
+ "volume_id": "J2",
+ "section_id": "B210",
+ "headword_original": "sireuk",
+ "headword_verified": "sireuk",
+ "search_form": "sireuk",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 334, baris 43; unit 331-340; kutipan mentah: sireuk, v teusireuk (lazimnya), terge- Visual check PDF halaman 334: lema \"sireuk\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيريوک",
+ "halaman": {
+  "mulai": 334.0,
+  "selesai": 334.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sireuk, v teusireuk (lazimnya), terge-",
+   "confidence": "low"
+  }
+ ]
+}

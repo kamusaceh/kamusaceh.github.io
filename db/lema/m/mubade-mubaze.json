@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B182-0061",
+ "berkas": "m/mubade-mubaze.json",
+ "volume_id": "J2",
+ "section_id": "B182",
+ "headword_original": "mubade, mubaze",
+ "headword_verified": "mubade, mubaze",
+ "search_form": "mubade, mubaze",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 59, baris 33; unit 51-60; kutipan mentah: mubade, mubaze a mubazir, terlam-         man; aneuk miet—, pemuda; pru- Visual check PDF halaman 59: lema \"mubade, mubaze\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "موبادي, موبازي",
+ "halaman": {
+  "mulai": 59.0,
+  "selesai": 59.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "mubade, mubaze a mubazir, terlam-         man; aneuk miet—, pemuda; pru-",
+   "confidence": "low"
+  }
+ ]
+}

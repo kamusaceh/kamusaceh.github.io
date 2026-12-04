@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B227-0011",
+ "berkas": "w/w-ak-w-ek.json",
+ "volume_id": "J2",
+ "section_id": "B227",
+ "headword_original": "w'ak-w'ek",
+ "headword_verified": "w'ak-w'ek",
+ "search_form": "w'ak-w'ek",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 506, baris 30; unit 501-510; kutipan mentah: w'ak-w'ek n berkali-kali w'ak-w'ak        wakilkan kpdnya; mu -, mempu- Visual check PDF halaman 506: lema \"w'ak-w'ek\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "وعاک-وعيک",
+ "halaman": {
+  "mulai": 506.0,
+  "selesai": 506.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "w'ak-w'ek n berkali-kali w'ak-w'ak        wakilkan kpdnya; mu -, mempu-",
+   "confidence": "low"
+  }
+ ]
+}

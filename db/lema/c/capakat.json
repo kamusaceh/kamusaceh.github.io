@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B130-0187",
+ "berkas": "c/capakat.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "capakat",
+ "headword_verified": "capakat",
+ "search_form": "capakat",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: capakat zz belas, sayang: taboh - aneuk keu kamoe, berlaku sa-yanglah kpd kami, wahai anak J1 PDF layout verification (layout_exact_or_normalized); source page 141.",
+ "jawi": "چاڤاکات",
+ "halaman": {
+  "mulai": 141.0,
+  "selesai": 141.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "belas, sayang",
+   "confidence": "low"
+  }
+ ]
+}

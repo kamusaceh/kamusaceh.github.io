@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B186-0029",
+ "berkas": "p/pacat.json",
+ "volume_id": "J2",
+ "section_id": "B186",
+ "headword_original": "pacat",
+ "headword_verified": "pacat",
+ "search_form": "pacat",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 99, baris 27; unit 91-100; kutipan mentah: pacat n pacat, lintah kecil yg pandai     ayah, apa, cut, pa Visual check PDF halaman 99: lema \"pacat\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤاچات",
+ "halaman": {
+  "mulai": 99.0,
+  "selesai": 99.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pacat n pacat, lintah kecil yg pandai     ayah, apa, cut, pa",
+   "confidence": "low"
+  }
+ ]
+}

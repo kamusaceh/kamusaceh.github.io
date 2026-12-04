@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B198-0004",
+ "berkas": "r/rahmat-ramat.json",
+ "volume_id": "J2",
+ "section_id": "B198",
+ "headword_original": "rahmat, ramat",
+ "headword_verified": "rahmat, ramat",
+ "search_form": "rahmat, ramat",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 211, baris 32; unit 211-220; kutipan mentah: rahmat, ramat n rahmat, kurnia,                gampong nyoe, geunab uroegeu- Visual check PDF halaman 211: lema \"rahmat, ramat\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "راهمات, رامات",
+ "halaman": {
+  "mulai": 211.0,
+  "selesai": 211.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "rahmat, ramat n rahmat, kurnia,                gampong nyoe, geunab uroegeu-",
+   "confidence": "low"
+  }
+ ]
+}

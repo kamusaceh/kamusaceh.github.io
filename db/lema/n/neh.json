@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B184-0034",
+ "berkas": "n/neh.json",
+ "volume_id": "J2",
+ "section_id": "B184",
+ "headword_original": "neh",
+ "headword_verified": "neh",
+ "search_form": "neh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 77, baris 48; unit 71-80; kutipan mentah: neh a pembersih, apik, pemilih,         nek; - cut, - lot, kakek atau ne- Visual check PDF halaman 77: lema \"neh\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "نيه",
+ "halaman": {
+  "mulai": 77.0,
+  "selesai": 77.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "neh a pembersih, apik, pemilih,         nek; - cut, - lot, kakek atau ne-",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0425",
+ "berkas": "d/dugai.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "dugai",
+ "headword_verified": "dugai",
+ "search_form": "dugai",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: dugai v menduga, mengukur, mengira-ngira: batee —, batu duga; taloe —, tah duga; meu—, diduga, menduga -vjugajulok J1 PDF layout verification (layout_exact_or_normalized); source page 206.",
+ "jawi": "دوگاي",
+ "halaman": {
+  "mulai": "206",
+  "selesai": "206"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "menduga, mengukur, mengira-ngira: batee —, batu duga; taloe —, tah duga; meu—, diduga, menduga -vjugajulok",
+   "confidence": "low"
+  }
+ ]
+}

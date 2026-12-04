@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B211-0033",
+ "berkas": "s/suaka.json",
+ "volume_id": "J2",
+ "section_id": "B211",
+ "headword_original": "suaka",
+ "headword_verified": "suaka",
+ "search_form": "suaka",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 346, baris 31; unit 341-350; kutipan mentah: suaka n suaka, perlindungan, tak ber-      serta daging kelapa; logée -, Visual check PDF halaman 346: lema \"suaka\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سواکا",
+ "halaman": {
+  "mulai": 346.0,
+  "selesai": 346.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "suaka n suaka, perlindungan, tak ber-      serta daging kelapa; logée -,",
+   "confidence": "low"
+  }
+ ]
+}

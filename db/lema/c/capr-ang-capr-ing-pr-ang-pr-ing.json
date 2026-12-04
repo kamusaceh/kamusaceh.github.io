@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B130-0195",
+ "berkas": "c/capr-ang-capr-ing-pr-ang-pr-ing.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "capr' ang-capr'ing, pr'ang-pr'ing",
+ "headword_verified": "capr' ang-capr'ing, pr'ang-pr'ing",
+ "search_form": "capr' ang-capr'ing pr'ang-pr'ing",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: capr' ang-capr'ing, pr'ang-pr'ing, zz timan bunyi antukan barang pecah-belah, compang-camping POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 142.",
+ "jawi": "چاڤرع اڠ-چاڤرعيڠ, ڤرعاڠ-ڤرعيڠ",
+ "halaman": {
+  "mulai": "142",
+  "selesai": "142"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "timan bunyi antukan barang pecah-belah, compang-camping",
+   "confidence": "low"
+  }
+ ]
+}

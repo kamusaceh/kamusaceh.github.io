@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B98-0119",
+ "berkas": "b/bidak.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bidak",
+ "headword_verified": "bidak",
+ "search_form": "bidak",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Visual scan PDF105 200dpi; printed page 82; POS dikonfirmasi; operator Manus-lonaliakbar. J1 PDF layout verification (layout_exact_or_normalized); source page 105.",
+ "jawi": "بيداک",
+ "halaman": {
+  "mulai": "105",
+  "selesai": "105"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "bidak (dl permainan catur)",
+   "definition_verified": "bidak (dl permainan catur)",
+   "confidence": "high"
+  }
+ ]
+}

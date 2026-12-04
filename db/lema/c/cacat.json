@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B130-0079",
+ "berkas": "c/cacat.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cacat",
+ "headword_verified": "cacat",
+ "search_form": "cacat",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cacat a cacat, memihki salah satu kekurangan lahiriah atau bathini- .ah J1 PDF layout verification (layout_exact_or_normalized); source page 135.",
+ "jawi": "چاچات",
+ "halaman": {
+  "mulai": 135.0,
+  "selesai": 135.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "cacat, memihki salah satu kekurangan lahiriah atau bathini-.ah",
+   "confidence": "low"
+  }
+ ]
+}

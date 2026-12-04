@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B170-0157",
+ "berkas": "h/h-ok4i-ok.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "h'ok4i'ok",
+ "headword_verified": "h'ok4i'ok",
+ "search_form": "h'ok4i'ok",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 319, baris 16; kutipan mentah: h'ok4i'ok v berlari dng kecepatan yg J1 PDF layout verification (layout_exact_or_normalized); source page 319.",
+ "jawi": "هعوک4يعوک",
+ "halaman": {
+  "mulai": 319.0,
+  "selesai": 319.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "h'ok4i'ok v berlari dng kecepatan yg",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

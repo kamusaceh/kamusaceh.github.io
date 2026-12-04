@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B193-0037",
+ "berkas": "p/pinto-2.json",
+ "volume_id": "J2",
+ "section_id": "B193",
+ "headword_original": "pintô",
+ "headword_verified": "pintô",
+ "search_form": "pintô",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 170, baris 28; unit 161-170; kutipan mentah: pintô n pintu: soe bak-1 Siapakah      lah kapas itubaik-baik. mu-, Visual check PDF halaman 170: lema \"pintô\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤينتو",
+ "halaman": {
+  "mulai": 170.0,
+  "selesai": 170.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pintô n pintu: soe bak-1 Siapakah      lah kapas itubaik-baik. mu-,",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B223-0034",
+ "berkas": "t/tuwi-tui.json",
+ "volume_id": "J2",
+ "section_id": "B223",
+ "headword_original": "tuwi, tui",
+ "headword_verified": "tuwi, tui",
+ "search_form": "tuwi, tui",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 468, baris 11; unit 461-470; kutipan mentah: tuwi, tui n lubuk, tempat yg di              melupakan, sengaja melupakan; Visual check PDF halaman 468: lema \"tuwi, tui\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تووي, توي",
+ "halaman": {
+  "mulai": 468.0,
+  "selesai": 468.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tuwi, tui n lubuk, tempat yg di              melupakan, sengaja melupakan;",
+   "confidence": "low"
+  }
+ ]
+}

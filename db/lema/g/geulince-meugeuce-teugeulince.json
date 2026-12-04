@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B169-0121",
+ "berkas": "g/geulince-meugeuce-teugeulince.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "geulince, meugeuce, teugeulince",
+ "headword_verified": "geulince, meugeuce, teugeulince",
+ "search_form": "geulince, meugeuce, teugeulince",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 250, baris 31; kutipan mentah: geulince, meugeuce, teugeulince v            bahan bakar, hiasan emas atau J1 PDF layout verification (layout_exact_or_normalized); source page 250.",
+ "jawi": "گيولينچي, ميوگيوچي, تيوگيولينچي",
+ "halaman": {
+  "mulai": 250.0,
+  "selesai": 250.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "geulince, meugeuce, teugeulince v            bahan bakar, hiasan emas atau",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

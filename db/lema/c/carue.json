@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B130-0211",
+ "berkas": "c/carue.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "carue",
+ "headword_verified": "carue",
+ "search_form": "carue",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: carue a panjang dan kurus tak ber-imbang (tt muka dan leher) J1 PDF layout verification (layout_exact_or_normalized); source page 143.",
+ "jawi": "چاروي",
+ "halaman": {
+  "mulai": 143.0,
+  "selesai": 143.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "panjang dan kurus tak ber-imbang (tt muka dan leher)",
+   "confidence": "low"
+  }
+ ]
+}

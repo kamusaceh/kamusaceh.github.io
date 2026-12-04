@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B202-0039",
+ "berkas": "r/roh.json",
+ "volume_id": "J2",
+ "section_id": "B202",
+ "headword_original": "roh",
+ "headword_verified": "roh",
+ "search_form": "roh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 259, baris 10; unit 251-260; kutipan mentah: roh a secara kebetulan, tanpa dise-           ri spt ikan di dl mangkok; neu- Visual check PDF halaman 259: lema \"roh\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "روه",
+ "halaman": {
+  "mulai": 259.0,
+  "selesai": 259.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "roh a secara kebetulan, tanpa dise-           ri spt ikan di dl mangkok; neu-",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B198-0026",
+ "berkas": "r/rambee-1.json",
+ "volume_id": "J2",
+ "section_id": "B198",
+ "headword_original": "rambèe",
+ "headword_verified": "rambèe",
+ "search_form": "rambèe",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 216, baris 11; unit 211-220; kutipan mentah: rambèe n pinggiran yg berumai- Visual check PDF halaman 216: lema \"rambèe\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "رامبيي",
+ "halaman": {
+  "mulai": 216.0,
+  "selesai": 216.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "rambèe n pinggiran yg berumai-",
+   "confidence": "low"
+  }
+ ]
+}

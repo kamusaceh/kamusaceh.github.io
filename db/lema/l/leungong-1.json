@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B175-0121",
+ "berkas": "l/leungong-1.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "1leungong",
+ "headword_verified": "1leungong",
+ "search_form": "1leungong",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 551, baris 29; kutipan mentah: 1leungong zz bijan, wijen: azzewZc,             (di atasnya). pew-, melenturkan, J1 PDF layout verification (layout_exact_or_normalized); source page 551.",
+ "jawi": "1ليوڠوڠ",
+ "halaman": {
+  "mulai": 551.0,
+  "selesai": 551.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "1leungong zz bijan, wijen: azzewZc,             (di atasnya). pew-, melenturkan,",
+   "confidence": "low"
+  }
+ ]
+}

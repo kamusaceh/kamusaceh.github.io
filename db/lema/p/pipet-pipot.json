@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B194-0004",
+ "berkas": "p/pipet-pipot.json",
+ "volume_id": "J2",
+ "section_id": "B194",
+ "headword_original": "pipet, pipot",
+ "headword_verified": "pipet, pipot",
+ "search_form": "pipet, pipot",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 172, baris 4; unit 171-180; kutipan mentah: pipet, pipot v mematahkan bagian-            itam, piringan hitam, gramapon, Visual check PDF halaman 172: lema \"pipet, pipot\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤيڤيت, ڤيڤوت",
+ "halaman": {
+  "mulai": 172.0,
+  "selesai": 172.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pipet, pipot v mematahkan bagian-            itam, piringan hitam, gramapon,",
+   "confidence": "low"
+  }
+ ]
+}

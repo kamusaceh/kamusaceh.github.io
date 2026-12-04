@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B181-0050",
+ "berkas": "m/meutabat.json",
+ "volume_id": "J2",
+ "section_id": "B181",
+ "headword_original": "meutabat",
+ "headword_verified": "meutabat",
+ "search_form": "meutabat",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 49, baris 17; unit 41-50; kutipan mentah: meutabat -> mutabat Visual check PDF halaman 49: lema \"meutabat\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ميوتابات",
+ "halaman": {
+  "mulai": 49.0,
+  "selesai": 49.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "meutabat -> mutabat",
+   "confidence": "low"
+  }
+ ]
+}

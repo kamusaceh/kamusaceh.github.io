@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B169-0186",
+ "berkas": "g/glak-jlak.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "glak, jlak",
+ "headword_verified": "glak, jlak",
+ "search_form": "glak, jlak",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 267, baris 22; kutipan mentah: glak, jlak a bosan, muak: lon ka -           gah, sj tebu liar -> rabo J1 PDF layout verification (layout_exact_or_normalized); source page 267.",
+ "jawi": "گلاک, جلاک",
+ "halaman": {
+  "mulai": 267.0,
+  "selesai": 267.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "glak, jlak a bosan, muak: lon ka -           gah, sj tebu liar -> rabo",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

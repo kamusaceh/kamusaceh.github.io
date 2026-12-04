@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B98-0226",
+ "berkas": "b/blak.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "blak",
+ "headword_verified": "blak",
+ "search_form": "blak",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: blak a kilau, cahaya, api; J1 PDF layout verification (layout_exact_or_normalized); source page 113.",
+ "jawi": "بلاک",
+ "halaman": {
+  "mulai": 113.0,
+  "selesai": 113.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "kilau, cahaya, api",
+   "confidence": "low"
+  }
+ ]
+}

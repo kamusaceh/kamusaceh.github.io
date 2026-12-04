@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B175-0148",
+ "berkas": "k/kukan.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "kukan",
+ "headword_verified": "kukan",
+ "search_form": "kukan",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 557, baris 3; kutipan mentah: kukan ZZzaZc. pew - = - , menyumh            sarang penyengat. J1 PDF layout verification (layout_exact_or_normalized); source page 557.",
+ "jawi": "کوکان",
+ "halaman": {
+  "mulai": 557.0,
+  "selesai": 557.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kukan ZZzaZc. pew - = - , menyumh            sarang penyengat.",
+   "confidence": "low"
+  }
+ ]
+}

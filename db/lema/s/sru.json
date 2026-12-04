@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B211-0024",
+ "berkas": "s/sru.json",
+ "volume_id": "J2",
+ "section_id": "B211",
+ "headword_original": "sru",
+ "headword_verified": "sru",
+ "search_form": "sru",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 345, baris 13; unit 341-350; kutipan mentah: sru n seruan, undangan, pesan, pang-            ia bercerita; teungoh ji -, hana Visual check PDF halaman 345: lema \"sru\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سرو",
+ "halaman": {
+  "mulai": 345.0,
+  "selesai": 345.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sru n seruan, undangan, pesan, pang-            ia bercerita; teungoh ji -, hana",
+   "confidence": "low"
+  }
+ ]
+}

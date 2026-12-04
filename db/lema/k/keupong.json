@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B173-0053",
+ "berkas": "k/keupong.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "keupong",
+ "headword_verified": "keupong",
+ "search_form": "keupong",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 434, baris 15; kutipan mentah: keupong v mengepung, mengelili-         terkepak; keumang mew - , terke- J1 PDF layout verification (layout_exact_or_normalized); source page 434.",
+ "jawi": "کيوڤوڠ",
+ "halaman": {
+  "mulai": 434.0,
+  "selesai": 434.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "keupong v mengepung, mengelili-         terkepak; keumang mew - , terke-",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "id": "J2-RECON-M-0006",
+ "berkas": "m/mureh-imbuhan-dr-meuure-h.json",
+ "volume_id": "J2",
+ "section_id": "M",
+ "headword_original": "muréh (imbuhan dr meuure'h)",
+ "headword_verified": "muréh (imbuhan dr meuure'h)",
+ "search_form": "muréh (imbuhan dr meuure'h)",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Rekonsiliasi independen PDF J2, halaman 66; lema terbaca eksplisit pada layout PDF dan tidak ditemukan pada DB sebelum penambahan. Jawi transliterasi heuristik otomatis, bukan validasi ahli.",
+ "jawi": "موره",
+ "halaman": {
+  "mulai": "66",
+  "selesai": "66"
+ }
+}

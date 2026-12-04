@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B195-0023",
+ "berkas": "p/pr-et-pr-ot-pr-et-pr-eut.json",
+ "volume_id": "J2",
+ "section_id": "B195",
+ "headword_original": "pr'èt-pr'ot, pr'èt-pr'eut",
+ "headword_verified": "pr'èt-pr'ot, pr'èt-pr'eut",
+ "search_form": "pr'èt-pr'ot, pr'èt-pr'eut",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 185, baris 23; unit 181-190; kutipan mentah: pr'èt-pr'ot, pr'èt-pr'eut n bunyi ken-       lada, Ihee buleuen ka meusi- Visual check PDF halaman 185: lema \"pr'èt-pr'ot, pr'èt-pr'eut\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤرعيت-ڤرعوت, ڤرعيت-ڤرعيوت",
+ "halaman": {
+  "mulai": 185.0,
+  "selesai": 185.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pr'èt-pr'ot, pr'èt-pr'eut n bunyi ken-       lada, Ihee buleuen ka meusi-",
+   "confidence": "low"
+  }
+ ]
+}

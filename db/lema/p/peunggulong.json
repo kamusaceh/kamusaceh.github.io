@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B191-0049",
+ "berkas": "p/peunggulong.json",
+ "volume_id": "J2",
+ "section_id": "B191",
+ "headword_original": "peunggulóng",
+ "headword_verified": "peunggulóng",
+ "search_form": "peunggulóng",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 148, baris 28; unit 141-150; kutipan mentah: peunggulóng n penggulung, alat pe-         dpt terbang tinggi; keubai -, Visual check PDF halaman 148: lema \"peunggulóng\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤيوڠگولوڠ",
+ "halaman": {
+  "mulai": 148.0,
+  "selesai": 148.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "peunggulóng n penggulung, alat pe-         dpt terbang tinggi; keubai -,",
+   "confidence": "low"
+  }
+ ]
+}

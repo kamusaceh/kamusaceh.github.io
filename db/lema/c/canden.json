@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B130-0151",
+ "berkas": "c/canden.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "canden",
+ "headword_verified": "canden",
+ "search_form": "canden",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; Evidence: canden a cantik, jelita: puteh —,\n   putih jelita J1 PDF layout verification (layout_exact_or_normalized); source page 139.",
+ "jawi": "چاندين",
+ "halaman": {
+  "mulai": 139.0,
+  "selesai": 139.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "cantik, jelita",
+   "confidence": "medium"
+  }
+ ]
+}

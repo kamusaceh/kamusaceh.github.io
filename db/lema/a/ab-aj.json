@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-A-0008",
+ "berkas": "a/ab-aj.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "ab’aj",
+ "headword_verified": "ab’aj",
+ "search_form": "abaj",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Audit visual 500 dpi PDF25 mengonfirmasi lema tercetak ab’aj n, definisi rukun sembahyang; bentuk dipertahankan, search_form abaj hanya normalisasi pencarian. Sumber Drive 25.pdf MD5 6fbe6a2ee1f6748a84a3c909816cd12a.",
+ "jawi": "ابعاج",
+ "halaman": {
+  "mulai": "25",
+  "selesai": "25"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "rukun sembahyang",
+   "definition_verified": "rukun sembahyang",
+   "confidence": "high"
+  }
+ ]
+}

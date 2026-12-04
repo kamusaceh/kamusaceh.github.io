@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B176-0037",
+ "berkas": "l/luldn-duldn.json",
+ "volume_id": "J1",
+ "section_id": "B176",
+ "headword_original": "luldn, duldn",
+ "headword_verified": "luldn, duldn",
+ "search_form": "luldn, duldn",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 581, baris 21; kutipan mentah: luldn, duldn zz kepompong (ulat su-      ikan lumba lumba J1 PDF layout verification (layout_exact_or_normalized); source page 581.",
+ "jawi": "لولدن, دولدن",
+ "halaman": {
+  "mulai": 581.0,
+  "selesai": 581.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "luldn, duldn zz kepompong (ulat su-      ikan lumba lumba",
+   "confidence": "low"
+  }
+ ]
+}

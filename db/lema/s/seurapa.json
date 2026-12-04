@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B208-0036",
+ "berkas": "s/seurapa.json",
+ "volume_id": "J2",
+ "section_id": "B208",
+ "headword_original": "seurapa",
+ "headword_verified": "seurapa",
+ "search_form": "seurapa",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 316, baris 19; unit 311-320; kutipan mentah: seurapa, v srapa, menyerapah, men-         terutama untuk mengerjakan se- Visual check PDF halaman 316: lema \"seurapa\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيوراڤا",
+ "halaman": {
+  "mulai": 316.0,
+  "selesai": 316.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "seurapa, v srapa, menyerapah, men-         terutama untuk mengerjakan se-",
+   "confidence": "low"
+  }
+ ]
+}

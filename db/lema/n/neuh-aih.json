@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B184-0038",
+ "berkas": "n/neuh-aih.json",
+ "volume_id": "J2",
+ "section_id": "B184",
+ "headword_original": "neuh'aih",
+ "headword_verified": "neuh'aih",
+ "search_form": "neuh'aih",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 79, baris 39; unit 71-80; kutipan mentah: neuh'aih a naas, sial, celaka (bia-        neuraca, nuraca, noraca n neraca, Visual check PDF halaman 79: lema \"neuh'aih\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "نيوهعايه",
+ "halaman": {
+  "mulai": 79.0,
+  "selesai": 79.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "neuh'aih a naas, sial, celaka (bia-        neuraca, nuraca, noraca n neraca,",
+   "confidence": "low"
+  }
+ ]
+}

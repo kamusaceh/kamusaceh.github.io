@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B210-0024",
+ "berkas": "s/siram.json",
+ "volume_id": "J2",
+ "section_id": "B210",
+ "headword_original": "siram",
+ "headword_verified": "siram",
+ "search_form": "siram",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 334, baris 47; unit 331-340; kutipan mentah: siram v menyiram: meu -, bersiram,            berjalan, licin sekali, lalu saya ter- Visual check PDF halaman 334: lema \"siram\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيرام",
+ "halaman": {
+  "mulai": 334.0,
+  "selesai": 334.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "siram v menyiram: meu -, bersiram,            berjalan, licin sekali, lalu saya ter-",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B211-0046",
+ "berkas": "s/sugang.json",
+ "volume_id": "J2",
+ "section_id": "B211",
+ "headword_original": "sugang",
+ "headword_verified": "sugang",
+ "search_form": "sugang",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 348, baris 24; unit 341-350; kutipan mentah: sugang n halangan, hempangan, per- Visual check PDF halaman 348: lema \"sugang\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سوگاڠ",
+ "halaman": {
+  "mulai": 348.0,
+  "selesai": 348.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sugang n halangan, hempangan, per-",
+   "confidence": "low"
+  }
+ ]
+}

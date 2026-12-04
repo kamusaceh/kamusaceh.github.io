@@ -1,0 +1,34 @@
+{
+ "id": "J1-E-A-0386",
+ "berkas": "a/awai.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "awai",
+ "headword_verified": "awai",
+ "search_form": "awai",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Definisi awai disambung dari PDF 64; “ma-” + “lam” dibaca “malam”. J1 PDF layout verification (layout_exact_or_normalized); source page 63.",
+ "jawi": "اواي",
+ "halaman": {
+  "mulai": "63",
+  "selesai": "64"
+ },
+ "makna": [
+  {
+   "definition_raw": "awal, pertama, permulaan, tadinya, sebelumnya, asal mulanya, mulai: — phbn narit, permulaan cerita; soe nyang — trbk meuteumee peng, siapa yg pertama sampai, mendapat uang. — suboh, permulaan subuh; — malam, permulaan malam;; bak — phon, pd permulaannya; yoh — geukheun tan, dudoe geukheun na, mula-mula ia berkata tidak, kemudian ia mengatakan ada; — akhe, dr permulaan sampai akhirnya, semuanya; dum jipeugah — akhe, ia menceritakan semuanya. meu — —, bergegas-gegas; meung hana tameu ta keudoh, h'an ek tajak, jika Anda tidak bangun cepat-cepat, tidak akan dapat kita berjalan; peu —, mempercepat; dalam buet nyan hana soe jeuet peu —, dl hai itu tidak ada orang yg berani melakukan lebih dahulu —• ph3n",
+   "confidence": "medium",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0145",
+     "example_raw": "— phbn narit",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "true"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B172-0025",
+ "berkas": "j/jukhom.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "jukhom",
+ "headword_verified": "jukhom",
+ "search_form": "jukhom",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 376, baris 23; kutipan mentah: jukhom v menerkam: ji - li meu-            junjung anak kech ke atas, (tin- J1 PDF layout verification (layout_exact_or_normalized); source page 376.",
+ "jawi": "جوخوم",
+ "halaman": {
+  "mulai": 376.0,
+  "selesai": 376.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "jukhom v menerkam: ji - li meu-            junjung anak kech ke atas, (tin-",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

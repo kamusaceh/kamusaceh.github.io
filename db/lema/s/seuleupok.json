@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B207-0045",
+ "berkas": "s/seuleupok.json",
+ "volume_id": "J2",
+ "section_id": "B207",
+ "headword_original": "'seuleupok",
+ "headword_verified": "'seuleupok",
+ "search_form": "'seuleupok",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 305, baris 42; unit 301-310; kutipan mentah: 'seuleupok n teuleupôk, telepuk,               mut, kain pembalut; ija —, kain Visual check PDF halaman 305: lema \"'seuleupok\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "عسيوليوڤوک",
+ "halaman": {
+  "mulai": 305.0,
+  "selesai": 305.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "'seuleupok n teuleupôk, telepuk,               mut, kain pembalut; ija —, kain",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B173-0041",
+ "berkas": "k/keumuncak-keumucak.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "keumuncak, keumucak",
+ "headword_verified": "keumuncak, keumucak",
+ "search_form": "keumuncak, keumucak",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 429, baris 4; kutipan mentah: keumuncak, keumucak zz kemuncak,        dapat dijadikan obat utk menye- J1 PDF layout verification (layout_exact_or_normalized); source page 429.",
+ "jawi": "کيومونچاک, کيوموچاک",
+ "halaman": {
+  "mulai": 429.0,
+  "selesai": 429.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "keumuncak, keumucak zz kemuncak,        dapat dijadikan obat utk menye-",
+   "confidence": "low"
+  }
+ ]
+}

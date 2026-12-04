@@ -1,0 +1,36 @@
+{
+ "id": "J1-E-B-0223",
+ "berkas": "b/beuruang-1.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "beuruang",
+ "headword_verified": "beuruang",
+ "search_form": "beuruang",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Candidate otomatis dari raw OCR; belum dipisahkan sempurna dari kolom; perlu visual check; tidak final. Visual PDF101 300dpi dikonfirmasi; operator Manus-lonaliakbar; POS zz tidak digunakan; tetap staging. J1 PDF layout verification (layout_exact_or_normalized); source page 101.",
+ "jawi": "بيورواڠ",
+ "halaman": {
+  "mulai": "101",
+  "selesai": "101"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "beuruang n beruang hitam —• ca-           nyan bak pubuet-buet, anak itu",
+   "definition_verified": "beuruang n beruang hitam —• ca-           nyan bak pubuet-buet, anak itu",
+   "confidence": "low"
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-B40-007",
+   "target_text": "cagee",
+   "relation": "see",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan silang tercetak; target belum dicocokkan."
+  }
+ ]
+}

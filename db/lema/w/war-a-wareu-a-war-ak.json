@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B227-0024",
+ "berkas": "w/war-a-wareu-a-war-ak.json",
+ "volume_id": "J2",
+ "section_id": "B227",
+ "headword_original": "war'a, wareu'a, war'ak",
+ "headword_verified": "war'a, wareu'a, war'ak",
+ "search_form": "war'a, wareu'a, war'ak",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 509, baris 23; unit 501-510; kutipan mentah: war'a, wareu'a, war'ak a sangat Visual check PDF halaman 509: lema \"war'a, wareu'a, war'ak\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "وارعا, واريوعا, وارعاک",
+ "halaman": {
+  "mulai": 509.0,
+  "selesai": 509.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "war'a, wareu'a, war'ak a sangat",
+   "confidence": "low"
+  }
+ ]
+}

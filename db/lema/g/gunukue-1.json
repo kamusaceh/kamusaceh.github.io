@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B170-0062",
+ "berkas": "g/gunukue-1.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "gunukue",
+ "headword_verified": "gunukue",
+ "search_form": "gunukue",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 288, baris 31; kutipan mentah: gunukue ->- geunukue J1 PDF layout verification (layout_exact_or_normalized); source page 288.",
+ "jawi": "گونوکوي",
+ "halaman": {
+  "mulai": 288.0,
+  "selesai": 288.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "gunukue ->- geunukue",
+   "confidence": "low"
+  }
+ ]
+}

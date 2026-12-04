@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B185-0027",
+ "berkas": "n/ntuek.json",
+ "volume_id": "J2",
+ "section_id": "B185",
+ "headword_original": "ntuek",
+ "headword_verified": "ntuek",
+ "search_form": "ntuek",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 87, baris 2; unit 81-90; kutipan mentah: ntuek -> euntuek. Visual check PDF halaman 87: lema \"ntuek\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "نتويک",
+ "halaman": {
+  "mulai": 87.0,
+  "selesai": 87.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ntuek -> euntuek.",
+   "confidence": "low"
+  }
+ ]
+}

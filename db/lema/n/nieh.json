@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B185-0019",
+ "berkas": "n/nieh.json",
+ "volume_id": "J2",
+ "section_id": "B185",
+ "headword_original": "nieh",
+ "headword_verified": "nieh",
+ "search_form": "nieh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 84, baris 33; unit 81-90; kutipan mentah: nieh n Nias: ureueng -, orang Nias; Visual check PDF halaman 84: lema \"nieh\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "نييه",
+ "halaman": {
+  "mulai": 84.0,
+  "selesai": 84.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "nieh n Nias: ureueng -, orang Nias;",
+   "confidence": "low"
+  }
+ ]
+}

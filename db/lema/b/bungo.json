@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B130-0014",
+ "berkas": "b/bungo.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bungo",
+ "headword_verified": "bungo",
+ "search_form": "bungo",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; Evidence: bungo n bungur, sj pohon keras yg bunganya berwarna lembayung. J1 PDF layout verification (layout_exact_or_normalized); source page 130.",
+ "jawi": "بوڠو",
+ "halaman": {
+  "mulai": 130.0,
+  "selesai": 130.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "bungur, sj pohon keras yg bunganya berwarna lembayung.",
+   "confidence": "low"
+  }
+ ]
+}

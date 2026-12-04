@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B98-0111",
+ "berkas": "b/bibeueh-2.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bibeueh",
+ "headword_verified": "bibeueh",
+ "search_form": "bibeueh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bibeueh\n\n   telinga dsb: J1 PDF layout verification (layout_exact_or_normalized); source page 104.",
+ "jawi": "بيبيويه",
+ "halaman": {
+  "mulai": 104.0,
+  "selesai": 104.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "telinga dsb: // - glunyueng mee, mengadakan diskusi; pw- bicah, memecah-belah sesuatu atau seseorang r* beukah, blah, banco, picet, plah lon 'oh sakkt, ia menjewer teli- nga saya hingga sakit; mw-, dl keadaan berputar; teu—, terpu- tar, terpintal, dsb; beunibeue, pemutaran _ atau hasil pemutaran, alat utk melakukan pekerjaan itu —• jaloe, paku, puta, sre'ng, weng",
+   "confidence": "low"
+  }
+ ]
+}

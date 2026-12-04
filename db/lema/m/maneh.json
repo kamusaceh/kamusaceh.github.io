@@ -1,0 +1,27 @@
+{
+ "id": "J2-E-B178-0060",
+ "berkas": "m/maneh.json",
+ "volume_id": "J2",
+ "section_id": "B178",
+ "headword_original": "maneh",
+ "headword_verified": "maneh",
+ "search_form": "maneh",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 19, baris 4; batch evaluasi 10 halaman; kutipan mentah: maneh a manis, (ki) peramah, can tik:        pandai sekali membuat seseorang Visual check PDF halaman 19: lema \"maneh\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "مانيه",
+ "halaman": {
+  "mulai": 19.0,
+  "selesai": 19.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "maneh a manis, (ki) peramah, can tik:        pandai sekali membuat seseorang",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B173-0008",
+ "berkas": "k/keukang.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "keukang",
+ "headword_verified": "keukang",
+ "search_form": "keukang",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 422, baris 30; kutipan mentah: keukang zz kekang utk kuda, kendali,        tuleueng-, tulang tongkeng; ujong J1 PDF layout verification (layout_exact_or_normalized); source page 422.",
+ "jawi": "کيوکاڠ",
+ "halaman": {
+  "mulai": 422.0,
+  "selesai": 422.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "keukang zz kekang utk kuda, kendali,        tuleueng-, tulang tongkeng; ujong",
+   "confidence": "low"
+  }
+ ]
+}

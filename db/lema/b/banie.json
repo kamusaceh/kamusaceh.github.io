@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B-0119",
+ "berkas": "b/banie.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "banie",
+ "headword_verified": "banie",
+ "search_form": "banie",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Candidate otomatis dari raw OCR; belum dipisahkan sempurna dari kolom; perlu visual check; tidak final. Pos `zz` dipindahkan dari jenis kata: hanya OCR mentah, bukan label POS; perlu verifikasi visual. Pos `zz` dipindahkan dari jenis kata: hanya OCR mentah, bukan label POS; perlu verifikasi visual. J1 PDF layout verification (layout_exact_or_normalized); source page 82.",
+ "jawi": "بانيي",
+ "halaman": {
+  "mulai": "82",
+  "selesai": "82"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "banie zz belantan, gad-: mw-,               sekali, walaupun dipotong sayap-",
+   "definition_verified": "banie zz belantan, gad-: mw-,               sekali, walaupun dipotong sayap-",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B227-0020",
+ "berkas": "w/wallah.json",
+ "volume_id": "J2",
+ "section_id": "B227",
+ "headword_original": "wallah",
+ "headword_verified": "wallah",
+ "search_form": "wallah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 508, baris 39; unit 501-510; kutipan mentah: wallah -> wallahi Visual check PDF halaman 508: lema \"wallah\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "واللاه",
+ "halaman": {
+  "mulai": 508.0,
+  "selesai": 508.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "wallah -> wallahi",
+   "confidence": "low"
+  }
+ ]
+}

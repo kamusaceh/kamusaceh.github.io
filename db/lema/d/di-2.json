@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0318",
+ "berkas": "d/di-2.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "di",
+ "headword_verified": "di",
+ "search_form": "di",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: di sejak ... sampai, dr: gobnyan ka geuwoe - Pulo Pinang, ia sudah kembali dr Pulau Pinang J1 PDF layout verification (layout_exact_or_normalized); source page 193.",
+ "jawi": "دي",
+ "halaman": {
+  "mulai": "193",
+  "selesai": "193"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sejak ... sampai, dr: gobnyan ka geuwoe - Pulo Pinang, ia sudah kembali dr Pulau Pinang; - sinoe, dr sini; -Aceh kon troih uPidie, sejak di Aceh sampai ke Pidie; - phbn kon, dr semula; - cwf zcozz, sedari kecil; srot - ateueh, jatuh dr atas; - bak gata, berasal dr Anda; teubiet - dalam rumoh, keluar dr rumah",
+   "confidence": "low"
+  }
+ ]
+}

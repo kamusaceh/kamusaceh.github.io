@@ -1,0 +1,44 @@
+{
+ "id": "J1-E-A-0138",
+ "berkas": "a/ak-uek.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "ak-uek",
+ "headword_verified": "ak-uek",
+ "search_form": "akuek",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 38.",
+ "jawi": "اک-ويک",
+ "halaman": {
+  "mulai": "38",
+  "selesai": "38"
+ },
+ "makna": [
+  {
+   "definition_raw": "bunyi suara orang muntah",
+   "confidence": "high",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0065",
+     "example_raw": "lon deu -, soe saleh muntah di rumoh nyan!",
+     "translation_raw": "Saya dengar suara orang muntah, di rumah itu?",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    }
+   ]
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P038-003",
+   "target_text": "leuak-leuuek",
+   "relation": "see",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 38; target belum dicocokkan."
+  }
+ ]
+}

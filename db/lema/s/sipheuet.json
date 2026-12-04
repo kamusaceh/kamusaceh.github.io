@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B210-0016",
+ "berkas": "s/sipheuet.json",
+ "volume_id": "J2",
+ "section_id": "B210",
+ "headword_original": "sipheuet",
+ "headword_verified": "sipheuet",
+ "search_form": "sipheuet",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 334, baris 8; unit 331-340; kutipan mentah: sipheuet n siphah (dl hik) sifat, ke-     sirang a serang, renggang (ump mata Visual check PDF halaman 334: lema \"sipheuet\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيفيويت",
+ "halaman": {
+  "mulai": 334.0,
+  "selesai": 334.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sipheuet n siphah (dl hik) sifat, ke-     sirang a serang, renggang (ump mata",
+   "confidence": "low"
+  }
+ ]
+}

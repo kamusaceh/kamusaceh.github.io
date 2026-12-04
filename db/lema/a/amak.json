@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-A-0188",
+ "berkas": "a/amak.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "amak",
+ "headword_verified": "amak",
+ "search_form": "amak",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 43.",
+ "jawi": "اماک",
+ "halaman": {
+  "mulai": "43",
+  "selesai": "43"
+ },
+ "makna": [
+  {
+   "definition_raw": "alat untuk mencedok sesuatu (diperbuat dr upih pinang atau nibung): —, bubée, lhéé ngon gampet, cedok, bubu, dan keranjang ikan; — ayôn, terlalu banyak sehingga mubazir; jipeuget peunajôh ji — ayôn, jipeurugoe teupông mantong ngon minyeuk, teuma jiboih, ia membuat kue dl jumlah yg sangat banyak, hanya memboroskan tepung dan minyak saja, kemudian, ia membuangnya. — ayôn, teureubeh bui trôn, gegabah spt babi yang menuruni tebing yg curam; meu —, mempunyai cedok atau berbercedok; ho takeumeung jak meu — —, pat takeumeung seumeuset? Hendak ke mana Anda membawa cedok-cedok, di mana Anda hendak mengerikan paya? ie di rumoh meu — — ayôn saré! air di rumah berlimpah-limpah banyaknya sehingga mubazir",
+   "confidence": "medium"
+  }
+ ]
+}

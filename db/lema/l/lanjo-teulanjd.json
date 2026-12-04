@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B175-0014",
+ "berkas": "l/lanjo-teulanjd.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "lanjo, teulanjd",
+ "headword_verified": "lanjo, teulanjd",
+ "search_form": "lanjo, teulanjd",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 524, baris 14; kutipan mentah: lanjo, teulanjd a terlanjur: Zca few -         titlansahit, mate ma fin ubit-ubit; J1 PDF layout verification (layout_exact_or_normalized); source page 524.",
+ "jawi": "لانجو, تيولانجد",
+ "halaman": {
+  "mulai": 524.0,
+  "selesai": 524.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lanjo, teulanjd a terlanjur: Zca few -         titlansahit, mate ma fin ubit-ubit;",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

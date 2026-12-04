@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B170-0143",
+ "berkas": "h/himpon.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "himpon",
+ "headword_verified": "himpon",
+ "search_form": "himpon",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 314, baris 28; kutipan mentah: himpon v himpun, kumpul: Iheueh              h'an teu - , tidak terhingga, tidak J1 PDF layout verification (layout_exact_or_normalized); source page 314.",
+ "jawi": "هيمڤون",
+ "halaman": {
+  "mulai": 314.0,
+  "selesai": 314.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "himpon v himpun, kumpul: Iheueh              h'an teu - , tidak terhingga, tidak",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

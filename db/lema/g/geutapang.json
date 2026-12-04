@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B169-0160",
+ "berkas": "g/geutapang.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "geutapang",
+ "headword_verified": "geutapang",
+ "search_form": "geutapang",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 261, baris 4; kutipan mentah: geutapang ->- keutapang J1 PDF layout verification (layout_exact_or_normalized); source page 261.",
+ "jawi": "گيوتاڤاڠ",
+ "halaman": {
+  "mulai": 261.0,
+  "selesai": 261.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "geutapang ->- keutapang",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B211-0028",
+ "berkas": "s/srui.json",
+ "volume_id": "J2",
+ "section_id": "B211",
+ "headword_original": "srui",
+ "headword_verified": "srui",
+ "search_form": "srui",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 345, baris 36; unit 341-350; kutipan mentah: srui, a rhui meremang, berdiri tegak, Visual check PDF halaman 345: lema \"srui\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سروي",
+ "halaman": {
+  "mulai": 345.0,
+  "selesai": 345.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "srui, a rhui meremang, berdiri tegak,",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B228-0001",
+ "berkas": "w/watee-waktee.json",
+ "volume_id": "J2",
+ "section_id": "B228",
+ "headword_original": "watèe, waktèe",
+ "headword_verified": "watèe, waktèe",
+ "search_form": "watèe, waktèe",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 511, baris 9; unit 511-520; kutipan mentah: watèe, waktèe n waktu, masa, ke-          bek tapu -, Jangan Anda mem- Visual check PDF halaman 511: lema \"watèe, waktèe\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "واتيي, واکتيي",
+ "halaman": {
+  "mulai": 511.0,
+  "selesai": 511.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "watèe, waktèe n waktu, masa, ke-          bek tapu -, Jangan Anda mem-",
+   "confidence": "low"
+  }
+ ]
+}

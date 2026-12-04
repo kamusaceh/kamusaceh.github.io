@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B130-0143",
+ "berkas": "a/aim-peu-na-c-mpeuna-ceumpana.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "aim peu na, c^mpeuna, ceumpana",
+ "headword_verified": "aim peu na, c^mpeuna, ceumpana",
+ "search_form": "aim peu na c mpeuna ceumpana",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: aim peu na, c^mpeuna, ceumpana zz\n   jempana, tandu, usungan kebesar-\n   an: ka jiteubiet u lua taman, ji'ek\n   ydh nyan ateueh -, ia keluar dr\n   taman, lalu naik ke dl usungan\n   kebesaran J1 PDF layout verification (layout_exact_or_normalized); source page 139.",
+ "jawi": "ايم ڤيو نا, چ^مڤيونا, چيومڤانا",
+ "halaman": {
+  "mulai": 139.0,
+  "selesai": 139.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "jempana, tandu, usungan kebesaran",
+   "confidence": "low"
+  }
+ ]
+}

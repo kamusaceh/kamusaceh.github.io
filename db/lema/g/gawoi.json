@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B169-0094",
+ "berkas": "g/gawoi.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "gawoi",
+ "headword_verified": "gawoi",
+ "search_form": "gawoi",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 246, baris 14; kutipan mentah: gawoi a kacauhalau: - zzzawoz (dl J1 PDF layout verification (layout_exact_or_normalized); source page 246.",
+ "jawi": "گاووي",
+ "halaman": {
+  "mulai": 246.0,
+  "selesai": 246.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "gawoi a kacauhalau: - zzzawoz (dl",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

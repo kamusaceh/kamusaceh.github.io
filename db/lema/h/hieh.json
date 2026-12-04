@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B170-0138",
+ "berkas": "h/hieh.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "hieh",
+ "headword_verified": "hieh",
+ "search_form": "hieh",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 313, baris 3; kutipan mentah: hieh v menghias, memperindah: ikji           du J1 PDF layout verification (layout_exact_or_normalized); source page 313.",
+ "jawi": "هييه",
+ "halaman": {
+  "mulai": 313.0,
+  "selesai": 313.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "hieh v menghias, memperindah: ikji           du",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

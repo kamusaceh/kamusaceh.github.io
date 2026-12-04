@@ -1,0 +1,41 @@
+{
+ "id": "J1-E-A-0355",
+ "berkas": "a/asee.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "asee",
+ "headword_verified": "asee",
+ "search_form": "asee",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 60.",
+ "jawi": "اسيي",
+ "halaman": {
+  "mulai": "60",
+  "selesai": "60"
+ },
+ "makna": [
+  {
+   "definition_raw": "anjing; uteuen, anjing hutan; rusa, anjing berburu; poh mangoih, anjing utk berburu musang kesturi; gampong, anjing kampung (makian pd orang yg bergelandangan di dl kampung); peu-seutet iku asee, membuntuti ekor anjing (dikatakan kpd yang mengikuti hawa nafsunya); azzgen boh asee, angin yg berputar-putar; meu-, memelihara anjing; peu-, menyebutkan kpd seseorang atau bersikap spt anjing, merendahkan diri; hana guna tapeu- droeteuh bak jih, neung bu saboh pruet barangapat meuteunee, tidak ada gunanya bersikap spt anjing atau merendahkan diri kpdnya, seperut nasi dapat diperoleh di mana-mana.",
+   "confidence": "medium"
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P060-005",
+   "target_text": "angen",
+   "relation": "see_also",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 60; target belum dicocokkan."
+  },
+  {
+   "reference_id": "J1-REF-P060-006",
+   "target_text": "beusee",
+   "relation": "see_also",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 60; target belum dicocokkan."
+  }
+ ]
+}

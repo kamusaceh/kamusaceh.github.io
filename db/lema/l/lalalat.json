@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B174-0142",
+ "berkas": "l/lalalat.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "lalalat",
+ "headword_verified": "lalalat",
+ "search_form": "lalalat",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 513, baris 26; kutipan mentah: lalalat a dalalat, sesat (hik); ZcapZze - ,       nyan jih h'an torn - , Dl hai itu J1 PDF layout verification (layout_exact_or_normalized); source page 513.",
+ "jawi": "لالالات",
+ "halaman": {
+  "mulai": 513.0,
+  "selesai": 513.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lalalat a dalalat, sesat (hik); ZcapZze - ,       nyan jih h'an torn - , Dl hai itu",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

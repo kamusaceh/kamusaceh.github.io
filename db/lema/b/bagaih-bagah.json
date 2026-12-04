@@ -1,0 +1,113 @@
+{
+ "id": "J1-E-B-0035",
+ "berkas": "b/bagaih-bagah.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bagaih, bagah",
+ "headword_verified": "bagaih, bagah",
+ "search_form": "bagaih",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kedua bentuk headword tercetak; bagah dicatat juga dalam tabel variants. Tanda pemenggalan Per-cepatlah dipertahankan. J1 PDF layout verification (layout_exact_or_normalized); source page 70.",
+ "jawi": "باگايه, باگاه",
+ "halaman": {
+  "mulai": "70",
+  "selesai": "70"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lekas, segera, cepat, kencang, kuat",
+   "confidence": "high",
+   "contoh": [
+    {
+     "example_id": "J1-EX-B-0064",
+     "example_raw": "angèn —",
+     "translation_raw": "angin kencang",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0065",
+     "example_raw": "jak —",
+     "translation_raw": "berjalan cepat",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0066",
+     "example_raw": "mu — —",
+     "translation_raw": "bergegas-gegas",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0067",
+     "example_raw": "pu —",
+     "translation_raw": "mempercepat",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0068",
+     "example_raw": "tapu — kajak",
+     "translation_raw": "Per-cepatlah jalan Anda.",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    }
+   ]
+  }
+ ],
+ "varian": [
+  {
+   "variant_id": "J1-VAR-B-0001",
+   "variant_original": "bagah",
+   "variant_type": "orthographic_variant",
+   "confidence": "high"
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P070-016",
+   "target_text": "baca",
+   "relation": "see_also",
+   "resolution_status": "unresolved_target",
+   "notes": "Source reference preserved from scan; target not yet matched to a verified entry."
+  },
+  {
+   "reference_id": "J1-REF-P070-017",
+   "target_text": "laju",
+   "relation": "see_also",
+   "resolution_status": "unresolved_target",
+   "notes": "Source reference preserved from scan; target not yet matched to a verified entry."
+  },
+  {
+   "reference_id": "J1-REF-P070-018",
+   "target_text": "pantaih",
+   "relation": "see_also",
+   "resolution_status": "unresolved_target",
+   "notes": "Source reference preserved from scan; target not yet matched to a verified entry."
+  },
+  {
+   "reference_id": "J1-REF-P070-019",
+   "target_text": "reujang",
+   "relation": "see_also",
+   "resolution_status": "unresolved_target",
+   "notes": "Source reference preserved from scan; target not yet matched to a verified entry."
+  },
+  {
+   "reference_id": "J1-REF-P070-020",
+   "target_text": "sigra",
+   "relation": "see_also",
+   "resolution_status": "unresolved_target",
+   "notes": "Source reference preserved from scan; target not yet matched to a verified entry."
+  }
+ ]
+}

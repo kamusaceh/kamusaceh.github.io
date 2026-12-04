@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B182-0053",
+ "berkas": "m/mubalarah.json",
+ "volume_id": "J2",
+ "section_id": "B182",
+ "headword_original": "mubalarah",
+ "headword_verified": "mubalarah",
+ "search_form": "mubalarah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 59, baris 8; unit 51-60; kutipan mentah: mubalarah a berlebih-lebihan, me- Visual check PDF halaman 59: lema \"mubalarah\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "موبالاراه",
+ "halaman": {
+  "mulai": 59.0,
+  "selesai": 59.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "mubalarah a berlebih-lebihan, me-",
+   "confidence": "low"
+  }
+ ]
+}

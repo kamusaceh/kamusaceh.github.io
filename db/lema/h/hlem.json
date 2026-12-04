@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B170-0140",
+ "berkas": "h/hlem.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "hlem",
+ "headword_verified": "hlem",
+ "search_form": "hlem",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 313, baris 19; kutipan mentah: hlem zz teka-teki: bak fin na saboh—         mew —, mempunyai hikayat, J1 PDF layout verification (layout_exact_or_normalized); source page 313.",
+ "jawi": "هليم",
+ "halaman": {
+  "mulai": 313.0,
+  "selesai": 313.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "hlem zz teka-teki: bak fin na saboh—         mew —, mempunyai hikayat,",
+   "confidence": "low"
+  }
+ ]
+}

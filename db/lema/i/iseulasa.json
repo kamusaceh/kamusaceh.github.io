@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B207-0036",
+ "berkas": "i/iseulasa.json",
+ "volume_id": "J2",
+ "section_id": "B207",
+ "headword_original": "Iseulasa",
+ "headword_verified": "Iseulasa",
+ "search_form": "iseulasa",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 304, baris 37; unit 301-310; kutipan mentah: Iseulasa n, silasa, selasar, sj beranda    muda untukku, meu -, melaku- Visual check PDF halaman 304: lema \"Iseulasa\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "يسيولاسا",
+ "halaman": {
+  "mulai": 304.0,
+  "selesai": 304.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "Iseulasa n, silasa, selasar, sj beranda    muda untukku, meu -, melaku-",
+   "confidence": "low"
+  }
+ ]
+}

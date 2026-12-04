@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B173-0157",
+ "berkas": "k/klabee.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "klabee",
+ "headword_verified": "klabee",
+ "search_form": "klabee",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 460, baris 24; kutipan mentah: klabee -> keulabee J1 PDF layout verification (layout_exact_or_normalized); source page 460.",
+ "jawi": "کلابيي",
+ "halaman": {
+  "mulai": 460.0,
+  "selesai": 460.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "klabee -> keulabee",
+   "confidence": "low"
+  }
+ ]
+}

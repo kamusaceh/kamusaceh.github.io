@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B150-0135",
+ "berkas": "c/cib-cib-crib-crib.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cib-cib, crib-crib",
+ "headword_verified": "cib-cib, crib-crib",
+ "search_form": "cib-cib crib-crib",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cib-cib, crib-crib n timan bunyi anak ayam atau anak burung pemakan padi J1 PDF layout verification (layout_exact_or_normalized); source page 158.",
+ "jawi": "چيب-چيب, چريب-چريب",
+ "halaman": {
+  "mulai": 158.0,
+  "selesai": 158.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "timan bunyi anak ayam atau anak burung pemakan padi",
+   "confidence": "low"
+  }
+ ]
+}

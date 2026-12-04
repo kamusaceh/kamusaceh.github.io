@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B201-0011",
+ "berkas": "r/reuno.json",
+ "volume_id": "J2",
+ "section_id": "B201",
+ "headword_original": "reuno",
+ "headword_verified": "reuno",
+ "search_form": "reuno",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 243, baris 22; unit 241-250; kutipan mentah: reuno —> raunue Visual check PDF halaman 243: lema \"reuno\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ريونو",
+ "halaman": {
+  "mulai": 243.0,
+  "selesai": 243.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "reuno —> raunue",
+   "confidence": "low"
+  }
+ ]
+}

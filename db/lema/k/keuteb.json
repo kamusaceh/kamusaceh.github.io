@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B173-0085",
+ "berkas": "k/keuteb.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "keuteb",
+ "headword_verified": "keuteb",
+ "search_form": "keuteb",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 441, baris 16; kutipan mentah: keuteb zz bunyi orang mengetik jari-        teungeut, Tidak terdengar apa- J1 PDF layout verification (layout_exact_or_normalized); source page 441.",
+ "jawi": "کيوتيب",
+ "halaman": {
+  "mulai": 441.0,
+  "selesai": 441.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "keuteb zz bunyi orang mengetik jari-        teungeut, Tidak terdengar apa-",
+   "confidence": "low"
+  }
+ ]
+}

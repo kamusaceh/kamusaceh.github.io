@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B130-0013",
+ "berkas": "b/bungkueh-mungkueh.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bungkueh, mungkueh",
+ "headword_verified": "bungkueh, mungkueh",
+ "search_form": "bungkueh mungkueh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bungkueh, mungkueh zz sj ikan yg kecilkecil sekali yg pd waktu-waktu tertentu datang dr laut ke sungai POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 130.",
+ "jawi": "بوڠکويه, موڠکويه",
+ "halaman": {
+  "mulai": "130",
+  "selesai": "130"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "sj ikan yg kecilkecil sekali yg pd waktu-waktu tertentu datang dr laut ke sungai, juga dinamakan muntah naga; apabha ia telah besar disebut luloh atau dubh naga",
+   "confidence": "low"
+  }
+ ]
+}

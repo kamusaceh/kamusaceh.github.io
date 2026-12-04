@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B223-0001",
+ "berkas": "t/tunggeng.json",
+ "volume_id": "J2",
+ "section_id": "B223",
+ "headword_original": "tunggeng",
+ "headword_verified": "tunggeng",
+ "search_form": "tunggeng",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 461, baris 9; unit 461-470; kutipan mentah: tunggeng v menunggingkan, memi-              panji (dl hik) Visual check PDF halaman 461: lema \"tunggeng\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "توڠگيڠ",
+ "halaman": {
+  "mulai": 461.0,
+  "selesai": 461.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tunggeng v menunggingkan, memi-              panji (dl hik)",
+   "confidence": "low"
+  }
+ ]
+}

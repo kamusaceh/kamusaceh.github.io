@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B173-0136",
+ "berkas": "k/kilib.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "kilib",
+ "headword_verified": "kilib",
+ "search_form": "kilib",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 454, baris 28; kutipan mentah: kilib a setengah tertutup (ump ke-         nilok, Orang itu dustanya banyak. J1 PDF layout verification (layout_exact_or_normalized); source page 454.",
+ "jawi": "کيليب",
+ "halaman": {
+  "mulai": 454.0,
+  "selesai": 454.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kilib a setengah tertutup (ump ke-         nilok, Orang itu dustanya banyak.",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

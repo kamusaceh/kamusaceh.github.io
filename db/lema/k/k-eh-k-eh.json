@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B172-0151",
+ "berkas": "k/k-eh-k-eh.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "k'eh-k'eh",
+ "headword_verified": "k'eh-k'eh",
+ "search_form": "k'eh-k'eh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 413, baris 18; kutipan mentah: k'eh-k'eh zz suara batuk kering:         jangan mengacau-balaukan surat- J1 PDF layout verification (layout_exact_or_normalized); source page 413.",
+ "jawi": "کعيه-کعيه",
+ "halaman": {
+  "mulai": 413.0,
+  "selesai": 413.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "k'eh-k'eh zz suara batuk kering:         jangan mengacau-balaukan surat-",
+   "confidence": "low"
+  }
+ ]
+}

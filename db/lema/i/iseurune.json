@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B208-0058",
+ "berkas": "i/iseurune.json",
+ "volume_id": "J2",
+ "section_id": "B208",
+ "headword_original": "Iseurune",
+ "headword_verified": "Iseurune",
+ "search_form": "iseurune",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 319, baris 37; unit 311-320; kutipan mentah: Iseurune n srune serunai atau seru-           nyang ka tabrik bèk tateusai le, Visual check PDF halaman 319: lema \"Iseurune\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "يسيوروني",
+ "halaman": {
+  "mulai": 319.0,
+  "selesai": 319.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "Iseurune n srune serunai atau seru-           nyang ka tabrik bèk tateusai le,",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B-0271",
+ "berkas": "b/bida-1.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bida",
+ "headword_verified": "bida",
+ "search_form": "bida",
+ "confidence": "low",
+ "status": "duplicate",
+ "needs_visual_check": "TRUE",
+ "notes": "Duplikat insert batch RUN-B-20261203-002; kanonik: J1-E-B98-0117/0118; operator Manus-lonaliakbar.",
+ "jawi": "بيدا",
+ "halaman": {
+  "mulai": "105",
+  "selesai": "105"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "perbedaan, beda, selisih, kelainan, berbeda: nyoe ngon jeh that, ini berbeda sekali dng itu; mu-, memiliki daya utk membedakan sesuatu; pu-, membedakan.",
+   "definition_verified": "perbedaan, beda, selisih, kelainan, berbeda: nyoe ngon jeh that, ini berbeda sekali dng itu; mu-, memiliki daya utk membedakan sesuatu; pu-, membedakan.",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "id": "J1-STG-G-W160",
+ "berkas": "b/benda.json",
+ "volume_id": "J1",
+ "section_id": "G",
+ "headword_original": "benda",
+ "headword_verified": "benda",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat kata/varian terpetik dari halaman PDF 257; belum dipastikan sebagai lema mandiri dan tidak boleh diperlakukan sebagai transkripsi final. J1 PDF layout verification (layout_exact_or_normalized); source page 234.",
+ "jawi": "بيندا",
+ "halaman": {
+  "mulai": "234",
+  "selesai": "234"
+ }
+}

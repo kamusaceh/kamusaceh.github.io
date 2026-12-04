@@ -1,0 +1,35 @@
+{
+ "id": "J1-E-B98-0072",
+ "berkas": "b/beuteng.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "beuteng",
+ "headword_verified": "beuteng",
+ "search_form": "beuteng",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: beuteng a gembung perut, masuk angin, akan keluar (tt buah padi) Visual PDF101 300dpi dikonfirmasi; operator Manus-lonaliakbar; POS zz tidak digunakan; tetap staging. J1 PDF layout verification (layout_exact_or_normalized); source page 101.",
+ "jawi": "بيوتيڠ",
+ "halaman": {
+  "mulai": "101",
+  "selesai": "101"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "gembung perut, masuk angin, akan keluar (tt buah padi), akan naik (tt air)",
+   "confidence": "low"
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-B41-002",
+   "target_text": "seungkoh",
+   "relation": "see",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan silang tercetak; target belum dicocokkan."
+  }
+ ]
+}

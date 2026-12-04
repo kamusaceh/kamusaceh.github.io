@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B216-0015",
+ "berkas": "b/bertombol.json",
+ "volume_id": "J2",
+ "section_id": "B216",
+ "headword_original": "bertombol",
+ "headword_verified": "bertombol",
+ "search_form": "bertombol",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 397, baris 25; unit 391-400; kutipan mentah: bertombol       -> abin, dèk mik,            tek-tek (di bahasa anak-anak- itek Visual check PDF halaman 397: lema \"bertombol\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "بيرتومبول",
+ "halaman": {
+  "mulai": 397.0,
+  "selesai": 397.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "bertombol       -> abin, dèk mik,            tek-tek (di bahasa anak-anak- itek",
+   "confidence": "low"
+  }
+ ]
+}

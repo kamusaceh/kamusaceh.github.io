@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B179-0041",
+ "berkas": "m/meela.json",
+ "volume_id": "J2",
+ "section_id": "B179",
+ "headword_original": "meela",
+ "headword_verified": "meela",
+ "search_form": "meela",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 30, baris 26; unit 21-30; kutipan mentah: meela -> mola Visual check PDF halaman 30: lema \"meela\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "مييلا",
+ "halaman": {
+  "mulai": 30.0,
+  "selesai": 30.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "meela -> mola",
+   "confidence": "low"
+  }
+ ]
+}

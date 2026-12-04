@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B191-0020",
+ "berkas": "p/peuluntong.json",
+ "volume_id": "J2",
+ "section_id": "B191",
+ "headword_original": "peuluntong",
+ "headword_verified": "peuluntong",
+ "search_form": "peuluntong",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 145, baris 4; unit 141-150; kutipan mentah: peuluntong -> puntong. Visual check PDF halaman 145: lema \"peuluntong\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤيولونتوڠ",
+ "halaman": {
+  "mulai": 145.0,
+  "selesai": 145.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "peuluntong -> puntong.",
+   "confidence": "low"
+  }
+ ]
+}

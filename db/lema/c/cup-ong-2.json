@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B223-0016",
+ "berkas": "c/cup-ong-2.json",
+ "volume_id": "J2",
+ "section_id": "B223",
+ "headword_original": "cup'ong",
+ "headword_verified": "cup'ong",
+ "search_form": "cup'ong",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 465, baris 20; unit 461-470; kutipan mentah: cup'ong n cuping telinga, pial Visual check PDF halaman 465: lema \"cup'ong\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "چوڤعوڠ",
+ "halaman": {
+  "mulai": 465.0,
+  "selesai": 465.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "cup'ong n cuping telinga, pial",
+   "confidence": "low"
+  }
+ ]
+}

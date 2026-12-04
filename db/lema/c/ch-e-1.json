@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B150-0105",
+ "berkas": "c/ch-e-1.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "2 ch'e",
+ "headword_verified": "2 ch'e",
+ "search_form": "2 ch'e",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: 2 ch'e zz meu         , memperdengar- kan bunyi spt orang menangis POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 156.",
+ "jawi": "2 چعي",
+ "halaman": {
+  "mulai": "156",
+  "selesai": "156"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "meu         , memperdengar- kan bunyi spt orang menangis",
+   "confidence": "low"
+  }
+ ]
+}

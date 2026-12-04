@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B186-0018",
+ "berkas": "o/ong-ong-ong-2.json",
+ "volume_id": "J2",
+ "section_id": "B186",
+ "headword_original": "ông, ông-ông",
+ "headword_verified": "ông, ông-ông",
+ "search_form": "ông, ông-ông",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 97, baris 12; unit 91-100; kutipan mentah: ông, ông-ông n teriakan binatang- Visual check PDF halaman 97: lema \"ông, ông-ông\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "وڠ, وڠ-وڠ",
+ "halaman": {
+  "mulai": 97.0,
+  "selesai": 97.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ông, ông-ông n teriakan binatang-",
+   "confidence": "low"
+  }
+ ]
+}

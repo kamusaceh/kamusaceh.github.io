@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-A-0299",
+ "berkas": "a/arab-arab.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "arab, 'arab",
+ "headword_verified": "arab, 'arab",
+ "search_form": "arab",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 55.",
+ "jawi": "اراب, عاراب",
+ "halaman": {
+  "mulai": "55",
+  "selesai": "55"
+ },
+ "makna": [
+  {
+   "definition_raw": "arab: nanggroe-, negeri Arab; ureueng-, orang Arab; meu-, menyerupai Arab; gobnyan rupa meu-, wajahnya menyerupai orang Arab, peu-, bersikap spt orang Arab",
+   "confidence": "medium"
+  }
+ ]
+}

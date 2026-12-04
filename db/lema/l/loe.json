@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B176-0012",
+ "berkas": "l/loe.json",
+ "volume_id": "J1",
+ "section_id": "B176",
+ "headword_original": "1loe",
+ "headword_verified": "1loe",
+ "search_form": "1loe",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 575, baris 16; kutipan mentah: 1loe a majal, sangat tumpul: sikin          loih a gundul, tidak berambut, J1 PDF layout verification (layout_exact_or_normalized); source page 575.",
+ "jawi": "1لوي",
+ "halaman": {
+  "mulai": 575.0,
+  "selesai": 575.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "1loe a majal, sangat tumpul: sikin          loih a gundul, tidak berambut,",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

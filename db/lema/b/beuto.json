@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B-0266",
+ "berkas": "b/beuto.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "beuto",
+ "headword_verified": "beuto",
+ "search_form": "beuto",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Visual PDF101 300dpi dikonfirmasi; operator Manus-lonaliakbar; tetap staging. J1 PDF layout verification (layout_exact_or_normalized); source page 101.",
+ "jawi": "بيوتو",
+ "halaman": {
+  "mulai": "101",
+  "selesai": "101"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "jenis rotan; awé-, rotan besar",
+   "definition_verified": "jenis rotan; awé-, rotan besar",
+   "confidence": "high"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B212-0020",
+ "berkas": "s/sundek.json",
+ "volume_id": "J2",
+ "section_id": "B212",
+ "headword_original": "sundèk",
+ "headword_verified": "sundèk",
+ "search_form": "sundèk",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 354, baris 19; unit 351-360; kutipan mentah: sundèk v merintangi, (ump dng ber-             berduri sebuah di atas bhernya Visual check PDF halaman 354: lema \"sundèk\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سونديک",
+ "halaman": {
+  "mulai": 354.0,
+  "selesai": 354.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sundèk v merintangi, (ump dng ber-             berduri sebuah di atas bhernya",
+   "confidence": "low"
+  }
+ ]
+}

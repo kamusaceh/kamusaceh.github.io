@@ -1,0 +1,28 @@
+{
+ "id": "J1-E-A-0033",
+ "berkas": "a/acu-2.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "2. acu",
+ "headword_verified": "2. acu",
+ "search_form": "acu",
+ "homonym_no": "2",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 27.",
+ "jawi": "2. اچو",
+ "halaman": {
+  "mulai": "27",
+  "selesai": "27"
+ },
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P027-011",
+   "target_text": "acuan",
+   "relation": "redirect",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 27; target belum dicocokkan."
+  }
+ ]
+}

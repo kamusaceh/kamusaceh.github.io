@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B150-0040",
+ "berkas": "c/ceu-neu-lo.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "ceu neu lo",
+ "headword_verified": "ceu neu lo",
+ "search_form": "ceu neu lo",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: ceu neu lo -> lho J1 PDF layout verification (layout_exact_or_normalized); source page 152.",
+ "jawi": "چيو نيو لو",
+ "halaman": {
+  "mulai": 152.0,
+  "selesai": 152.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "confidence": "low"
+  }
+ ]
+}

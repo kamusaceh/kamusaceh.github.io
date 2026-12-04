@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B210-0032",
+ "berkas": "s/sisurok.json",
+ "volume_id": "J2",
+ "section_id": "B210",
+ "headword_original": "sisurôk",
+ "headword_verified": "sisurôk",
+ "search_form": "sisurôk",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 336, baris 5; unit 331-340; kutipan mentah: sisurôk, n seusurôk, surôk-surok, an-       siruloe —> tuloe Visual check PDF halaman 336: lema \"sisurôk\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيسوروک",
+ "halaman": {
+  "mulai": 336.0,
+  "selesai": 336.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sisurôk, n seusurôk, surôk-surok, an-       siruloe —> tuloe",
+   "confidence": "low"
+  }
+ ]
+}

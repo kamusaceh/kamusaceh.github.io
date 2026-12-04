@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B174-0139",
+ "berkas": "l/laksa.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "laksa",
+ "headword_verified": "laksa",
+ "search_form": "laksa",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 512, baris 23; kutipan mentah: laksa zz laksa, sepuluh ribu: mew —       buah kenegerian: ureh - , sj J1 PDF layout verification (layout_exact_or_normalized); source page 512.",
+ "jawi": "لاکسا",
+ "halaman": {
+  "mulai": 512.0,
+  "selesai": 512.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "laksa zz laksa, sepuluh ribu: mew —       buah kenegerian: ureh - , sj",
+   "confidence": "low"
+  }
+ ]
+}

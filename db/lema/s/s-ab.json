@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B204-0016",
+ "berkas": "s/s-ab.json",
+ "volume_id": "J2",
+ "section_id": "B204",
+ "headword_original": "s'ab",
+ "headword_verified": "s'ab",
+ "search_form": "s'ab",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 276, baris 3; unit 271-280; kutipan mentah: s'ab a tiba-tiba, serta merta: sigo —,       syahbandar, kepala pelabuhan —> Visual check PDF halaman 276: lema \"s'ab\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سعاب",
+ "halaman": {
+  "mulai": 276.0,
+  "selesai": 276.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "s'ab a tiba-tiba, serta merta: sigo —,       syahbandar, kepala pelabuhan —>",
+   "confidence": "low"
+  }
+ ]
+}

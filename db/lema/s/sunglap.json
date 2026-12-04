@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B212-0024",
+ "berkas": "s/sunglap.json",
+ "volume_id": "J2",
+ "section_id": "B212",
+ "headword_original": "sunglap",
+ "headword_verified": "sunglap",
+ "search_form": "sunglap",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 355, baris 22; unit 351-360; kutipan mentah: sunglap, n sulap: meu'èn - , bermain     suntôk a suntuk, terus-menerus, se- Visual check PDF halaman 355: lema \"sunglap\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سوڠلاڤ",
+ "halaman": {
+  "mulai": 355.0,
+  "selesai": 355.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sunglap, n sulap: meu'èn - , bermain     suntôk a suntuk, terus-menerus, se-",
+   "confidence": "low"
+  }
+ ]
+}

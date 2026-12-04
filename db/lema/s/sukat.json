@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B211-0060",
+ "berkas": "s/sukat.json",
+ "volume_id": "J2",
+ "section_id": "B211",
+ "headword_original": "sukat",
+ "headword_verified": "sukat",
+ "search_form": "sukat",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 350, baris 31; unit 341-350; kutipan mentah: sukat v menyukat, menakar (dng             raja (variasi sajak di atas): meu Visual check PDF halaman 350: lema \"sukat\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سوکات",
+ "halaman": {
+  "mulai": 350.0,
+  "selesai": 350.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sukat v menyukat, menakar (dng             raja (variasi sajak di atas): meu",
+   "confidence": "low"
+  }
+ ]
+}

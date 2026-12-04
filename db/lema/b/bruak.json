@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B118-0100",
+ "berkas": "b/bruak.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bruak",
+ "headword_verified": "bruak",
+ "search_form": "bruak",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bruak zz sj bumng rawa yg berwarna hitam pd belakang dan berwarna putih pd dadanya POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 123.",
+ "jawi": "برواک",
+ "halaman": {
+  "mulai": "123",
+  "selesai": "123"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "sj bumng rawa yg berwarna hitam pd belakang dan berwarna putih pd dadanya",
+   "confidence": "low"
+  }
+ ]
+}

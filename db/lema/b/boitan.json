@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B118-0006",
+ "berkas": "b/boitan.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "boitan",
+ "headword_verified": "boitan",
+ "search_form": "boitan",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; Evidence: boitan -*• boit J1 PDF layout verification (layout_exact_or_normalized); source page 118.",
+ "jawi": "بويتان",
+ "halaman": {
+  "mulai": 118.0,
+  "selesai": 118.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "confidence": "medium"
+  }
+ ]
+}

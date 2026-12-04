@@ -1,0 +1,35 @@
+{
+ "id": "J1-E-A-0078",
+ "berkas": "a/agama.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "agama",
+ "headword_verified": "agama",
+ "search_form": "agama",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "boundary_uncertain: akhir entri berada pada PDF halaman 33. J1 PDF layout verification (layout_exact_or_normalized); source page 32.",
+ "jawi": "اگاما",
+ "halaman": {
+  "mulai": "32",
+  "selesai": "32"
+ },
+ "makna": [
+  {
+   "definition_raw": "agama",
+   "confidence": "high",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0029",
+     "example_raw": "agama Yahudi; peukong -; meu -; hana meu -",
+     "translation_raw": "agama Yahudi; memperkuat atau menghidupkan agama; beragama; tidak beragama",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    }
+   ]
+  }
+ ]
+}

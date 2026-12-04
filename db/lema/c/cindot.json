@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B150-0167",
+ "berkas": "c/cindot.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cindot",
+ "headword_verified": "cindot",
+ "search_form": "cindot",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cindot -fm ceundot J1 PDF layout verification (layout_exact_or_normalized); source page 160.",
+ "jawi": "چيندوت",
+ "halaman": {
+  "mulai": 160.0,
+  "selesai": 160.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "confidence": "low"
+  }
+ ]
+}

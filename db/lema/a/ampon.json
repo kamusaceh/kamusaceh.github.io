@@ -1,0 +1,35 @@
+{
+ "id": "J1-E-A-0218",
+ "berkas": "a/ampon.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "ampon",
+ "headword_verified": "ampon",
+ "search_form": "ampon",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 47.",
+ "jawi": "امڤون",
+ "halaman": {
+  "mulai": "47",
+  "selesai": "47"
+ },
+ "makna": [
+  {
+   "definition_raw": "ampun, maat, gelar kpd orang-orang terkemuka di Aceh pd masa dahulu: — chik, (orang ketiga) gelar Uleebahng yg sedang memerintah atau tidak memerintah lagi; — muda; gelar putera uleebalang yg menjadi uleebahng; — rayek, gelar putra uleebalang; — rayek, gelar putra uleebahng yg tertua; — cut (-unit), gelar sang putra yg bungsu atau yg belum dewasa; hkee —, meminta ampun; ban hukom teuku -, menurut keinginan atau keputusan teuku; jih geupoh le teuku -, ia dipukul oleh Teuku Ampon. Teuku —, diberi ampun; gobnyan ka meu - bak poteu raja, ia sudah diberi ampun oleh raja; peu — memberi ampun; meupeu - deesa ulontuan, ampunilah dosa saya.",
+   "confidence": "medium",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0101",
+     "example_raw": "Teuku —, diberi ampun; gobnyan ka meu - bak poteu raja",
+     "translation_raw": "ia sudah diberi ampun oleh raja",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "true"
+    }
+   ]
+  }
+ ]
+}

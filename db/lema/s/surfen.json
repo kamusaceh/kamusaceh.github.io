@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B212-0034",
+ "berkas": "s/surfen.json",
+ "volume_id": "J2",
+ "section_id": "B212",
+ "headword_original": "surfen",
+ "headword_verified": "surfen",
+ "search_form": "surfen",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 357, baris 13; unit 351-360; kutipan mentah: surfen n surian, sj pohon yg kayunya Visual check PDF halaman 357: lema \"surfen\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سورفين",
+ "halaman": {
+  "mulai": 357.0,
+  "selesai": 357.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "surfen n surian, sj pohon yg kayunya",
+   "confidence": "low"
+  }
+ ]
+}

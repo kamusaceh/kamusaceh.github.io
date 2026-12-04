@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B172-0155",
+ "berkas": "k/keubai.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "keubai",
+ "headword_verified": "keubai",
+ "search_form": "keubai",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 415, baris 22; kutipan mentah: keubai a kebal, tak dimakan oleh             Meu-, berpetak-petak (utk sa- J1 PDF layout verification (layout_exact_or_normalized); source page 415.",
+ "jawi": "کيوباي",
+ "halaman": {
+  "mulai": 415.0,
+  "selesai": 415.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "keubai a kebal, tak dimakan oleh             Meu-, berpetak-petak (utk sa-",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

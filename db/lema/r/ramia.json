@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B203-0029",
+ "berkas": "r/ramia.json",
+ "volume_id": "J2",
+ "section_id": "B203",
+ "headword_original": "'ramia",
+ "headword_verified": "'ramia",
+ "search_form": "'ramia",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 268, baris 32; unit 261-270; kutipan mentah: 'ramia n rumbia, pohon sagu (Lt            merumpok ngon jih, Saya tidak Visual check PDF halaman 268: lema \"'ramia\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "عراميا",
+ "halaman": {
+  "mulai": 268.0,
+  "selesai": 268.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "'ramia n rumbia, pohon sagu (Lt            merumpok ngon jih, Saya tidak",
+   "confidence": "low"
+  }
+ ]
+}

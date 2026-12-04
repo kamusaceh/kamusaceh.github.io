@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B205-0029",
+ "berkas": "s/samaniah.json",
+ "volume_id": "J2",
+ "section_id": "B205",
+ "headword_original": "samaniah",
+ "headword_verified": "samaniah",
+ "search_form": "samaniah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 284, baris 33; unit 281-290; kutipan mentah: samaniah     n tarikat yg didirikan oleh Visual check PDF halaman 284: lema \"samaniah\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سامانياه",
+ "halaman": {
+  "mulai": 284.0,
+  "selesai": 284.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "samaniah     n tarikat yg didirikan oleh",
+   "confidence": "low"
+  }
+ ]
+}

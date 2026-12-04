@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B209-0052",
+ "berkas": "s/sikataren.json",
+ "volume_id": "J2",
+ "section_id": "B209",
+ "headword_original": "sikataren",
+ "headword_verified": "sikataren",
+ "search_form": "sikataren",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 326, baris 23; unit 321-330; kutipan mentah: sikataren, n sikataren, sekretaris              detik Visual check PDF halaman 326: lema \"sikataren\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيکاتارين",
+ "halaman": {
+  "mulai": 326.0,
+  "selesai": 326.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sikataren, n sikataren, sekretaris              detik",
+   "confidence": "low"
+  }
+ ]
+}

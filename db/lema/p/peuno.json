@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B191-0060",
+ "berkas": "p/peuno.json",
+ "volume_id": "J2",
+ "section_id": "B191",
+ "headword_original": "peuno",
+ "headword_verified": "peuno",
+ "search_form": "peuno",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 149, baris 22; unit 141-150; kutipan mentah: peuno n sj pohon (Jw) yg dianggap          peunuman, peuluman n pedoman: Visual check PDF halaman 149: lema \"peuno\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤيونو",
+ "halaman": {
+  "mulai": 149.0,
+  "selesai": 149.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "peuno n sj pohon (Jw) yg dianggap          peunuman, peuluman n pedoman:",
+   "confidence": "low"
+  }
+ ]
+}

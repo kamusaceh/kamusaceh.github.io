@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B169-0091",
+ "berkas": "g/gawo.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "gawo",
+ "headword_verified": "gawo",
+ "search_form": "gawo",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 245, baris 26; kutipan mentah: gawo v mengarau: cuba ta - eungkot J1 PDF layout verification (layout_exact_or_normalized); source page 245.",
+ "jawi": "گاوو",
+ "halaman": {
+  "mulai": 245.0,
+  "selesai": 245.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "gawo v mengarau: cuba ta - eungkot",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B223-0009",
+ "berkas": "t/tunong.json",
+ "volume_id": "J2",
+ "section_id": "B223",
+ "headword_original": "tunong",
+ "headword_verified": "tunong",
+ "search_form": "tunong",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 463, baris 29; unit 461-470; kutipan mentah: tunong n udik, daerah pedalaman,        hari kemudian, keduniaan; - meu- Visual check PDF halaman 463: lema \"tunong\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تونوڠ",
+ "halaman": {
+  "mulai": 463.0,
+  "selesai": 463.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tunong n udik, daerah pedalaman,        hari kemudian, keduniaan; - meu-",
+   "confidence": "low"
+  }
+ ]
+}

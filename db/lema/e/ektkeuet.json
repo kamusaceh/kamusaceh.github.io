@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0489",
+ "berkas": "e/ektkeuet.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "'ektkeuet",
+ "headword_verified": "'ektkeuet",
+ "search_form": "'ektkeuet",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: 'ektkeuet zz iktikad, maksud; - gata hana gat, Iktikad Anda tidak baik. hana - sagai beutji, Pekerjaannya tidak mengandung maksud baik tidak sama sekah! J1 PDF layout verification (layout_exact_or_normalized); source page 217.",
+ "jawi": "عيکتکيويت",
+ "halaman": {
+  "mulai": "217",
+  "selesai": "217"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "iktikad, maksud",
+   "confidence": "low"
+  }
+ ]
+}

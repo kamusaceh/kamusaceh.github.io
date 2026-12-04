@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B171-0043",
+ "berkas": "i/ipek.json",
+ "volume_id": "J1",
+ "section_id": "B171",
+ "headword_original": "ipek",
+ "headword_verified": "ipek",
+ "search_form": "ipek",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 337, baris 5; kutipan mentah: ipek ->tipek J1 PDF layout verification (layout_exact_or_normalized); source page 337.",
+ "jawi": "يڤيک",
+ "halaman": {
+  "mulai": 337.0,
+  "selesai": 337.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ipek ->tipek",
+   "confidence": "low"
+  }
+ ]
+}

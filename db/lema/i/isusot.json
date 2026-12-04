@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B212-0044",
+ "berkas": "i/isusot.json",
+ "volume_id": "J2",
+ "section_id": "B212",
+ "headword_original": "Isusot",
+ "headword_verified": "Isusot",
+ "search_form": "isusot",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 359, baris 25; unit 351-360; kutipan mentah: Isusot a terkelupas; jaroe Ion — that,   suyong v menambah lagj, (temtama Visual check PDF halaman 359: lema \"Isusot\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "يسوسوت",
+ "halaman": {
+  "mulai": 359.0,
+  "selesai": 359.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "Isusot a terkelupas; jaroe Ion — that,   suyong v menambah lagj, (temtama",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "id": "J1-E-A-0024",
+ "berkas": "a/aceh.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "aceh",
+ "headword_verified": "aceh",
+ "search_form": "aceh",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Audit visual PDF27 500 dpi (SHA-256 cocok tab pages) mengonfirmasi lema aceh n dan makna Aceh; sense lengkap serta contoh terpisah diperiksa. Halaman tetap partial, bukan selesai seluruhnya.",
+ "jawi": "اچيه",
+ "halaman": {
+  "mulai": "27",
+  "selesai": "27"
+ },
+ "makna": [
+  {
+   "definition_raw": "Aceh: nanggroe —, negeri atau daerah Aceh; ureueng —, orang Aceh; banda —, ibu kota propinsi Daerah Istimewa Aceh (sekarang); basa —, bahasa Aceh; inong —, wanita Aceh; bak si -, sj pohon besar yang sekarang tidak dijumpai lagi (terdapat hanya dl cerita saja); meu -, spt Aceh (ump cara berpakaian dsb); peu —, menerjemahkan ke dalam bahasa Aceh; Cuba tapeu — pakri ban maknaji, coba Anda terjemahkan ke dalam bahasa Aceh, bagaimana artinya. peu — droe, bersikap spt orang Aceh",
+   "definition_verified": "Aceh: nanggroe —, negeri atau daerah Aceh; ureueng —, orang Aceh; banda —, ibu kota propinsi Daerah Istimewa Aceh (sekarang); basa —, bahasa Aceh; inong —, wanita Aceh; bak si —, sj pohon besar yang sekarang tidak dijumpai lagi (terdapat hanya dl cerita saja); meu —, spt Aceh (ump cara berpakaian dsb); peu —, menerjemahkan ke dalam bahasa Aceh; Cuba tapeu — pakri ban maknaji, coba Anda terjemahkan ke dalam bahasa Aceh, bagaimana artinya. peu — droe, bersikap spt orang Aceh",
+   "confidence": "high",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0001",
+     "example_raw": "Cuba tapeu — pakri ban maknaji",
+     "example_verified": "Cuba tapeu — pakri ban maknaji",
+     "translation_raw": "coba Anda terjemahkan ke dalam bahasa Aceh, bagaimana artinya",
+     "translation_verified": "coba Anda terjemahkan ke dalam bahasa Aceh, bagaimana artinya",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    }
+   ]
+  }
+ ]
+}

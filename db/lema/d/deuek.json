@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0270",
+ "berkas": "d/deuek.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "deuek",
+ "headword_verified": "deuek",
+ "search_form": "deuek",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: deuek a lapar: J1 PDF layout verification (layout_exact_or_normalized); source page 189.",
+ "jawi": "ديويک",
+ "halaman": {
+  "mulai": "189",
+  "selesai": "189"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lapar: pruet fin -, bu hana le, perut saya lapar, nasi tak ada lagi; fin - that, saya merasa sangat lapar; - troe, sekah lapar dan sekah kenyang; pew-, membiarkan lapar; pakon tapeu- droe? mengapa Anda membiarkan lapar; pakon tapeu- droe? mengapa Anda membiarkan lapar sendiri? -*- tumpoe 1, nyampang 2",
+   "confidence": "low"
+  }
+ ]
+}

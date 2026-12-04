@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B175-0060",
+ "berkas": "w/we.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "we",
+ "headword_verified": "we",
+ "search_form": "we",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 538, baris 16; kutipan mentah: we zza mew         ZjaZc ureueng lon,     leu'am-leu'am zz bunyi dentuman me- J1 PDF layout verification (layout_exact_or_normalized); source page 538.",
+ "jawi": "وي",
+ "halaman": {
+  "mulai": 538.0,
+  "selesai": 538.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "we zza mew         ZjaZc ureueng lon,     leu'am-leu'am zz bunyi dentuman me-",
+   "confidence": "low"
+  }
+ ]
+}

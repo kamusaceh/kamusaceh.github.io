@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B186-0024",
+ "berkas": "p/paban.json",
+ "volume_id": "J2",
+ "section_id": "B186",
+ "headword_original": "paban",
+ "headword_verified": "paban",
+ "search_form": "paban",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 98, baris 14; unit 91-100; kutipan mentah: paban -> ban, pa Visual check PDF halaman 98: lema \"paban\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤابان",
+ "halaman": {
+  "mulai": 98.0,
+  "selesai": 98.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "paban -> ban, pa",
+   "confidence": "low"
+  }
+ ]
+}

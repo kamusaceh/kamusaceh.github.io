@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B216-0006",
+ "berkas": "t/tawa.json",
+ "volume_id": "J2",
+ "section_id": "B216",
+ "headword_original": "tawa",
+ "headword_verified": "tawa",
+ "search_form": "tawa",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 393, baris 27; unit 391-400; kutipan mentah: tawa a tawar, tidak mempan, tidak            nyerahkan diri sepenuhnya kpd; Visual check PDF halaman 393: lema \"tawa\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تاوا",
+ "halaman": {
+  "mulai": 393.0,
+  "selesai": 393.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tawa a tawar, tidak mempan, tidak            nyerahkan diri sepenuhnya kpd;",
+   "confidence": "low"
+  }
+ ]
+}

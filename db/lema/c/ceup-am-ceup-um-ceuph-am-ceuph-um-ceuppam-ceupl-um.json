@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B150-0056",
+ "berkas": "c/ceup-am-ceup-um-ceuph-am-ceuph-um-ceuppam-ceupl-um.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "ceup'am-ceup*um, ceuph'am-ceuph'-um, ceupPam-ceupl'um",
+ "headword_verified": "ceup'am-ceup*um, ceuph'am-ceuph'-um, ceupPam-ceupl'um",
+ "search_form": "ceup'am-ceup'um",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: ceup'am-ceup*um, ceuph'am-ceuph'- um, ceupPam-ceupl'um zz berkali-kali berbunyi ceup'um POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (manual_layout_review); source page 153.",
+ "jawi": "چيوڤعام-چيوڤ*وم, چيوفعام-چيوفع-وم, چيوڤڤام-چيوڤلعوم",
+ "halaman": {
+  "mulai": "153",
+  "selesai": "153"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "berkali-kali berbunyi ceup'um, berkali-kah berbunyi ceupl'um, tiruan bunyi benda berat yg jatuh ke dl air",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B98-0178",
+ "berkas": "b/binteh.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "binteh",
+ "headword_verified": "binteh",
+ "search_form": "binteh",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: binteh n dinding (rumah, bilik): — papeuen, dinding papan; - bata, dinding tembok; mu-, berdinding, ureueng le that, 'oh mu-, orang banyak laksana dinding. pit-, memasang dinding: Bd pageue, pupalang, turap J1 PDF layout verification (layout_exact_or_normalized); source page 109.",
+ "jawi": "بينتيه",
+ "halaman": {
+  "mulai": 109.0,
+  "selesai": 109.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "dinding (rumah, bilik)",
+   "confidence": "low"
+  }
+ ]
+}

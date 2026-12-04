@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0254",
+ "berkas": "d/dendang-dondang.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "dendang, dondang",
+ "headword_verified": "dendang, dondang",
+ "search_form": "dendang, dondang",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: dendang, dondang v dendang, senandung, nyanyian dng atau tanpa iringan musik: meu—, berdendang dsb; inong nyan mangat that su bak jimeu -, wanita itu bernyanyi dng suara yg merdu sekali; h 'an jeuetmeu taeh, jimeu - simakm beungoh, kita tidak dpt J1 PDF layout verification (layout_exact_or_normalized); source page 187.",
+ "jawi": "دينداڠ, دونداڠ",
+ "halaman": {
+  "mulai": "187",
+  "selesai": "187"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "dendang, senandung, nyanyian dng atau tanpa iringan musik",
+   "confidence": "low"
+  }
+ ]
+}

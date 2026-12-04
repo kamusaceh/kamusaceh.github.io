@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B171-0039",
+ "berkas": "i/ingoih.json",
+ "volume_id": "J1",
+ "section_id": "B171",
+ "headword_original": "ingoih",
+ "headword_verified": "ingoih",
+ "search_form": "ingoih",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 336, baris 4; kutipan mentah: ingoih zz batang hidung: bek tapoh            itu ada inong beurala krn selalu J1 PDF layout verification (layout_exact_or_normalized); source page 336.",
+ "jawi": "يڠويه",
+ "halaman": {
+  "mulai": 336.0,
+  "selesai": 336.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ingoih zz batang hidung: bek tapoh            itu ada inong beurala krn selalu",
+   "confidence": "low"
+  }
+ ]
+}

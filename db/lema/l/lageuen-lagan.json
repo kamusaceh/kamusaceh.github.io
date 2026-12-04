@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B174-0125",
+ "berkas": "l/lageuen-lagan.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "lageuen, lagan",
+ "headword_verified": "lageuen, lagan",
+ "search_form": "lageuen, lagan",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 508, baris 6; kutipan mentah: lageuen, lagan zz sj pohon besar di hu-    ngah jalan saya pergi, sudah berte- J1 PDF layout verification (layout_exact_or_normalized); source page 508.",
+ "jawi": "لاگيوين, لاگان",
+ "halaman": {
+  "mulai": 508.0,
+  "selesai": 508.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lageuen, lagan zz sj pohon besar di hu-    ngah jalan saya pergi, sudah berte-",
+   "confidence": "low"
+  }
+ ]
+}

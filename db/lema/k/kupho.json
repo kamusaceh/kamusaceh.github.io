@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B174-0087",
+ "berkas": "k/kupho.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "kupho",
+ "headword_verified": "kupho",
+ "search_form": "kupho",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 495, baris 19; kutipan mentah: kupho zz kufur, tidak bertuhan, kafir,      eng, Yg berjanggut ialah kase, yg J1 PDF layout verification (layout_exact_or_normalized); source page 495.",
+ "jawi": "کوفو",
+ "halaman": {
+  "mulai": 495.0,
+  "selesai": 495.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kupho zz kufur, tidak bertuhan, kafir,      eng, Yg berjanggut ialah kase, yg",
+   "confidence": "low"
+  }
+ ]
+}

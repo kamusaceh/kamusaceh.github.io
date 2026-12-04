@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B227-0027",
+ "berkas": "w/wareuna-warna.json",
+ "volume_id": "J2",
+ "section_id": "B227",
+ "headword_original": "wareuna, warna",
+ "headword_verified": "wareuna, warna",
+ "search_form": "wareuna, warna",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 510, baris 10; unit 501-510; kutipan mentah: wareuna, warna n warna: mu —,               mengolah tanaman lada; — raja, Visual check PDF halaman 510: lema \"wareuna, warna\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "واريونا, وارنا",
+ "halaman": {
+  "mulai": 510.0,
+  "selesai": 510.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "wareuna, warna n warna: mu —,               mengolah tanaman lada; — raja,",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B222-0004",
+ "berkas": "t/tuho.json",
+ "volume_id": "J2",
+ "section_id": "B222",
+ "headword_original": "tuho",
+ "headword_verified": "tuho",
+ "search_form": "tuho",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 452, baris 15; unit 451-460; kutipan mentah: tuho -> ho, tu Visual check PDF halaman 452: lema \"tuho\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "توهو",
+ "halaman": {
+  "mulai": 452.0,
+  "selesai": 452.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tuho -> ho, tu",
+   "confidence": "low"
+  }
+ ]
+}

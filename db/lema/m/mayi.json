@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B179-0033",
+ "berkas": "m/mayi.json",
+ "volume_id": "J2",
+ "section_id": "B179",
+ "headword_original": "mayi",
+ "headword_verified": "mayi",
+ "search_form": "mayi",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 28, baris 25; unit 21-30; kutipan mentah: mayi n celak, (biasanya: seureuma)          ngembik;pw        , menyuruh atau Visual check PDF halaman 28: lema \"mayi\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "مايي",
+ "halaman": {
+  "mulai": 28.0,
+  "selesai": 28.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "mayi n celak, (biasanya: seureuma)          ngembik;pw        , menyuruh atau",
+   "confidence": "low"
+  }
+ ]
+}

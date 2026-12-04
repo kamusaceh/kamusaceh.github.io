@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B204-0039",
+ "berkas": "s/sagon.json",
+ "volume_id": "J2",
+ "section_id": "B204",
+ "headword_original": "sagon",
+ "headword_verified": "sagon",
+ "search_form": "sagon",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 279, baris 5; unit 271-280; kutipan mentah: sagon n sj makanan terbuat dr ado-            nyoe, tabri atawa h'an, Tetapkan- Visual check PDF halaman 279: lema \"sagon\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ساگون",
+ "halaman": {
+  "mulai": 279.0,
+  "selesai": 279.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sagon n sj makanan terbuat dr ado-            nyoe, tabri atawa h'an, Tetapkan-",
+   "confidence": "low"
+  }
+ ]
+}

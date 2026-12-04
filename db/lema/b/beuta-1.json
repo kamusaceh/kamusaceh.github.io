@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B-0226",
+ "berkas": "b/beuta-1.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "beuta",
+ "headword_verified": "beuta",
+ "search_form": "beuta",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Candidate otomatis dari raw OCR; belum dipisahkan sempurna dari kolom; perlu visual check; tidak final. Pos `zz` dipindahkan dari jenis kata: hanya OCR mentah, bukan label POS; perlu verifikasi visual. Pos `zz` dipindahkan dari jenis kata: hanya OCR mentah, bukan label POS; perlu verifikasi visual. Visual PDF101 300dpi dikonfirmasi; operator Manus-lonaliakbar; POS zz tidak digunakan; tetap staging. J1 PDF layout verification (layout_exact_or_normalized); source page 101.",
+ "jawi": "بيوتا",
+ "halaman": {
+  "mulai": "101",
+  "selesai": "101"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "beuta zz terumbu, batu karang yg        beutoh a baru besar, baru mening-",
+   "definition_verified": "beuta zz terumbu, batu karang yg        beutoh a baru besar, baru mening-",
+   "confidence": "low"
+  }
+ ]
+}

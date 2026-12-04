@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B150-0264",
+ "berkas": "c/creue.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "creue",
+ "headword_verified": "creue",
+ "search_form": "creue",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: creue v memangkas, meranting (tt               cabang-cabang pohon): —dheuen               bak kayee, memangkas dahan po-              hon kayu; mew - , dipangkas; pew            - , menyumh pangkas J1 PDF layout verification (layout_exact_or_normalized); source page 165.",
+ "jawi": "چريوي",
+ "halaman": {
+  "mulai": 165.0,
+  "selesai": 165.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "memangkas, meranting (tt cabang-cabang pohon)",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B150-0038",
+ "berkas": "c/ceundoi-cindoi.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "ceundoi, cindoi",
+ "headword_verified": "ceundoi, cindoi",
+ "search_form": "ceundoi",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: ceundoi, cindoi zz cendol, sj penganan terdhi dr bubur sagu atau tepung ketan dng santan dan gula J1 PDF layout verification (layout_exact_or_normalized); source page 152.",
+ "jawi": "چيوندوي, چيندوي",
+ "halaman": {
+  "mulai": 152.0,
+  "selesai": 152.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "zz cendol, sj penganan terdhi dr bubur sagu atau tepung ketan dng santan dan gula",
+   "confidence": "low"
+  }
+ ]
+}

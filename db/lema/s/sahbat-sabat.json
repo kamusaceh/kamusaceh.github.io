@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B204-0045",
+ "berkas": "s/sahbat-sabat.json",
+ "volume_id": "J2",
+ "section_id": "B204",
+ "headword_original": "sahbat, sabat",
+ "headword_verified": "sahbat, sabat",
+ "search_form": "sahbat, sabat",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 279, baris 25; unit 271-280; kutipan mentah: sahbat, sabat n sahabat, teman: - Visual check PDF halaman 279: lema \"sahbat, sabat\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ساهبات, سابات",
+ "halaman": {
+  "mulai": 279.0,
+  "selesai": 279.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sahbat, sabat n sahabat, teman: -",
+   "confidence": "low"
+  }
+ ]
+}

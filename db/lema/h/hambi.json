@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B170-0106",
+ "berkas": "h/hambi.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "hambi",
+ "headword_verified": "hambi",
+ "search_form": "hambi",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 301, baris 36; kutipan mentah: hambi n pinggiran yg ditatah dng            basar yg pipih bentuknya (dl hik); J1 PDF layout verification (layout_exact_or_normalized); source page 301.",
+ "jawi": "هامبي",
+ "halaman": {
+  "mulai": 301.0,
+  "selesai": 301.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "hambi n pinggiran yg ditatah dng            basar yg pipih bentuknya (dl hik);",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

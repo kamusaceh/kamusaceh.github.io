@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-A-0289",
+ "berkas": "a/apit-hapit.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "apit, hapit",
+ "headword_verified": "apit, hapit",
+ "search_form": "apit",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 54.",
+ "jawi": "اڤيت, هاڤيت",
+ "halaman": {
+  "mulai": "54",
+  "selesai": "54"
+ },
+ "makna": [
+  {
+   "definition_raw": "mengayun-ayunkan, memutar-mutar: beuthat ta - sua, bek lon, ayunkan obor itu kuat-kuat spy tidak padam; ulee, menggerak-gerakkan kepala ke sana kemari; meu —, terayun-ayun; aneuk nyan jijak meu-, anak itu berjalan bergoyang-goyang ke kiri dan ke kanan; peu-, menggerak-gerakkan kesana ke sini",
+   "confidence": "medium"
+  }
+ ]
+}

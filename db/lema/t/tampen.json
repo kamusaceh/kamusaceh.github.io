@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B214-0018",
+ "berkas": "t/tampen.json",
+ "volume_id": "J2",
+ "section_id": "B214",
+ "headword_original": "tampen",
+ "headword_verified": "tampen",
+ "search_form": "tampen",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 376, baris 21; unit 371-380; kutipan mentah: tampen -> tampeng Visual check PDF halaman 376: lema \"tampen\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تامڤين",
+ "halaman": {
+  "mulai": 376.0,
+  "selesai": 376.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tampen -> tampeng",
+   "confidence": "low"
+  }
+ ]
+}

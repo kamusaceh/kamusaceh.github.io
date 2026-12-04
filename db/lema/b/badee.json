@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B-0023",
+ "berkas": "b/badee.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "badèe",
+ "headword_verified": "badèe",
+ "search_form": "badee",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Aksen grave pada è terlihat pada scan; OCR menghilangkan aksen. J1 PDF layout verification (layout_exact_or_normalized); source page 70.",
+ "jawi": "باديي",
+ "halaman": {
+  "mulai": "70",
+  "selesai": "70"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "belangkas, sj kepiting laut",
+   "confidence": "high"
+  }
+ ]
+}

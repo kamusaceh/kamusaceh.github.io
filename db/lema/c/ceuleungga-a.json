@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B150-0014",
+ "berkas": "c/ceuleungga-a.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "ceuleungga a",
+ "headword_verified": "ceuleungga a",
+ "search_form": "ceuleungga",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: ceuleungga a gagal, rusak musnah, punah, binasa, mendapat kecela- kaan, karam: meunyoe meunan tapubuet, dudoe akhi jeuet —, jika Anda berbuat demikian, ak- hir kelaknya Anda akan celaka J1 PDF layout verification (layout_exact_or_normalized); source page 150.",
+ "jawi": "چيوليوڠگا ا",
+ "halaman": {
+  "mulai": 150.0,
+  "selesai": 150.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "gagal, rusak musnah, punah, binasa, mendapat kecelakaan, karam",
+   "confidence": "low"
+  }
+ ]
+}

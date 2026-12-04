@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B178-0066",
+ "berkas": "m/mangken.json",
+ "volume_id": "J2",
+ "section_id": "B178",
+ "headword_original": "mangken",
+ "headword_verified": "mangken",
+ "search_form": "mangken",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 20, baris 25; batch evaluasi 10 halaman; kutipan mentah: mangken -> maken. Visual check PDF halaman 20: lema \"mangken\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ماڠکين",
+ "halaman": {
+  "mulai": 20.0,
+  "selesai": 20.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "mangken -> maken.",
+   "confidence": "low"
+  }
+ ]
+}

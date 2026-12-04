@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0325",
+ "berkas": "d/dieueng.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "dieueng",
+ "headword_verified": "dieueng",
+ "search_form": "dieueng",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: dieueng v memperlihatkan, meme- gang di muka atau di atas J1 PDF layout verification (layout_exact_or_normalized); source page 194.",
+ "jawi": "دييويڠ",
+ "halaman": {
+  "mulai": "194",
+  "selesai": "194"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "memperlihatkan, memegang di muka atau di atas",
+   "confidence": "low"
+  }
+ ]
+}

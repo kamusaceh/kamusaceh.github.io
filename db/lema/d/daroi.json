@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0201",
+ "berkas": "d/daroi.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "daroi",
+ "headword_verified": "daroi",
+ "search_form": "daroi",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: daroi zz tempat, negeri: krueng —, nama anak sungai di Banda Aceh J1 PDF layout verification (layout_exact_or_normalized); source page 184.",
+ "jawi": "داروي",
+ "halaman": {
+  "mulai": "184",
+  "selesai": "184"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tempat, negeri",
+   "confidence": "low"
+  }
+ ]
+}

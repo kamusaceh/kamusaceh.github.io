@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B169-0128",
+ "berkas": "g/geunjo-1.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "geunjo",
+ "headword_verified": "geunjo",
+ "search_form": "geunjo",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 253, baris 35; kutipan mentah: geunjo a kendor (tt letak kancing, J1 PDF layout verification (layout_exact_or_normalized); source page 253.",
+ "jawi": "گيونجو",
+ "halaman": {
+  "mulai": 253.0,
+  "selesai": 253.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "geunjo a kendor (tt letak kancing,",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

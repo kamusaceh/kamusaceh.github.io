@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B205-0042",
+ "berkas": "s/sampang.json",
+ "volume_id": "J2",
+ "section_id": "B205",
+ "headword_original": "'sampang",
+ "headword_verified": "'sampang",
+ "search_form": "'sampang",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 286, baris 39; unit 281-290; kutipan mentah: 'sampang n sampang, cat pernis yg Visual check PDF halaman 286: lema \"'sampang\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "عسامڤاڠ",
+ "halaman": {
+  "mulai": 286.0,
+  "selesai": 286.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "'sampang n sampang, cat pernis yg",
+   "confidence": "low"
+  }
+ ]
+}

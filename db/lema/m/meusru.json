@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B181-0044",
+ "berkas": "m/meusru.json",
+ "volume_id": "J2",
+ "section_id": "B181",
+ "headword_original": "meusru",
+ "headword_verified": "meusru",
+ "search_form": "meusru",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 49, baris 5; unit 41-50; kutipan mentah: meusru n sj bahan kain yg halus Visual check PDF halaman 49: lema \"meusru\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ميوسرو",
+ "halaman": {
+  "mulai": 49.0,
+  "selesai": 49.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "meusru n sj bahan kain yg halus",
+   "confidence": "low"
+  }
+ ]
+}

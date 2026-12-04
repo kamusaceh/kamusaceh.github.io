@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B118-0092",
+ "berkas": "b/broih.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "broih",
+ "headword_verified": "broih",
+ "search_form": "broih",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: broih zz sampah kering, kotoran, ampas, limbah, omong kosong J1 PDF layout verification (layout_exact_or_normalized); source page 122.",
+ "jawi": "برويه",
+ "halaman": {
+  "mulai": 122.0,
+  "selesai": 122.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "sampah kering, kotoran, ampas, limbah, omong kosong",
+   "confidence": "low"
+  }
+ ]
+}

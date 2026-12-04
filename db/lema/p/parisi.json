@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B189-0008",
+ "berkas": "p/parisi.json",
+ "volume_id": "J2",
+ "section_id": "B189",
+ "headword_original": "parisi",
+ "headword_verified": "parisi",
+ "search_form": "parisi",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 124, baris 19; unit 121-130; kutipan mentah: parisi n orang atau sesuatu yg ber- Visual check PDF halaman 124: lema \"parisi\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤاريسي",
+ "halaman": {
+  "mulai": 124.0,
+  "selesai": 124.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "parisi n orang atau sesuatu yg ber-",
+   "confidence": "low"
+  }
+ ]
+}

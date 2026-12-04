@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B172-0078",
+ "berkas": "k/kaleubu.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "kaleubu",
+ "headword_verified": "kaleubu",
+ "search_form": "kaleubu",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 391, baris 6; kutipan mentah: kaleubu zz kalbu, hati, batin (dl hik)     gerak, seolah-olah mati, (ump J1 PDF layout verification (layout_exact_or_normalized); source page 391.",
+ "jawi": "کاليوبو",
+ "halaman": {
+  "mulai": 391.0,
+  "selesai": 391.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kaleubu zz kalbu, hati, batin (dl hik)     gerak, seolah-olah mati, (ump",
+   "confidence": "low"
+  }
+ ]
+}

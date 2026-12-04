@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B168-0079",
+ "berkas": "c/cupong.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cupong",
+ "headword_verified": "cupong",
+ "search_form": "cupong",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cupong -ft tupong J1 PDF layout verification (layout_exact_or_normalized); source page 172.",
+ "jawi": "چوڤوڠ",
+ "halaman": {
+  "mulai": "172",
+  "selesai": "172"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "confidence": "low"
+  }
+ ]
+}

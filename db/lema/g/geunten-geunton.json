@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B169-0130",
+ "berkas": "g/geunten-geunton.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "geunten, geunton",
+ "headword_verified": "geunten, geunton",
+ "search_form": "geunten, geunton",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 254, baris 15; kutipan mentah: geunten, geunton v menekan: fa -               ezzg geusuen jitakbt keu-, pena- J1 PDF layout verification (layout_exact_or_normalized); source page 254.",
+ "jawi": "گيونتين, گيونتون",
+ "halaman": {
+  "mulai": 254.0,
+  "selesai": 254.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "geunten, geunton v menekan: fa -               ezzg geusuen jitakbt keu-, pena-",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

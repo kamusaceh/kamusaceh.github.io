@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B197-0018",
+ "berkas": "r/rabok.json",
+ "volume_id": "J2",
+ "section_id": "B197",
+ "headword_original": "rabok",
+ "headword_verified": "rabok",
+ "search_form": "rabok",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 207, baris 11; unit 201-210; kutipan mentah: rabok n rabuk, bulu-bulu halus pd Visual check PDF halaman 207: lema \"rabok\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "رابوک",
+ "halaman": {
+  "mulai": 207.0,
+  "selesai": 207.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "rabok n rabuk, bulu-bulu halus pd",
+   "confidence": "low"
+  }
+ ]
+}

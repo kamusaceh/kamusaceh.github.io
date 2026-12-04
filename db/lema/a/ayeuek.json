@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-A-0413",
+ "berkas": "a/ayeuek.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "ayeuek",
+ "headword_verified": "ayeuek",
+ "search_form": "ayeuek",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Rujukan tersendiri setelah lema ayeue/hayeue; di PDF 67 tertulis ayeuek → hayeuek. J1 PDF layout verification (layout_exact_or_normalized); source page 67.",
+ "jawi": "اييويک",
+ "halaman": {
+  "mulai": "67",
+  "selesai": "67"
+ },
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P067-001",
+   "target_text": "hayeuek",
+   "relation": "redirect",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 67; target belum dicocokkan."
+  }
+ ]
+}

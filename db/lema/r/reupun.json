@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B201-0022",
+ "berkas": "r/reupun.json",
+ "volume_id": "J2",
+ "section_id": "B201",
+ "headword_original": "reupun",
+ "headword_verified": "reupun",
+ "search_form": "reupun",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 246, baris 23; unit 241-250; kutipan mentah: reupun n cakap angin, bual, omeng Visual check PDF halaman 246: lema \"reupun\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ريوڤون",
+ "halaman": {
+  "mulai": 246.0,
+  "selesai": 246.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "reupun n cakap angin, bual, omeng",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B170-0154",
+ "berkas": "h/hoh.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "hoh",
+ "headword_verified": "hoh",
+ "search_form": "hoh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 318, baris 27; kutipan mentah: hoh zz seruan mengusir binatang4>ina-   dimuka hakim, mew - , berdiskusi, J1 PDF layout verification (layout_exact_or_normalized); source page 318.",
+ "jawi": "هوه",
+ "halaman": {
+  "mulai": 318.0,
+  "selesai": 318.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "hoh zz seruan mengusir binatang4>ina-   dimuka hakim, mew - , berdiskusi,",
+   "confidence": "low"
+  }
+ ]
+}

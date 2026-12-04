@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B175-0100",
+ "berkas": "l/leulayang.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "leulayang",
+ "headword_verified": "leulayang",
+ "search_form": "leulayang",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 546, baris 26; kutipan mentah: leulayang -> layang J1 PDF layout verification (layout_exact_or_normalized); source page 546.",
+ "jawi": "ليولاياڠ",
+ "halaman": {
+  "mulai": 546.0,
+  "selesai": 546.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "leulayang -> layang",
+   "confidence": "low"
+  }
+ ]
+}

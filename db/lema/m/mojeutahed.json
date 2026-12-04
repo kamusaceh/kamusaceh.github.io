@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B182-0021",
+ "berkas": "m/mojeutahed.json",
+ "volume_id": "J2",
+ "section_id": "B182",
+ "headword_original": "mojeutahéd",
+ "headword_verified": "mojeutahéd",
+ "search_form": "mojeutahéd",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 55, baris 6; unit 51-60; kutipan mentah: mojeutahéd n mujtahid, ahli agama          ue nyang talakée reujanglé geuri; Visual check PDF halaman 55: lema \"mojeutahéd\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "موجيوتاهيد",
+ "halaman": {
+  "mulai": 55.0,
+  "selesai": 55.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "mojeutahéd n mujtahid, ahli agama          ue nyang talakée reujanglé geuri;",
+   "confidence": "low"
+  }
+ ]
+}

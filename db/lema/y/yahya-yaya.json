@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B228-0018",
+ "berkas": "y/yahya-yaya.json",
+ "volume_id": "J2",
+ "section_id": "B228",
+ "headword_original": "yahya, yaya",
+ "headword_verified": "yahya, yaya",
+ "search_form": "yahya, yaya",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 515, baris 12; unit 511-520; kutipan mentah: yahya, yaya       n nama laki-laki         gak, sombong; meu — atau cakni Visual check PDF halaman 515: lema \"yahya, yaya\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ياهيا, يايا",
+ "halaman": {
+  "mulai": 515.0,
+  "selesai": 515.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "yahya, yaya       n nama laki-laki         gak, sombong; meu — atau cakni",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B179-0039",
+ "berkas": "m/mee.json",
+ "volume_id": "J2",
+ "section_id": "B179",
+ "headword_original": "mee",
+ "headword_verified": "mee",
+ "search_form": "mee",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 30, baris 18; unit 21-30; kutipan mentah: mee a dpt, sanggup, mampu, wajar,            bahyang Jum'at Visual check PDF halaman 30: lema \"mee\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ميي",
+ "halaman": {
+  "mulai": 30.0,
+  "selesai": 30.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "mee a dpt, sanggup, mampu, wajar,            bahyang Jum'at",
+   "confidence": "low"
+  }
+ ]
+}

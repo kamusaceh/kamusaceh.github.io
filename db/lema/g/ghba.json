@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B169-0200",
+ "berkas": "g/ghba.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "ghba",
+ "headword_verified": "ghba",
+ "search_form": "ghba",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 270, baris 18; kutipan mentah: ghba zz sisi pipih pd mata senjata               mew - (teu -), dikacaubalaukan; J1 PDF layout verification (layout_exact_or_normalized); source page 270.",
+ "jawi": "غبا",
+ "halaman": {
+  "mulai": 270.0,
+  "selesai": 270.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ghba zz sisi pipih pd mata senjata               mew - (teu -), dikacaubalaukan;",
+   "confidence": "low"
+  }
+ ]
+}

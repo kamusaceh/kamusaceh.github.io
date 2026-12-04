@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B171-0090",
+ "berkas": "j/jamin.json",
+ "volume_id": "J1",
+ "section_id": "B171",
+ "headword_original": "jamin",
+ "headword_verified": "jamin",
+ "search_form": "jamin",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 349, baris 34; kutipan mentah: jamin v jaminan, menjamin sesuatu            saya. - bawo, campur baur (dl J1 PDF layout verification (layout_exact_or_normalized); source page 349.",
+ "jawi": "جامين",
+ "halaman": {
+  "mulai": 349.0,
+  "selesai": 349.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "jamin v jaminan, menjamin sesuatu            saya. - bawo, campur baur (dl",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

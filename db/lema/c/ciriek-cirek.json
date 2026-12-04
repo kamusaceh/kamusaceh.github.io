@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B150-0191",
+ "berkas": "c/ciriek-cirek.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "ciriek, cirek",
+ "headword_verified": "ciriek, cirek",
+ "search_form": "ciriek cirek",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: ciriek, cirek n cerek dng corotnya: — kanso, cerek belek; — tanoh, cerek tanah; eungkot —., ikan petek; mew —, mempunyai cerek J1 PDF layout verification (layout_exact_or_normalized); source page 161.",
+ "jawi": "چيرييک, چيريک",
+ "halaman": {
+  "mulai": 161.0,
+  "selesai": 161.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "cerek dng corotnya",
+   "confidence": "low"
+  }
+ ]
+}

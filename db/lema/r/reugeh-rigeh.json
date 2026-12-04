@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B200-0026",
+ "berkas": "r/reugeh-rigeh.json",
+ "volume_id": "J2",
+ "section_id": "B200",
+ "headword_original": "reugeh, rigeh",
+ "headword_verified": "reugeh, rigeh",
+ "search_form": "reugeh, rigeh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 238, baris 9; unit 231-240; kutipan mentah: reugeh, rigeh a berkurang, susut, su-       bak - , sj pohon dadap berduri; Visual check PDF halaman 238: lema \"reugeh, rigeh\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ريوگيه, ريگيه",
+ "halaman": {
+  "mulai": 238.0,
+  "selesai": 238.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "reugeh, rigeh a berkurang, susut, su-       bak - , sj pohon dadap berduri;",
+   "confidence": "low"
+  }
+ ]
+}

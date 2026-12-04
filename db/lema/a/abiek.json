@@ -1,0 +1,36 @@
+{
+ "id": "J1-E-A-0013",
+ "berkas": "a/abiek.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "abiek",
+ "headword_verified": "abiek",
+ "search_form": "abiek",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "termasuk frasa aneuk abiek dan bentuk meuaneuk-; rujukan ke kude",
+ "jawi": "ابييک",
+ "halaman": {
+  "mulai": "26",
+  "selesai": "26"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "larva katak, berudu; menyerupai berudu",
+   "definition_verified": "larva katak, berudu; menyerupai berudu",
+   "confidence": "high"
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P026-002",
+   "target_text": "kude",
+   "relation": "see",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan tercetak pada PDF 26; target belum dicocokkan dengan entri lain."
+  }
+ ]
+}

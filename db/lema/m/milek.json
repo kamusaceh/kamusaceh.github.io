@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B182-0004",
+ "berkas": "m/milek.json",
+ "volume_id": "J2",
+ "section_id": "B182",
+ "headword_original": "milék",
+ "headword_verified": "milék",
+ "search_form": "milék",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 51, baris 16; unit 51-60; kutipan mentah: milék n milik, kepunyaan: nyang po            diubah, dipindahkan; ureueng me- Visual check PDF halaman 51: lema \"milék\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ميليک",
+ "halaman": {
+  "mulai": 51.0,
+  "selesai": 51.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "milék n milik, kepunyaan: nyang po            diubah, dipindahkan; ureueng me-",
+   "confidence": "low"
+  }
+ ]
+}

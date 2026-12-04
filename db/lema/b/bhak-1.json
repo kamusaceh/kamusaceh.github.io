@@ -1,0 +1,28 @@
+{
+ "id": "J1-E-B-0231",
+ "berkas": "b/bhak-1.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bhak",
+ "headword_verified": "bhak",
+ "search_form": "bhak",
+ "homonym_no": "1",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Visual scan dikonfirmasi; record kanonik; operator Manus-lonaliakbar. J1 PDF layout verification (layout_exact_or_normalized); source page 102.",
+ "jawi": "1بهاک",
+ "halaman": {
+  "mulai": "102",
+  "selesai": "102"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "bhak a lelah sekali, dl keadaan         bhoe, bo Bid zz bor, alat pelubang",
+   "definition_verified": "bhak a lelah sekali, dl keadaan         bhoe, bo Bid zz bor, alat pelubang",
+   "confidence": "low"
+  }
+ ]
+}

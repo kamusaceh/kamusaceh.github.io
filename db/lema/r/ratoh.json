@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B199-0027",
+ "berkas": "r/ratoh.json",
+ "volume_id": "J2",
+ "section_id": "B199",
+ "headword_original": "ratoh",
+ "headword_verified": "ratoh",
+ "search_form": "ratoh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 229, baris 3; unit 221-230; kutipan mentah: ratoh v berbicara tentang sesuatu            — bunoe konl Ke mana engkau Visual check PDF halaman 229: lema \"ratoh\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "راتوه",
+ "halaman": {
+  "mulai": 229.0,
+  "selesai": 229.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ratoh v berbicara tentang sesuatu            — bunoe konl Ke mana engkau",
+   "confidence": "low"
+  }
+ ]
+}

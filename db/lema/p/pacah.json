@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B186-0026",
+ "berkas": "p/pacah.json",
+ "volume_id": "J2",
+ "section_id": "B186",
+ "headword_original": "pacah",
+ "headword_verified": "pacah",
+ "search_form": "pacah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 98, baris 18; unit 91-100; kutipan mentah: pacah a orang atau hal telah kehi-              tancapkan ke tubuh seseorang Visual check PDF halaman 98: lema \"pacah\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤاچاه",
+ "halaman": {
+  "mulai": 98.0,
+  "selesai": 98.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pacah a orang atau hal telah kehi-              tancapkan ke tubuh seseorang",
+   "confidence": "low"
+  }
+ ]
+}

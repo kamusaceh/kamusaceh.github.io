@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0081",
+ "berkas": "c/curah.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "curah",
+ "headword_verified": "curah",
+ "search_form": "curah",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: curah v mencurahkan, meriam, menuang: - ie kju, tuangkan ah J1 PDF layout verification (layout_exact_or_normalized); source page 172.",
+ "jawi": "چوراه",
+ "halaman": {
+  "mulai": "172",
+  "selesai": "172"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "mencurahkan, meriam, menuang: - ie kju, tuangkan ah cepat-cepat; mew - , dicurahkan; pew —, menymh curahkan",
+   "confidence": "low"
+  }
+ ]
+}

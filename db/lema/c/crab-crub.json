@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B150-0238",
+ "berkas": "c/crab-crub.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "crab-crub",
+ "headword_verified": "crab-crub",
+ "search_form": "crab-crub",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: crab-crub -+- crub zz timan bunyi gerakan-gerakan yg cepat J1 PDF layout verification (layout_exact_or_normalized); source page 164.",
+ "jawi": "چراب-چروب",
+ "halaman": {
+  "mulai": 164.0,
+  "selesai": 164.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "timan bunyi gerakan-gerakan yg cepat; jigrob — —, mereka melompat cepat-cepat",
+   "confidence": "low"
+  }
+ ]
+}

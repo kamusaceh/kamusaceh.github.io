@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-A-0348",
+ "berkas": "a/arongan.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "arongan",
+ "headword_verified": "arongan",
+ "search_form": "arongan",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 59.",
+ "jawi": "اروڠان",
+ "halaman": {
+  "mulai": "59",
+  "selesai": "59"
+ },
+ "makna": [
+  {
+   "definition_raw": "laut terbuka antara dua tempat yg tidak dipisahkan oleh pulau atau pelabuhan",
+   "confidence": "high"
+  }
+ ]
+}

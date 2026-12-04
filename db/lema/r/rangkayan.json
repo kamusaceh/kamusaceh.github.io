@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B199-0009",
+ "berkas": "r/rangkayan.json",
+ "volume_id": "J2",
+ "section_id": "B199",
+ "headword_original": "rangkayan",
+ "headword_verified": "rangkayan",
+ "search_form": "rangkayan",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 222, baris 26; unit 221-230; kutipan mentah: rangkayan n kerangka, rangka (utk             membuat rangoe, menggaringkan Visual check PDF halaman 222: lema \"rangkayan\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "راڠکايان",
+ "halaman": {
+  "mulai": 222.0,
+  "selesai": 222.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "rangkayan n kerangka, rangka (utk             membuat rangoe, menggaringkan",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B172-0125",
+ "berkas": "k/karieng.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "karieng",
+ "headword_verified": "karieng",
+ "search_form": "karieng",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 404, baris 27; kutipan mentah: karieng zz sj pohon yg tumbuh di J1 PDF layout verification (layout_exact_or_normalized); source page 404.",
+ "jawi": "کارييڠ",
+ "halaman": {
+  "mulai": 404.0,
+  "selesai": 404.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "karieng zz sj pohon yg tumbuh di",
+   "confidence": "low"
+  }
+ ]
+}

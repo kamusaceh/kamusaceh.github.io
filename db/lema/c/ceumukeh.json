@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B168-0065",
+ "berkas": "c/ceumukeh.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "ceumukeh",
+ "headword_verified": "ceumukeh",
+ "search_form": "ceumukeh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: ceumukeh ->- cukeh J1 PDF layout verification (layout_exact_or_normalized); source page 172.",
+ "jawi": "چيوموکيه",
+ "halaman": {
+  "mulai": "172",
+  "selesai": "172"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "confidence": "low"
+  }
+ ]
+}

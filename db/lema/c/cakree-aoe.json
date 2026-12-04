@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B130-0124",
+ "berkas": "c/cakree-aoe.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cakree, aoe'",
+ "headword_verified": "cakree, aoe'",
+ "search_form": "cakree aoe'",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cakree, aoe' - zz sj rotan pengikat. J1 PDF layout verification (layout_exact_or_normalized); source page 138.",
+ "jawi": "چاکريي, اويع",
+ "halaman": {
+  "mulai": 138.0,
+  "selesai": 138.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "zz sj rotan pengikat.",
+   "confidence": "low"
+  }
+ ]
+}

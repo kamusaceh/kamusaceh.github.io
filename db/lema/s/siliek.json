@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B209-0069",
+ "berkas": "s/siliek.json",
+ "volume_id": "J2",
+ "section_id": "B209",
+ "headword_original": "siliek",
+ "headword_verified": "siliek",
+ "search_form": "siliek",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 328, baris 15; unit 321-330; kutipan mentah: siliek v menyapukan, melumurkan,            talon: — Aceh, seluas Aceh de- Visual check PDF halaman 328: lema \"siliek\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيلييک",
+ "halaman": {
+  "mulai": 328.0,
+  "selesai": 328.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "siliek v menyapukan, melumurkan,            talon: — Aceh, seluas Aceh de-",
+   "confidence": "low"
+  }
+ ]
+}

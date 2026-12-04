@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B170-0014",
+ "berkas": "g/goirat-roirat.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "goirat, roirat",
+ "headword_verified": "goirat, roirat",
+ "search_form": "goirat, roirat",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 275, baris 30; kutipan mentah: goirat, roirat a dukacita: 'ow mew-          selumh dunia; ta - cawan bak J1 PDF layout verification (layout_exact_or_normalized); source page 275.",
+ "jawi": "گويرات, رويرات",
+ "halaman": {
+  "mulai": 275.0,
+  "selesai": 275.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "goirat, roirat a dukacita: 'ow mew-          selumh dunia; ta - cawan bak",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

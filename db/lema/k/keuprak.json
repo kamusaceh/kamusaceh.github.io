@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B173-0054",
+ "berkas": "k/keuprak.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "keuprak",
+ "headword_verified": "keuprak",
+ "search_form": "keuprak",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 434, baris 36; kutipan mentah: keuprak v bertepuk tangan, membu-       nya    disebut leumo, sapi jantan J1 PDF layout verification (layout_exact_or_normalized); source page 434.",
+ "jawi": "کيوڤراک",
+ "halaman": {
+  "mulai": 434.0,
+  "selesai": 434.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "keuprak v bertepuk tangan, membu-       nya    disebut leumo, sapi jantan",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "id": "J1-E-B-0030",
+ "berkas": "b/baduwi.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "baduwi",
+ "headword_verified": "baduwi",
+ "search_form": "baduwi",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Scan dan OCR menunjukkan baduwi tanpa tanda diakritik; draf agen baduwï dikoreksi sebelum penulisan. J1 PDF layout verification (layout_exact_or_normalized); source page 70.",
+ "jawi": "بادووي",
+ "halaman": {
+  "mulai": "70",
+  "selesai": "70"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "→ badu",
+   "confidence": "high"
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P070-010",
+   "target_text": "badu",
+   "relation": "see_also",
+   "resolution_status": "unresolved_target",
+   "notes": "Source reference preserved from scan; target not yet matched to a verified entry."
+  }
+ ]
+}

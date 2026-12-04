@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B213-0019",
+ "berkas": "t/tahmid.json",
+ "volume_id": "J2",
+ "section_id": "B213",
+ "headword_original": "tahmid",
+ "headword_verified": "tahmid",
+ "search_form": "tahmid",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 364, baris 30; unit 361-370; kutipan mentah: tahmid n tahmid, pembacaan pujian             - , tidak pernah terjadi bahwa Visual check PDF halaman 364: lema \"tahmid\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تاهميد",
+ "halaman": {
+  "mulai": 364.0,
+  "selesai": 364.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tahmid n tahmid, pembacaan pujian             - , tidak pernah terjadi bahwa",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B200-0001",
+ "berkas": "r/rawong.json",
+ "volume_id": "J2",
+ "section_id": "B200",
+ "headword_original": "rawong",
+ "headword_verified": "rawong",
+ "search_form": "rawong",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 231, baris 18; unit 231-240; kutipan mentah: rawong v meraung, berteriak keras-         mesjid raya; nanggroe -, negeri Visual check PDF halaman 231: lema \"rawong\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "راووڠ",
+ "halaman": {
+  "mulai": 231.0,
+  "selesai": 231.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "rawong v meraung, berteriak keras-         mesjid raya; nanggroe -, negeri",
+   "confidence": "low"
+  }
+ ]
+}

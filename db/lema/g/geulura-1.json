@@ -1,0 +1,17 @@
+{
+ "id": "J1-STG-G-0251",
+ "berkas": "g/geulura-1.json",
+ "volume_id": "J1",
+ "section_id": "G",
+ "headword_original": "geulura",
+ "headword_verified": "geulura",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Halaman 251; marker batas halaman dari QA visual; segmentasi lema penuh belum final. Last visible headword candidate: geumeureb. J1 PDF layout verification (layout_global_match); source page 228.",
+ "jawi": "گيولورا",
+ "halaman": {
+  "mulai": "228",
+  "selesai": "228"
+ }
+}

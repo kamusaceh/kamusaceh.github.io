@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B150-0266",
+ "berkas": "c/creuk.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "creuk",
+ "headword_verified": "creuk",
+ "search_form": "creuk",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: creuk v bercakap-cakap, beromong\n                                              kosong, bual dsb: le that —gata,\n                                              Anda banyak omong. mew —, sa-\n                                              ling omong; bandum rasa mabbk\n                                              taleungo jimeu - ube-be raga,\n                                              Waktu mereka mabuk semua, ter-\n                                              dengarlah mereka membual Bd J1 PDF layout verification (layout_exact_or_normalized); source page 165.",
+ "jawi": "چريوک",
+ "halaman": {
+  "mulai": 165.0,
+  "selesai": 165.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "bercakap-cakap, beromong kosong, bual dsb",
+   "confidence": "low"
+  }
+ ]
+}

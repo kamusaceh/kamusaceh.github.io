@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B175-0192",
+ "berkas": "l/lingkeue-lingkie.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "lingkeue, lingkie",
+ "headword_verified": "lingkeue, lingkie",
+ "search_form": "lingkeue, lingkie",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 570, baris 41; kutipan mentah: lingkeue, lingkie v melangkahi sesua-             sangat berkelok-kelok. Bd leun- J1 PDF layout verification (layout_exact_or_normalized); source page 570.",
+ "jawi": "ليڠکيوي, ليڠکيي",
+ "halaman": {
+  "mulai": 570.0,
+  "selesai": 570.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lingkeue, lingkie v melangkahi sesua-             sangat berkelok-kelok. Bd leun-",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

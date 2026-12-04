@@ -1,0 +1,77 @@
+{
+ "id": "J1-E-B-0073",
+ "berkas": "b/bakat-1.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "1bakat",
+ "headword_verified": "1bakat",
+ "search_form": "bakat",
+ "homonym_no": "1",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Printed definition “ombak, gelombang”. Six examples; full entry ends before bold 2bakat in PDF74 printed page51 right column. Staging. J1 PDF layout verification (manual_layout_review); source page 74.",
+ "jawi": "1باکات",
+ "halaman": {
+  "mulai": "74",
+  "selesai": "74"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ombak, gelombang",
+   "confidence": "high",
+   "contoh": [
+    {
+     "example_id": "J1-EX-B-0200",
+     "example_raw": "Raya that — uroe nyoe",
+     "translation_raw": "besar sekali ombak hari ini",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0201",
+     "example_raw": "mu —",
+     "translation_raw": "bergelombang",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0202",
+     "example_raw": "Laôt raya mu — uroe nyoe",
+     "translation_raw": "hari ini laut bergelombang tinggi sekali",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0203",
+     "example_raw": "pu —",
+     "translation_raw": "menjadikan bergelombang",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0204",
+     "example_raw": "uroe nyoe jipu — laôt 'oh meugeulura",
+     "translation_raw": "Hari ini laut berombak gemuruh",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0205",
+     "example_raw": "— alôn",
+     "translation_raw": "ancak-ancak glumbang, creceuek",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    }
+   ]
+  }
+ ]
+}

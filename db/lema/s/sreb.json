@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B211-0008",
+ "berkas": "s/sreb.json",
+ "volume_id": "J2",
+ "section_id": "B211",
+ "headword_original": "sréb",
+ "headword_verified": "sréb",
+ "search_form": "sréb",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 342, baris 18; unit 341-350; kutipan mentah: sréb, n musreb, Timur —# mugrèb              darat, Batang kayu ini sudah Visual check PDF halaman 342: lema \"sréb\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سريب",
+ "halaman": {
+  "mulai": 342.0,
+  "selesai": 342.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sréb, n musreb, Timur —# mugrèb              darat, Batang kayu ini sudah",
+   "confidence": "low"
+  }
+ ]
+}

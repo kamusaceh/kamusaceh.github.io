@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B222-0028",
+ "berkas": "t/tunggara.json",
+ "volume_id": "J2",
+ "section_id": "B222",
+ "headword_original": "tunggara",
+ "headword_verified": "tunggara",
+ "search_form": "tunggara",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 460, baris 4; unit 451-460; kutipan mentah: tunggara -> tunggara Visual check PDF halaman 460: lema \"tunggara\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "توڠگارا",
+ "halaman": {
+  "mulai": 460.0,
+  "selesai": 460.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tunggara -> tunggara",
+   "confidence": "low"
+  }
+ ]
+}

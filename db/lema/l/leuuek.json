@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B175-0146",
+ "berkas": "l/leuuek.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "leuuek",
+ "headword_verified": "leuuek",
+ "search_form": "leuuek",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 556, baris 21; kutipan mentah: leuuek zz suara orang muntah: mew -        - , disapih, dijarangkan; pew - = J1 PDF layout verification (layout_exact_or_normalized); source page 556.",
+ "jawi": "ليوويک",
+ "halaman": {
+  "mulai": 556.0,
+  "selesai": 556.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "leuuek zz suara orang muntah: mew -        - , disapih, dijarangkan; pew - =",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B172-0154",
+ "berkas": "k/k-eng-k-eng.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "k'eng-k'eng",
+ "headword_verified": "k'eng-k'eng",
+ "search_form": "k'eng-k'eng",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 413, baris 30; kutipan mentah: k'eng-k'eng v menggonggong atau          keutep, saya memberinya sesuku J1 PDF layout verification (layout_exact_or_normalized); source page 413.",
+ "jawi": "کعيڠ-کعيڠ",
+ "halaman": {
+  "mulai": 413.0,
+  "selesai": 413.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "k'eng-k'eng v menggonggong atau          keutep, saya memberinya sesuku",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

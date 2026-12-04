@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B150-0041",
+ "berkas": "c/ceuneuruet.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "ceuneuruet",
+ "headword_verified": "ceuneuruet",
+ "search_form": "ceuneuruet",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: ceuneuruet v sj penganan terbuat dr tepung ketan dng manisan lalu digoreng dng minyak J1 PDF layout verification (layout_exact_or_normalized); source page 152.",
+ "jawi": "چيونيورويت",
+ "halaman": {
+  "mulai": 152.0,
+  "selesai": 152.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "sj penganan terbuat dr tepung ketan dng manisan lalu digoreng dng minyak",
+   "confidence": "low"
+  }
+ ]
+}

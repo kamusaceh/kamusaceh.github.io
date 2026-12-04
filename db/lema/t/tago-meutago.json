@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B213-0014",
+ "berkas": "t/tago-meutago.json",
+ "volume_id": "J2",
+ "section_id": "B213",
+ "headword_original": "2tago, meutago",
+ "headword_verified": "2tago, meutago",
+ "search_form": "2tago, meutago",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 363, baris 28; unit 361-370; kutipan mentah: 2tago, meutago a gemuruh (menye-          gadoh tuak, Orang itu termangu- Visual check PDF halaman 363: lema \"2tago, meutago\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "2تاگو, ميوتاگو",
+ "halaman": {
+  "mulai": 363.0,
+  "selesai": 363.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "2tago, meutago a gemuruh (menye-          gadoh tuak, Orang itu termangu-",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B169-0057",
+ "berkas": "g/ganaih.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "ganaih",
+ "headword_verified": "ganaih",
+ "search_form": "ganaih",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 237, baris 14; kutipan mentah: ganaih a ga(ng)sang, gatal, jalang,          nya; pew - = - ; fapew - pinto, J1 PDF layout verification (layout_exact_or_normalized); source page 237.",
+ "jawi": "گانايه",
+ "halaman": {
+  "mulai": 237.0,
+  "selesai": 237.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ganaih a ga(ng)sang, gatal, jalang,          nya; pew - = - ; fapew - pinto,",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

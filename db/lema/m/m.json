@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B203-0003",
+ "berkas": "m/m.json",
+ "volume_id": "J2",
+ "section_id": "B203",
+ "headword_original": "m",
+ "headword_verified": "m",
+ "search_form": "m",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 261, baris 33; unit 261-270; kutipan mentah: m —> rong Visual check PDF halaman 261: lema \"m\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "م",
+ "halaman": {
+  "mulai": 261.0,
+  "selesai": 261.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "m —> rong",
+   "confidence": "low"
+  }
+ ]
+}

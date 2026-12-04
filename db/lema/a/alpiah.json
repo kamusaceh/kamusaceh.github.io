@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-A-0178",
+ "berkas": "a/alpiah.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "alpiah",
+ "headword_verified": "alpiah",
+ "search_form": "alpiah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 42.",
+ "jawi": "الڤياه",
+ "halaman": {
+  "mulai": "42",
+  "selesai": "42"
+ },
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P042-007",
+   "target_text": "aleupiah",
+   "relation": "see",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 42; target belum dicocokkan."
+  }
+ ]
+}

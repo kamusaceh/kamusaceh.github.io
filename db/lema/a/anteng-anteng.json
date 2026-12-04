@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-A-0270",
+ "berkas": "a/anteng-anteng.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "anteng-anteng",
+ "headword_verified": "anteng-anteng",
+ "search_form": "anteng-anteng",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 53.",
+ "jawi": "انتيڠ-انتيڠ",
+ "halaman": {
+  "mulai": "53",
+  "selesai": "53"
+ },
+ "makna": [
+  {
+   "definition_raw": "perhiasan telinga yg dibuat dr emas: gob nyan geubloe- keu aneukgeuh, ia membeli anting-anting utk anaknya. meu-, memakai anting-anting",
+   "confidence": "medium"
+  }
+ ]
+}

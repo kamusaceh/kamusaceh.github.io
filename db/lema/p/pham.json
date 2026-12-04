@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B192-0055",
+ "berkas": "p/pham.json",
+ "volume_id": "J2",
+ "section_id": "B192",
+ "headword_original": "pham",
+ "headword_verified": "pham",
+ "search_form": "pham",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 160, baris 35; unit 151-160; kutipan mentah: pham n paham, faham, pengertian,              ijo, katak sawah yg panjang kaki- Visual check PDF halaman 160: lema \"pham\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "فام",
+ "halaman": {
+  "mulai": 160.0,
+  "selesai": 160.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pham n paham, faham, pengertian,              ijo, katak sawah yg panjang kaki-",
+   "confidence": "low"
+  }
+ ]
+}

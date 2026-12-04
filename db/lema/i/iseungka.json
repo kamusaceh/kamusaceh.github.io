@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B208-0013",
+ "berkas": "i/iseungka.json",
+ "volume_id": "J2",
+ "section_id": "B208",
+ "headword_original": "Iseungka",
+ "headword_verified": "Iseungka",
+ "search_form": "iseungka",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 312, baris 24; unit 311-320; kutipan mentah: Iseungka n sengkar, kayu-kayu me-       seungo n sisa padi yang telah tum- Visual check PDF halaman 312: lema \"Iseungka\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "يسيوڠکا",
+ "halaman": {
+  "mulai": 312.0,
+  "selesai": 312.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "Iseungka n sengkar, kayu-kayu me-       seungo n sisa padi yang telah tum-",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "id": "J1-E-A-0242",
+ "berkas": "a/angen-1.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "angen 1",
+ "headword_verified": "angen 1",
+ "search_form": "angen",
+ "homonym_no": "1",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (manual_layout_review); source page 51.",
+ "jawi": "اڠين 1",
+ "halaman": {
+  "mulai": "51",
+  "selesai": "51"
+ },
+ "makna": [
+  {
+   "definition_raw": "angin, udara: -paksa, angin dr belakang (sangat baik) utk berlayar; - tarek kht, angin keras; - budueng-bueng, angin menderu-deru; - puteng bliong, topan; - boh asee, angin berpusing-pusing; - ba, dibawa angin; gari - (geuritan -), kereta angin; get that jiteungoh peuraho nyan jiphh mate -, perahu itu berlayar sangat laju, ia membelah mata angin. - ka teudbh. angin sudah reda, nanggroe ateueh -, daerah yg terletak di sebelah utara angin musim; nanggroe baroh -, negeri yg terletak di sebelah selatan angin musim; nang - groe baroh -, k-bar angin; on - mirah, angin berahma; tamong -, kemasukan angin; narit — (haba —), omongan orang; - goh peugah geureuka cit, kata orang, ia datang juga. bek tapateh marit gob, jangan Anda percaya omongan orang; meu -, berangin, bermain dl angin — bek tameu — di sinan, tatamong u dalam, Jangan berangin di situ, masuklah ke dalam; hana meu - sagai, aleh patgeuh jinoe! tidak ada berita sedikit pun, entah di mana ia berada sekarang. meu - -, (juga) menyibirkan; teungku nyan ceudaih that neumeu -, teungku' itu pandai sekali menyihir orang dng meu-angen. peu —, —, —, menganginkan; bek kapeu - adekkeuh, jangan engkau membiarkan adikmu bermain dl angin",
+   "confidence": "medium",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0116",
+     "example_raw": "get that jiteungoh peuraho nyan jiphh mate -",
+     "translation_raw": "perahu itu berlayar sangat laju, ia membelah mata angin",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "true"
+    }
+   ]
+  }
+ ]
+}

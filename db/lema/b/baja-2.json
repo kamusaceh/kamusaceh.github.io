@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B-0059",
+ "berkas": "b/baja-2.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "2baja",
+ "headword_verified": "2baja",
+ "search_form": "baja",
+ "homonym_no": "2",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Headword 2baja begins at lower-left page 49 and its wrapped word kotor- / an plus definition complete at the top of the right column on the same page; joined without treating it as a page break. Staging. J1 PDF layout verification (layout_exact_or_normalized); source page 72.",
+ "jawi": "2باجا",
+ "halaman": {
+  "mulai": "72",
+  "selesai": "72"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "baja, pupuk (biasanya kotoran sapi, kerbau, atau tahi kelelawat)",
+   "confidence": "high"
+  }
+ ]
+}

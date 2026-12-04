@@ -1,0 +1,19 @@
+{
+ "id": "J2-RECON-P-0005",
+ "berkas": "p/pe-aneuk-pe.json",
+ "volume_id": "J2",
+ "section_id": "P",
+ "headword_original": "pe, aneuk pe",
+ "headword_verified": "pe, aneuk pe",
+ "search_form": "pe, aneuk pe",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Rekonsiliasi independen PDF J2, halaman 134; lema terbaca eksplisit pada layout PDF dan tidak ditemukan pada DB sebelum penambahan. Jawi transliterasi heuristik otomatis, bukan validasi ahli.",
+ "jawi": "ڤه, انوک ڤه",
+ "halaman": {
+  "mulai": "134",
+  "selesai": "134"
+ }
+}

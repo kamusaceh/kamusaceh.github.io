@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B171-0031",
+ "berkas": "i/ikot.json",
+ "volume_id": "J1",
+ "section_id": "B171",
+ "headword_original": "ikot",
+ "headword_verified": "ikot",
+ "search_form": "ikot",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 333, baris 8; kutipan mentah: ikot v ikut, tumt: zVazz jeuet h'an ta        menuju ke kuala. utie - y ulee; J1 PDF layout verification (layout_exact_or_normalized); source page 333.",
+ "jawi": "يکوت",
+ "halaman": {
+  "mulai": 333.0,
+  "selesai": 333.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ikot v ikut, tumt: zVazz jeuet h'an ta        menuju ke kuala. utie - y ulee;",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

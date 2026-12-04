@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B98-0173",
+ "berkas": "b/biniet.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "biniet",
+ "headword_verified": "biniet",
+ "search_form": "biniet",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: biniet n perangkap: - rimuerig, perangkap harimau; seuneumpom J1 PDF layout verification (layout_exact_or_normalized); source page 109.",
+ "jawi": "بينييت",
+ "halaman": {
+  "mulai": 109.0,
+  "selesai": 109.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "perangkap",
+   "confidence": "low"
+  }
+ ]
+}

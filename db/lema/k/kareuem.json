@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B172-0124",
+ "berkas": "k/kareuem.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "kareuem",
+ "headword_verified": "kareuem",
+ "search_form": "kareuem",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 404, baris 16; kutipan mentah: kareuem v melingkari sesuatu dng            (istilah utk mengejek seseorang J1 PDF layout verification (layout_exact_or_normalized); source page 404.",
+ "jawi": "کاريويم",
+ "halaman": {
+  "mulai": 404.0,
+  "selesai": 404.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kareuem v melingkari sesuatu dng            (istilah utk mengejek seseorang",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B195-0044",
+ "berkas": "p/prumpuen.json",
+ "volume_id": "J2",
+ "section_id": "B195",
+ "headword_original": "prumpuen",
+ "headword_verified": "prumpuen",
+ "search_form": "prumpuen",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 190, baris 11; unit 181-190; kutipan mentah: prumpuen n perempuan, wanita                tang kayu; - Seulawaih, puncak Visual check PDF halaman 190: lema \"prumpuen\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤرومڤوين",
+ "halaman": {
+  "mulai": 190.0,
+  "selesai": 190.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "prumpuen n perempuan, wanita                tang kayu; - Seulawaih, puncak",
+   "confidence": "low"
+  }
+ ]
+}

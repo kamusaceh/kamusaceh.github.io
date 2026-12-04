@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B175-0140",
+ "berkas": "l/leupu.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "leupu",
+ "headword_verified": "leupu",
+ "search_form": "leupu",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 555, baris 25; kutipan mentah: leupu zz mang tambahan pd mmah                - that reubdng nyan, Rebung itu J1 PDF layout verification (layout_exact_or_normalized); source page 555.",
+ "jawi": "ليوڤو",
+ "halaman": {
+  "mulai": 555.0,
+  "selesai": 555.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "leupu zz mang tambahan pd mmah                - that reubdng nyan, Rebung itu",
+   "confidence": "low"
+  }
+ ]
+}

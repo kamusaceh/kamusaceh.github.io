@@ -1,0 +1,50 @@
+{
+ "id": "J1-E-A-0114",
+ "berkas": "a/akeuba.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "akeuba",
+ "headword_verified": "akeuba",
+ "search_form": "akeuba",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 35.",
+ "jawi": "اکيوبا",
+ "halaman": {
+  "mulai": "35",
+  "selesai": "35"
+ },
+ "makna": [
+  {
+   "definition_raw": "akbar, maha besar",
+   "confidence": "high",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0051",
+     "example_raw": "Allah -, Allah Maha Besar; haji -, haji akbar; Si -, nama orang dl cerita, nama kucing hitam",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    }
+   ]
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P035-016",
+   "target_text": "akeubat",
+   "relation": "related",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 35; target belum dicocokkan."
+  },
+  {
+   "reference_id": "J1-REF-P035-017",
+   "target_text": "mie",
+   "relation": "related",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 35; target belum dicocokkan."
+  }
+ ]
+}

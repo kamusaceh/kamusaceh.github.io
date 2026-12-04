@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B169-0019",
+ "berkas": "e/euncit-ncit.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "euncit, ncit",
+ "headword_verified": "euncit, ncit",
+ "search_form": "euncit, ncit",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 223, baris 25; kutipan mentah: euncit, ncit zz bekas, jejak, sisa ter-   eungkak-eungkak, ungkak-ungkak a J1 PDF layout verification (layout_exact_or_normalized); source page 223.",
+ "jawi": "يونچيت, نچيت",
+ "halaman": {
+  "mulai": 223.0,
+  "selesai": 223.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "euncit, ncit zz bekas, jejak, sisa ter-   eungkak-eungkak, ungkak-ungkak a",
+   "confidence": "low"
+  }
+ ]
+}

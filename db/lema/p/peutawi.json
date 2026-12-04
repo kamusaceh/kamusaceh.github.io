@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B192-0046",
+ "berkas": "p/peutawi.json",
+ "volume_id": "J2",
+ "section_id": "B192",
+ "headword_original": "peutawi",
+ "headword_verified": "peutawi",
+ "search_form": "peutawi",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 158, baris 34; unit 151-160; kutipan mentah: peutawi n Betawi: paték-, kain ba :     nakan utk andam: boh - , membu- Visual check PDF halaman 158: lema \"peutawi\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤيوتاوي",
+ "halaman": {
+  "mulai": 158.0,
+  "selesai": 158.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "peutawi n Betawi: paték-, kain ba :     nakan utk andam: boh - , membu-",
+   "confidence": "low"
+  }
+ ]
+}

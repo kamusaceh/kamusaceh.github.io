@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0477",
+ "berkas": "e/ek-3.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "ek",
+ "headword_verified": "ek",
+ "search_form": "ek",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: ek n tahi, kotoran (manusia atau bi-natang), sesuatu yg dibuang krn tidak berguna lagi, ampas, karat: J1 PDF layout verification (layout_exact_or_normalized); source page 215.",
+ "jawi": "يک",
+ "halaman": {
+  "mulai": "215",
+  "selesai": "215"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tahi, kotoran (manusia atau binatang), sesuatu yg dibuang krn tidak berguna lagi, ampas, karat",
+   "confidence": "low"
+  }
+ ]
+}

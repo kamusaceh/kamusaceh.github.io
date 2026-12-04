@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B205-0034",
+ "berkas": "s/sambang-1.json",
+ "volume_id": "J2",
+ "section_id": "B205",
+ "headword_original": "3sambang",
+ "headword_verified": "3sambang",
+ "search_form": "3sambang",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 285, baris 23; unit 281-290; kutipan mentah: 3sambang v meluru, mengejar dng Visual check PDF halaman 285: lema \"3sambang\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "3سامباڠ",
+ "halaman": {
+  "mulai": 285.0,
+  "selesai": 285.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "3sambang v meluru, mengejar dng",
+   "confidence": "low"
+  }
+ ]
+}

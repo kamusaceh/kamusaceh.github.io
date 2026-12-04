@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B130-0135",
+ "berkas": "c/calong-catem.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "calong, catem",
+ "headword_verified": "calong, catem",
+ "search_form": "calong catem",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: calong, catem zz sj buah jemk yg agak ceper bentuknya dan agak manis rasanya POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 138.",
+ "jawi": "چالوڠ, چاتيم",
+ "halaman": {
+  "mulai": "138",
+  "selesai": "138"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "sj buah jemk yg agak ceper bentuknya dan agak manis rasanya",
+   "confidence": "low"
+  }
+ ]
+}

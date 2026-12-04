@@ -1,0 +1,44 @@
+{
+ "id": "J1-E-A-0360",
+ "berkas": "a/aseuka.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "aseuka",
+ "headword_verified": "aseuka",
+ "search_form": "aseuka",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 60.",
+ "jawi": "اسيوکا",
+ "halaman": {
+  "mulai": "60",
+  "selesai": "60"
+ },
+ "makna": [
+  {
+   "definition_raw": "askar, lasyakar, pasukan, tentara: Pocut Baren geuduek di Gle Mancang, pasukan Pocut Baren bermarkas di gunung Mancang.",
+   "confidence": "high",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0131",
+     "example_raw": "Pocut Baren geuduek di Gle Mancang",
+     "translation_raw": "pasukan Pocut Baren bermarkas di gunung Mancang",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    }
+   ]
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P060-012",
+   "target_text": "laseuka",
+   "relation": "see_also",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 60; target belum dicocokkan."
+  }
+ ]
+}

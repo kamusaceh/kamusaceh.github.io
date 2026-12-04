@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0319",
+ "berkas": "d/di-3.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "di",
+ "headword_verified": "di",
+ "search_form": "di",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: di mengenai, tt, dr hai: J1 PDF layout verification (layout_exact_or_normalized); source page 193.",
+ "jawi": "دي",
+ "halaman": {
+  "mulai": "193",
+  "selesai": "193"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "mengenai, tt, dr hai: - gob geujak u bkng, - gata taduek - rumoh siuroe suntbk, orang-orang lain pergi ke sawa, Anda berada sehari4iarian di rumah; h'antom - gob na - geutanyoe, saboh ne-ggroe dua raja, yg tak pernah terjadi pd orang-orang lain terjadi pd kita, sebuah negeri (dipe-rintah oleh) dua orang raja. ban - asai, spt pd asalnya; bah - baka, spt pd asalnya; ban — donya, di seluruh dunia",
+   "confidence": "low"
+  }
+ ]
+}

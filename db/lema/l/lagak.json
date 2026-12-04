@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B174-0122",
+ "berkas": "l/lagak.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "lagak",
+ "headword_verified": "lagak",
+ "search_form": "lagak",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 507, baris 12; kutipan mentah: lagak a lagak, berlagak, bergaya (dl           nyang kon-kon? Mengapa Anda J1 PDF layout verification (layout_exact_or_normalized); source page 507.",
+ "jawi": "لاگاک",
+ "halaman": {
+  "mulai": 507.0,
+  "selesai": 507.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lagak a lagak, berlagak, bergaya (dl           nyang kon-kon? Mengapa Anda",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

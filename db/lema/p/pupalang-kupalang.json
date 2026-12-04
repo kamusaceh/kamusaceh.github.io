@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B196-0038",
+ "berkas": "p/pupalang-kupalang.json",
+ "volume_id": "J2",
+ "section_id": "B196",
+ "headword_original": "pupalang, kupalang",
+ "headword_verified": "pupalang, kupalang",
+ "search_form": "pupalang, kupalang",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 199, baris 27; unit 191-200; kutipan mentah: pupalang, kupalang n pagar, dinding,    mando Visual check PDF halaman 199: lema \"pupalang, kupalang\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤوڤالاڠ, کوڤالاڠ",
+ "halaman": {
+  "mulai": 199.0,
+  "selesai": 199.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pupalang, kupalang n pagar, dinding,    mando",
+   "confidence": "low"
+  }
+ ]
+}

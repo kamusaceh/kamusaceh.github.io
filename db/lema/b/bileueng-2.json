@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B98-0151",
+ "berkas": "b/bileueng-2.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bileueng",
+ "headword_verified": "bileueng",
+ "search_form": "bileueng",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bileueng n on -, gelang, krokot, sj sayuran (juga utk obat) J1 PDF layout verification (layout_exact_or_normalized); source page 107.",
+ "jawi": "بيليويڠ",
+ "halaman": {
+  "mulai": 107.0,
+  "selesai": 107.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "on -, gelang, krokot, sj sayuran (juga utk obat)",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B175-0133",
+ "berkas": "l/leupet.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "leupet",
+ "headword_verified": "leupet",
+ "search_form": "leupet",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 554, baris 8; kutipan mentah: leupet v mebpat ujung dan melapis            (menurut takhyul) J1 PDF layout verification (layout_exact_or_normalized); source page 554.",
+ "jawi": "ليوڤيت",
+ "halaman": {
+  "mulai": 554.0,
+  "selesai": 554.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "leupet v mebpat ujung dan melapis            (menurut takhyul)",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

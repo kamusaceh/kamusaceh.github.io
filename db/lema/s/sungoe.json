@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B212-0025",
+ "berkas": "s/sungoe.json",
+ "volume_id": "J2",
+ "section_id": "B212",
+ "headword_original": "sungoe",
+ "headword_verified": "sungoe",
+ "search_form": "sungoe",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 355, baris 24; unit 351-360; kutipan mentah: sungoe n sungai: - raya, nama sebu-         henti-hentinya; meu -, bersunyi, Visual check PDF halaman 355: lema \"sungoe\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سوڠوي",
+ "halaman": {
+  "mulai": 355.0,
+  "selesai": 355.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sungoe n sungai: - raya, nama sebu-         henti-hentinya; meu -, bersunyi,",
+   "confidence": "low"
+  }
+ ]
+}

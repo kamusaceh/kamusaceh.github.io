@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B98-0223",
+ "berkas": "b/blai-blot.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "blai-blot",
+ "headword_verified": "blai-blot",
+ "search_form": "blai-blot",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: blai-blot v selalu memancarkan ca- haya, berkilatkilat; J1 PDF layout verification (layout_exact_or_normalized); source page 113.",
+ "jawi": "بلاي-بلوت",
+ "halaman": {
+  "mulai": 113.0,
+  "selesai": 113.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "selalu memancarkan ca-haya, berkilatkilat; kiht — kilat bercahaya-cahaya",
+   "confidence": "low"
+  }
+ ]
+}

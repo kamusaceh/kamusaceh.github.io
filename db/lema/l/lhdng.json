@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B175-0157",
+ "berkas": "l/lhdng.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "lhdng",
+ "headword_verified": "lhdng",
+ "search_form": "lhdng",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 562, baris 10; kutipan mentah: lhdng v menyemai - bijeh, menye- J1 PDF layout verification (layout_exact_or_normalized); source page 562.",
+ "jawi": "لهدڠ",
+ "halaman": {
+  "mulai": 562.0,
+  "selesai": 562.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lhdng v menyemai - bijeh, menye-",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

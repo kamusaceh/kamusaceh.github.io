@@ -1,0 +1,28 @@
+{
+ "id": "J1-E-B-0255",
+ "berkas": "b/beuuet-1.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "1beuuet",
+ "headword_verified": "1beuuet",
+ "search_form": "1beuuet",
+ "homonym_no": "1",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Visual scan 300 dpi dikonfirmasi; tetap staging. J1 PDF layout verification (manual_layout_review); source page 99.",
+ "jawi": "1بيوويت",
+ "halaman": {
+  "mulai": "99",
+  "selesai": "99"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "mengangkat ke atas; mu-, mengangkat, diangkat, dinaikkan, dsb; beuneuot, sesuatu yang diangkat",
+   "definition_verified": "mengangkat ke atas; mu-, mengangkat, diangkat, dinaikkan, dsb; beuneuot, sesuatu yang diangkat",
+   "confidence": "high"
+  }
+ ]
+}

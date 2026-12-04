@@ -1,0 +1,28 @@
+{
+ "id": "J1-E-A-0208",
+ "berkas": "a/amiek-2.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "amiek",
+ "headword_verified": "amiek",
+ "search_form": "amiek",
+ "homonym_no": "2",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 46.",
+ "jawi": "امييک",
+ "halaman": {
+  "mulai": "46",
+  "selesai": "46"
+ },
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P046-001",
+   "target_text": "keumiek",
+   "relation": "see",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 46; target belum dicocokkan."
+  }
+ ]
+}

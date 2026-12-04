@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B200-0039",
+ "berkas": "r/reumok.json",
+ "volume_id": "J2",
+ "section_id": "B200",
+ "headword_original": "reumok",
+ "headword_verified": "reumok",
+ "search_form": "reumok",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 240, baris 24; unit 231-240; kutipan mentah: reumok a remuk, hancur, rusak pd              takkan itu dengan tidak beraturan.. Visual check PDF halaman 240: lema \"reumok\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ريوموک",
+ "halaman": {
+  "mulai": 240.0,
+  "selesai": 240.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "reumok a remuk, hancur, rusak pd              takkan itu dengan tidak beraturan..",
+   "confidence": "low"
+  }
+ ]
+}

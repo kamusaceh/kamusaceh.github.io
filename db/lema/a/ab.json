@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-A-0003",
+ "berkas": "a/ab.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "’ab",
+ "headword_verified": "’ab",
+ "search_form": "ab",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "tanda apostrof dipertahankan",
+ "jawi": "عاب",
+ "halaman": {
+  "mulai": "24",
+  "selesai": "24"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "menyuap (nasi), makan (kasar)",
+   "definition_verified": "menyuap (nasi), makan (kasar)",
+   "confidence": "high"
+  }
+ ]
+}

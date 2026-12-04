@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B203-0023",
+ "berkas": "r/ruk-uek.json",
+ "volume_id": "J2",
+ "section_id": "B203",
+ "headword_original": "ruk'uek",
+ "headword_verified": "ruk'uek",
+ "search_form": "ruk'uek",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 267, baris 36; unit 261-270; kutipan mentah: ruk'uek n rukuk, sikap membungkuk      rumbak,    juga mmbek v merombak, Visual check PDF halaman 267: lema \"ruk'uek\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "روکعويک",
+ "halaman": {
+  "mulai": 267.0,
+  "selesai": 267.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ruk'uek n rukuk, sikap membungkuk      rumbak,    juga mmbek v merombak,",
+   "confidence": "low"
+  }
+ ]
+}

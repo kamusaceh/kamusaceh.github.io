@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B-0251",
+ "berkas": "b/beungkong-2.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "beungkông",
+ "headword_verified": "beungkông",
+ "search_form": "beungkông",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Visual PDF98 300dpi dikonfirmasi; belum final; tetap staging. J1 PDF layout verification (layout_exact_or_normalized); source page 98.",
+ "jawi": "بيوڠکوڠ",
+ "halaman": {
+  "mulai": "98",
+  "selesai": "98"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ija-, nama sejenis kain berlungsin hitam dan berpakaian putih yang dahulu dikenakan di pinggang ketika menjalankan hukuman mati; mu-, memiliki kain jenis beungkông",
+   "definition_verified": "ija-, nama sejenis kain berlungsin hitam dan berpakaian putih yang dahulu dikenakan di pinggang ketika menjalankan hukuman mati; mu-, memiliki kain jenis beungkông",
+   "confidence": "high"
+  }
+ ]
+}

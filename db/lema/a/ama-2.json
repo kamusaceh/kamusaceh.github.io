@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-A-0185",
+ "berkas": "a/ama-2.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "ama",
+ "headword_verified": "ama",
+ "search_form": "ama",
+ "homonym_no": "2",
+ "part_of_speech": "adv",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "boundary_uncertain J1 PDF layout verification (layout_exact_or_normalized); source page 42.",
+ "jawi": "اما",
+ "halaman": {
+  "mulai": "42",
+  "selesai": "42"
+ },
+ "makna": [
+  {
+   "definition_raw": "— ba'du, kemudian setelah itu (lazim dipergunakan dl hik ...",
+   "confidence": "medium"
+  }
+ ]
+}

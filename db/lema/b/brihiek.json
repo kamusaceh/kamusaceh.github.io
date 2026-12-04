@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B118-0085",
+ "berkas": "b/brihiek.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "brihiek",
+ "headword_verified": "brihiek",
+ "search_form": "brihiek",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: brihiek zz kemgian, cedera, berkurangnya penghasilan atau harta seseorang J1 PDF layout verification (layout_exact_or_normalized); source page 122.",
+ "jawi": "بريهييک",
+ "halaman": {
+  "mulai": 122.0,
+  "selesai": 122.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "kemgian, cedera, berkurangnya penghasilan atau harta seseorang, menjadi miskin",
+   "confidence": "low"
+  }
+ ]
+}

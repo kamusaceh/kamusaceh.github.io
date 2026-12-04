@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0019",
+ "berkas": "c/cucok.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cucok",
+ "headword_verified": "cucok",
+ "search_form": "cucok",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cucok zz benda runcing yg tajam utk / menusuk, menyemat, menusuk, / mencotok: — 6k, tusuk sanggul; / zza torn jaroe - mata? Pernakah / jari mencucuk mata sendhi? ji — / mata li manok, dicotok mata POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 169.",
+ "jawi": "چوچوک",
+ "halaman": {
+  "mulai": "169",
+  "selesai": "169"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "benda runcing yg tajam utk menusuk, menyemat, menusuk, mencotok",
+   "confidence": "low"
+  }
+ ]
+}

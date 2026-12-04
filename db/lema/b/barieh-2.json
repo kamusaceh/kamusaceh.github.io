@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B-0128",
+ "berkas": "b/barieh-2.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "'barieh",
+ "headword_verified": "'barieh",
+ "search_form": "'barieh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Candidate otomatis dari raw OCR; belum dipisahkan sempurna dari kolom; perlu visual check; tidak final. Pos `zz` dipindahkan dari jenis kata: hanya OCR mentah, bukan label POS; perlu verifikasi visual. Pos `zz` dipindahkan dari jenis kata: hanya OCR mentah, bukan label POS; perlu verifikasi visual. J1 PDF layout verification (layout_exact_or_normalized); source page 84.",
+ "jawi": "عبارييه",
+ "halaman": {
+  "mulai": "84",
+  "selesai": "84"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "'barieh zz buni, sj pohon",
+   "definition_verified": "'barieh zz buni, sj pohon",
+   "confidence": "low"
+  }
+ ]
+}

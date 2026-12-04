@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B170-0146",
+ "berkas": "h/hham-iram.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "hham, iram",
+ "headword_verified": "hham, iram",
+ "search_form": "hham, iram",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 315, baris 22; kutipan mentah: hham, iram a muram, suram,marah:            orang heran;pew -droe, bersikap J1 PDF layout verification (layout_exact_or_normalized); source page 315.",
+ "jawi": "ههام, يرام",
+ "halaman": {
+  "mulai": 315.0,
+  "selesai": 315.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "hham, iram a muram, suram,marah:            orang heran;pew -droe, bersikap",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

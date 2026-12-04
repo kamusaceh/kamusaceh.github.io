@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B174-0064",
+ "berkas": "k/kulam-1.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "kulam",
+ "headword_verified": "kulam",
+ "search_form": "kulam",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 488, baris 12; kutipan mentah: kulam n kolam; ie lam - meuseugit         yg tumbuh pd batang rumbia yg J1 PDF layout verification (layout_exact_or_normalized); source page 488.",
+ "jawi": "کولام",
+ "halaman": {
+  "mulai": 488.0,
+  "selesai": 488.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kulam n kolam; ie lam - meuseugit         yg tumbuh pd batang rumbia yg",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

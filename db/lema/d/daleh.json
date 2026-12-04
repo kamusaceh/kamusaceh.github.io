@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0151",
+ "berkas": "d/daleh.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "daleh",
+ "headword_verified": "daleh",
+ "search_form": "daleh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: daleh zz dahh, alasan: mita —, menca- ri alasan; h'an peue - , tak ber- alasan POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 179.",
+ "jawi": "داليه",
+ "halaman": {
+  "mulai": "179",
+  "selesai": "179"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "dahh, alasan: mita —, mencari alasan; h'an peue - , tak beralasan, tak terkatakan, luar biasa (dl hik); lon duek keudroe ji- kheun beungeh, mangat na — jimeuhaba, saya duduk seorang dhi, dikatakannya saya marah spy terdapat alasan utk bercerita. - fin na di sinan, untung saja saya berada di situ; mew - , berdalih, sbg penyebab; bek meu - keu lon, jangan disebabkan saya; bek meu - -, jangan menjadi penyebabnya; pew - , menyebabkan, mempersalahkan; fapew —",
+   "confidence": "low"
+  }
+ ]
+}

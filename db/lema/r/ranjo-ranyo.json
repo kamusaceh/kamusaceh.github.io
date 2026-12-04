@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B199-0012",
+ "berkas": "r/ranjo-ranyo.json",
+ "volume_id": "J2",
+ "section_id": "B199",
+ "headword_original": "ranjo, ranyo",
+ "headword_verified": "ranjo, ranyo",
+ "search_form": "ranjo, ranyo",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 223, baris 21; unit 221-230; kutipan mentah: ranjo, ranyo n ranjau kayu atau          teumee urat, (tulang-tulang daun- Visual check PDF halaman 223: lema \"ranjo, ranyo\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "رانجو, راڽو",
+ "halaman": {
+  "mulai": 223.0,
+  "selesai": 223.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ranjo, ranyo n ranjau kayu atau          teumee urat, (tulang-tulang daun-",
+   "confidence": "low"
+  }
+ ]
+}

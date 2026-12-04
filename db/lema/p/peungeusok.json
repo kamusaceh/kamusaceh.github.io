@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B191-0047",
+ "berkas": "p/peungeusok.json",
+ "volume_id": "J2",
+ "section_id": "B191",
+ "headword_original": "peungeusok",
+ "headword_verified": "peungeusok",
+ "search_form": "peungeusok",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 148, baris 24; unit 141-150; kutipan mentah: peungeusok -> peungèsèk. Visual check PDF halaman 148: lema \"peungeusok\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤيوڠيوسوک",
+ "halaman": {
+  "mulai": 148.0,
+  "selesai": 148.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "peungeusok -> peungèsèk.",
+   "confidence": "low"
+  }
+ ]
+}

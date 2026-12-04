@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B201-0020",
+ "berkas": "r/reupang.json",
+ "volume_id": "J2",
+ "section_id": "B201",
+ "headword_original": "reupang",
+ "headword_verified": "reupang",
+ "search_form": "reupang",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 246, baris 2; unit 241-250; kutipan mentah: reupang v repang, memotong secara           geri berasal dr Meukuta Alam, Visual check PDF halaman 246: lema \"reupang\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ريوڤاڠ",
+ "halaman": {
+  "mulai": 246.0,
+  "selesai": 246.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "reupang v repang, memotong secara           geri berasal dr Meukuta Alam,",
+   "confidence": "low"
+  }
+ ]
+}

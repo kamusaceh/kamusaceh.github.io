@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B130-0123",
+ "berkas": "c/cakrawala-cakrabala-cakrabalat.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cakrawala, cakrabala, cakrabalat",
+ "headword_verified": "cakrawala, cakrabala, cakrabalat",
+ "search_form": "cakrawala cakrabala cakrabalat",
+ "part_of_speech": "Skr n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cakrawala, cakrabala, cakrabalat Skr n cakrawala, lengkung langit, kaki langit, langit tempat bin- tang-bintang, tepi langit: sikgi na idaran -, selagi bintang-bin- tang di langit beredar J1 PDF layout verification (layout_exact_or_normalized); source page 138.",
+ "jawi": "چاکراوالا, چاکرابالا, چاکرابالات",
+ "halaman": {
+  "mulai": 138.0,
+  "selesai": 138.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "cakrawala, lengkung langit, kaki langit, langit tempat bintang-bintang, tepi langit",
+   "confidence": "low"
+  }
+ ]
+}

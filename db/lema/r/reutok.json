@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B201-0026",
+ "berkas": "r/reutok.json",
+ "volume_id": "J2",
+ "section_id": "B201",
+ "headword_original": "reutok",
+ "headword_verified": "reutok",
+ "search_form": "reutok",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 247, baris 33; unit 241-250; kutipan mentah: reutok v melakukan sesuatu dgn Visual check PDF halaman 247: lema \"reutok\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ريوتوک",
+ "halaman": {
+  "mulai": 247.0,
+  "selesai": 247.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "reutok v melakukan sesuatu dgn",
+   "confidence": "low"
+  }
+ ]
+}

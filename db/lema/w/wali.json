@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B227-0017",
+ "berkas": "w/wali.json",
+ "volume_id": "J2",
+ "section_id": "B227",
+ "headword_original": "wali",
+ "headword_verified": "wali",
+ "search_form": "wali",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 508, baris 24; unit 501-510; kutipan mentah: wali n gubernur sebuah propinsi,           sak: ka ji      Ion bak meng, Ia Visual check PDF halaman 508: lema \"wali\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "والي",
+ "halaman": {
+  "mulai": 508.0,
+  "selesai": 508.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "wali n gubernur sebuah propinsi,           sak: ka ji      Ion bak meng, Ia",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B193-0032",
+ "berkas": "p/pinggan.json",
+ "volume_id": "J2",
+ "section_id": "B193",
+ "headword_original": "pinggan",
+ "headword_verified": "pinggan",
+ "search_form": "pinggan",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 169, baris 28; unit 161-170; kutipan mentah: pinggan v mengebat ke pinggang, Visual check PDF halaman 169: lema \"pinggan\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤيڠگان",
+ "halaman": {
+  "mulai": 169.0,
+  "selesai": 169.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pinggan v mengebat ke pinggang,",
+   "confidence": "low"
+  }
+ ]
+}

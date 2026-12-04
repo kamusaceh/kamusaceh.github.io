@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B188-0004",
+ "berkas": "p/panam.json",
+ "volume_id": "J2",
+ "section_id": "B188",
+ "headword_original": "panam",
+ "headword_verified": "panam",
+ "search_form": "panam",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 112, baris 28; unit 111-120; kutipan mentah: panam n pandam, balau, embalau,        pancaindra n pancaindera, kelima in- Visual check PDF halaman 112: lema \"panam\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤانام",
+ "halaman": {
+  "mulai": 112.0,
+  "selesai": 112.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "panam n pandam, balau, embalau,        pancaindra n pancaindera, kelima in-",
+   "confidence": "low"
+  }
+ ]
+}

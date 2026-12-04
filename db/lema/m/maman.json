@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B174-0147",
+ "berkas": "m/maman.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "Maman",
+ "headword_verified": "Maman",
+ "search_form": "maman",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 515, baris 41; kutipan mentah: Maman n barang jaminan, jaminan, J1 PDF layout verification (layout_exact_or_normalized); source page 515.",
+ "jawi": "مامان",
+ "halaman": {
+  "mulai": 515.0,
+  "selesai": 515.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "Maman n barang jaminan, jaminan,",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

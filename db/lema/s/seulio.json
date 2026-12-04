@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B207-0054",
+ "berkas": "s/seulio.json",
+ "volume_id": "J2",
+ "section_id": "B207",
+ "headword_original": "seulio",
+ "headword_verified": "seulio",
+ "search_form": "seulio",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 306, baris 24; unit 301-310; kutipan mentah: seulio, a sliô, hliô, liô, siô, keadaan        Pencuri itu sudah lari ke hutan Visual check PDF halaman 306: lema \"seulio\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيوليو",
+ "halaman": {
+  "mulai": 306.0,
+  "selesai": 306.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "seulio, a sliô, hliô, liô, siô, keadaan        Pencuri itu sudah lari ke hutan",
+   "confidence": "low"
+  }
+ ]
+}

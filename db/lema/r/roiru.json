@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B202-0041",
+ "berkas": "r/roiru.json",
+ "volume_id": "J2",
+ "section_id": "B202",
+ "headword_original": "roiru",
+ "headword_verified": "roiru",
+ "search_form": "roiru",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 260, baris 20; unit 251-260; kutipan mentah: roiru —> goiru Visual check PDF halaman 260: lema \"roiru\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "رويرو",
+ "halaman": {
+  "mulai": 260.0,
+  "selesai": 260.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "roiru —> goiru",
+   "confidence": "low"
+  }
+ ]
+}

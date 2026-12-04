@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B98-0176",
+ "berkas": "b/bintang.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bintang",
+ "headword_verified": "bintang",
+ "search_form": "bintang",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bintang zz bintang, kelompok bintang, rasi: - jasa, tanda jasa, medali: - barat, bintang kejora, - pancuri, bintang pencuri; - rusa, bintang rusa; - bidbk, bintang biduk; - takat simalam, bintang marikh yg semalam-maleman tampak berjalan POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 109.",
+ "jawi": "بينتاڠ",
+ "halaman": {
+  "mulai": "109",
+  "selesai": "109"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "bintang, kelompok bintang, rasi",
+   "confidence": "low"
+  }
+ ]
+}

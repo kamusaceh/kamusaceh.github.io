@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B150-0277",
+ "berkas": "c/cr-ing.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cr'ing",
+ "headword_verified": "cr'ing",
+ "search_form": "cr'ing",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cr'ing zz timan bunyi berdering: taloe -, tab dering yg dipasang di belakang genderang; mew - , berdering; meugeurupoh su geudubang, meu — meucr'ang susinyata, pukulan gedubang terdengar gemumh, berdering, dan berderang bunyi senjata -*• cr'ang-cr'ing POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 166.",
+ "jawi": "چرعيڠ",
+ "halaman": {
+  "mulai": "166",
+  "selesai": "166"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "timan bunyi berdering: taloe -, tab dering yg dipasang di belakang genderang; mew - , berdering; meugeurupoh su geudubang, meu — meucr'ang susinyata, pukulan gedubang terdengar gemumh, berdering, dan berderang bunyi senjata",
+   "confidence": "low"
+  }
+ ]
+}

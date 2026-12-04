@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B172-0093",
+ "berkas": "k/kamjat-kanjat.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "kamjat, kanjat",
+ "headword_verified": "kamjat, kanjat",
+ "search_form": "kamjat, kanjat",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 394, baris 11; kutipan mentah: kamjat, kanjat a nakal (ump anak-         kambing batu, kambing hutan, — J1 PDF layout verification (layout_exact_or_normalized); source page 394.",
+ "jawi": "کامجات, کانجات",
+ "halaman": {
+  "mulai": 394.0,
+  "selesai": 394.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kamjat, kanjat a nakal (ump anak-         kambing batu, kambing hutan, —",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B195-0017",
+ "berkas": "p/prat.json",
+ "volume_id": "J2",
+ "section_id": "B195",
+ "headword_original": "prat",
+ "headword_verified": "prat",
+ "search_form": "prat",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 184, baris 24; unit 181-190; kutipan mentah: prat n (ki) bermasam muka: bek                 teu-, sedang -, sedang menung- Visual check PDF halaman 184: lema \"prat\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤرات",
+ "halaman": {
+  "mulai": 184.0,
+  "selesai": 184.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "prat n (ki) bermasam muka: bek                 teu-, sedang -, sedang menung-",
+   "confidence": "low"
+  }
+ ]
+}

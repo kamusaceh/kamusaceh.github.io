@@ -1,0 +1,33 @@
+{
+ "id": "J1-E-B98-0056",
+ "berkas": "b/beureutoih.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "beureutoih",
+ "headword_verified": "beureutoih",
+ "search_form": "beureutoih",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; Evidence: beureutoih —• beureutoh Visual PDF100 300dpi dikonfirmasi; operator Manus-lonaliakbar; POS zz tidak digunakan; tetap staging. J1 PDF layout verification (layout_exact_or_normalized); source page 100.",
+ "jawi": "بيوريوتويه",
+ "halaman": {
+  "mulai": "100",
+  "selesai": "100"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "confidence": "medium"
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-B40-004",
+   "target_text": "beureutoh",
+   "relation": "see",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan silang tercetak; target belum dicocokkan."
+  }
+ ]
+}

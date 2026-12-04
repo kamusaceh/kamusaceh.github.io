@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B206-0063",
+ "berkas": "s/seh.json",
+ "volume_id": "J2",
+ "section_id": "B206",
+ "headword_original": "séh",
+ "headword_verified": "séh",
+ "search_form": "séh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 298, baris 33; unit 291-300; kutipan mentah: séh n ucapan penghinaan atau me-              ruh seu Visual check PDF halaman 298: lema \"séh\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيه",
+ "halaman": {
+  "mulai": 298.0,
+  "selesai": 298.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "séh n ucapan penghinaan atau me-              ruh seu",
+   "confidence": "low"
+  }
+ ]
+}

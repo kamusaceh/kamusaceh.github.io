@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-A-0252",
+ "berkas": "a/angkara.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "angkara",
+ "headword_verified": "angkara",
+ "search_form": "angkara",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 52.",
+ "jawi": "اڠکارا",
+ "halaman": {
+  "mulai": "52",
+  "selesai": "52"
+ },
+ "makna": [
+  {
+   "definition_raw": "angkara, kejam berandal: pakon gata ta — gob geunab uroe? mengapa Anda bertindak angkara thd orang setiap hari? atra gob bek ta —! Janganlah Anda menggagahi milik orang lain: meu —, bersikap —, melakukan angkara; Si Puhn nyan beutjih meu — that, Si Polan itu pekerjaannya sangat kejam, meu — that buet hgee nyan, amat kejam perbuatan spt itu! Peudroe, bersikap angkara: jih jipeu — droejih bak geutanyoe; ia bersikap angkara thd kita",
+   "confidence": "medium"
+  }
+ ]
+}

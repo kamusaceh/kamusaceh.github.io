@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B174-0089",
+ "berkas": "k/kuraih.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "kuraih",
+ "headword_verified": "kuraih",
+ "search_form": "kuraih",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 496, baris 3; kutipan mentah: kuraih zz kuras, 6 helai kertas tubs       ini berkurai. garansbt nyoe git J1 PDF layout verification (layout_exact_or_normalized); source page 496.",
+ "jawi": "کورايه",
+ "halaman": {
+  "mulai": 496.0,
+  "selesai": 496.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kuraih zz kuras, 6 helai kertas tubs       ini berkurai. garansbt nyoe git",
+   "confidence": "low"
+  }
+ ]
+}

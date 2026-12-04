@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B169-0002",
+ "berkas": "e/et-e.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "et-'e",
+ "headword_verified": "et-'e",
+ "search_form": "et-'e",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 219, baris 60; kutipan mentah: et-'e zz suara tokek — pa'e, t'et-t'e       menceritakan sebuah cerita. ma- J1 PDF layout verification (layout_exact_or_normalized); source page 219.",
+ "jawi": "يت-عي",
+ "halaman": {
+  "mulai": 219.0,
+  "selesai": 219.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "et-'e zz suara tokek — pa'e, t'et-t'e       menceritakan sebuah cerita. ma-",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B191-0056",
+ "berkas": "p/peuninggalan.json",
+ "volume_id": "J2",
+ "section_id": "B191",
+ "headword_original": "peuninggalan",
+ "headword_verified": "peuninggalan",
+ "search_form": "peuninggalan",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 149, baris 11; unit 141-150; kutipan mentah: peuninggalan -> peuninggai. Visual check PDF halaman 149: lema \"peuninggalan\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤيونيڠگالان",
+ "halaman": {
+  "mulai": 149.0,
+  "selesai": 149.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "peuninggalan -> peuninggai.",
+   "confidence": "low"
+  }
+ ]
+}

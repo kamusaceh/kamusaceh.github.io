@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B183-0033",
+ "berkas": "m/murid.json",
+ "volume_id": "J2",
+ "section_id": "B183",
+ "headword_original": "murid",
+ "headword_verified": "murid",
+ "search_form": "murid",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 66, baris 25; unit 61-70; kutipan mentah: murid -> murib Visual check PDF halaman 66: lema \"murid\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "موريد",
+ "halaman": {
+  "mulai": 66.0,
+  "selesai": 66.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "murid -> murib",
+   "confidence": "low"
+  }
+ ]
+}

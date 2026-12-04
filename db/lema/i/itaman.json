@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B214-0008",
+ "berkas": "i/itaman.json",
+ "volume_id": "J2",
+ "section_id": "B214",
+ "headword_original": "Itaman",
+ "headword_verified": "Itaman",
+ "search_form": "itaman",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 373, baris 40; unit 371-380; kutipan mentah: Itaman n taman, kebun bunga (di             peu —, membiarkan tambak; teu- Visual check PDF halaman 373: lema \"Itaman\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "يتامان",
+ "halaman": {
+  "mulai": 373.0,
+  "selesai": 373.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "Itaman n taman, kebun bunga (di             peu —, membiarkan tambak; teu-",
+   "confidence": "low"
+  }
+ ]
+}

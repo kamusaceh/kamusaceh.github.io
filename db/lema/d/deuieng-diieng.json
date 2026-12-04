@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0274",
+ "berkas": "d/deuieng-diieng.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "deuieng, diieng",
+ "headword_verified": "deuieng, diieng",
+ "search_form": "deuieng, diieng",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: deuieng, diieng zz ikan asin yg diperbuat dr jenis ikan besar yg dibelah-belah POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 189.",
+ "jawi": "ديوييڠ, ديييڠ",
+ "halaman": {
+  "mulai": "189",
+  "selesai": "189"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ikan asin yg diperbuat dr jenis ikan besar yg dibelah-belah",
+   "confidence": "low"
+  }
+ ]
+}

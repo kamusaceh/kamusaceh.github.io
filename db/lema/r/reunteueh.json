@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B201-0014",
+ "berkas": "r/reunteueh.json",
+ "volume_id": "J2",
+ "section_id": "B201",
+ "headword_original": "reunteueh",
+ "headword_verified": "reunteueh",
+ "search_form": "reunteueh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 244, baris 15; unit 241-250; kutipan mentah: reunteueh —> reunteuet Visual check PDF halaman 244: lema \"reunteueh\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ريونتيويه",
+ "halaman": {
+  "mulai": 244.0,
+  "selesai": 244.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "reunteueh —> reunteuet",
+   "confidence": "low"
+  }
+ ]
+}

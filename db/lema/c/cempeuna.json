@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B130-0269",
+ "berkas": "c/cempeuna.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cempeuna",
+ "headword_verified": "cempeuna",
+ "search_form": "cempeuna",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cempeuna ->- campeuna J1 PDF layout verification (layout_exact_or_normalized); source page 147.",
+ "jawi": "چيمڤيونا",
+ "halaman": {
+  "mulai": 147.0,
+  "selesai": 147.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "id": "J1-E-A-0080",
+ "berkas": "a/agok-aguk-boh.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "agok, aguk boh",
+ "headword_verified": "agok, aguk boh",
+ "search_form": "agok",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 33.",
+ "jawi": "اگوک, اگوک بوه",
+ "halaman": {
+  "mulai": "33",
+  "selesai": "33"
+ },
+ "makna": [
+  {
+   "definition_raw": "tabung kecil berbentuk silinder yang terbuat dari logam dan berisi jimat dibalut ek malo (laka embalau), dan dipasang pada kalung rantai anak-anak kecil",
+   "confidence": "medium"
+  }
+ ],
+ "varian": [
+  {
+   "variant_id": "J1-VAR-A-0006",
+   "variant_original": "aguk",
+   "variant_type": "orthographic_variant",
+   "confidence": "medium"
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P033-001",
+   "target_text": "ajeumat",
+   "relation": "related",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 33; target belum dicocokkan."
+  }
+ ]
+}

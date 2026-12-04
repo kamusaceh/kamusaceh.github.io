@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B226-0011",
+ "berkas": "u/upie.json",
+ "volume_id": "J2",
+ "section_id": "B226",
+ "headword_original": "upie",
+ "headword_verified": "upie",
+ "search_form": "upie",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 493, baris 16; unit 491-500; kutipan mentah: upie v memutar dng jari-hari (ump be        krn terasa panas sekali, saya tidak Visual check PDF halaman 493: lema \"upie\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "وڤيي",
+ "halaman": {
+  "mulai": 493.0,
+  "selesai": 493.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "upie v memutar dng jari-hari (ump be        krn terasa panas sekali, saya tidak",
+   "confidence": "low"
+  }
+ ]
+}

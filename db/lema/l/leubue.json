@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B175-0071",
+ "berkas": "l/leubue.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "leubue",
+ "headword_verified": "leubue",
+ "search_form": "leubue",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 541, baris 30; kutipan mentah: leubue a gembur, lembut, lunak J1 PDF layout verification (layout_exact_or_normalized); source page 541.",
+ "jawi": "ليوبوي",
+ "halaman": {
+  "mulai": 541.0,
+  "selesai": 541.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "leubue a gembur, lembut, lunak",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

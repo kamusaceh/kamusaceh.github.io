@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0242",
+ "berkas": "d/deelat-dolat.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "deelat, dolat",
+ "headword_verified": "deelat, dolat",
+ "search_form": "deelat, dolat",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: deelat, dolat zz daulat, baginda, berkat, menobatkan, mengakui, memberi penghormatan: — poteu, daulat tuanku; ... POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 187.",
+ "jawi": "دييلات, دولات",
+ "halaman": {
+  "mulai": "187",
+  "selesai": "187"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "daulat, baginda, berkat, menobatkan, mengakui, memberi penghormatan",
+   "confidence": "low"
+  }
+ ]
+}

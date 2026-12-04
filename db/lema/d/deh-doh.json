@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0248",
+ "berkas": "d/deh-doh.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "deh-doh",
+ "headword_verified": "deh-doh",
+ "search_form": "deh-doh",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: deh-doh n dl keadaan sibuk sekah (bekerja, berjalan): jijak - fzzaf, Ia berjalan gopoh-gopoh; pew - droe, bersikap sibuk, sengaja menyibukkan dhi -»- dang-dhot, katehJcatoh, meh-moh, t eh-toh J1 PDF layout verification (layout_exact_or_normalized); source page 187.",
+ "jawi": "ديه-دوه",
+ "halaman": {
+  "mulai": "187",
+  "selesai": "187"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "dl keadaan sibuk sekah (bekerja, berjalan)",
+   "confidence": "low"
+  }
+ ]
+}

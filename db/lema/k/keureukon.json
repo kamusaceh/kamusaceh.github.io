@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B173-0064",
+ "berkas": "k/keureukon.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "keureukon",
+ "headword_verified": "keureukon",
+ "search_form": "keureukon",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 436, baris 9; kutipan mentah: keureukon zz penulis rahasia, se-           nya dipenuhi kotoran (yg ber- J1 PDF layout verification (layout_exact_or_normalized); source page 436.",
+ "jawi": "کيوريوکون",
+ "halaman": {
+  "mulai": 436.0,
+  "selesai": 436.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "keureukon zz penulis rahasia, se-           nya dipenuhi kotoran (yg ber-",
+   "confidence": "low"
+  }
+ ]
+}

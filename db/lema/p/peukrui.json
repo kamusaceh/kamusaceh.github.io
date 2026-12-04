@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B191-0013",
+ "berkas": "p/peukrui.json",
+ "volume_id": "J2",
+ "section_id": "B191",
+ "headword_original": "peukrui",
+ "headword_verified": "peukrui",
+ "search_form": "peukrui",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 144, baris 26; unit 141-150; kutipan mentah: peukrui -> krui. Visual check PDF halaman 144: lema \"peukrui\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤيوکروي",
+ "halaman": {
+  "mulai": 144.0,
+  "selesai": 144.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "peukrui -> krui.",
+   "confidence": "low"
+  }
+ ]
+}

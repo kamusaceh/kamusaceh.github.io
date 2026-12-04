@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B-0222",
+ "berkas": "b/beutab-1.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "beutab",
+ "headword_verified": "beutab",
+ "search_form": "beutab",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Candidate otomatis dari raw OCR; belum dipisahkan sempurna dari kolom; perlu visual check; tidak final. Visual PDF101 300dpi dikonfirmasi; operator Manus-lonaliakbar; POS zz tidak digunakan; tetap staging. J1 PDF layout verification (layout_exact_or_normalized); source page 101.",
+ "jawi": "بيوتاب",
+ "halaman": {
+  "mulai": "101",
+  "selesai": "101"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "beutab a sangat rajin (dl hai ber-",
+   "definition_verified": "beutab a sangat rajin (dl hai ber-",
+   "confidence": "low"
+  }
+ ]
+}

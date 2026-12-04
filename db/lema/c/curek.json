@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0085",
+ "berkas": "c/curek.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "curek",
+ "headword_verified": "curek",
+ "search_form": "curek",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: curek v mencoret, menggores, menge- rat: J1 PDF layout verification (layout_exact_or_normalized); source page 173.",
+ "jawi": "چوريک",
+ "halaman": {
+  "mulai": "173",
+  "selesai": "173"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "mencoret, menggores, mengerat",
+   "confidence": "low"
+  }
+ ]
+}

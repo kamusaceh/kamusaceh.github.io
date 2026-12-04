@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B169-0013",
+ "berkas": "e/eumping.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "eumping",
+ "headword_verified": "eumping",
+ "search_form": "eumping",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 222, baris 38; kutipan mentah: eumping zz setiap benda yg dipergu- J1 PDF layout verification (layout_exact_or_normalized); source page 222.",
+ "jawi": "يومڤيڠ",
+ "halaman": {
+  "mulai": 222.0,
+  "selesai": 222.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "eumping zz setiap benda yg dipergu-",
+   "confidence": "low"
+  }
+ ]
+}

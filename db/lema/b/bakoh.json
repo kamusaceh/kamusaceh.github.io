@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B-0080",
+ "berkas": "b/bakoh.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bakoh",
+ "headword_verified": "bakoh",
+ "search_form": "bakoh",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Lema bakoh pada PDF75 halaman cetak 52; satu definisi, tanpa contoh terpisah. J1 PDF layout verification (layout_exact_or_normalized); source page 75.",
+ "jawi": "باکوه",
+ "halaman": {
+  "mulai": "75",
+  "selesai": "75"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sj burung bangu yg berbulu merah tua",
+   "definition_verified": "sj burung bangu yg berbulu merah tua",
+   "confidence": "high"
+  }
+ ]
+}

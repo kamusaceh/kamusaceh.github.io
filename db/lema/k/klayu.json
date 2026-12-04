@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B173-0161",
+ "berkas": "k/klayu.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "klayu",
+ "headword_verified": "klayu",
+ "search_form": "klayu",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 461, baris 29; kutipan mentah: klayu zz kelayu, sj pohon yg banyak J1 PDF layout verification (layout_exact_or_normalized); source page 461.",
+ "jawi": "کلايو",
+ "halaman": {
+  "mulai": 461.0,
+  "selesai": 461.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "klayu zz kelayu, sj pohon yg banyak",
+   "confidence": "low"
+  }
+ ]
+}

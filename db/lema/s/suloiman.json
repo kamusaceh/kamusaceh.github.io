@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B212-0011",
+ "berkas": "s/suloiman.json",
+ "volume_id": "J2",
+ "section_id": "B212",
+ "headword_original": "suloiman",
+ "headword_verified": "suloiman",
+ "search_form": "suloiman",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 352, baris 30; unit 351-360; kutipan mentah: suloiman n Sulaiman: nabi -, Nabi             (terutama utk luka): ka - bacut, Visual check PDF halaman 352: lema \"suloiman\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سولويمان",
+ "halaman": {
+  "mulai": 352.0,
+  "selesai": 352.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "suloiman n Sulaiman: nabi -, Nabi             (terutama utk luka): ka - bacut,",
+   "confidence": "low"
+  }
+ ]
+}

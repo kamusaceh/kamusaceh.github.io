@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B173-0130",
+ "berkas": "k/kihanah.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "kihanah",
+ "headword_verified": "kihanah",
+ "search_form": "kihanah",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 453, baris 15; kutipan mentah: kihanah n tenung, sihir (dl hik)           kilat zz kilat, berkilat, bercahaya: - J1 PDF layout verification (layout_exact_or_normalized); source page 453.",
+ "jawi": "کيهاناه",
+ "halaman": {
+  "mulai": 453.0,
+  "selesai": 453.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kihanah n tenung, sihir (dl hik)           kilat zz kilat, berkilat, bercahaya: -",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

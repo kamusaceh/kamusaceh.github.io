@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B184-0028",
+ "berkas": "n/nasib-naseb.json",
+ "volume_id": "J2",
+ "section_id": "B184",
+ "headword_original": "nasib, naséb",
+ "headword_verified": "nasib, naséb",
+ "search_form": "nasib, naséb",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 75, baris 39; unit 71-80; kutipan mentah: nasib, naséb n peruntungan, nasib: Visual check PDF halaman 75: lema \"nasib, naséb\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ناسيب, ناسيب",
+ "halaman": {
+  "mulai": 75.0,
+  "selesai": 75.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "nasib, naséb n peruntungan, nasib:",
+   "confidence": "low"
+  }
+ ]
+}

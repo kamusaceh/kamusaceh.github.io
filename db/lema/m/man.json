@@ -1,0 +1,27 @@
+{
+ "id": "J2-E-B178-0057",
+ "berkas": "m/man.json",
+ "volume_id": "J2",
+ "section_id": "B178",
+ "headword_original": "man",
+ "headword_verified": "man",
+ "search_form": "man",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 18, baris 19; batch evaluasi 10 halaman; kutipan mentah: man n siapa (Ar): si —, seseorang yg   hulu dng matanya). Visual check PDF halaman 18: lema \"man\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "مان",
+ "halaman": {
+  "mulai": 18.0,
+  "selesai": 18.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "man n siapa (Ar): si —, seseorang yg   hulu dng matanya).",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

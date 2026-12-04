@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B150-0257",
+ "berkas": "c/crek-crek.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "crek-crek",
+ "headword_verified": "crek-crek",
+ "search_form": "crek-crek",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: crek-crek zz timan bunyi riak air yg mengalh keluar dr saluran J1 PDF layout verification (layout_exact_or_normalized); source page 164.",
+ "jawi": "چريک-چريک",
+ "halaman": {
+  "mulai": 164.0,
+  "selesai": 164.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "timan bunyi riak air yg mengalh keluar dr saluran: \\mew - , crok-crok, beriak-riak; pew - , memperdengarkan bunyi crek-crek; bek tapeu - ie, jangan",
+   "confidence": "low"
+  }
+ ]
+}

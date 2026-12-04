@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B201-0043",
+ "berkas": "r/ribot.json",
+ "volume_id": "J2",
+ "section_id": "B201",
+ "headword_original": "ribot",
+ "headword_verified": "ribot",
+ "search_form": "ribot",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 250, baris 54; unit 241-250; kutipan mentah: ribot n topan, angin kencang, huru- Visual check PDF halaman 250: lema \"ribot\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ريبوت",
+ "halaman": {
+  "mulai": 250.0,
+  "selesai": 250.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ribot n topan, angin kencang, huru-",
+   "confidence": "low"
+  }
+ ]
+}

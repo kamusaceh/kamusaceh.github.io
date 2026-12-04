@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B227-0023",
+ "berkas": "w/wangkang.json",
+ "volume_id": "J2",
+ "section_id": "B227",
+ "headword_original": "wangkang",
+ "headword_verified": "wangkang",
+ "search_form": "wangkang",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 509, baris 20; unit 501-510; kutipan mentah: wangkang n wangkang, sj perahu             hik) Visual check PDF halaman 509: lema \"wangkang\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "واڠکاڠ",
+ "halaman": {
+  "mulai": 509.0,
+  "selesai": 509.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "wangkang n wangkang, sj perahu             hik)",
+   "confidence": "low"
+  }
+ ]
+}

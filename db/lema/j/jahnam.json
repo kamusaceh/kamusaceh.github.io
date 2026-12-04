@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B171-0072",
+ "berkas": "j/jahnam.json",
+ "volume_id": "J1",
+ "section_id": "B171",
+ "headword_original": "jahnam",
+ "headword_verified": "jahnam",
+ "search_form": "jahnam",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 344, baris 34; kutipan mentah: jahnam zz neraka, jahat, celaka: hi-           kepala, saya tidak akan memberi J1 PDF layout verification (layout_exact_or_normalized); source page 344.",
+ "jawi": "جاهنام",
+ "halaman": {
+  "mulai": 344.0,
+  "selesai": 344.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "jahnam zz neraka, jahat, celaka: hi-           kepala, saya tidak akan memberi",
+   "confidence": "low"
+  }
+ ]
+}

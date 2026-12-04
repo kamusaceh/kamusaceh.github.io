@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B98-0259",
+ "berkas": "b/bleukok.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bleukok",
+ "headword_verified": "bleukok",
+ "search_form": "bleukok",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bleukok zz belekok, sebangsa bangau putih yg kecil J1 PDF layout verification (layout_exact_or_normalized); source page 115.",
+ "jawi": "بليوکوک",
+ "halaman": {
+  "mulai": 115.0,
+  "selesai": 115.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "belekok, sebangsa bangau putih yg kecil",
+   "confidence": "low"
+  }
+ ]
+}

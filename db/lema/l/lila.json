@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B175-0173",
+ "berkas": "l/lila.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "lila",
+ "headword_verified": "lila",
+ "search_form": "lila",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 566, baris 20; kutipan mentah: lila zz hia, meriam kech, terbuat dr J1 PDF layout verification (layout_exact_or_normalized); source page 566.",
+ "jawi": "ليلا",
+ "halaman": {
+  "mulai": 566.0,
+  "selesai": 566.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lila zz hia, meriam kech, terbuat dr",
+   "confidence": "low"
+  }
+ ]
+}

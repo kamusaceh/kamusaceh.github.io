@@ -1,0 +1,19 @@
+{
+ "id": "J1-RECON-G-0002",
+ "berkas": "g/gumba.json",
+ "volume_id": "J1",
+ "section_id": "G",
+ "headword_original": "gumba",
+ "headword_verified": "gumba",
+ "search_form": "gumba",
+ "part_of_speech": "zz",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Rekonsiliasi independen PDF J1, halaman 285; lema terbaca eksplisit pada layout PDF dan tidak ditemukan pada DB sebelum penambahan. Jawi adalah transliterasi heuristik otomatis, bukan validasi ahli.",
+ "jawi": "ڬومبا",
+ "halaman": {
+  "mulai": "285",
+  "selesai": "285"
+ }
+}

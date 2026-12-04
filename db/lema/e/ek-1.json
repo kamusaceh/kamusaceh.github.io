@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0475",
+ "berkas": "e/ek-1.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "1ek",
+ "headword_verified": "1ek",
+ "search_form": "lek",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: 1ek v naik, panjat, menuju ke atas, mulai (dl permainan), mara (dl peperangan): — w rumoh, naik atau masuk ke rumah; — w kapai, naik ke kapal J1 PDF layout verification (layout_exact_or_normalized); source page 214.",
+ "jawi": "1يک",
+ "halaman": {
+  "mulai": "214",
+  "selesai": "214"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "naik, panjat, menuju ke atas, mulai (dl permainan), mara (dl peperangan); haji, naik haji; saksi, menjadi saksi; buleuen —, bulan naik atau bam; mata uroe —, matahari yg sedang terbit; bhh mata uroe —, dari arah matahari terbit, yi Timur; pangkatji ka ji —, Pangkatnya sudah dinaikkan. (yum) breueh kaji - lorn, (Harga) beras sudah naik lagi (dr harga biasa); peunyaket nyan ji - bak gob, Penyakit itu menular pada orang lain. mew —, sedang naik; kada bagi meu - meutrbn, Kadar dan peruntungan naik dan turun; mew - , kenaikan; pew - , menaikkan, memuat, memasukkan, menghimkan, menjumlahkan; pew - ie km umong mengalirkan air ke dl petak sawah; pew - dabeueh km kapai, memuat barang ke dl kapal; pew - daih (mata panyot), menaikkan atau memutar sumbu lampu (sehingga besar nyalanya); fapew - angka sigo, Jumlahkan angka sebentar!",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B215-0008",
+ "berkas": "t/tangke.json",
+ "volume_id": "J2",
+ "section_id": "B215",
+ "headword_original": "tangke",
+ "headword_verified": "tangke",
+ "search_form": "tangke",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 383, baris 26; unit 381-390; kutipan mentah: tangke n tangkai, gagang yg ber-             mendebat suaminya, teunangkeh, Visual check PDF halaman 383: lema \"tangke\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تاڠکي",
+ "halaman": {
+  "mulai": 383.0,
+  "selesai": 383.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tangke n tangkai, gagang yg ber-             mendebat suaminya, teunangkeh,",
+   "confidence": "low"
+  }
+ ]
+}

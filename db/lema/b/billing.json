@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B130-0053",
+ "berkas": "b/billing.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "billing",
+ "headword_verified": "billing",
+ "search_form": "billing",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: billing -»- butin J1 PDF layout verification (layout_exact_or_normalized); source page 132.",
+ "jawi": "بيلليڠ",
+ "halaman": {
+  "mulai": 132.0,
+  "selesai": 132.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "confidence": "low"
+  }
+ ]
+}

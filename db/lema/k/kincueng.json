@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B173-0141",
+ "berkas": "k/kincueng.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "kincueng",
+ "headword_verified": "kincueng",
+ "search_form": "kincueng",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 455, baris 32; kutipan mentah: kincueng v mengocok (ump daun J1 PDF layout verification (layout_exact_or_normalized); source page 455.",
+ "jawi": "کينچويڠ",
+ "halaman": {
+  "mulai": 455.0,
+  "selesai": 455.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kincueng v mengocok (ump daun",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

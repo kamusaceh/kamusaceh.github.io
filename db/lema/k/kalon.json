@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B172-0084",
+ "berkas": "k/kalon.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "kalon",
+ "headword_verified": "kalon",
+ "search_form": "kalon",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 392, baris 36; kutipan mentah: kalon v melihat, menengok, memper-        kalot a sibuk, huru-hara, kacau-ba- J1 PDF layout verification (layout_exact_or_normalized); source page 392.",
+ "jawi": "کالون",
+ "halaman": {
+  "mulai": 392.0,
+  "selesai": 392.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kalon v melihat, menengok, memper-        kalot a sibuk, huru-hara, kacau-ba-",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

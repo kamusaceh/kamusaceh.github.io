@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B222-0027",
+ "berkas": "t/tunam.json",
+ "volume_id": "J2",
+ "section_id": "B222",
+ "headword_original": "tunam",
+ "headword_verified": "tunam",
+ "search_form": "tunam",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 459, baris 43; unit 451-460; kutipan mentah: tunam n tunam, sumbu sabut utk            tunangan, mempunyai pertunang- Visual check PDF halaman 459: lema \"tunam\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تونام",
+ "halaman": {
+  "mulai": 459.0,
+  "selesai": 459.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tunam n tunam, sumbu sabut utk            tunangan, mempunyai pertunang-",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B174-0063",
+ "berkas": "k/kulahkama.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "kulahkama",
+ "headword_verified": "kulahkama",
+ "search_form": "kulahkama",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 488, baris 9; kutipan mentah: kulahkama zz mahkota, batu nisan          khasiatnya dl ilmu sihir, dinama- J1 PDF layout verification (layout_exact_or_normalized); source page 488.",
+ "jawi": "کولاهکاما",
+ "halaman": {
+  "mulai": 488.0,
+  "selesai": 488.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kulahkama zz mahkota, batu nisan          khasiatnya dl ilmu sihir, dinama-",
+   "confidence": "low"
+  }
+ ]
+}

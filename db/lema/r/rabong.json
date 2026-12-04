@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B197-0021",
+ "berkas": "r/rabong.json",
+ "volume_id": "J2",
+ "section_id": "B197",
+ "headword_original": "rabong",
+ "headword_verified": "rabong",
+ "search_form": "rabong",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 208, baris 14; unit 201-210; kutipan mentah: rabong n ruang samping, pekarang-            bek tapeugah — , Jangan Anda Visual check PDF halaman 208: lema \"rabong\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "رابوڠ",
+ "halaman": {
+  "mulai": 208.0,
+  "selesai": 208.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "rabong n ruang samping, pekarang-            bek tapeugah — , Jangan Anda",
+   "confidence": "low"
+  }
+ ]
+}

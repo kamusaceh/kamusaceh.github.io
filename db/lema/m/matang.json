@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B179-0029",
+ "berkas": "m/matang.json",
+ "volume_id": "J2",
+ "section_id": "B179",
+ "headword_original": "matang",
+ "headword_verified": "matang",
+ "search_form": "matang",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 27, baris 33; unit 21-30; kutipan mentah: matang n tanah tinggi yg letaknya di-      ti; plandok jipu        droe, Pelan- Visual check PDF halaman 27: lema \"matang\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ماتاڠ",
+ "halaman": {
+  "mulai": 27.0,
+  "selesai": 27.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "matang n tanah tinggi yg letaknya di-      ti; plandok jipu        droe, Pelan-",
+   "confidence": "low"
+  }
+ ]
+}

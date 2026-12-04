@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0038",
+ "berkas": "s/suit-cuit.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "suit-cuit",
+ "headword_verified": "suit-cuit",
+ "search_form": "suit-cuit",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: suit-cuit n timan bunyi bumng elang yg terdengar menyedih-kan hati ->- ceb J1 PDF layout verification (layout_exact_or_normalized); source page 170.",
+ "jawi": "سويت-چويت",
+ "halaman": {
+  "mulai": "170",
+  "selesai": "170"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "timan bunyi bumng elang yg terdengar menyedihkan hati",
+   "confidence": "low"
+  }
+ ]
+}

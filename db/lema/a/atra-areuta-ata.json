@@ -1,0 +1,57 @@
+{
+ "id": "J1-E-A-0384",
+ "berkas": "a/atra-areuta-ata.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "atra, areuta, ata",
+ "headword_verified": "atra, areuta, ata",
+ "search_form": "atra",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 63.",
+ "jawi": "اترا, اريوتا, اتا",
+ "halaman": {
+  "mulai": "63",
+  "selesai": "63"
+ },
+ "makna": [
+  {
+   "definition_raw": "harta, milik kepunyaan, kekayaan, hai, persoalan, krn, bukankah: le ~, banyak harta; ~ nyan, yg itu, hai itu; nyoe kupkh gata, nyan ~ lon, ini kupiah Anda, itu kepunyaan saya; ~ ka lon peugah bunoe, pakon h'an tapatehl bukankah sudah saya katakan tadi, mengapa Anda tidak mau mempercayainya? pakri h'an lon cok, ~ ka geubri keu lorn, bagaimana saya tidak mengambilnya, bukankah ia telah memberikannya kpd saya? meu ~ (meuhareuta), berharta; peu ~ (peuareuta), membuat jadi milik —• areuta",
+   "confidence": "medium",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0144",
+     "example_raw": "le ~, banyak harta",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "true"
+    }
+   ]
+  }
+ ],
+ "varian": [
+  {
+   "variant_id": "J1-VAR-A-0039",
+   "variant_original": "areuta",
+   "variant_type": "orthographic_variant",
+   "confidence": "medium"
+  },
+  {
+   "variant_id": "J1-VAR-A-0040",
+   "variant_original": "ata",
+   "variant_type": "orthographic_variant",
+   "confidence": "medium"
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P063-002",
+   "target_text": "areuta",
+   "relation": "redirect",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 63; target belum dicocokkan."
+  }
+ ]
+}

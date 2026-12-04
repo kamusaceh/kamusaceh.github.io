@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0298",
+ "berkas": "d/deureuhem.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "deureuhem",
+ "headword_verified": "deureuhem",
+ "search_form": "deureuhem",
+ "part_of_speech": "adv",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: deureuhem adv adat kebiasaan: ban nyang adat - donya J1 PDF layout verification (layout_exact_or_normalized); source page 192.",
+ "jawi": "ديوريوهيم",
+ "halaman": {
+  "mulai": "192",
+  "selesai": "192"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "adat kebiasaan: ban nyang adat - donya, sebagaimana adat kebiasaan dl dunia-*- adat 2",
+   "confidence": "low"
+  }
+ ]
+}

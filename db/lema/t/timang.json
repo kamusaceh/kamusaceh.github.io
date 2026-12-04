@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B219-0023",
+ "berkas": "t/timang.json",
+ "volume_id": "J2",
+ "section_id": "B219",
+ "headword_original": "timang",
+ "headword_verified": "timang",
+ "search_form": "timang",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 429, baris 43; unit 421-430; kutipan mentah: timang v menimang, menimang-ni-                nyikan kudung; teunimang, seu- Visual check PDF halaman 429: lema \"timang\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تيماڠ",
+ "halaman": {
+  "mulai": 429.0,
+  "selesai": 429.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "timang v menimang, menimang-ni-                nyikan kudung; teunimang, seu-",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "J2-E-B178-0006",
+ "berkas": "m/madu-madzu.json",
+ "volume_id": "J2",
+ "section_id": "B178",
+ "headword_original": "madu, madzu",
+ "headword_verified": "madu, madzu",
+ "search_form": "madu, madzu",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 11, baris 24; kutipan mentah: madu, madzu n madu: ie -, (air) madu lebah; Visual check PDF halaman 11: dua bentuk lema, kelas kata n, definisi, dan rujukan terbaca jelas; batas entri tepat sebelum madzu.",
+ "jawi": "مادو, مادزو",
+ "halaman": {
+  "mulai": 11.0,
+  "selesai": 11.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "madu, madzu n madu: ie -, (air)          perkara. -> meuda'i",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

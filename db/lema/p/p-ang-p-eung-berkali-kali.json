@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B188-0017",
+ "berkas": "p/p-ang-p-eung-berkali-kali.json",
+ "volume_id": "J2",
+ "section_id": "B188",
+ "headword_original": "p'ang-p'eung, berkali-kali",
+ "headword_verified": "p'ang-p'eung, berkali-kali",
+ "search_form": "p'ang-p'eung, berkali-kali",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 115, baris 19; unit 111-120; kutipan mentah: p'ang-p'eung, berkali-kali p'eung, n      gang (dikatakan utk seseorang yg Visual check PDF halaman 115: lema \"p'ang-p'eung, berkali-kali\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤعاڠ-ڤعيوڠ, بيرکالي-کالي",
+ "halaman": {
+  "mulai": 115.0,
+  "selesai": 115.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "p'ang-p'eung, berkali-kali p'eung, n      gang (dikatakan utk seseorang yg",
+   "confidence": "low"
+  }
+ ]
+}

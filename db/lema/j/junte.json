@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B172-0036",
+ "berkas": "j/junte.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "junte",
+ "headword_verified": "junte",
+ "search_form": "junte",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 379, baris 7; kutipan mentah: junte v berjuntai, duduk pd suatu ke-       dahsyat, hebat, seru: prang get J1 PDF layout verification (layout_exact_or_normalized); source page 379.",
+ "jawi": "جونتي",
+ "halaman": {
+  "mulai": 379.0,
+  "selesai": 379.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "junte v berjuntai, duduk pd suatu ke-       dahsyat, hebat, seru: prang get",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

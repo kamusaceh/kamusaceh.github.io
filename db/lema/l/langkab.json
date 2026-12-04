@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B175-0011",
+ "berkas": "l/langkab.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "langkab",
+ "headword_verified": "langkab",
+ "search_form": "langkab",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 523, baris 17; kutipan mentah: langkab zz sj tanaman semak berduri           langkah, berjalan ke depan, ber- J1 PDF layout verification (layout_exact_or_normalized); source page 523.",
+ "jawi": "لاڠکاب",
+ "halaman": {
+  "mulai": 523.0,
+  "selesai": 523.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "langkab zz sj tanaman semak berduri           langkah, berjalan ke depan, ber-",
+   "confidence": "low"
+  }
+ ]
+}

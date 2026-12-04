@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B170-0040",
+ "berkas": "g/gue.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "gue",
+ "headword_verified": "gue",
+ "search_form": "gue",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 283, baris 18; kutipan mentah: gue zz umbut tanaman palma seperti            padi sudah diobrak-abrik babi,//- J1 PDF layout verification (layout_exact_or_normalized); source page 283.",
+ "jawi": "گوي",
+ "halaman": {
+  "mulai": 283.0,
+  "selesai": 283.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "gue zz umbut tanaman palma seperti            padi sudah diobrak-abrik babi,//-",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B191-0017",
+ "berkas": "p/peulahra.json",
+ "volume_id": "J2",
+ "section_id": "B191",
+ "headword_original": "peulahra",
+ "headword_verified": "peulahra",
+ "search_form": "peulahra",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 144, baris 30; unit 141-150; kutipan mentah: peulahra -> piara. Visual check PDF halaman 144: lema \"peulahra\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤيولاهرا",
+ "halaman": {
+  "mulai": 144.0,
+  "selesai": 144.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "peulahra -> piara.",
+   "confidence": "low"
+  }
+ ]
+}

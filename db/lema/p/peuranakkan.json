@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B192-0012",
+ "berkas": "p/peuranakkan.json",
+ "volume_id": "J2",
+ "section_id": "B192",
+ "headword_original": "peuranakkan",
+ "headword_verified": "peuranakkan",
+ "search_form": "peuranakkan",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 152, baris 11; unit 151-160; kutipan mentah: peuranakkan n peranakan, bercam-           nyan, Anak itu sopan santun. Visual check PDF halaman 152: lema \"peuranakkan\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤيوراناککان",
+ "halaman": {
+  "mulai": 152.0,
+  "selesai": 152.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "peuranakkan n peranakan, bercam-           nyan, Anak itu sopan santun.",
+   "confidence": "low"
+  }
+ ]
+}

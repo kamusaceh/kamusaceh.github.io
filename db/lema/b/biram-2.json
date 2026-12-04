@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B98-0190",
+ "berkas": "b/biram-2.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "biram",
+ "headword_verified": "biram",
+ "search_form": "biram",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; Evidence: biram zz beram, intan yg berwarna merah (dl hik) POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 110.",
+ "jawi": "بيرام",
+ "halaman": {
+  "mulai": "110",
+  "selesai": "110"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "beram, intan yg berwarna merah (dl hik)",
+   "confidence": "low"
+  }
+ ]
+}

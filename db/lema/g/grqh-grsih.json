@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B170-0025",
+ "berkas": "g/grqh-grsih.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "grQh, grSih",
+ "headword_verified": "grQh, grSih",
+ "search_form": "grqh, grsih",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 280, baris 8; kutipan mentah: grQh, grSih a hebat, agung: - that,         bakkan serempak: mew —, mem- J1 PDF layout verification (layout_exact_or_normalized); source page 280.",
+ "jawi": "گرقه, گرسيه",
+ "halaman": {
+  "mulai": 280.0,
+  "selesai": 280.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "grQh, grSih a hebat, agung: - that,         bakkan serempak: mew —, mem-",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

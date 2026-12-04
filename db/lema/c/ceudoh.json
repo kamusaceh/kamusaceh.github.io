@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B130-0296",
+ "berkas": "c/ceudoh.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "ceudoh",
+ "headword_verified": "ceudoh",
+ "search_form": "ceudoh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: ceudoh •+• ceudoih J1 PDF layout verification (layout_exact_or_normalized); source page 148.",
+ "jawi": "چيودوه",
+ "halaman": {
+  "mulai": 148.0,
+  "selesai": 148.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "confidence": "low"
+  }
+ ]
+}

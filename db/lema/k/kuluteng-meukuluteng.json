@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B174-0072",
+ "berkas": "k/kuluteng-meukuluteng.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "kuluteng, meukuluteng",
+ "headword_verified": "kuluteng, meukuluteng",
+ "search_form": "kuluteng, meukuluteng",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 490, baris 28; kutipan mentah: kuluteng, meukuluteng a kotor (bia-         pang laksana air bah; y       tanku- J1 PDF layout verification (layout_exact_or_normalized); source page 490.",
+ "jawi": "کولوتيڠ, ميوکولوتيڠ",
+ "halaman": {
+  "mulai": 490.0,
+  "selesai": 490.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kuluteng, meukuluteng a kotor (bia-         pang laksana air bah; y       tanku-",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

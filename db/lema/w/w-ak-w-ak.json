@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B227-0010",
+ "berkas": "w/w-ak-w-ak.json",
+ "volume_id": "J2",
+ "section_id": "B227",
+ "headword_original": "w'ak-w'ak",
+ "headword_verified": "w'ak-w'ak",
+ "search_form": "w'ak-w'ak",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 506, baris 20; unit 501-510; kutipan mentah: w'ak-w'ak n tiruan bunyi bambu            jeuet keu - h 'an jeuet keu bentara Visual check PDF halaman 506: lema \"w'ak-w'ak\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "وعاک-وعاک",
+ "halaman": {
+  "mulai": 506.0,
+  "selesai": 506.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "w'ak-w'ak n tiruan bunyi bambu            jeuet keu - h 'an jeuet keu bentara",
+   "confidence": "low"
+  }
+ ]
+}

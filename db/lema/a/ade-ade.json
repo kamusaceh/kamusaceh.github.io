@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-A-0054",
+ "berkas": "a/ade-ade.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "ade-ade",
+ "headword_verified": "ade-ade",
+ "search_form": "ade-ade",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 30.",
+ "jawi": "ادي-ادي",
+ "halaman": {
+  "mulai": "30",
+  "selesai": "30"
+ },
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P030-002",
+   "target_text": "bak siade-ade",
+   "relation": "redirect",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 30; target belum dicocokkan."
+  }
+ ]
+}

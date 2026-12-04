@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B217-0026",
+ "berkas": "t/teumeng-teumen-seumeng.json",
+ "volume_id": "J2",
+ "section_id": "B217",
+ "headword_original": "teumeng, teumen, seumeng",
+ "headword_verified": "teumeng, teumen, seumeng",
+ "search_form": "teumeng, teumen, seumeng",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 408, baris 9; unit 401-410; kutipan mentah: teumeng, teumen, seumeng n sembilu Visual check PDF halaman 408: lema \"teumeng, teumen, seumeng\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تيوميڠ, تيومين, سيوميڠ",
+ "halaman": {
+  "mulai": 408.0,
+  "selesai": 408.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "teumeng, teumen, seumeng n sembilu",
+   "confidence": "low"
+  }
+ ]
+}

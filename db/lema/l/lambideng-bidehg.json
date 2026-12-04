@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B174-0157",
+ "berkas": "l/lambideng-bidehg.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "lambideng, bidehg",
+ "headword_verified": "lambideng, bidehg",
+ "search_form": "lambideng, bidehg",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 517, baris 30; kutipan mentah: lambideng, bidehg n lemiding atau           Jatuhkan ke tanah yg lembut. J1 PDF layout verification (layout_exact_or_normalized); source page 517.",
+ "jawi": "لامبيديڠ, بيديهگ",
+ "halaman": {
+  "mulai": 517.0,
+  "selesai": 517.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lambideng, bidehg n lemiding atau           Jatuhkan ke tanah yg lembut.",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

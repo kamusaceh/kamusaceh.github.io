@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B174-0170",
+ "berkas": "l/lancong.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "lancong",
+ "headword_verified": "lancong",
+ "search_form": "lancong",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 520, baris 7; kutipan mentah: lancong a lancung, palsu (utk mata       landah, landaih zz landasan, paron: J1 PDF layout verification (layout_exact_or_normalized); source page 520.",
+ "jawi": "لانچوڠ",
+ "halaman": {
+  "mulai": 520.0,
+  "selesai": 520.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lancong a lancung, palsu (utk mata       landah, landaih zz landasan, paron:",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

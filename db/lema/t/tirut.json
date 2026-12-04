@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B220-0019",
+ "berkas": "t/tirut.json",
+ "volume_id": "J2",
+ "section_id": "B220",
+ "headword_original": "tirut",
+ "headword_verified": "tirut",
+ "search_form": "tirut",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 436, baris 22; unit 431-440; kutipan mentah: tirut a lancip, runcing, makin ke          membiarkan menetes; bek tapeu Visual check PDF halaman 436: lema \"tirut\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تيروت",
+ "halaman": {
+  "mulai": 436.0,
+  "selesai": 436.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tirut a lancip, runcing, makin ke          membiarkan menetes; bek tapeu",
+   "confidence": "low"
+  }
+ ]
+}

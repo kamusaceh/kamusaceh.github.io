@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B-0088",
+ "berkas": "b/balaib.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "balaib",
+ "headword_verified": "balaib",
+ "search_form": "balaib",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Contoh belum dipisah. J1 PDF layout verification (layout_exact_or_normalized); source page 75.",
+ "jawi": "بالايب",
+ "halaman": {
+  "mulai": "75",
+  "selesai": "75"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "membalas, menggantikan, menjawab, mengadakan reaksi; — guna, membalas guna; — kaya, gasien, ganti kaya, miskin; — narit, membalas ucapan; — kawe, mengangkat pancing; mu —, dibalas, berbalas → jaweueb",
+   "definition_verified": "membalas, menggantikan, menjawab, mengadakan reaksi; — guna, membalas guna; — kaya, gasien, ganti kaya, miskin; — narit, membalas ucapan; — kawe, mengangkat pancing; mu —, dibalas, berbalas → jaweueb",
+   "confidence": "high"
+  }
+ ]
+}

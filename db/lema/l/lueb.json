@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B176-0028",
+ "berkas": "l/lueb.json",
+ "volume_id": "J1",
+ "section_id": "B176",
+ "headword_original": "lueb",
+ "headword_verified": "lueb",
+ "search_form": "lueb",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 579, baris 24; kutipan mentah: lueb a cekung, lekuk (ump pipi), ber-       air bah; pew - , membuat alur J1 PDF layout verification (layout_exact_or_normalized); source page 579.",
+ "jawi": "لويب",
+ "halaman": {
+  "mulai": 579.0,
+  "selesai": 579.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lueb a cekung, lekuk (ump pipi), ber-       air bah; pew - , membuat alur",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B211-0044",
+ "berkas": "s/suganda.json",
+ "volume_id": "J2",
+ "section_id": "B211",
+ "headword_original": "suganda",
+ "headword_verified": "suganda",
+ "search_form": "suganda",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 348, baris 15; unit 341-350; kutipan mentah: suganda, a seuganda, siganda, sukan- Visual check PDF halaman 348: lema \"suganda\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سوگاندا",
+ "halaman": {
+  "mulai": 348.0,
+  "selesai": 348.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "suganda, a seuganda, siganda, sukan-",
+   "confidence": "low"
+  }
+ ]
+}

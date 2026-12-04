@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-A-0312",
+ "berkas": "a/arab-3.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "'arab",
+ "headword_verified": "'arab",
+ "search_form": "arab",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Redirect-only entry. J1 PDF layout verification (layout_exact_or_normalized); source page 56.",
+ "jawi": "عاراب",
+ "halaman": {
+  "mulai": "56",
+  "selesai": "56"
+ },
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P056-005",
+   "target_text": "Arab",
+   "relation": "redirect",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 56; target belum dicocokkan."
+  }
+ ]
+}

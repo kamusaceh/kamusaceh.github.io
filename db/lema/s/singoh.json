@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B210-0007",
+ "berkas": "s/singoh.json",
+ "volume_id": "J2",
+ "section_id": "B210",
+ "headword_original": "singoh",
+ "headword_verified": "singoh",
+ "search_form": "singoh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 332, baris 20; unit 331-340; kutipan mentah: singoh a besok, hari sesudah hari            campakkan Visual check PDF halaman 332: lema \"singoh\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيڠوه",
+ "halaman": {
+  "mulai": 332.0,
+  "selesai": 332.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "singoh a besok, hari sesudah hari            campakkan",
+   "confidence": "low"
+  }
+ ]
+}

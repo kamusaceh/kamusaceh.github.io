@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B169-0166",
+ "berkas": "g/geutiek.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "geutiek",
+ "headword_verified": "geutiek",
+ "search_form": "geutiek",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 262, baris 4; kutipan mentah: geutiek zz ketiak: geuneutiek, ketiak;      geutupong •> keutupong J1 PDF layout verification (layout_exact_or_normalized); source page 262.",
+ "jawi": "گيوتييک",
+ "halaman": {
+  "mulai": 262.0,
+  "selesai": 262.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "geutiek zz ketiak: geuneutiek, ketiak;      geutupong •> keutupong",
+   "confidence": "low"
+  }
+ ]
+}

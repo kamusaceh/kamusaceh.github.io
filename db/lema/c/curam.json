@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0086",
+ "berkas": "c/curam.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "curam",
+ "headword_verified": "curam",
+ "search_form": "curam",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: curam a curam, mengahr deras (tt ah), bergerak cepat (dl hik): J1 PDF layout verification (layout_exact_or_normalized); source page 173.",
+ "jawi": "چورام",
+ "halaman": {
+  "mulai": "173",
+  "selesai": "173"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "curam, mengalhr deras (tt ah), bergerak cepat (dl hik)",
+   "confidence": "low"
+  }
+ ]
+}

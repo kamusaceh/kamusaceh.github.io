@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B175-0068",
+ "berkas": "l/leubh-ak.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "leubh'ak",
+ "headword_verified": "leubh'ak",
+ "search_form": "leubh'ak",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 540, baris 37; kutipan mentah: leubh'ak zz bunyi debar (temtama              ini sangat tinggi. Saya tidak berani J1 PDF layout verification (layout_exact_or_normalized); source page 540.",
+ "jawi": "ليوبهعاک",
+ "halaman": {
+  "mulai": 540.0,
+  "selesai": 540.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "leubh'ak zz bunyi debar (temtama              ini sangat tinggi. Saya tidak berani",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B184-0011",
+ "berkas": "n/nakai.json",
+ "volume_id": "J2",
+ "section_id": "B184",
+ "headword_original": "'nakai",
+ "headword_verified": "'nakai",
+ "search_form": "'nakai",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 72, baris 24; unit 71-80; kutipan mentah: 'nakai n dasar: dali -, dalil dasar,           mesiu: 1 - = 16 are 8 gantang = Visual check PDF halaman 72: lema \"'nakai\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "عناکاي",
+ "halaman": {
+  "mulai": 72.0,
+  "selesai": 72.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "'nakai n dasar: dali -, dalil dasar,           mesiu: 1 - = 16 are 8 gantang =",
+   "confidence": "low"
+  }
+ ]
+}

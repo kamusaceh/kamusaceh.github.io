@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B169-0120",
+ "berkas": "g/geuhndan-teugeulindan.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "geuhndan, teugeulindan",
+ "headword_verified": "geuhndan, teugeulindan",
+ "search_form": "geuhndan, teugeulindan",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 250, baris 22; kutipan mentah: geuhndan, teugeulindan a bersusah        geulumbang -*• glumbang J1 PDF layout verification (layout_exact_or_normalized); source page 250.",
+ "jawi": "گيوهندان, تيوگيوليندان",
+ "halaman": {
+  "mulai": 250.0,
+  "selesai": 250.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "geuhndan, teugeulindan a bersusah        geulumbang -*• glumbang",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

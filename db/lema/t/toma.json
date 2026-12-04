@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B220-0033",
+ "berkas": "t/toma.json",
+ "volume_id": "J2",
+ "section_id": "B220",
+ "headword_original": "toma",
+ "headword_verified": "toma",
+ "search_form": "toma",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 440, baris 31; unit 431-440; kutipan mentah: toma -> tohmah Visual check PDF halaman 440: lema \"toma\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "توما",
+ "halaman": {
+  "mulai": 440.0,
+  "selesai": 440.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "toma -> tohmah",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0211",
+ "berkas": "d/daseuto.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "daseuto",
+ "headword_verified": "daseuto",
+ "search_form": "daseuto",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: daseuto zz peraturan, kebiasaan, adat - istiadat (dl hik): J1 PDF layout verification (layout_exact_or_normalized); source page 184.",
+ "jawi": "داسيوتو",
+ "halaman": {
+  "mulai": "184",
+  "selesai": "184"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "peraturan, kebiasaan, adat-istiadat (dl hik)",
+   "confidence": "low"
+  }
+ ]
+}

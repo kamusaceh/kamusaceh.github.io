@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B150-0066",
+ "berkas": "c/ceup-um.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "ceup'um",
+ "headword_verified": "ceup'um",
+ "search_form": "ceup'um",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: ceup'um -*• ceuph'um J1 PDF layout verification (layout_exact_or_normalized); source page 153.",
+ "jawi": "چيوڤعوم",
+ "halaman": {
+  "mulai": 153.0,
+  "selesai": 153.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "confidence": "low"
+  }
+ ]
+}

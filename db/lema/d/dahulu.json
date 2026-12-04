@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B203-0002",
+ "berkas": "d/dahulu.json",
+ "volume_id": "J2",
+ "section_id": "B203",
+ "headword_original": "dahulu",
+ "headword_verified": "dahulu",
+ "search_form": "dahulu",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 261, baris 22; unit 261-270; kutipan mentah: dahulu —> eseutamboi, Turki           Irong; rom n rung, dl bale - , bala- Visual check PDF halaman 261: lema \"dahulu\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "داهولو",
+ "halaman": {
+  "mulai": 261.0,
+  "selesai": 261.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "dahulu —> eseutamboi, Turki           Irong; rom n rung, dl bale - , bala-",
+   "confidence": "low"
+  }
+ ]
+}

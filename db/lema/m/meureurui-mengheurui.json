@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B181-0024",
+ "berkas": "m/meureurui-mengheurui.json",
+ "volume_id": "J2",
+ "section_id": "B181",
+ "headword_original": "meureurui, mengheurui",
+ "headword_verified": "meureurui, mengheurui",
+ "search_form": "meureurui, mengheurui",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 46, baris 12; unit 41-50; kutipan mentah: meureurui, mengheurui a tersesat,      ... dan nabi yg tidak mursal ia- Visual check PDF halaman 46: lema \"meureurui, mengheurui\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ميوريوروي, ميڠهيوروي",
+ "halaman": {
+  "mulai": 46.0,
+  "selesai": 46.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "meureurui, mengheurui a tersesat,      ... dan nabi yg tidak mursal ia-",
+   "confidence": "low"
+  }
+ ]
+}

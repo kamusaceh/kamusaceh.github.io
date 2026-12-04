@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B130-0125",
+ "berkas": "c/cakri-cakra-hadi-meu-meuca-kra-meuhadi.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cakri, cakra, hadi, meu ~ , meuca- kra, meuhadi",
+ "headword_verified": "cakri, cakra, hadi, meu ~ , meuca- kra, meuhadi",
+ "search_form": "cakri cakra hadi meu meuca-kra meuhadi",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cakri, cakra, hadi, meu ~ , meuca- kra, meuhadi v bersenda gurai: kumit~sudi, kumeu ~ kumeu- seunda, aku hanya bertanya, aku hanya berkelakar -»• ca- kra J1 PDF layout verification (manual_layout_review); source page 138.",
+ "jawi": "چاکري, چاکرا, هادي, ميو ~ , ميوچا- کرا, ميوهادي",
+ "halaman": {
+  "mulai": 138.0,
+  "selesai": 138.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "bersenda gurai",
+   "confidence": "low"
+  }
+ ]
+}

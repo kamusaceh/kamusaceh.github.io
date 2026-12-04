@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B180-0020",
+ "berkas": "m/meuhakuta.json",
+ "volume_id": "J2",
+ "section_id": "B180",
+ "headword_original": "meuhakuta",
+ "headword_verified": "meuhakuta",
+ "search_form": "meuhakuta",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 36, baris 19; unit 31-40; kutipan mentah: meuhakuta -> meukuta Visual check PDF halaman 36: lema \"meuhakuta\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ميوهاکوتا",
+ "halaman": {
+  "mulai": 36.0,
+  "selesai": 36.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "meuhakuta -> meukuta",
+   "confidence": "low"
+  }
+ ]
+}

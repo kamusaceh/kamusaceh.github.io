@@ -1,0 +1,17 @@
+{
+ "id": "J1-STG-G-W016",
+ "berkas": "g/geunchot-3.json",
+ "volume_id": "J1",
+ "section_id": "G",
+ "headword_original": "geunchot",
+ "headword_verified": "geunchot",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Lema terbaca pada render visual halaman PDF 253; definisi/segmentasi lengkap dan normalisasi belum final. J1 PDF layout verification (layout_global_match); source page 230.",
+ "jawi": "گيونچوت",
+ "halaman": {
+  "mulai": "230",
+  "selesai": "230"
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B176-0056",
+ "berkas": "l/lusa.json",
+ "volume_id": "J1",
+ "section_id": "B176",
+ "headword_original": "lusa",
+ "headword_verified": "lusa",
+ "search_form": "lusa",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 585, baris 12; kutipan mentah: lusa n lusa, sesudah esok. - raya,          kudis, dan berbau apak, Kulit- J1 PDF layout verification (layout_exact_or_normalized); source page 585.",
+ "jawi": "لوسا",
+ "halaman": {
+  "mulai": 585.0,
+  "selesai": 585.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lusa n lusa, sesudah esok. - raya,          kudis, dan berbau apak, Kulit-",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

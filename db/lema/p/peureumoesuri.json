@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B192-0028",
+ "berkas": "p/peureumoesuri.json",
+ "volume_id": "J2",
+ "section_id": "B192",
+ "headword_original": "peureumoesuri",
+ "headword_verified": "peureumoesuri",
+ "search_form": "peureumoesuri",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 155, baris 4; unit 151-160; kutipan mentah: peureumoesuri n permaisuri, ratu,          thd seorang ulèebalang jik- ia ump Visual check PDF halaman 155: lema \"peureumoesuri\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤيوريومويسوري",
+ "halaman": {
+  "mulai": 155.0,
+  "selesai": 155.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "peureumoesuri n permaisuri, ratu,          thd seorang ulèebalang jik- ia ump",
+   "confidence": "low"
+  }
+ ]
+}

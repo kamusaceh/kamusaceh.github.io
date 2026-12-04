@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B225-0013",
+ "berkas": "u/unda-ande.json",
+ "volume_id": "J2",
+ "section_id": "B225",
+ "headword_original": "unda-ande",
+ "headword_verified": "unda-ande",
+ "search_form": "unda-ande",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 486, baris 32; unit 481-490; kutipan mentah: unda-ande n sendi, engsel (pd peti         kan bahwa besok Anda mau tidak Visual check PDF halaman 486: lema \"unda-ande\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "وندا-اندي",
+ "halaman": {
+  "mulai": 486.0,
+  "selesai": 486.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "unda-ande n sendi, engsel (pd peti         kan bahwa besok Anda mau tidak",
+   "confidence": "low"
+  }
+ ]
+}

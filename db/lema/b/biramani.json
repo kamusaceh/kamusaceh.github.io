@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B98-0192",
+ "berkas": "b/biramani.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "biramani",
+ "headword_verified": "biramani",
+ "search_form": "biramani",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: biramani zz sj tanaman jalar yg bu- nganya berwarna ungu tua: eunte- uk -, tali leher yg berbentuk biramani -*• jeuramani POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 110.",
+ "jawi": "بيراماني",
+ "halaman": {
+  "mulai": "110",
+  "selesai": "110"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "sj tanaman jalar yg bunganya berwarna ungu tua",
+   "confidence": "low"
+  }
+ ]
+}

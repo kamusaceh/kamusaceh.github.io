@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-A-0229",
+ "berkas": "a/anco.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "anco",
+ "headword_verified": "anco",
+ "search_form": "anco",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 48.",
+ "jawi": "انچو",
+ "halaman": {
+  "mulai": "48",
+  "selesai": "48"
+ },
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P048-006",
+   "target_text": "banco",
+   "relation": "redirect",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 48; target belum dicocokkan."
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B171-0009",
+ "berkas": "i/iboih.json",
+ "volume_id": "J1",
+ "section_id": "B171",
+ "headword_original": "iboih",
+ "headword_verified": "iboih",
+ "search_form": "iboih",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 325, baris 27; kutipan mentah: iboih n sj pohon pahna kipas, po- J1 PDF layout verification (layout_exact_or_normalized); source page 325.",
+ "jawi": "يبويه",
+ "halaman": {
+  "mulai": 325.0,
+  "selesai": 325.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "iboih n sj pohon pahna kipas, po-",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B118-0153",
+ "berkas": "b/buen.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "buen",
+ "headword_verified": "buen",
+ "search_form": "buen",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; Evidence: buen v mengikat, mengemutkan (ta- / li) -> ruet J1 PDF layout verification (layout_exact_or_normalized); source page 126.",
+ "jawi": "بوين",
+ "halaman": {
+  "mulai": 126.0,
+  "selesai": 126.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "mengikat, mengemutkan (ta- li)",
+   "confidence": "medium"
+  }
+ ]
+}

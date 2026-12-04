@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B174-0082",
+ "berkas": "k/kunyeh.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "kunyeh",
+ "headword_verified": "kunyeh",
+ "search_form": "kunyeh",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 494, baris 13; kutipan mentah: kunyeh v mengunyah lama-lama dan J1 PDF layout verification (layout_exact_or_normalized); source page 494.",
+ "jawi": "کوڽيه",
+ "halaman": {
+  "mulai": 494.0,
+  "selesai": 494.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kunyeh v mengunyah lama-lama dan",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B208-0041",
+ "berkas": "s/seureuke.json",
+ "volume_id": "J2",
+ "section_id": "B208",
+ "headword_original": "seureuke'",
+ "headword_verified": "seureuke'",
+ "search_form": "seureuke'",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 317, baris 23; unit 311-320; kutipan mentah: seureuke' v menyerkai, mengayak:         seureumpéh;         n jalô seureumpeh, pe- Visual check PDF halaman 317: lema \"seureuke'\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيوريوکيع",
+ "halaman": {
+  "mulai": 317.0,
+  "selesai": 317.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "seureuke' v menyerkai, mengayak:         seureumpéh;         n jalô seureumpeh, pe-",
+   "confidence": "low"
+  }
+ ]
+}

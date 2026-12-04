@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B190-0016",
+ "berkas": "p/peng-peng.json",
+ "volume_id": "J2",
+ "section_id": "B190",
+ "headword_original": "peng-peng",
+ "headword_verified": "peng-peng",
+ "search_form": "peng-peng",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 136, baris 4; unit 131-140; kutipan mentah: peng-peng n sj tiram yg hidup di             mamplam bak bak gata, Ion Visual check PDF halaman 136: lema \"peng-peng\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤيڠ-ڤيڠ",
+ "halaman": {
+  "mulai": 136.0,
+  "selesai": 136.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "peng-peng n sj tiram yg hidup di             mamplam bak bak gata, Ion",
+   "confidence": "low"
+  }
+ ]
+}

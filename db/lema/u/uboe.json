@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B224-0007",
+ "berkas": "u/uboe.json",
+ "volume_id": "J2",
+ "section_id": "B224",
+ "headword_original": "uboe",
+ "headword_verified": "uboe",
+ "search_form": "uboe",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 472, baris 32; unit 471-480; kutipan mentah: uboe n pangkal batang; bak u nyan        uce a manja; aneuk nyan - that, Visual check PDF halaman 472: lema \"uboe\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "وبوي",
+ "halaman": {
+  "mulai": 472.0,
+  "selesai": 472.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "uboe n pangkal batang; bak u nyan        uce a manja; aneuk nyan - that,",
+   "confidence": "low"
+  }
+ ]
+}

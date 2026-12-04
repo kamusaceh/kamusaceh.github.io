@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B183-0024",
+ "berkas": "m/mupa-at.json",
+ "volume_id": "J2",
+ "section_id": "B183",
+ "headword_original": "mupa'at",
+ "headword_verified": "mupa'at",
+ "search_form": "mupa'at",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 65, baris 5; unit 61-70; kutipan mentah: mupa'at -> meunapa'at Visual check PDF halaman 65: lema \"mupa'at\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "موڤاعات",
+ "halaman": {
+  "mulai": 65.0,
+  "selesai": 65.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "mupa'at -> meunapa'at",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B98-0159",
+ "berkas": "b/bimbang.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bimbang",
+ "headword_verified": "bimbang",
+ "search_form": "bimbang",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bimbang a gemar akan sesuatu, berminat, tekun menuntut sesua- tu, gila kpd sesuatu, tidak mem- perdulikan kpd yg lain, selalu sibuk dng sesuatu: si Polan - that keu manok J1 PDF layout verification (layout_exact_or_normalized); source page 108.",
+ "jawi": "بيمباڠ",
+ "halaman": {
+  "mulai": 108.0,
+  "selesai": 108.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "gemar akan sesuatu, berminat, tekun menuntut sesuatu, gila kpd sesuatu, tidak memperdulikan kpd yg lain, selalu sibuk dng sesuatu",
+   "confidence": "low"
+  }
+ ]
+}

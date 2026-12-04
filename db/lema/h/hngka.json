@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B175-0188",
+ "berkas": "h/hngka.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "hngka",
+ "headword_verified": "hngka",
+ "search_form": "hngka",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 570, baris 10; kutipan mentah: hngka v melingkari, mengehlingi, me-             lengkung, belokan, kelok (ump J1 PDF layout verification (layout_exact_or_normalized); source page 570.",
+ "jawi": "هڠکا",
+ "halaman": {
+  "mulai": 570.0,
+  "selesai": 570.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "hngka v melingkari, mengehlingi, me-             lengkung, belokan, kelok (ump",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

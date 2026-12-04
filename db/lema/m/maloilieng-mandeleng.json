@@ -1,0 +1,27 @@
+{
+ "id": "J2-E-B178-0049",
+ "berkas": "m/maloilieng-mandeleng.json",
+ "volume_id": "J2",
+ "section_id": "B178",
+ "headword_original": "maloilieng, mandeleng",
+ "headword_verified": "maloilieng, mandeleng",
+ "search_form": "maloilieng, mandeleng",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 17, baris 34; batch evaluasi 10 halaman; kutipan mentah: maloilieng, mandeleng a Mandailing:        pu - , membuat shg mamang; pu Visual check PDF halaman 17: lema \"maloilieng, mandeleng\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "مالويلييڠ, مانديليڠ",
+ "halaman": {
+  "mulai": 17.0,
+  "selesai": 17.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "maloilieng, mandeleng a Mandailing:        pu - , membuat shg mamang; pu",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

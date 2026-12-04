@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B169-0134",
+ "berkas": "g/geunuekue-gunukue.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "geunuekue, gunukue",
+ "headword_verified": "geunuekue, gunukue",
+ "search_form": "geunuekue, gunukue",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 255, baris 16; kutipan mentah: geunuekue, gunukue zz bingkahbing-      geupen -*• geuruten J1 PDF layout verification (layout_exact_or_normalized); source page 255.",
+ "jawi": "گيونويکوي, گونوکوي",
+ "halaman": {
+  "mulai": 255.0,
+  "selesai": 255.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "geunuekue, gunukue zz bingkahbing-      geupen -*• geuruten",
+   "confidence": "low"
+  }
+ ]
+}

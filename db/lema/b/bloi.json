@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B98-0277",
+ "berkas": "b/bloi.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bloi",
+ "headword_verified": "bloi",
+ "search_form": "bloi",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bloi a kilau, cahaya: mw      , berki- lauan -»- blai, blak, blai-bloi, ble,boi J1 PDF layout verification (layout_exact_or_normalized); source page 116.",
+ "jawi": "بلوي",
+ "halaman": {
+  "mulai": 116.0,
+  "selesai": 116.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "kilau, cahaya",
+   "confidence": "low"
+  }
+ ]
+}

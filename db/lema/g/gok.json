@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B170-0015",
+ "berkas": "g/gok.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "gok",
+ "headword_verified": "gok",
+ "search_form": "gok",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 275, baris 35; kutipan mentah: gok v mendukung,' membawa di                 lungkupkan dhinya ke atas putra- J1 PDF layout verification (layout_exact_or_normalized); source page 275.",
+ "jawi": "گوک",
+ "halaman": {
+  "mulai": 275.0,
+  "selesai": 275.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "gok v mendukung,' membawa di                 lungkupkan dhinya ke atas putra-",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

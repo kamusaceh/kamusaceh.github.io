@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B210-0008",
+ "berkas": "s/sinja.json",
+ "volume_id": "J2",
+ "section_id": "B210",
+ "headword_original": "sinja",
+ "headword_verified": "sinja",
+ "search_form": "sinja",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 332, baris 33; unit 331-340; kutipan mentah: sinja, n sinya, seunja senja, senjakala. sintue, v santue menarik, bergantung Visual check PDF halaman 332: lema \"sinja\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سينجا",
+ "halaman": {
+  "mulai": 332.0,
+  "selesai": 332.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sinja, n sinya, seunja senja, senjakala. sintue, v santue menarik, bergantung",
+   "confidence": "low"
+  }
+ ]
+}

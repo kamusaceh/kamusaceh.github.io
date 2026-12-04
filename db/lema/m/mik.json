@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B182-0001",
+ "berkas": "m/mik.json",
+ "volume_id": "J2",
+ "section_id": "B182",
+ "headword_original": "mik",
+ "headword_verified": "mik",
+ "search_form": "mik",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 51, baris 7; unit 51-60; kutipan mentah: mik n buah dada wanita. -* abin,            bang Visual check PDF halaman 51: lema \"mik\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ميک",
+ "halaman": {
+  "mulai": 51.0,
+  "selesai": 51.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "mik n buah dada wanita. -* abin,            bang",
+   "confidence": "low"
+  }
+ ]
+}

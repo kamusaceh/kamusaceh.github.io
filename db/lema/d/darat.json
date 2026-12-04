@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0194",
+ "berkas": "d/darat.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "darat",
+ "headword_verified": "darat",
+ "search_form": "darat",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: darat zz darat: ek, teungoh, trbn u - , naik ke darat, mendarat POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 183.",
+ "jawi": "دارات",
+ "halaman": {
+  "mulai": "183",
+  "selesai": "183"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "darat: naik ke darat, mendarat; bepergian melalui darat, mendarat; orang-orang di darat yg menunggu kedatangan penarik-penarik pukat utk memperoleh sekedar ikan dr pawang pukat; jalan darat; menuju ke darat, mendaratkan; daratan, daratan",
+   "confidence": "low"
+  }
+ ]
+}

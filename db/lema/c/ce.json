@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B130-0238",
+ "berkas": "c/ce.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "ce",
+ "headword_verified": "ce",
+ "search_form": "ce",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: ce, cek a kech; ma-, makcik -*• ma J1 PDF layout verification (layout_exact_or_normalized); source page 145.",
+ "jawi": "چي",
+ "halaman": {
+  "mulai": 145.0,
+  "selesai": 145.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "kech",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B205-0039",
+ "berkas": "s/samon.json",
+ "volume_id": "J2",
+ "section_id": "B205",
+ "headword_original": "samon",
+ "headword_verified": "samon",
+ "search_form": "samon",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 286, baris 25; unit 281-290; kutipan mentah: samon v menyambar, mencekau (ter-        rempuan : - pi tan karong pi h 'an, Visual check PDF halaman 286: lema \"samon\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سامون",
+ "halaman": {
+  "mulai": 286.0,
+  "selesai": 286.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "samon v menyambar, mencekau (ter-        rempuan : - pi tan karong pi h 'an,",
+   "confidence": "low"
+  }
+ ]
+}

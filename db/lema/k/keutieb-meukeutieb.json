@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B173-0087",
+ "berkas": "k/keutieb-meukeutieb.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "keutieb, meukeutieb",
+ "headword_verified": "keutieb, meukeutieb",
+ "search_form": "keutieb, meukeutieb",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 442, baris 32; kutipan mentah: keutieb, meukeutieb a mengetat              lan seraya menyentuh gelang- J1 PDF layout verification (layout_exact_or_normalized); source page 442.",
+ "jawi": "کيوتييب, ميوکيوتييب",
+ "halaman": {
+  "mulai": 442.0,
+  "selesai": 442.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "keutieb, meukeutieb a mengetat              lan seraya menyentuh gelang-",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

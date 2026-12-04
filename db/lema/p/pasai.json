@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B189-0013",
+ "berkas": "p/pasai.json",
+ "volume_id": "J2",
+ "section_id": "B189",
+ "headword_original": "pasai",
+ "headword_verified": "pasai",
+ "search_form": "pasai",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 125, baris 13; unit 121-130; kutipan mentah: pasai n pasal, bahagian, bab, hal,        bandum dien taeu teu- di sra- Visual check PDF halaman 125: lema \"pasai\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤاساي",
+ "halaman": {
+  "mulai": 125.0,
+  "selesai": 125.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pasai n pasal, bahagian, bab, hal,        bandum dien taeu teu- di sra-",
+   "confidence": "low"
+  }
+ ]
+}

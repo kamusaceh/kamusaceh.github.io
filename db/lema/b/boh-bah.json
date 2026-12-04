@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B98-0293",
+ "berkas": "b/boh-bah.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "boh-bah",
+ "headword_verified": "boh-bah",
+ "search_form": "boh-bah",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: boh-bah a berlimpah-limpah, melim- \n  pah, melimpah mah, banyak se- J1 PDF layout verification (layout_exact_or_normalized); source page 117.",
+ "jawi": "بوه-باه",
+ "halaman": {
+  "mulai": 117.0,
+  "selesai": 117.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "berlimpah-limpah, melimpah, melimpah mah, banyak se-kah",
+   "confidence": "low"
+  }
+ ]
+}

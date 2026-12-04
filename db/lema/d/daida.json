@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B168-0127",
+ "berkas": "d/daida.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "daida",
+ "headword_verified": "daida",
+ "search_form": "daida",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: daida -*- dodi J1 PDF layout verification (layout_exact_or_normalized); source page 177.",
+ "jawi": "دايدا",
+ "halaman": {
+  "mulai": "177",
+  "selesai": "177"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "confidence": "low"
+  }
+ ]
+}

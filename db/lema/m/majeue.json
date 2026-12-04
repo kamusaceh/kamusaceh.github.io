@@ -1,0 +1,27 @@
+{
+ "id": "J2-E-B178-0017",
+ "berkas": "m/majeue.json",
+ "volume_id": "J2",
+ "section_id": "B178",
+ "headword_original": "majeue",
+ "headword_verified": "majeue",
+ "search_form": "majeue",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 12, baris 36; kutipan mentah: majeue n sj binatang buas yg menyerupai musang. Visual check PDF halaman 12: lema majeue, kelas kata n, dan definisi terbaca jelas; batas entri tepat sebelum majeunun.",
+ "jawi": "ماجيوي",
+ "halaman": {
+  "mulai": 12.0,
+  "selesai": 12.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "majeue n sj binatang buas yg me-           ibu atau inong nanggroe, ibu ne-",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

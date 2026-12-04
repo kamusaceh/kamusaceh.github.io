@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B215-0016",
+ "berkas": "t/tangkurak.json",
+ "volume_id": "J2",
+ "section_id": "B215",
+ "headword_original": "tangkurak",
+ "headword_verified": "tangkurak",
+ "search_form": "tangkurak",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 385, baris 20; unit 381-390; kutipan mentah: tangkurak n tengkorak, (kasar utk)          subur; - cempaga, belerang; mi- Visual check PDF halaman 385: lema \"tangkurak\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تاڠکوراک",
+ "halaman": {
+  "mulai": 385.0,
+  "selesai": 385.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tangkurak n tengkorak, (kasar utk)          subur; - cempaga, belerang; mi-",
+   "confidence": "low"
+  }
+ ]
+}

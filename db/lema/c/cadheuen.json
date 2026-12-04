@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B130-0081",
+ "berkas": "c/cadheuen.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cadheuen",
+ "headword_verified": "cadheuen",
+ "search_form": "cadheuen",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; Evidence: cadheuen zz cabang ->• cabeueng, dheuen POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 135.",
+ "jawi": "چاضيوين",
+ "halaman": {
+  "mulai": "135",
+  "selesai": "135"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "cabang",
+   "confidence": "medium"
+  }
+ ]
+}

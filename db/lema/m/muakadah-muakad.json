@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B182-0052",
+ "berkas": "m/muakadah-muakad.json",
+ "volume_id": "J2",
+ "section_id": "B182",
+ "headword_original": "muakadah, muakad",
+ "headword_verified": "muakadah, muakad",
+ "search_form": "muakadah, muakad",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 59, baris 2; unit 51-60; kutipan mentah: muakadah, muakad a muakadah,              kaya dan pemboros. Mereka mem- Visual check PDF halaman 59: lema \"muakadah, muakad\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "مواکاداه, مواکاد",
+ "halaman": {
+  "mulai": 59.0,
+  "selesai": 59.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "muakadah, muakad a muakadah,              kaya dan pemboros. Mereka mem-",
+   "confidence": "low"
+  }
+ ]
+}

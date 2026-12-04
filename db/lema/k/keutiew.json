@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B173-0088",
+ "berkas": "k/keutiew.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "keutiew",
+ "headword_verified": "keutiew",
+ "search_form": "keutiew",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 442, baris 38; kutipan mentah: keutiew zz bunyi petir atau sesuatu         diketok; keumeutok, melakukan J1 PDF layout verification (layout_exact_or_normalized); source page 442.",
+ "jawi": "کيوتييو",
+ "halaman": {
+  "mulai": 442.0,
+  "selesai": 442.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "keutiew zz bunyi petir atau sesuatu         diketok; keumeutok, melakukan",
+   "confidence": "low"
+  }
+ ]
+}

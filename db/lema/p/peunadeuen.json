@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B191-0023",
+ "berkas": "p/peunadeuen.json",
+ "volume_id": "J2",
+ "section_id": "B191",
+ "headword_original": "peunadeuen",
+ "headword_verified": "peunadeuen",
+ "search_form": "peunadeuen",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 145, baris 10; unit 141-150; kutipan mentah: peunadeuen -> peungadeuen.            peunciom n penciuman -> com. Visual check PDF halaman 145: lema \"peunadeuen\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤيوناديوين",
+ "halaman": {
+  "mulai": 145.0,
+  "selesai": 145.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "peunadeuen -> peungadeuen.            peunciom n penciuman -> com.",
+   "confidence": "low"
+  }
+ ]
+}

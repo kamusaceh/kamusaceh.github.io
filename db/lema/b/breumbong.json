@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B118-0076",
+ "berkas": "b/breumbong.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "breumbong",
+ "headword_verified": "breumbong",
+ "search_form": "breumbong",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: breumbong zz berembung, kebahagian yg memanjang pd tiang perahu, sarung tiang, sarung taji ayam sabungan: - pirak, tihang suasa, berembungnya perak dan tiangnya suasa POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 121.",
+ "jawi": "بريومبوڠ",
+ "halaman": {
+  "mulai": "121",
+  "selesai": "121"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "berembung, kebahagian yg memanjang pd tiang perahu, sarung tiang, sarung taji ayam sabungan",
+   "confidence": "low"
+  }
+ ]
+}

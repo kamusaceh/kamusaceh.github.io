@@ -1,0 +1,27 @@
+{
+ "id": "J2-E-B178-0002",
+ "berkas": "m/madi.json",
+ "volume_id": "J2",
+ "section_id": "B178",
+ "headword_original": "madi",
+ "headword_verified": "madi",
+ "search_form": "madi",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 11, baris 10; kutipan mentah: madi n salah satu dr empat jenis mani asal kejadian manusia; -> mani-kam. Visual check PDF halaman 11: lema madi, kelas kata n, definisi, dan rujukan terbaca jelas; batas entri tepat sebelum madika.",
+ "jawi": "مادي",
+ "halaman": {
+  "mulai": 11.0,
+  "selesai": 11.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "madi n salah satu dr empat jenis mani   mah'è* a mahir, ahli, pand-i: gobnyan",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

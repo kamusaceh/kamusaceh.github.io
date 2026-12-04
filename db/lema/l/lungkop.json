@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B176-0050",
+ "berkas": "l/lungkop.json",
+ "volume_id": "J1",
+ "section_id": "B176",
+ "headword_original": "lungkop",
+ "headword_verified": "lungkop",
+ "search_form": "lungkop",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 584, baris 9; kutipan mentah: lungkop v menelungkupkan, tidur                di mmah dan beribadat (kpd Tu- J1 PDF layout verification (layout_exact_or_normalized); source page 584.",
+ "jawi": "لوڠکوڤ",
+ "halaman": {
+  "mulai": 584.0,
+  "selesai": 584.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lungkop v menelungkupkan, tidur                di mmah dan beribadat (kpd Tu-",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

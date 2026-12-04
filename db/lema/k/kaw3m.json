@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B172-0145",
+ "berkas": "k/kaw3m.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "kaw3m",
+ "headword_verified": "kaw3m",
+ "search_form": "kaw3m",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 410, baris 6; kutipan mentah: kaw3m zz kaum, (mencakup semua              datang (dng tangan, kain atau J1 PDF layout verification (layout_exact_or_normalized); source page 410.",
+ "jawi": "کاو3م",
+ "halaman": {
+  "mulai": 410.0,
+  "selesai": 410.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kaw3m zz kaum, (mencakup semua              datang (dng tangan, kain atau",
+   "confidence": "low"
+  }
+ ]
+}

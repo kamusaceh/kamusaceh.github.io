@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B199-0031",
+ "berkas": "r/rawak.json",
+ "volume_id": "J2",
+ "section_id": "B199",
+ "headword_original": "rawak",
+ "headword_verified": "rawak",
+ "search_form": "rawak",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 229, baris 33; unit 221-230; kutipan mentah: rawak v merambang, merawak, un-               kadang disebut rawoe) v meng- Visual check PDF halaman 229: lema \"rawak\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "راواک",
+ "halaman": {
+  "mulai": 229.0,
+  "selesai": 229.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "rawak v merambang, merawak, un-               kadang disebut rawoe) v meng-",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B228-0021",
+ "berkas": "y/yat.json",
+ "volume_id": "J2",
+ "section_id": "B228",
+ "headword_original": "yat",
+ "headword_verified": "yat",
+ "search_form": "yat",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 516, baris 15; unit 511-520; kutipan mentah: yat n salah satu dr empat syarat            -, teusuet teusrong, Janganlah Visual check PDF halaman 516: lema \"yat\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "يات",
+ "halaman": {
+  "mulai": 516.0,
+  "selesai": 516.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "yat n salah satu dr empat syarat            -, teusuet teusrong, Janganlah",
+   "confidence": "low"
+  }
+ ]
+}

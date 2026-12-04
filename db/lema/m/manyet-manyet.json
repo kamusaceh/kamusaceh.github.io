@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B179-0015",
+ "berkas": "m/manyet-manyet.json",
+ "volume_id": "J2",
+ "section_id": "B179",
+ "headword_original": "manyet, manyet",
+ "headword_verified": "manyet, manyet",
+ "search_form": "manyet, manyet",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 23, baris 6; unit 21-30; kutipan mentah: manyet, manyet n mayat orang Is-           sapeue pi tam na mu-, tiada ter- Visual check PDF halaman 23: lema \"manyet, manyet\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ماڽيت, ماڽيت",
+ "halaman": {
+  "mulai": 23.0,
+  "selesai": 23.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "manyet, manyet n mayat orang Is-           sapeue pi tam na mu-, tiada ter-",
+   "confidence": "low"
+  }
+ ]
+}

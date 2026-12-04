@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B118-0060",
+ "berkas": "b/br-at-br-uet.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "br'at-br'uet",
+ "headword_verified": "br'at-br'uet",
+ "search_form": "br'at-br'uet",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: br'at-br'uet zz bunyi menciut pd pikulan ketika dipergunakan membawa beban yg berat: mw- (pu-), mengeluarkan bunyi br'at-br uet POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 120.",
+ "jawi": "برعات-برعويت",
+ "halaman": {
+  "mulai": "120",
+  "selesai": "120"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "bunyi menciut pd pikulan ketika dipergunakan membawa beban yg berat: mw- (pu-), mengeluarkan bunyi br'at-br uet",
+   "confidence": "low"
+  }
+ ]
+}

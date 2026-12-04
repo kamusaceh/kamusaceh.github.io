@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B190-0030",
+ "berkas": "p/peudiwakan.json",
+ "volume_id": "J2",
+ "section_id": "B190",
+ "headword_original": "peudiwakan",
+ "headword_verified": "peudiwakan",
+ "search_form": "peudiwakan",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 140, baris 23; unit 131-140; kutipan mentah: peudiwakan n pedewakan, sj perahu         Anda dng sebaik-baiknya! mu-, Visual check PDF halaman 140: lema \"peudiwakan\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤيوديواکان",
+ "halaman": {
+  "mulai": 140.0,
+  "selesai": 140.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "peudiwakan n pedewakan, sj perahu         Anda dng sebaik-baiknya! mu-,",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B228-0025",
+ "berkas": "y/yub.json",
+ "volume_id": "J2",
+ "section_id": "B228",
+ "headword_original": "yub",
+ "headword_verified": "yub",
+ "search_form": "yub",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 518, baris 3; unit 511-520; kutipan mentah: yub -> yub Visual check PDF halaman 518: lema \"yub\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "يوب",
+ "halaman": {
+  "mulai": 518.0,
+  "selesai": 518.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "yub -> yub",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B98-0038",
+ "berkas": "b/beureuhi.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "beureuhi",
+ "headword_verified": "beureuhi",
+ "search_form": "beureuhi",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: beureuhi a berahi, gemar (terutama akan wanita), dl masa meningkat dewasa, masa kawin; pw-, mem- berahikan, memberi semangat J1 PDF layout verification (layout_exact_or_normalized); source page 99.",
+ "jawi": "بيوريوهي",
+ "halaman": {
+  "mulai": 99.0,
+  "selesai": 99.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "berahi, gemar (terutama akan wanita), dl masa meningkat dewasa, masa kawin; pw-, memberahikan, memberi semangat",
+   "confidence": "low"
+  }
+ ]
+}

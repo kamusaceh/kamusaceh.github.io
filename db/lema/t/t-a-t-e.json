@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B212-0049",
+ "berkas": "t/t-a-t-e.json",
+ "volume_id": "J2",
+ "section_id": "B212",
+ "headword_original": "t'a-t'e",
+ "headword_verified": "t'a-t'e",
+ "search_form": "t'a-t'e",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 360, baris 13; unit 351-360; kutipan mentah: t'a-t'e n berkali-kali t'e, bunyi              itu saat sekali beribadat Visual check PDF halaman 360: lema \"t'a-t'e\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تعا-تعي",
+ "halaman": {
+  "mulai": 360.0,
+  "selesai": 360.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "t'a-t'e n berkali-kali t'e, bunyi              itu saat sekali beribadat",
+   "confidence": "low"
+  }
+ ]
+}

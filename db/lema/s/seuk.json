@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B207-0019",
+ "berkas": "s/seuk.json",
+ "volume_id": "J2",
+ "section_id": "B207",
+ "headword_original": "seuk",
+ "headword_verified": "seuk",
+ "search_form": "seuk",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 303, baris 7; unit 301-310; kutipan mentah: seuk, v, iseuk beringsut, bergerak se-      seorang yg sudah sangat berpenga- Visual check PDF halaman 303: lema \"seuk\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيوک",
+ "halaman": {
+  "mulai": 303.0,
+  "selesai": 303.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "seuk, v, iseuk beringsut, bergerak se-      seorang yg sudah sangat berpenga-",
+   "confidence": "low"
+  }
+ ]
+}

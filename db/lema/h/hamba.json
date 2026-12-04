@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B170-0105",
+ "berkas": "h/hamba.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "hamba",
+ "headword_verified": "hamba",
+ "search_form": "hamba",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 301, baris 29; kutipan mentah: hamba n hamba, hamba sahaya, bu-         hamee n sj kain yg halus (dl hik) J1 PDF layout verification (layout_exact_or_normalized); source page 301.",
+ "jawi": "هامبا",
+ "halaman": {
+  "mulai": 301.0,
+  "selesai": 301.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "hamba n hamba, hamba sahaya, bu-         hamee n sj kain yg halus (dl hik)",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

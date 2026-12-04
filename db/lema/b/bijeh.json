@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B98-0138",
+ "berkas": "b/bijeh.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bijeh",
+ "headword_verified": "bijeh",
+ "search_form": "bijeh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bijeh zz benih, biji bibit: - timon POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 106.",
+ "jawi": "بيجيه",
+ "halaman": {
+  "mulai": "106",
+  "selesai": "106"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "benih, biji bibit",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B209-0029",
+ "berkas": "s/sigaloh.json",
+ "volume_id": "J2",
+ "section_id": "B209",
+ "headword_original": "sigaloh",
+ "headword_verified": "sigaloh",
+ "search_form": "sigaloh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 324, baris 28; unit 321-330; kutipan mentah: sigaloh n sj insekta kecil yang me- Visual check PDF halaman 324: lema \"sigaloh\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيگالوه",
+ "halaman": {
+  "mulai": 324.0,
+  "selesai": 324.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sigaloh n sj insekta kecil yang me-",
+   "confidence": "low"
+  }
+ ]
+}

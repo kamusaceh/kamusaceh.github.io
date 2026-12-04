@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B219-0002",
+ "berkas": "t/that.json",
+ "volume_id": "J2",
+ "section_id": "B219",
+ "headword_original": "that",
+ "headword_verified": "that",
+ "search_form": "that",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 421, baris 12; unit 421-430; kutipan mentah: that a sangat, amat, keras sekali Visual check PDF halaman 421: lema \"that\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تات",
+ "halaman": {
+  "mulai": 421.0,
+  "selesai": 421.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "that a sangat, amat, keras sekali",
+   "confidence": "low"
+  }
+ ]
+}

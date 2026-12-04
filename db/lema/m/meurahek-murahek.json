@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B181-0016",
+ "berkas": "m/meurahek-murahek.json",
+ "volume_id": "J2",
+ "section_id": "B181",
+ "headword_original": "meurahèk, murahek",
+ "headword_verified": "meurahèk, murahek",
+ "search_form": "meurahèk, murahek",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 44, baris 22; unit 41-50; kutipan mentah: meurahèk, murahek a murahik, ham-            dekat Banda Aceh, dahulu terke- Visual check PDF halaman 44: lema \"meurahèk, murahek\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ميوراهيک, موراهيک",
+ "halaman": {
+  "mulai": 44.0,
+  "selesai": 44.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "meurahèk, murahek a murahik, ham-            dekat Banda Aceh, dahulu terke-",
+   "confidence": "low"
+  }
+ ]
+}

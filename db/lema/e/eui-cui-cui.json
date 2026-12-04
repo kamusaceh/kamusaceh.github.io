@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0037",
+ "berkas": "e/eui-cui-cui.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "eui, cui-cui",
+ "headword_verified": "eui, cui-cui",
+ "search_form": "eui",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: eui, cui-cui zz timan bunyi gerakan cepat: mew ~, memperdengarkan bunyi cui-cui; jitak hju le meu ~, jibrbg hku hmbbng singa, ia memerangi musuh dl desingan bunyi pedang dan melompat tinggi spt singa POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 170.",
+ "jawi": "يوي, چوي-چوي",
+ "halaman": {
+  "mulai": "170",
+  "selesai": "170"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "timan bunyi gerakan cepat",
+   "confidence": "low"
+  }
+ ]
+}

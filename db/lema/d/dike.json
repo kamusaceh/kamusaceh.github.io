@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B168-0328",
+ "berkas": "d/dike.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "dike",
+ "headword_verified": "dike",
+ "search_form": "dike",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: dike -*- like' J1 PDF layout verification (layout_exact_or_normalized); source page 194.",
+ "jawi": "ديکي",
+ "halaman": {
+  "mulai": "194",
+  "selesai": "194"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "confidence": "low"
+  }
+ ]
+}

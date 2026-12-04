@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B173-0018",
+ "berkas": "k/keuladi-kladi.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "keuladi, kladi",
+ "headword_verified": "keuladi, kladi",
+ "search_form": "keuladi, kladi",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 423, baris 31; kutipan mentah: keuladi, kladi zz keladi, talas, sj ta-       terompah kayu ketika berjalan J1 PDF layout verification (layout_exact_or_normalized); source page 423.",
+ "jawi": "کيولادي, کلادي",
+ "halaman": {
+  "mulai": 423.0,
+  "selesai": 423.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "keuladi, kladi zz keladi, talas, sj ta-       terompah kayu ketika berjalan",
+   "confidence": "low"
+  }
+ ]
+}

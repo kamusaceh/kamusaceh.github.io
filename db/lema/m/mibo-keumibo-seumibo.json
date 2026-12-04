@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B181-0045",
+ "berkas": "m/mibo-keumibo-seumibo.json",
+ "volume_id": "J2",
+ "section_id": "B181",
+ "headword_original": "mibo,   keumibo, seumibo",
+ "headword_verified": "mibo,   keumibo, seumibo",
+ "search_form": "mibo,   keumibo, seumibo",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 49, baris 7; unit 41-50; kutipan mentah: mibo,   keumibo, seumibo n sj tanam- Visual check PDF halaman 49: lema \"mibo,   keumibo, seumibo\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ميبو,   کيوميبو, سيوميبو",
+ "halaman": {
+  "mulai": 49.0,
+  "selesai": 49.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "mibo,   keumibo, seumibo n sj tanam-",
+   "confidence": "low"
+  }
+ ]
+}

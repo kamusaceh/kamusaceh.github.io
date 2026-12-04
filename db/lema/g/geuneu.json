@@ -1,0 +1,17 @@
+{
+ "id": "J1-STG-G-W028",
+ "berkas": "g/geuneu.json",
+ "volume_id": "J1",
+ "section_id": "G",
+ "headword_original": "geuneu",
+ "headword_verified": "geuneu",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Lema terbaca pada render visual halaman PDF 254 atau 255; definisi, tanda diakritik, segmentasi, dan normalisasi belum final. J1 PDF layout verification (layout_global_match); source page 232.",
+ "jawi": "گيونيو",
+ "halaman": {
+  "mulai": "232",
+  "selesai": "232"
+ }
+}

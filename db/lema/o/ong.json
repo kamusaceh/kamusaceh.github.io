@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B186-0021",
+ "berkas": "o/ong.json",
+ "volume_id": "J2",
+ "section_id": "B186",
+ "headword_original": "ong",
+ "headword_verified": "ong",
+ "search_form": "ong",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 97, baris 31; unit 91-100; kutipan mentah: ong a (utk wanita) tidak disukai ot n nol; -> noi Visual check PDF halaman 97: lema \"ong\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "وڠ",
+ "halaman": {
+  "mulai": 97.0,
+  "selesai": 97.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ong a (utk wanita) tidak disukai ot n nol; -> noi",
+   "confidence": "low"
+  }
+ ]
+}

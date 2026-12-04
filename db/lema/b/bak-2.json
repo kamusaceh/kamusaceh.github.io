@@ -1,0 +1,84 @@
+{
+ "id": "J1-E-B-0067",
+ "berkas": "b/bak-2.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "2bak",
+ "headword_verified": "2bak",
+ "search_form": "bak",
+ "homonym_no": "2",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Printed definition begins “kata depan”; no explicit part-of-speech abbreviation is printed, so POS remains blank. Complete within the left column of printed page50. Four accent omissions in OCR are corrected and logged. Staging. J1 PDF layout verification (layout_exact_or_normalized); source page 73.",
+ "jawi": "2باک",
+ "halaman": {
+  "mulai": "73",
+  "selesai": "73"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kata depan yg menunjukkan tempat dan waktu",
+   "confidence": "high",
+   "contoh": [
+    {
+     "example_id": "J1-EX-B-0145",
+     "example_raw": "— teumpat nyan",
+     "translation_raw": "pd tempat itu",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0146",
+     "example_raw": "— keudè nyan",
+     "translation_raw": "di kedai itu",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0147",
+     "example_raw": "meugantung — cabeueng kayèe",
+     "translation_raw": "bergantung pd cabang kayu",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0148",
+     "example_raw": "Peue na — gata!",
+     "translation_raw": "ada apa dng Anda, apa urusan Anda atau apakah yg Anda miliki!",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0149",
+     "example_raw": "— uroe nyoe",
+     "translation_raw": "pd hari ini",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0150",
+     "example_raw": "— buleuen lam, buleuen, thôn nyoe",
+     "translation_raw": "pd tahun ini, dl tahun ini",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0151",
+     "example_raw": "— siseun nyoe",
+     "translation_raw": "sekali ini, kali ini; dapat juga dikatakan tanpa bak, uroe, (pd) hari ini, thôn nyoe, (dl) tahun ini",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    }
+   ]
+  }
+ ]
+}

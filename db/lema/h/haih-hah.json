@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B170-0086",
+ "berkas": "h/haih-hah.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "haih, hah",
+ "headword_verified": "haih, hah",
+ "search_form": "haih, hah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 297, baris 32; kutipan mentah: haih, hah zz hasta: bumoe peuet -, —         keu inong nyan, Saya berkehigin- J1 PDF layout verification (layout_exact_or_normalized); source page 297.",
+ "jawi": "هايه, هاه",
+ "halaman": {
+  "mulai": 297.0,
+  "selesai": 297.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "haih, hah zz hasta: bumoe peuet -, —         keu inong nyan, Saya berkehigin-",
+   "confidence": "low"
+  }
+ ]
+}

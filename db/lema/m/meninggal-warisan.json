@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B191-0055",
+ "berkas": "m/meninggal-warisan.json",
+ "volume_id": "J2",
+ "section_id": "B191",
+ "headword_original": "meninggal, warisan",
+ "headword_verified": "meninggal, warisan",
+ "search_form": "meninggal, warisan",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 149, baris 10; unit 141-150; kutipan mentah: meninggal, warisan ->       tinggai.      nyorong pakan: — kasap, sj laci Visual check PDF halaman 149: lema \"meninggal, warisan\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "مينيڠگال, واريسان",
+ "halaman": {
+  "mulai": 149.0,
+  "selesai": 149.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "meninggal, warisan ->       tinggai.      nyorong pakan: — kasap, sj laci",
+   "confidence": "low"
+  }
+ ]
+}

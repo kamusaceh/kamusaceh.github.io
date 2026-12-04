@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B174-0059",
+ "berkas": "k/kuk-uek-guk-uek.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "kuk'uek, guk'uek",
+ "headword_verified": "kuk'uek, guk'uek",
+ "search_form": "kuk'uek, guk'uek",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 487, baris 6; kutipan mentah: kuk'uek, guk'uek v berkokok: — ma-      sekah. agama kong kuta pi-, Aga- J1 PDF layout verification (layout_exact_or_normalized); source page 487.",
+ "jawi": "کوکعويک, گوکعويک",
+ "halaman": {
+  "mulai": 487.0,
+  "selesai": 487.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kuk'uek, guk'uek v berkokok: — ma-      sekah. agama kong kuta pi-, Aga-",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

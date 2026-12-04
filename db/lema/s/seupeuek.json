@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B208-0029",
+ "berkas": "s/seupeuek.json",
+ "volume_id": "J2",
+ "section_id": "B208",
+ "headword_original": "seupeuek",
+ "headword_verified": "seupeuek",
+ "search_form": "seupeuek",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 315, baris 24; unit 311-320; kutipan mentah: seupeuek, v seupreuek, menabur,            buleuen Ihee ploh, gelap gulita; Visual check PDF halaman 315: lema \"seupeuek\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيوڤيويک",
+ "halaman": {
+  "mulai": 315.0,
+  "selesai": 315.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "seupeuek, v seupreuek, menabur,            buleuen Ihee ploh, gelap gulita;",
+   "confidence": "low"
+  }
+ ]
+}

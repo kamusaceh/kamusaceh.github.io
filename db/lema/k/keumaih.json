@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B173-0026",
+ "berkas": "k/keumaih.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "keumaih",
+ "headword_verified": "keumaih",
+ "search_form": "keumaih",
+ "part_of_speech": "adv",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 424, baris 37; kutipan mentah: keumaih adv kemas, telah siap               lah dilumatkan dng buah cabe, J1 PDF layout verification (layout_exact_or_normalized); source page 424.",
+ "jawi": "کيومايه",
+ "halaman": {
+  "mulai": 424.0,
+  "selesai": 424.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "keumaih adv kemas, telah siap               lah dilumatkan dng buah cabe,",
+   "label": "adv",
+   "confidence": "low"
+  }
+ ]
+}

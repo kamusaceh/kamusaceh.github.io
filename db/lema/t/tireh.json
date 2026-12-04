@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B220-0017",
+ "berkas": "t/tireh.json",
+ "volume_id": "J2",
+ "section_id": "B220",
+ "headword_original": "tireh",
+ "headword_verified": "tireh",
+ "search_form": "tireh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 435, baris 38; unit 431-440; kutipan mentah: tireh a tiris, bocor, merembes, ki Visual check PDF halaman 435: lema \"tireh\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تيريه",
+ "halaman": {
+  "mulai": 435.0,
+  "selesai": 435.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tireh a tiris, bocor, merembes, ki",
+   "confidence": "low"
+  }
+ ]
+}

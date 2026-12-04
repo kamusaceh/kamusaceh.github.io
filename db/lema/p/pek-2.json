@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B190-0014",
+ "berkas": "p/pek-2.json",
+ "volume_id": "J2",
+ "section_id": "B190",
+ "headword_original": "pek",
+ "headword_verified": "pek",
+ "search_form": "pek",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 135, baris 11; unit 131-140; kutipan mentah: pek v menepuk, memukul (dng Visual check PDF halaman 135: lema \"pek\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤيک",
+ "halaman": {
+  "mulai": 135.0,
+  "selesai": 135.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pek v menepuk, memukul (dng",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B172-0103",
+ "berkas": "k/kandeh.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "kandeh",
+ "headword_verified": "kandeh",
+ "search_form": "kandeh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 396, baris 11; kutipan mentah: kandeh zz kandis, sj mangga bar, (bu-       nandoe: ta - nyoe siat, masuk- J1 PDF layout verification (layout_exact_or_normalized); source page 396.",
+ "jawi": "کانديه",
+ "halaman": {
+  "mulai": 396.0,
+  "selesai": 396.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kandeh zz kandis, sj mangga bar, (bu-       nandoe: ta - nyoe siat, masuk-",
+   "confidence": "low"
+  }
+ ]
+}

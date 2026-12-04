@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B204-0004",
+ "berkas": "r/runiet.json",
+ "volume_id": "J2",
+ "section_id": "B204",
+ "headword_original": "runiet",
+ "headword_verified": "runiet",
+ "search_form": "runiet",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 272, baris 14; unit 271-280; kutipan mentah: runiet —> rungiet Visual check PDF halaman 272: lema \"runiet\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "رونييت",
+ "halaman": {
+  "mulai": 272.0,
+  "selesai": 272.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "runiet —> rungiet",
+   "confidence": "low"
+  }
+ ]
+}

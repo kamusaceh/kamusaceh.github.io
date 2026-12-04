@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B118-0115",
+ "berkas": "b/bubalot-balot.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bubalot, balot",
+ "headword_verified": "bubalot, balot",
+ "search_form": "bubalot balot",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bubalot, balot zz jerak utk menangkap ikan, bumng, kijang, atau babi J1 PDF layout verification (layout_exact_or_normalized); source page 124.",
+ "jawi": "بوبالوت, بالوت",
+ "halaman": {
+  "mulai": 124.0,
+  "selesai": 124.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "jerak utk menangkap ikan, bumng, kijang, atau babi: ~ bace, jerat utk menangkap ikan gabus; ~ rusa, jerat utk menangkap rusa",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B172-0037",
+ "berkas": "j/junthue-juntue-guntue.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "junthue, juntue, guntue",
+ "headword_verified": "junthue, juntue, guntue",
+ "search_form": "junthue, juntue, guntue",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 379, baris 14; kutipan mentah: junthue, juntue, guntue v bergantung        takueh uruek saboh - nyan pat J1 PDF layout verification (layout_exact_or_normalized); source page 379.",
+ "jawi": "جونتوي, جونتوي, گونتوي",
+ "halaman": {
+  "mulai": 379.0,
+  "selesai": 379.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "junthue, juntue, guntue v bergantung        takueh uruek saboh - nyan pat",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

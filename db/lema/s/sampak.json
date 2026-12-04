@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B205-0040",
+ "berkas": "s/sampak.json",
+ "volume_id": "J2",
+ "section_id": "B205",
+ "headword_original": "sampak",
+ "headword_verified": "sampak",
+ "search_form": "sampak",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 286, baris 32; unit 281-290; kutipan mentah: sampak a sampak, gelang-gelang yg        tangkan berkat: tueng - , meminta Visual check PDF halaman 286: lema \"sampak\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سامڤاک",
+ "halaman": {
+  "mulai": 286.0,
+  "selesai": 286.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sampak a sampak, gelang-gelang yg        tangkan berkat: tueng - , meminta",
+   "confidence": "low"
+  }
+ ]
+}

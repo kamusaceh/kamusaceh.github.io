@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B174-0093",
+ "berkas": "k/kure.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "kure",
+ "headword_verified": "kure",
+ "search_form": "kure",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 496, baris 31; kutipan mentah: kure zz kurai, urat darah besar yg        anak harimau menghilangkan be- J1 PDF layout verification (layout_exact_or_normalized); source page 496.",
+ "jawi": "کوري",
+ "halaman": {
+  "mulai": 496.0,
+  "selesai": 496.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kure zz kurai, urat darah besar yg        anak harimau menghilangkan be-",
+   "confidence": "low"
+  }
+ ]
+}

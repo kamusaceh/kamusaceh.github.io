@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B-0142",
+ "berkas": "b/batak.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "batak",
+ "headword_verified": "batak",
+ "search_form": "batak",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Candidate otomatis dari raw OCR; belum dipisahkan sempurna dari kolom; perlu visual check; tidak final. Pos `zz` dipindahkan dari jenis kata: hanya OCR mentah, bukan label POS; perlu verifikasi visual. Pos `zz` dipindahkan dari jenis kata: hanya OCR mentah, bukan label POS; perlu verifikasi visual. J1 PDF layout verification (layout_exact_or_normalized); source page 87.",
+ "jawi": "باتاک",
+ "halaman": {
+  "mulai": "87",
+  "selesai": "87"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "batak zz orang Batak; - karee, Batak        peunuman",
+   "definition_verified": "batak zz orang Batak; - karee, Batak        peunuman",
+   "confidence": "low"
+  }
+ ]
+}

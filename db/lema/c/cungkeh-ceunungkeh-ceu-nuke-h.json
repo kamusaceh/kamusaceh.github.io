@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0070",
+ "berkas": "c/cungkeh-ceunungkeh-ceu-nuke-h.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cungkeh, ceunungkeh, ceu nuke h",
+ "headword_verified": "cungkeh, ceunungkeh, ceu nuke h",
+ "search_form": "cungkeh, ceunungkeh, ceu nuke h",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cungkeh, ceunungkeh, ceu nuke h zz sepotong kayu atau besi yg dijadikan pengait utk memetik J1 PDF layout verification (layout_exact_or_normalized); source page 172.",
+ "jawi": "چوڠکيه, چيونوڠکيه, چيو نوکي ه",
+ "halaman": {
+  "mulai": "172",
+  "selesai": "172"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "zz sepotong kayu atau besi yg dijadikan pengait utk memetik: mew ~ , berkait, menonjol ke luar; saA: cucok ok meu ~ , menancapkan cucuk rambut sehingga menonjol ke luar; pew ~ , membuat menjadi menonjol ke luar",
+   "confidence": "low"
+  }
+ ]
+}

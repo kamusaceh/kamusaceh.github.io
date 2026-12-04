@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B171-0099",
+ "berkas": "j/jangak.json",
+ "volume_id": "J1",
+ "section_id": "B171",
+ "headword_original": "jangak",
+ "headword_verified": "jangak",
+ "search_form": "jangak",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 352, baris 32; kutipan mentah: jangak v menyerang secara rahasia          ZzaZc bunot meu —, sj pohon bu- J1 PDF layout verification (layout_exact_or_normalized); source page 352.",
+ "jawi": "جاڠاک",
+ "halaman": {
+  "mulai": 352.0,
+  "selesai": 352.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "jangak v menyerang secara rahasia          ZzaZc bunot meu —, sj pohon bu-",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

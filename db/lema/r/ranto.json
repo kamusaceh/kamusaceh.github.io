@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B199-0014",
+ "berkas": "r/ranto.json",
+ "volume_id": "J2",
+ "section_id": "B199",
+ "headword_original": "ranto",
+ "headword_verified": "ranto",
+ "search_form": "ranto",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 225, baris 23; unit 221-230; kutipan mentah: ranto n rantau, pandai, pesisir, dae-          di meunasah, ada pertunjukan Visual check PDF halaman 225: lema \"ranto\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "رانتو",
+ "halaman": {
+  "mulai": 225.0,
+  "selesai": 225.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ranto n rantau, pandai, pesisir, dae-          di meunasah, ada pertunjukan",
+   "confidence": "low"
+  }
+ ]
+}

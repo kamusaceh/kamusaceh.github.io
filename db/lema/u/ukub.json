@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B173-0058",
+ "berkas": "u/ukub.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "ukub",
+ "headword_verified": "ukub",
+ "search_form": "ukub",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 435, baris 23; kutipan mentah: ukub zz bunyi gemertak (ump ke- J1 PDF layout verification (layout_exact_or_normalized); source page 435.",
+ "jawi": "وکوب",
+ "halaman": {
+  "mulai": 435.0,
+  "selesai": 435.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ukub zz bunyi gemertak (ump ke-",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B192-0039",
+ "berkas": "p/peusan.json",
+ "volume_id": "J2",
+ "section_id": "B192",
+ "headword_original": "peusan",
+ "headword_verified": "peusan",
+ "search_form": "peusan",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 157, baris 32; unit 151-160; kutipan mentah: peusan v memesan, menyampaikan,              manikam, berbagai-bagai permata; Visual check PDF halaman 157: lema \"peusan\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤيوسان",
+ "halaman": {
+  "mulai": 157.0,
+  "selesai": 157.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "peusan v memesan, menyampaikan,              manikam, berbagai-bagai permata;",
+   "confidence": "low"
+  }
+ ]
+}

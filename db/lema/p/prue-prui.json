@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B195-0041",
+ "berkas": "p/prue-prui.json",
+ "volume_id": "J2",
+ "section_id": "B195",
+ "headword_original": "prue, prui",
+ "headword_verified": "prue, prui",
+ "search_form": "prue, prui",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 189, baris 19; unit 181-190; kutipan mentah: prue, prui v menyebarkan, menabur-         itu bungkuk ke arah rumah Visual check PDF halaman 189: lema \"prue, prui\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤروي, ڤروي",
+ "halaman": {
+  "mulai": 189.0,
+  "selesai": 189.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "prue, prui v menyebarkan, menabur-         itu bungkuk ke arah rumah",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B216-0003",
+ "berkas": "t/tarong-tarom-sarong-saroni.json",
+ "volume_id": "J2",
+ "section_id": "B216",
+ "headword_original": "tarong, tarom, sarong, saroni",
+ "headword_verified": "tarong, tarom, sarong, saroni",
+ "search_form": "tarong, tarom, sarong, saroni",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 391, baris 32; unit 391-400; kutipan mentah: tarong, tarom, sarong, saroni n              kan kanji spy hein), membersih- Visual check PDF halaman 391: lema \"tarong, tarom, sarong, saroni\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تاروڠ, تاروم, ساروڠ, ساروني",
+ "halaman": {
+  "mulai": 391.0,
+  "selesai": 391.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tarong, tarom, sarong, saroni n              kan kanji spy hein), membersih-",
+   "confidence": "low"
+  }
+ ]
+}

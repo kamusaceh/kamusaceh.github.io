@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B179-0037",
+ "berkas": "m/mbong-eumbong.json",
+ "volume_id": "J2",
+ "section_id": "B179",
+ "headword_original": "mbong, eumbông",
+ "headword_verified": "mbong, eumbông",
+ "search_form": "mbong, eumbông",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 29, baris 28; unit 21-30; kutipan mentah: mbong, eumbông a sombong, cong-         kan    me,    menjadi hamil, hamil * Visual check PDF halaman 29: lema \"mbong, eumbông\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "مبوڠ, يومبوڠ",
+ "halaman": {
+  "mulai": 29.0,
+  "selesai": 29.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "mbong, eumbông a sombong, cong-         kan    me,    menjadi hamil, hamil *",
+   "confidence": "low"
+  }
+ ]
+}

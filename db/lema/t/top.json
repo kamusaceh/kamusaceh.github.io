@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B221-0001",
+ "berkas": "t/top.json",
+ "volume_id": "J2",
+ "section_id": "B221",
+ "headword_original": "top",
+ "headword_verified": "top",
+ "search_form": "top",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 441, baris 19; unit 441-450; kutipan mentah: top n top, sj perahu Siam atau koci Visual check PDF halaman 441: lema \"top\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "توڤ",
+ "halaman": {
+  "mulai": 441.0,
+  "selesai": 441.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "top n top, sj perahu Siam atau koci",
+   "confidence": "low"
+  }
+ ]
+}

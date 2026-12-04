@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B223-0017",
+ "berkas": "t/tu-oh.json",
+ "volume_id": "J2",
+ "section_id": "B223",
+ "headword_original": "tu'oh",
+ "headword_verified": "tu'oh",
+ "search_form": "tu'oh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 465, baris 21; unit 461-470; kutipan mentah: tu'oh -> 'oh, tu Visual check PDF halaman 465: lema \"tu'oh\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "توعوه",
+ "halaman": {
+  "mulai": 465.0,
+  "selesai": 465.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tu'oh -> 'oh, tu",
+   "confidence": "low"
+  }
+ ]
+}

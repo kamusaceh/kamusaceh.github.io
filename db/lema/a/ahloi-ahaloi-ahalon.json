@@ -1,0 +1,49 @@
+{
+ "id": "J1-E-A-0090",
+ "berkas": "a/ahloi-ahaloi-ahalon.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "ahloi, ahaloi, ahalon",
+ "headword_verified": "ahloi, ahaloi, ahalon",
+ "search_form": "ahloi",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 33.",
+ "jawi": "اهلوي, اهالوي, اهالون",
+ "halaman": {
+  "mulai": "33",
+  "selesai": "33"
+ },
+ "makna": [
+  {
+   "definition_raw": "ahli, andai",
+   "confidence": "medium",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0035",
+     "example_raw": "nujum; takua; saleh",
+     "translation_raw": "ahli nujum atau binatang; orang yang sungguh-sungguh bertakwa kepada Tuhan; orang yang benar-benar saleh",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "true"
+    }
+   ]
+  }
+ ],
+ "varian": [
+  {
+   "variant_id": "J1-VAR-A-0009",
+   "variant_original": "ahaloi",
+   "variant_type": "orthographic_variant",
+   "confidence": "medium"
+  },
+  {
+   "variant_id": "J1-VAR-A-0010",
+   "variant_original": "ahalon",
+   "variant_type": "orthographic_variant",
+   "confidence": "medium"
+  }
+ ]
+}

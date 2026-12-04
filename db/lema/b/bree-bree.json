@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B118-0066",
+ "berkas": "b/bree-bree.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bree-bree",
+ "headword_verified": "bree-bree",
+ "search_form": "bree-bree",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bree-bree v memarahi seseorang seca- ra membabi buta: pakon gata ta aneuk lon, peue sahhjih? mengapa Anda memarahi anak saya bertubi-tubi, apa salahnya? mw - , memarahi terus-menems. POS artifact removed: original part_of_speech={\"entries_visual_processed\": 10, \"canonical_new_entries\": 1, \"existing_canonical_updated\": 10, \"redundant_rows_marked_duplicate\": 4, \"senses_remapped\": 4, \"provenance_added\": 14, \"references_added\": 3, \"corrections_total_for_run\": 12, \"status\": \"staging\", \"operator\": \"Manus-lonaliakbar\", \"zz_used_as_pos\": false, \"duplicates_created\": false} retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 121.",
+ "jawi": "بريي-بريي",
+ "halaman": {
+  "mulai": "121",
+  "selesai": "121"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "memarahi seseorang secara membabi buta",
+   "confidence": "low"
+  }
+ ]
+}

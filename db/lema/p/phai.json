@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B192-0052",
+ "berkas": "p/phai.json",
+ "volume_id": "J2",
+ "section_id": "B192",
+ "headword_original": "phai",
+ "headword_verified": "phai",
+ "search_form": "phai",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 160, baris 10; unit 151-160; kutipan mentah: phai n sj perhitungan utk mengeta-          ungku, Ia sedang berunding dng Visual check PDF halaman 160: lema \"phai\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "فاي",
+ "halaman": {
+  "mulai": 160.0,
+  "selesai": 160.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "phai n sj perhitungan utk mengeta-          ungku, Ia sedang berunding dng",
+   "confidence": "low"
+  }
+ ]
+}

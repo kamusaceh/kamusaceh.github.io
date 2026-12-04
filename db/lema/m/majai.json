@@ -1,0 +1,27 @@
+{
+ "id": "J2-E-B178-0014",
+ "berkas": "m/majai.json",
+ "volume_id": "J2",
+ "section_id": "B178",
+ "headword_original": "majai",
+ "headword_verified": "majai",
+ "search_form": "majai",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 12, baris 30; kutipan mentah: majai a majal, tumpul. Visual check PDF halaman 12: lema majai, kelas kata a, dan definisi terbaca jelas; batas entri tepat sebelum majat.",
+ "jawi": "ماجاي",
+ "halaman": {
+  "mulai": 12.0,
+  "selesai": 12.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "majai a majal, tumpul.",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B172-0024",
+ "berkas": "j/juisan.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "juisan",
+ "headword_verified": "juisan",
+ "search_form": "juisan",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 376, baris 22; kutipan mentah: juisan -> jusan J1 PDF layout verification (layout_exact_or_normalized); source page 376.",
+ "jawi": "جويسان",
+ "halaman": {
+  "mulai": 376.0,
+  "selesai": 376.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "juisan -> jusan",
+   "confidence": "low"
+  }
+ ]
+}

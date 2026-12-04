@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B227-0028",
+ "berkas": "w/wareuta-warta.json",
+ "volume_id": "J2",
+ "section_id": "B227",
+ "headword_original": "wareuta, warta",
+ "headword_verified": "wareuta, warta",
+ "search_form": "wareuta, warta",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 510, baris 14; unit 501-510; kutipan mentah: wareuta, warta n warta, berita,             dahulu -> upeuti Visual check PDF halaman 510: lema \"wareuta, warta\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "واريوتا, وارتا",
+ "halaman": {
+  "mulai": 510.0,
+  "selesai": 510.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "wareuta, warta n warta, berita,             dahulu -> upeuti",
+   "confidence": "low"
+  }
+ ]
+}

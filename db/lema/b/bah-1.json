@@ -1,0 +1,84 @@
+{
+ "id": "J1-E-B-0043",
+ "berkas": "b/bah-1.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "1bah",
+ "headword_verified": "1bah",
+ "search_form": "bah",
+ "homonym_no": "1",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Homonim 1, mulai pada bagian bawah kolom kiri PDF71 dan berakhir sebelum marker homonim 2 pada kolom kanan. Tidak memasukkan contoh bagi di bagian atas halaman atau materi 2bah. Tetap staging. J1 PDF layout verification (manual_layout_review); source page 71.",
+ "jawi": "1باه",
+ "halaman": {
+  "mulai": "71",
+  "selesai": "71"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "biar(lah), mengancam",
+   "confidence": "medium",
+   "contoh": [
+    {
+     "example_id": "J1-EX-B-0089",
+     "example_raw": "— meunan",
+     "translation_raw": "biarlah begitu",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0090",
+     "example_raw": "— keu!",
+     "translation_raw": "biarlah, tunggulah",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0091",
+     "example_raw": "— lôh jak!",
+     "translation_raw": "biarlah saya pergi",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0092",
+     "example_raw": "— le (bale)",
+     "translation_raw": "penguat bah dng tekanan pd le, biarlah marilah!",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0093",
+     "example_raw": "— lé’hoka droeneu bandum",
+     "translation_raw": "wahai Anda sekalian (pembukaan sesuatu pidato)",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0094",
+     "example_raw": "na kamoe bandum",
+     "translation_raw": "kami semua hadir di tempat ini",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0095",
+     "example_raw": "nibak udep — lé’maté",
+     "translation_raw": "dp hidup biarlah mati",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "false"
+    }
+   ]
+  }
+ ]
+}

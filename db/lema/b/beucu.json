@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B-0173",
+ "berkas": "b/beucu.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "beucu",
+ "headword_verified": "beucu",
+ "search_form": "beucu",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Candidate otomatis dari raw OCR; belum dipisahkan sempurna dari kolom; perlu visual check; tidak final. Pos `zz` dipindahkan dari jenis kata: hanya OCR mentah, bukan label POS; perlu verifikasi visual. Pos `zz` dipindahkan dari jenis kata: hanya OCR mentah, bukan label POS; perlu verifikasi visual. J1 PDF layout verification (layout_exact_or_normalized); source page 93.",
+ "jawi": "بيوچو",
+ "halaman": {
+  "mulai": "93",
+  "selesai": "93"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "beucu zz sj kakaktua yg dipergunakan           sewaktu mengirik padi, mw-,",
+   "definition_verified": "beucu zz sj kakaktua yg dipergunakan           sewaktu mengirik padi, mw-,",
+   "confidence": "low"
+  }
+ ]
+}

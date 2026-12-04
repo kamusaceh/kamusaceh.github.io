@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0465",
+ "berkas": "e/eh-1.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "eh",
+ "headword_verified": "eh",
+ "search_form": "eh",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: eh v tidur berbaring, terletak: bek ka - baranggapat J1 PDF layout verification (layout_exact_or_normalized); source page 213.",
+ "jawi": "يه",
+ "halaman": {
+  "mulai": "213",
+  "selesai": "213"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tidur berbaring, terletak: bek ka - baranggapat, Jangan engkau tidur di mana-mana. fin keume-ung jak -, mata fin teungeut that, Saya mau tidur, mata Saya mengantuk sekali; lon - h'an teungeut, fin bleut h'an jaga, Saya tidur tak mau tertidur, saya membelalakkan mata tak mau ter-jaga. - cot uroe - nabi, ~ seupot -naseurani, - beungoh -yahudi, - pancuri, tidur siang (spy dapat bangun utk bersembahyang lohor dinamakan) tidur nabi, tidur sore (sehingga tidak dapat bersembah-yang agar dinamakan) tidur orang-orang serani, tidur pagi (sehingga tidak dapat bersembahyang subuh dinamakan) tidur yahudi atau pencuri (ejekan thp orang-orang yg lambat bangun tidur); teumpat —, tempat tidur; - langai, -*• la-ngai; - sa, dua, Ihee, peuet, masa tidur ulat sutera yg pertama, ke-dua, ketiga, dan keempat; mew - (teu -) = -; bak makm nyan ka-keu geumeu — sz'zzazz, Pd malam itu tidurlah mereka di situ;pew -, menidurkan; pew — aneuk, menidurkan anak; pat tapeu - jamee? Di mana kita menyuruh tidur tamu-tamu kita? bek tapeu — si-nan! Janganlah anda menyumh tidur di situ! few -, tertidur; hoka si Gam? jih pat teu —! Ke mana si Gam? di situ dia! zzew —, cara tidur; zzew - gobnyan kgee manok skt teungeut, shtjaga, Cara tidur-nya spt ayam, sebentar tertidur se-bentar terjaga. teumpat neu -, teumpat - tempat tidur —*• teu-ngeut",
+   "confidence": "low"
+  }
+ ]
+}

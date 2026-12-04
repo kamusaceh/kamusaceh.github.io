@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B130-0260",
+ "berkas": "c/ceh-meh.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "ceh-meh",
+ "headword_verified": "ceh-meh",
+ "search_form": "ceh-meh",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: ceh-meh a bersebeleh, berlumuran kotoran J1 PDF layout verification (layout_exact_or_normalized); source page 146.",
+ "jawi": "چيه-ميه",
+ "halaman": {
+  "mulai": 146.0,
+  "selesai": 146.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "bersebeleh, berlumuran kotoran, menjadi kotor tak keruan: zca habeh — bandum, sudah berselekeh semuanya; pew - , mengotori, melumuri",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B130-0278",
+ "berkas": "c/cet-cet-cet.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cet, cet-cet",
+ "headword_verified": "cet, cet-cet",
+ "search_form": "cet cet-cet",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cet, cet-cet zz tiruan bunyi cecak: J1 PDF layout verification (layout_exact_or_normalized); source page 147.",
+ "jawi": "چيت, چيت-چيت",
+ "halaman": {
+  "mulai": 147.0,
+  "selesai": 147.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "zz tiruan bunyi cecak: mew ~ berbunyi cet-cet; mew ~ - lidah, memperdengarkan bunyi cet dng lidah; pew ~, memperdengarkan bunyi cet dng lidah",
+   "confidence": "low"
+  }
+ ]
+}

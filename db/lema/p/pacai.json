@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B186-0025",
+ "berkas": "p/pacai.json",
+ "volume_id": "J2",
+ "section_id": "B186",
+ "headword_original": "pacai",
+ "headword_verified": "pacai",
+ "search_form": "pacai",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 98, baris 14; unit 91-100; kutipan mentah: pacai n pacal, hamba, abdi Visual check PDF halaman 98: lema \"pacai\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤاچاي",
+ "halaman": {
+  "mulai": 98.0,
+  "selesai": 98.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pacai n pacal, hamba, abdi",
+   "confidence": "low"
+  }
+ ]
+}

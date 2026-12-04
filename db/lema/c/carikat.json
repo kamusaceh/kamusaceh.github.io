@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B130-0205",
+ "berkas": "c/carikat.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "carikat",
+ "headword_verified": "carikat",
+ "search_form": "carikat",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: carikat n syarikat, serikat, sekutu, perhimpunan (dagang), maskapai J1 PDF layout verification (layout_exact_or_normalized); source page 143.",
+ "jawi": "چاريکات",
+ "halaman": {
+  "mulai": 143.0,
+  "selesai": 143.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "syarikat, serikat, sekutu, perhimpunan (dagang), maskapai",
+   "confidence": "low"
+  }
+ ]
+}

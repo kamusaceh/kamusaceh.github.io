@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B201-0008",
+ "berkas": "r/reungie-reungee.json",
+ "volume_id": "J2",
+ "section_id": "B201",
+ "headword_original": "reungie, reungee",
+ "headword_verified": "reungie, reungee",
+ "search_form": "reungie, reungee",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 243, baris 8; unit 241-250; kutipan mentah: reungie, reungee a berbau busuk:            pet boh nyan! - tapeu- h'an Visual check PDF halaman 243: lema \"reungie, reungee\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ريوڠيي, ريوڠيي",
+ "halaman": {
+  "mulai": 243.0,
+  "selesai": 243.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "reungie, reungee a berbau busuk:            pet boh nyan! - tapeu- h'an",
+   "confidence": "low"
+  }
+ ]
+}

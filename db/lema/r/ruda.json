@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B203-0012",
+ "berkas": "r/ruda.json",
+ "volume_id": "J2",
+ "section_id": "B203",
+ "headword_original": "2ruda",
+ "headword_verified": "2ruda",
+ "search_form": "2ruda",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 263, baris 19; unit 261-270; kutipan mentah: 2ruda v menggoda, menyesatkan, rudui v jatuh terkulai: jih ka habeh - Visual check PDF halaman 263: lema \"2ruda\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "2رودا",
+ "halaman": {
+  "mulai": 263.0,
+  "selesai": 263.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "2ruda v menggoda, menyesatkan, rudui v jatuh terkulai: jih ka habeh -",
+   "confidence": "low"
+  }
+ ]
+}

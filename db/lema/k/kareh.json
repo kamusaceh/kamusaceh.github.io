@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B172-0122",
+ "berkas": "k/kareh.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "kareh",
+ "headword_verified": "kareh",
+ "search_form": "kareh",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 403, baris 29; kutipan mentah: kareh v mengarih, mengarau, meng- J1 PDF layout verification (layout_exact_or_normalized); source page 403.",
+ "jawi": "کاريه",
+ "halaman": {
+  "mulai": 403.0,
+  "selesai": 403.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kareh v mengarih, mengarau, meng-",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

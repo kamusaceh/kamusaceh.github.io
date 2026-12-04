@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0186",
+ "berkas": "d/dapa.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "dapa",
+ "headword_verified": "dapa",
+ "search_form": "dapa",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: dapa, dapha zz upah, bayaran, mas kawin, nafkah hidup (dl hik) -> jinamee, napakah, meuh'a J1 PDF layout verification (layout_exact_or_normalized); source page 182.",
+ "jawi": "داڤا",
+ "halaman": {
+  "mulai": "182",
+  "selesai": "182"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "upah, bayaran, mas kawin, nafkah hidup (dl hik)",
+   "confidence": "low"
+  }
+ ]
+}

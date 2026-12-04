@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B170-0022",
+ "berkas": "g/grita-geurita.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "grita, geurita",
+ "headword_verified": "grita, geurita",
+ "search_form": "grita, geurita",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 279, baris 30; kutipan mentah: grita, geurita n gerita ->- noih            grogajoe -y gogajoe J1 PDF layout verification (layout_exact_or_normalized); source page 279.",
+ "jawi": "گريتا, گيوريتا",
+ "halaman": {
+  "mulai": 279.0,
+  "selesai": 279.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "grita, geurita n gerita ->- noih            grogajoe -y gogajoe",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

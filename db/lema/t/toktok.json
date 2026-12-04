@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B220-0031",
+ "berkas": "t/toktok.json",
+ "volume_id": "J2",
+ "section_id": "B220",
+ "headword_original": "toktok",
+ "headword_verified": "toktok",
+ "search_form": "toktok",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 440, baris 16; unit 431-440; kutipan mentah: toktok a totok, asli, tidak bercampur         tong, tertumbuk, cenderung utk Visual check PDF halaman 440: lema \"toktok\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "توکتوک",
+ "halaman": {
+  "mulai": 440.0,
+  "selesai": 440.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "toktok a totok, asli, tidak bercampur         tong, tertumbuk, cenderung utk",
+   "confidence": "low"
+  }
+ ]
+}

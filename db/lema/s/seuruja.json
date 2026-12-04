@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B208-0053",
+ "berkas": "s/seuruja.json",
+ "volume_id": "J2",
+ "section_id": "B208",
+ "headword_original": "seuruja",
+ "headword_verified": "seuruja",
+ "search_form": "seuruja",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 319, baris 12; unit 311-320; kutipan mentah: seuruja n seroja, teratasi Visual check PDF halaman 319: lema \"seuruja\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيوروجا",
+ "halaman": {
+  "mulai": 319.0,
+  "selesai": 319.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "seuruja n seroja, teratasi",
+   "confidence": "low"
+  }
+ ]
+}

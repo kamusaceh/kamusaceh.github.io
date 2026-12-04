@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B176-0047",
+ "berkas": "l/lunak.json",
+ "volume_id": "J1",
+ "section_id": "B176",
+ "headword_original": "lunak",
+ "headword_verified": "lunak",
+ "search_form": "lunak",
+ "part_of_speech": "adv",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 583, baris 16; kutipan mentah: lunak adv yg tidak mungkin dapat              goh lorn meu -, kambing itu be- J1 PDF layout verification (layout_exact_or_normalized); source page 583.",
+ "jawi": "لوناک",
+ "halaman": {
+  "mulai": 583.0,
+  "selesai": 583.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lunak adv yg tidak mungkin dapat              goh lorn meu -, kambing itu be-",
+   "label": "adv",
+   "confidence": "low"
+  }
+ ]
+}

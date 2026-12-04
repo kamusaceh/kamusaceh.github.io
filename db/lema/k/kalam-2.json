@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B172-0076",
+ "berkas": "k/kalam-2.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "kalam",
+ "headword_verified": "kalam",
+ "search_form": "kalam",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 390, baris 26; kutipan mentah: kalam n kalam, pena tulis (terbuat            dahkan ke sebelah bahu lagi! Pew J1 PDF layout verification (layout_exact_or_normalized); source page 390.",
+ "jawi": "کالام",
+ "halaman": {
+  "mulai": 390.0,
+  "selesai": 390.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kalam n kalam, pena tulis (terbuat            dahkan ke sebelah bahu lagi! Pew",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B169-0008",
+ "berkas": "e/eumpee.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "eumpee",
+ "headword_verified": "eumpee",
+ "search_form": "eumpee",
+ "part_of_speech": "adv",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 221, baris 37; kutipan mentah: eumpee adv - inong, (utk mence-       tamsil air di atas daun keladi, wa- J1 PDF layout verification (layout_exact_or_normalized); source page 221.",
+ "jawi": "يومڤيي",
+ "halaman": {
+  "mulai": 221.0,
+  "selesai": 221.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "eumpee adv - inong, (utk mence-       tamsil air di atas daun keladi, wa-",
+   "label": "adv",
+   "confidence": "low"
+  }
+ ]
+}

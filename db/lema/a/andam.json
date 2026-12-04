@@ -1,0 +1,35 @@
+{
+ "id": "J1-E-A-0231",
+ "berkas": "a/andam.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "andam",
+ "headword_verified": "andam",
+ "search_form": "andam",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 49.",
+ "jawi": "اندام",
+ "halaman": {
+  "mulai": "49",
+  "selesai": "49"
+ },
+ "makna": [
+  {
+   "definition_raw": "mengandam, memotong atau mengerat rambut di dabi, pelipis dan leher pengantin wanita: — bawbk, dhoe, janggbt, kudbk, mise, mengerat cambang, dahi, janggut, tengkuk, kumis; basi -, pengantin wanita yg ditinggalkan oleh pengantin laki-laki; inong nyan gahk that ji — droeji, Wanita itu suka benar mengundam dirinya. meu —, melakukan andam; aht meu -, alat rias; uroe meu -, hari mengandam pengantin wanita; hgee meu —, nama lagu srune dng ditingkah oleh geundrang yg dimainkan pd hari mengandam pengantin wanita; inong nyan 'oh kajimeu - jroh that rupa, wanita itu tampak cantik setelah ia diandam",
+   "confidence": "medium",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0110",
+     "example_raw": "inong nyan gahk that ji — droeji",
+     "translation_raw": "Wanita itu suka benar mengundam dirinya",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "true"
+    }
+   ]
+  }
+ ]
+}

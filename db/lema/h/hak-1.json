@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B170-0087",
+ "berkas": "h/hak-1.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "hak",
+ "headword_verified": "hak",
+ "search_form": "hak",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 298, baris 20; kutipan mentah: hak zz hak: - aneuk Adam bek tapa-       ue geutanyoe? Siapa yg mengha- J1 PDF layout verification (layout_exact_or_normalized); source page 298.",
+ "jawi": "هاک",
+ "halaman": {
+  "mulai": 298.0,
+  "selesai": 298.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "hak zz hak: - aneuk Adam bek tapa-       ue geutanyoe? Siapa yg mengha-",
+   "confidence": "low"
+  }
+ ]
+}

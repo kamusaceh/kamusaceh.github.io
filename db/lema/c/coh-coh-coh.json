@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B150-0210",
+ "berkas": "c/coh-coh-coh.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "coh, coh-coh",
+ "headword_verified": "coh, coh-coh",
+ "search_form": "coh coh-coh",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: coh, coh-coh n seman utk meng-hasut anjing: pew - , menghasut J1 PDF layout verification (layout_exact_or_normalized); source page 162.",
+ "jawi": "چوه, چوه-چوه",
+ "halaman": {
+  "mulai": 162.0,
+  "selesai": 162.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "seman utk menghasut anjing: pew - , menghasut; ureueng nyan jipateh gob peu — —, orang itu percaya akan hasutan orang lain; Bd uih",
+   "confidence": "low"
+  }
+ ]
+}

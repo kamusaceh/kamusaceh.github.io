@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B200-0019",
+ "berkas": "r/reuboh-reubah.json",
+ "volume_id": "J2",
+ "section_id": "B200",
+ "headword_original": "reuboh-reubah",
+ "headword_verified": "reuboh-reubah",
+ "search_form": "reuboh-reubah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 235, baris 25; unit 231-240; kutipan mentah: reuboh-reubah a jatuh bangun, selalu           meredakan, membuat reda, me- Visual check PDF halaman 235: lema \"reuboh-reubah\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ريوبوه-ريوباه",
+ "halaman": {
+  "mulai": 235.0,
+  "selesai": 235.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "reuboh-reubah a jatuh bangun, selalu           meredakan, membuat reda, me-",
+   "confidence": "low"
+  }
+ ]
+}

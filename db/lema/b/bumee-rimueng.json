@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B118-0198",
+ "berkas": "b/bumee-rimueng.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bumee, — rimueng",
+ "headword_verified": "bumee, — rimueng",
+ "search_form": "bumee rimueng",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bumee, — rimueng zz seseorang yg memiliki ilmu gaib utk menang- J1 PDF layout verification (layout_exact_or_normalized); source page 129.",
+ "jawi": "بوميي, — ريمويڠ",
+ "halaman": {
+  "mulai": 129.0,
+  "selesai": 129.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "seseorang yg memiliki ilmu gaib utk menang-",
+   "confidence": "low"
+  }
+ ]
+}

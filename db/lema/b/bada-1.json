@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B-0015",
+ "berkas": "b/bada-1.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "1bada",
+ "headword_verified": "1bada",
+ "search_form": "bada",
+ "homonym_no": "1",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Complete definition on PDF 69. J1 PDF layout verification (manual_layout_review); source page 69.",
+ "jawi": "1بادا",
+ "halaman": {
+  "mulai": "69",
+  "selesai": "69"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pisang, gadung, kembili, ketela yg digoreng utk penganan",
+   "confidence": "high"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B192-0038",
+ "berkas": "p/peusam.json",
+ "volume_id": "J2",
+ "section_id": "B192",
+ "headword_original": "peusam",
+ "headword_verified": "peusam",
+ "search_form": "peusam",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 157, baris 19; unit 151-160; kutipan mentah: peusam a kurang dr panas (spt air yg     peuseumahan -> seumah. Visual check PDF halaman 157: lema \"peusam\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤيوسام",
+ "halaman": {
+  "mulai": 157.0,
+  "selesai": 157.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "peusam a kurang dr panas (spt air yg     peuseumahan -> seumah.",
+   "confidence": "low"
+  }
+ ]
+}

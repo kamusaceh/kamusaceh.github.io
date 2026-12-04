@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B208-0031",
+ "berkas": "s/seurabi.json",
+ "volume_id": "J2",
+ "section_id": "B208",
+ "headword_original": "seurabi",
+ "headword_verified": "seurabi",
+ "search_form": "seurabi",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 316, baris 3; unit 311-320; kutipan mentah: seurabi -> srabi Visual check PDF halaman 316: lema \"seurabi\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيورابي",
+ "halaman": {
+  "mulai": 316.0,
+  "selesai": 316.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "seurabi -> srabi",
+   "confidence": "low"
+  }
+ ]
+}

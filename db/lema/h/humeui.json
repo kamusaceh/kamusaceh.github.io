@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B171-0003",
+ "berkas": "h/humeui.json",
+ "volume_id": "J1",
+ "section_id": "B171",
+ "headword_original": "humeui",
+ "headword_verified": "humeui",
+ "search_form": "humeui",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 323, baris 21; kutipan mentah: humeui v mengikuti, mengejar, mem-      hunyat, unyat v menggerakkan ke J1 PDF layout verification (layout_exact_or_normalized); source page 323.",
+ "jawi": "هوميوي",
+ "halaman": {
+  "mulai": 323.0,
+  "selesai": 323.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "humeui v mengikuti, mengejar, mem-      hunyat, unyat v menggerakkan ke",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

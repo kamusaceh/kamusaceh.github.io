@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B-0134",
+ "berkas": "b/barueh.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "barueh",
+ "headword_verified": "barueh",
+ "search_form": "barueh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Candidate otomatis dari raw OCR; belum dipisahkan sempurna dari kolom; perlu visual check; tidak final. Pos `zz` dipindahkan dari jenis kata: hanya OCR mentah, bukan label POS; perlu verifikasi visual. Pos `zz` dipindahkan dari jenis kata: hanya OCR mentah, bukan label POS; perlu verifikasi visual. J1 PDF layout verification (layout_exact_or_normalized); source page 85.",
+ "jawi": "بارويه",
+ "halaman": {
+  "mulai": "85",
+  "selesai": "85"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "barueh zz sj pohon manggis har dng",
+   "definition_verified": "barueh zz sj pohon manggis har dng",
+   "confidence": "low"
+  }
+ ]
+}

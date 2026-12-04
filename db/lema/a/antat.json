@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-A-0269",
+ "berkas": "a/antat.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "antat",
+ "headword_verified": "antat",
+ "search_form": "antat",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 53.",
+ "jawi": "انتات",
+ "halaman": {
+  "mulai": "53",
+  "selesai": "53"
+ },
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P053-001",
+   "target_text": "euntat",
+   "relation": "redirect",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 53; target belum dicocokkan."
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B205-0028",
+ "berkas": "s/sam.json",
+ "volume_id": "J2",
+ "section_id": "B205",
+ "headword_original": "sam",
+ "headword_verified": "sam",
+ "search_form": "sam",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 284, baris 33; unit 281-290; kutipan mentah: sam —> cham Visual check PDF halaman 284: lema \"sam\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سام",
+ "halaman": {
+  "mulai": 284.0,
+  "selesai": 284.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sam —> cham",
+   "confidence": "low"
+  }
+ ]
+}

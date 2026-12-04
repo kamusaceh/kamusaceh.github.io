@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B180-0021",
+ "berkas": "m/meuhalabi.json",
+ "volume_id": "J2",
+ "section_id": "B180",
+ "headword_original": "meuhalabi",
+ "headword_verified": "meuhalabi",
+ "search_form": "meuhalabi",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 36, baris 20; unit 31-40; kutipan mentah: meuhalabi n sj juadah Ar dl bentuk      yat supaya mendapat keberkatan Visual check PDF halaman 36: lema \"meuhalabi\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ميوهالابي",
+ "halaman": {
+  "mulai": 36.0,
+  "selesai": 36.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "meuhalabi n sj juadah Ar dl bentuk      yat supaya mendapat keberkatan",
+   "confidence": "low"
+  }
+ ]
+}

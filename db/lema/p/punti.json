@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B196-0034",
+ "berkas": "p/punti.json",
+ "volume_id": "J2",
+ "section_id": "B196",
+ "headword_original": "punti",
+ "headword_verified": "punti",
+ "search_form": "punti",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 198, baris 32; unit 191-200; kutipan mentah: punti -> puntoe. Visual check PDF halaman 198: lema \"punti\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤونتي",
+ "halaman": {
+  "mulai": 198.0,
+  "selesai": 198.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "punti -> puntoe.",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B178-0021",
+ "berkas": "m/makanan.json",
+ "volume_id": "J2",
+ "section_id": "B178",
+ "headword_original": "makanan",
+ "headword_verified": "makanan",
+ "search_form": "makanan",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 13, baris 26; batch evaluasi 10 halaman; kutipan mentah: makanan -> makan. Visual check PDF halaman 13: lema \"makanan\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ماکانان",
+ "halaman": {
+  "mulai": 13.0,
+  "selesai": 13.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "makanan -> makan.",
+   "confidence": "low"
+  }
+ ]
+}

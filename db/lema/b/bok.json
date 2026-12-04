@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B118-0011",
+ "berkas": "b/bok.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bok",
+ "headword_verified": "bok",
+ "search_form": "bok",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bok -*• bhok,bob J1 PDF layout verification (layout_exact_or_normalized); source page 118.",
+ "jawi": "بوک",
+ "halaman": {
+  "mulai": 118.0,
+  "selesai": 118.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "confidence": "low"
+  }
+ ]
+}

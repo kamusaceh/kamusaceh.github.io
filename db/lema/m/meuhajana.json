@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B180-0018",
+ "berkas": "m/meuhajana.json",
+ "volume_id": "J2",
+ "section_id": "B180",
+ "headword_original": "meuhajana",
+ "headword_verified": "meuhajana",
+ "search_form": "meuhajana",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 36, baris 13; unit 31-40; kutipan mentah: meuhajana a sangat luas, tak terukur    tentu pd pukat: - nam, - limong Visual check PDF halaman 36: lema \"meuhajana\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ميوهاجانا",
+ "halaman": {
+  "mulai": 36.0,
+  "selesai": 36.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "meuhajana a sangat luas, tak terukur    tentu pd pukat: - nam, - limong",
+   "confidence": "low"
+  }
+ ]
+}

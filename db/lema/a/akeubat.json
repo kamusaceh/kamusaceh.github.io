@@ -1,0 +1,35 @@
+{
+ "id": "J1-E-A-0116",
+ "berkas": "a/akeubat.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "akeubat",
+ "headword_verified": "akeubat",
+ "search_form": "akeubat",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 36.",
+ "jawi": "اکيوبات",
+ "halaman": {
+  "mulai": "36",
+  "selesai": "36"
+ },
+ "makna": [
+  {
+   "definition_raw": "perubahan yang disengaja dari akeuba yang dijadikan ejekan",
+   "confidence": "medium",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0052",
+     "example_raw": "malem that po nyan, hana putoih Allah akeubat-; alim sekali dia, tidak henti-hentinya ia menyebut 'Allah akeubat-'",
+     "translation_raw": "alim sekali dia, tidak henti-hentinya ia menyebut Allah akeubat",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "true"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B169-0071",
+ "berkas": "g/gantang.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "gantang",
+ "headword_verified": "gantang",
+ "search_form": "gantang",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 239, baris 15; kutipan mentah: gantang zz ukuran isi di daerah Aceh         sar hari ini? uroe nyoe uroe —, Ha- J1 PDF layout verification (layout_exact_or_normalized); source page 239.",
+ "jawi": "گانتاڠ",
+ "halaman": {
+  "mulai": 239.0,
+  "selesai": 239.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "gantang zz ukuran isi di daerah Aceh         sar hari ini? uroe nyoe uroe —, Ha-",
+   "confidence": "low"
+  }
+ ]
+}

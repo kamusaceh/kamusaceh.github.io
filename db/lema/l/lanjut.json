@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B175-0015",
+ "berkas": "l/lanjut.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "lanjut",
+ "headword_verified": "lanjut",
+ "search_form": "lanjut",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 524, baris 20; kutipan mentah: lanjut a lanjut, lama, bergema, meng-      lansat, langsat zz buah langsat, putih J1 PDF layout verification (layout_exact_or_normalized); source page 524.",
+ "jawi": "لانجوت",
+ "halaman": {
+  "mulai": 524.0,
+  "selesai": 524.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lanjut a lanjut, lama, bergema, meng-      lansat, langsat zz buah langsat, putih",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

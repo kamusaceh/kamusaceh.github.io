@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B172-0118",
+ "berkas": "k/karakab.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "karakab",
+ "headword_verified": "karakab",
+ "search_form": "karakab",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 402, baris 14; kutipan mentah: karakab a dl keadaan tidak baik            merangkai tulisan sehingga menja- J1 PDF layout verification (layout_exact_or_normalized); source page 402.",
+ "jawi": "کاراکاب",
+ "halaman": {
+  "mulai": 402.0,
+  "selesai": 402.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "karakab a dl keadaan tidak baik            merangkai tulisan sehingga menja-",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

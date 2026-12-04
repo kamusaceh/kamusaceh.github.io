@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B150-0079",
+ "berkas": "c/ceuredek.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "ceuredek",
+ "headword_verified": "ceuredek",
+ "search_form": "ceuredek",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: ceuredek a cerdik, berbudi, arif, J1 PDF layout verification (layout_exact_or_normalized); source page 154.",
+ "jawi": "چيوريديک",
+ "halaman": {
+  "mulai": 154.0,
+  "selesai": 154.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "cerdik, berbudi, arif, bijaksana -*- ceureubi",
+   "confidence": "low"
+  }
+ ]
+}

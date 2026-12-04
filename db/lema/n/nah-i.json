@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B184-0003",
+ "berkas": "n/nah-i.json",
+ "volume_id": "J2",
+ "section_id": "B184",
+ "headword_original": "nah'i",
+ "headword_verified": "nah'i",
+ "search_form": "nah'i",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 71, baris 39; unit 71-80; kutipan mentah: nah'i n larangan, biasanya diperguna- Visual check PDF halaman 71: lema \"nah'i\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ناهعي",
+ "halaman": {
+  "mulai": 71.0,
+  "selesai": 71.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "nah'i n larangan, biasanya diperguna-",
+   "confidence": "low"
+  }
+ ]
+}

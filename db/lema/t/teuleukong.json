@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B217-0019",
+ "berkas": "t/teuleukong.json",
+ "volume_id": "J2",
+ "section_id": "B217",
+ "headword_original": "teuleukong",
+ "headword_verified": "teuleukong",
+ "search_form": "teuleukong",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 407, baris 17; unit 401-410; kutipan mentah: teuleukong -> seuleukom Visual check PDF halaman 407: lema \"teuleukong\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تيوليوکوڠ",
+ "halaman": {
+  "mulai": 407.0,
+  "selesai": 407.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "teuleukong -> seuleukom",
+   "confidence": "low"
+  }
+ ]
+}

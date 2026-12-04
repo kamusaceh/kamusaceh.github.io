@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B175-0167",
+ "berkas": "l/lieng.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "lieng",
+ "headword_verified": "lieng",
+ "search_form": "lieng",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 565, baris 8; kutipan mentah: lieng zz hang, lubang yg diperbuat dl         melompat-lompat: inong nyan ca- J1 PDF layout verification (layout_exact_or_normalized); source page 565.",
+ "jawi": "لييڠ",
+ "halaman": {
+  "mulai": 565.0,
+  "selesai": 565.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lieng zz hang, lubang yg diperbuat dl         melompat-lompat: inong nyan ca-",
+   "confidence": "low"
+  }
+ ]
+}

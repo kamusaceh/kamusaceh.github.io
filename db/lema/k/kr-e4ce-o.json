@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B174-0014",
+ "berkas": "k/kr-e4ce-o.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "kr'e4ce'o",
+ "headword_verified": "kr'e4ce'o",
+ "search_form": "kr'e4ce'o",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 474, baris 3; kutipan mentah: kr'e4ce'o zz suara orang-orang gaduh J1 PDF layout verification (layout_exact_or_normalized); source page 474.",
+ "jawi": "کرعي4چيعو",
+ "halaman": {
+  "mulai": 474.0,
+  "selesai": 474.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kr'e4ce'o zz suara orang-orang gaduh",
+   "confidence": "low"
+  }
+ ]
+}

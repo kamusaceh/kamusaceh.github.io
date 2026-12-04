@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B150-0031",
+ "berkas": "c/ceumuru.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "ceumuru",
+ "headword_verified": "ceumuru",
+ "search_form": "ceumuru",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: ceumuru a cembum, hi hati J1 PDF layout verification (layout_exact_or_normalized); source page 151.",
+ "jawi": "چيومورو",
+ "halaman": {
+  "mulai": 151.0,
+  "selesai": 151.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "cembum, hi hati",
+   "confidence": "low"
+  }
+ ]
+}

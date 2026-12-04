@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B118-0112",
+ "berkas": "b/buang.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "buang",
+ "headword_verified": "buang",
+ "search_form": "buang",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: buang v membuang: - angka, mengurangi angka; - ikh, membuang helat -*- undi J1 PDF layout verification (layout_exact_or_normalized); source page 124.",
+ "jawi": "بواڠ",
+ "halaman": {
+  "mulai": 124.0,
+  "selesai": 124.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "membuang: - angka, mengurangi angka; - ikh, membuang helat",
+   "confidence": "low"
+  }
+ ]
+}

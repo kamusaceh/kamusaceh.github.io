@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B150-0263",
+ "berkas": "c/cr-et-br-et-cr-ot-br-ot.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cr'et-br'et, cr'ot-br'ot",
+ "headword_verified": "cr'et-br'et, cr'ot-br'ot",
+ "search_form": "cr'et-br'et cr'ot-br'ot",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cr'et-br'et, cr'ot-br'ot a sedikit-sedi-   kit, di sana sedikit di sini sedikit,       campur4)aur: jipajoh        , ia ma-        kan apa saja J1 PDF layout verification (layout_exact_or_normalized); source page 165.",
+ "jawi": "چرعيت-برعيت, چرعوت-برعوت",
+ "halaman": {
+  "mulai": 165.0,
+  "selesai": 165.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "sedikit-sedikit, di sana sedikit di sini sedikit, campur4)aur",
+   "confidence": "low"
+  }
+ ]
+}

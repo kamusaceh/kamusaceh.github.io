@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B209-0047",
+ "berkas": "s/sikalilawa.json",
+ "volume_id": "J2",
+ "section_id": "B209",
+ "headword_original": "sikalilawa",
+ "headword_verified": "sikalilawa",
+ "search_form": "sikalilawa",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 326, baris 16; unit 321-330; kutipan mentah: sikalilawa, n sikali (Bid klaveren)        sikula n sekolah: jak - , pergi (ke) Visual check PDF halaman 326: lema \"sikalilawa\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيکاليلاوا",
+ "halaman": {
+  "mulai": 326.0,
+  "selesai": 326.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sikalilawa, n sikali (Bid klaveren)        sikula n sekolah: jak - , pergi (ke)",
+   "confidence": "low"
+  }
+ ]
+}

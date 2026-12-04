@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B175-0019",
+ "berkas": "l/lanun.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "lanun",
+ "headword_verified": "lanun",
+ "search_form": "lanun",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 526, baris 3; kutipan mentah: lanun zz Lanun, Ilanun: ureueng -,             kan diri? pakon tapeu -h'an ta- J1 PDF layout verification (layout_exact_or_normalized); source page 526.",
+ "jawi": "لانون",
+ "halaman": {
+  "mulai": 526.0,
+  "selesai": 526.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lanun zz Lanun, Ilanun: ureueng -,             kan diri? pakon tapeu -h'an ta-",
+   "confidence": "low"
+  }
+ ]
+}

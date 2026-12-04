@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B211-0030",
+ "berkas": "s/sua.json",
+ "volume_id": "J2",
+ "section_id": "B211",
+ "headword_original": "3sua",
+ "headword_verified": "3sua",
+ "search_form": "3sua",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 346, baris 14; unit 341-350; kutipan mentah: 3sua n bulèe sua bulu halus yang            tembaga dan perak: - krandam, Visual check PDF halaman 346: lema \"3sua\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "3سوا",
+ "halaman": {
+  "mulai": 346.0,
+  "selesai": 346.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "3sua n bulèe sua bulu halus yang            tembaga dan perak: - krandam,",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B194-0009",
+ "berkas": "p/pirang.json",
+ "volume_id": "J2",
+ "section_id": "B194",
+ "headword_original": "pirang",
+ "headword_verified": "pirang",
+ "search_form": "pirang",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 172, baris 24; unit 171-180; kutipan mentah: pirang v berhenti, teduh, reda, te-         berwarna hijau kebiru-biruan atau Visual check PDF halaman 172: lema \"pirang\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤيراڠ",
+ "halaman": {
+  "mulai": 172.0,
+  "selesai": 172.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pirang v berhenti, teduh, reda, te-         berwarna hijau kebiru-biruan atau",
+   "confidence": "low"
+  }
+ ]
+}

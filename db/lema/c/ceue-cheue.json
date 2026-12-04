@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B130-0300",
+ "berkas": "c/ceue-cheue.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "ceue, cheue",
+ "headword_verified": "ceue, cheue",
+ "search_form": "ceue cheue",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: ceue, cheue zz bayang-bayang, perlindungan; bak nyoe rampak that, get that -, batang ini rindang se-kah, sangat bagus tempat ber-lindung; tapibh hm -, berteduh-lah di tempat terlindung; mew - , berteduh di tempat terlindung; Wzpew — droe yub bak kayee nyan, mari kita berteduh di tem- POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 148.",
+ "jawi": "چيوي, چيوي",
+ "halaman": {
+  "mulai": "148",
+  "selesai": "148"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "bayang-bayang, perlindungan;",
+   "confidence": "low"
+  }
+ ]
+}

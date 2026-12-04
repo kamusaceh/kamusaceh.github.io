@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B214-0022",
+ "berkas": "t/tampong.json",
+ "volume_id": "J2",
+ "section_id": "B214",
+ "headword_original": "tampong",
+ "headword_verified": "tampong",
+ "search_form": "tampong",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 378, baris 16; unit 371-380; kutipan mentah: tampong n hubungan, perabung yg tampureh; lagee tampureh n sj irama. Visual check PDF halaman 378: lema \"tampong\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تامڤوڠ",
+ "halaman": {
+  "mulai": 378.0,
+  "selesai": 378.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tampong n hubungan, perabung yg tampureh; lagee tampureh n sj irama.",
+   "confidence": "low"
+  }
+ ]
+}

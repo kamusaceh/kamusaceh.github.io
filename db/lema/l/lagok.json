@@ -1,0 +1,37 @@
+{
+ "id": "J1-E-B-0042",
+ "berkas": "l/lagok.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "2lagok",
+ "headword_verified": "2lagok",
+ "search_form": "lagok",
+ "homonym_no": "2",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Scan 400 dpi menunjukkan glyph pertama sebagai l: headword 2lagok, bukan 2bagok. Teks miring bakok dipertahankan di sense/source quote; hubungannya (varian, sinonim atau bagian frasa) belum dipastikan, sehingga tidak dibuat variant row. Tetap staging. J1 PDF layout verification (manual_layout_review); source page 71.",
+ "jawi": "2لاگوک",
+ "halaman": {
+  "mulai": "71",
+  "selesai": "71"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "bakok; sj burung merpati yg lebih terang warna bulunya dp burung rambatu",
+   "confidence": "medium",
+   "contoh": [
+    {
+     "example_id": "J1-EX-B-0088",
+     "example_raw": "cicêm —",
+     "translation_raw": "sj burung merpati yg lebih terang warna bulunya dp burung rambatu",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "false"
+    }
+   ]
+  }
+ ]
+}

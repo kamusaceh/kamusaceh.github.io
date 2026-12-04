@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B169-0049",
+ "berkas": "g/galeue.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "galeue",
+ "headword_verified": "galeue",
+ "search_form": "galeue",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 234, baris 32; kutipan mentah: galeue v mengempaskan dhi mere- J1 PDF layout verification (layout_exact_or_normalized); source page 234.",
+ "jawi": "گاليوي",
+ "halaman": {
+  "mulai": 234.0,
+  "selesai": 234.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "galeue v mengempaskan dhi mere-",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

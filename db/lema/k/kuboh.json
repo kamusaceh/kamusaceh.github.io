@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B174-0044",
+ "berkas": "k/kuboh.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "kuboh",
+ "headword_verified": "kuboh",
+ "search_form": "kuboh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 482, baris 19; kutipan mentah: kuboh zz buih ( dipermukaan cairan,       orang-orang keramat, dikuburkan, J1 PDF layout verification (layout_exact_or_normalized); source page 482.",
+ "jawi": "کوبوه",
+ "halaman": {
+  "mulai": 482.0,
+  "selesai": 482.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kuboh zz buih ( dipermukaan cairan,       orang-orang keramat, dikuburkan,",
+   "confidence": "low"
+  }
+ ]
+}

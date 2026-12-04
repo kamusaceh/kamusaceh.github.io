@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B205-0061",
+ "berkas": "s/sangka.json",
+ "volume_id": "J2",
+ "section_id": "B205",
+ "headword_original": "sangka",
+ "headword_verified": "sangka",
+ "search_form": "sangka",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 289, baris 28; unit 281-290; kutipan mentah: sangka v menyangka, menduga, me- Visual check PDF halaman 289: lema \"sangka\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ساڠکا",
+ "halaman": {
+  "mulai": 289.0,
+  "selesai": 289.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sangka v menyangka, menduga, me-",
+   "confidence": "low"
+  }
+ ]
+}

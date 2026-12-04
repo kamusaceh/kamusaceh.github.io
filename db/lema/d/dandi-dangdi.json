@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0171",
+ "berkas": "d/dandi-dangdi.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "dandi, dangdi",
+ "headword_verified": "dandi, dangdi",
+ "search_form": "dandi, dangdi",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: dandi, dangdi n dandi, sj kecapi yg hanya dikenal dl hik J1 PDF layout verification (layout_exact_or_normalized); source page 181.",
+ "jawi": "داندي, داڠدي",
+ "halaman": {
+  "mulai": "181",
+  "selesai": "181"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "dandi, sj kecapi yg hanya dikenal dl hik",
+   "confidence": "low"
+  }
+ ]
+}

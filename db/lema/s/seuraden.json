@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B208-0032",
+ "berkas": "s/seuraden.json",
+ "volume_id": "J2",
+ "section_id": "B208",
+ "headword_original": "seuradén",
+ "headword_verified": "seuradén",
+ "search_form": "seuradén",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 316, baris 4; unit 311-320; kutipan mentah: seuradén, n siradé'n, ceuradén noda       berbentuk bulat, ambillah selipat Visual check PDF halaman 316: lema \"seuradén\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيورادين",
+ "halaman": {
+  "mulai": 316.0,
+  "selesai": 316.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "seuradén, n siradé'n, ceuradén noda       berbentuk bulat, ambillah selipat",
+   "confidence": "low"
+  }
+ ]
+}

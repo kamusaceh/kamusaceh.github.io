@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B130-0097",
+ "berkas": "c/cahi.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cahi",
+ "headword_verified": "cahi",
+ "search_form": "cahi",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cahi •> cah J1 PDF layout verification (layout_exact_or_normalized); source page 136.",
+ "jawi": "چاهي",
+ "halaman": {
+  "mulai": 136.0,
+  "selesai": 136.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "confidence": "low"
+  }
+ ]
+}

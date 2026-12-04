@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B196-0017",
+ "berkas": "p/pulam.json",
+ "volume_id": "J2",
+ "section_id": "B196",
+ "headword_original": "pulam",
+ "headword_verified": "pulam",
+ "search_form": "pulam",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 194, baris 27; unit 191-200; kutipan mentah: pulam n pualam, sj batu permata            atau modal, tidak memperoleh Visual check PDF halaman 194: lema \"pulam\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤولام",
+ "halaman": {
+  "mulai": 194.0,
+  "selesai": 194.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pulam n pualam, sj batu permata            atau modal, tidak memperoleh",
+   "confidence": "low"
+  }
+ ]
+}

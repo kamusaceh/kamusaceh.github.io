@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B179-0009",
+ "berkas": "m/mantek.json",
+ "volume_id": "J2",
+ "section_id": "B179",
+ "headword_original": "mantek",
+ "headword_verified": "mantek",
+ "search_form": "mantek",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 22, baris 16; unit 21-30; kutipan mentah: mantek n man tik, logika Visual check PDF halaman 22: lema \"mantek\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "مانتيک",
+ "halaman": {
+  "mulai": 22.0,
+  "selesai": 22.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "mantek n man tik, logika",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B195-0034",
+ "berkas": "p/pr-o.json",
+ "volume_id": "J2",
+ "section_id": "B195",
+ "headword_original": "pr'o",
+ "headword_verified": "pr'o",
+ "search_form": "pr'o",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 187, baris 16; unit 181-190; kutipan mentah: pr'o n suara sj katak besar (cang-          laki, sekolahkanlah dia sampai Visual check PDF halaman 187: lema \"pr'o\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤرعو",
+ "halaman": {
+  "mulai": 187.0,
+  "selesai": 187.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pr'o n suara sj katak besar (cang-          laki, sekolahkanlah dia sampai",
+   "confidence": "low"
+  }
+ ]
+}

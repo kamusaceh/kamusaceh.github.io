@@ -1,0 +1,19 @@
+{
+ "id": "J1-RECON-G-0001",
+ "berkas": "g/gari.json",
+ "volume_id": "J1",
+ "section_id": "G",
+ "headword_original": "gari",
+ "headword_verified": "gari",
+ "search_form": "gari",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Rekonsiliasi independen PDF J1, halaman 241; lema terbaca eksplisit pada layout PDF dan tidak ditemukan pada DB sebelum penambahan. Jawi adalah transliterasi heuristik otomatis, bukan validasi ahli.",
+ "jawi": "گاري",
+ "halaman": {
+  "mulai": "241",
+  "selesai": "241"
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "id": "J1-E-A-0018",
+ "berkas": "a/abu.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "abu",
+ "headword_verified": "abu",
+ "search_form": "abu",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "rujukan Bd abi",
+ "jawi": "ابو",
+ "halaman": {
+  "mulai": "26",
+  "selesai": "26"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ayah, bapak",
+   "definition_verified": "ayah, bapak",
+   "confidence": "high"
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P026-011",
+   "target_text": "abi",
+   "relation": "see_also",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan tercetak pada PDF 26; target belum dicocokkan dengan entri lain."
+  }
+ ]
+}

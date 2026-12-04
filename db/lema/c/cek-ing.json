@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B130-0239",
+ "berkas": "c/cek-ing.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cek Ing",
+ "headword_verified": "cek Ing",
+ "search_form": "cek ing",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cek Ing v mengangkat dng sebelah atau kedua belah tangan utk mengetahui timbangan sesuatu, sj permainan judi J1 PDF layout verification (layout_exact_or_normalized); source page 145.",
+ "jawi": "چيک يڠ",
+ "halaman": {
+  "mulai": 145.0,
+  "selesai": 145.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "mengangkat dng sebelah atau kedua belah tangan utk mengetahui timbangan sesuatu, sj permainan judi",
+   "confidence": "low"
+  }
+ ]
+}

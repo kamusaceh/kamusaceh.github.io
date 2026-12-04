@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B170-0013",
+ "berkas": "g/goi.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "goi",
+ "headword_verified": "goi",
+ "search_form": "goi",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 275, baris 15; kutipan mentah: goi a huru-hara, gaduh:        , membu-      rhot bohji, Panjatlah batang mang- J1 PDF layout verification (layout_exact_or_normalized); source page 275.",
+ "jawi": "گوي",
+ "halaman": {
+  "mulai": 275.0,
+  "selesai": 275.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "goi a huru-hara, gaduh:        , membu-      rhot bohji, Panjatlah batang mang-",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

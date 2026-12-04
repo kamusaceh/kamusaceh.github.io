@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B170-0010",
+ "berkas": "g/go-go.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "go-go",
+ "headword_verified": "go-go",
+ "search_form": "go-go",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 273, baris 37; kutipan mentah: go-go a si     , -y gurugui; mew -      gob-gob, meugob-gob a bergegar-ge- J1 PDF layout verification (layout_exact_or_normalized); source page 273.",
+ "jawi": "گو-گو",
+ "halaman": {
+  "mulai": 273.0,
+  "selesai": 273.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "go-go a si     , -y gurugui; mew -      gob-gob, meugob-gob a bergegar-ge-",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

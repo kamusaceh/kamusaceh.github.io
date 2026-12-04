@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B192-0044",
+ "berkas": "p/peutalabayu-peuteulabayu.json",
+ "volume_id": "J2",
+ "section_id": "B192",
+ "headword_original": "peutalabayu, peuteulabayu",
+ "headword_verified": "peutalabayu, peuteulabayu",
+ "search_form": "peutalabayu, peuteulabayu",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 158, baris 26; unit 151-160; kutipan mentah: peutalabayu, peuteulabayu n sj bu-        pepaya jantan yg bergantung pd Visual check PDF halaman 158: lema \"peutalabayu, peuteulabayu\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤيوتالابايو, ڤيوتيولابايو",
+ "halaman": {
+  "mulai": 158.0,
+  "selesai": 158.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "peutalabayu, peuteulabayu n sj bu-        pepaya jantan yg bergantung pd",
+   "confidence": "low"
+  }
+ ]
+}

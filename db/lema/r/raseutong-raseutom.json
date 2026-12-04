@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B199-0021",
+ "berkas": "r/raseutong-raseutom.json",
+ "volume_id": "J2",
+ "section_id": "B199",
+ "headword_original": "raseutong, raseutom",
+ "headword_verified": "raseutong, raseutom",
+ "search_form": "raseutong, raseutom",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 227, baris 17; unit 221-230; kutipan mentah: raseutong, raseutom n sj bisul yg rasok n tongkat-tongkat kayu atau Visual check PDF halaman 227: lema \"raseutong, raseutom\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "راسيوتوڠ, راسيوتوم",
+ "halaman": {
+  "mulai": 227.0,
+  "selesai": 227.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "raseutong, raseutom n sj bisul yg rasok n tongkat-tongkat kayu atau",
+   "confidence": "low"
+  }
+ ]
+}

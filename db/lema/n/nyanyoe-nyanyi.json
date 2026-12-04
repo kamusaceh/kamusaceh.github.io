@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B185-0048",
+ "berkas": "n/nyanyoe-nyanyi.json",
+ "volume_id": "J2",
+ "section_id": "B185",
+ "headword_original": "nyanyoe, nyanyi",
+ "headword_verified": "nyanyoe, nyanyi",
+ "search_form": "nyanyoe, nyanyi",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 90, baris 44; unit 81-90; kutipan mentah: nyanyoe, nyanyi v menyanyi: meu nyaw'a -» nyaw'ong, Visual check PDF halaman 90: lema \"nyanyoe, nyanyi\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڽاڽوي, ڽاڽي",
+ "halaman": {
+  "mulai": 90.0,
+  "selesai": 90.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "nyanyoe, nyanyi v menyanyi: meu nyaw'a -» nyaw'ong,",
+   "confidence": "low"
+  }
+ ]
+}

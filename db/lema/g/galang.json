@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B169-0047",
+ "berkas": "g/galang.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "galang",
+ "headword_verified": "galang",
+ "search_form": "galang",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 233, baris 14; kutipan mentah: galang zz kampak pendek yg bermata J1 PDF layout verification (layout_exact_or_normalized); source page 233.",
+ "jawi": "گالاڠ",
+ "halaman": {
+  "mulai": 233.0,
+  "selesai": 233.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "galang zz kampak pendek yg bermata",
+   "confidence": "low"
+  }
+ ]
+}

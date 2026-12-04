@@ -1,0 +1,44 @@
+{
+ "id": "J1-E-A-0134",
+ "berkas": "a/ako.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "ako",
+ "headword_verified": "ako",
+ "search_form": "ako",
+ "part_of_speech": "adv",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 37.",
+ "jawi": "اکو",
+ "halaman": {
+  "mulai": "37",
+  "selesai": "37"
+ },
+ "makna": [
+  {
+   "definition_raw": "setuju, sepaham, semupakat",
+   "confidence": "high",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0062",
+     "example_raw": "jih - that ngon seedara; meu -; git tameu - ngon gobnyan; peu -",
+     "translation_raw": "Ia semupakat benar dng Saudara-saudaranya; bersepaham sesamanya; Sebaiknya kita bersepakat dengannya; membuat sepaham",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    }
+   ]
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P037-008",
+   "target_text": "get",
+   "relation": "see",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 37; target belum dicocokkan."
+  }
+ ]
+}

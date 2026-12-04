@@ -1,0 +1,35 @@
+{
+ "id": "J1-E-B-0091",
+ "berkas": "b/balang.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "balang",
+ "headword_verified": "balang",
+ "search_form": "balang",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kelas kata terbaca zz pada scan. Pos `zz` dipindahkan dari jenis kata: hanya OCR mentah, bukan label POS; perlu verifikasi visual. Pos `zz` dipindahkan dari jenis kata: hanya OCR mentah, bukan label POS; perlu verifikasi visual. J1 PDF layout verification (layout_exact_or_normalized); source page 75.",
+ "jawi": "بالاڠ",
+ "halaman": {
+  "mulai": "75",
+  "selesai": "75"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "botol yg berleher panjang tempat air minum → biriek, durak",
+   "definition_verified": "botol yg berleher panjang tempat air minum → biriek, durak",
+   "confidence": "high"
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-B15-004",
+   "target_text": "biriek, durak",
+   "relation": "see_also",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan tercetak; target belum dicocokkan."
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B223-0025",
+ "berkas": "t/turon.json",
+ "volume_id": "J2",
+ "section_id": "B223",
+ "headword_original": "turon",
+ "headword_verified": "turon",
+ "search_form": "turon",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 466, baris 30; unit 461-470; kutipan mentah: turon n turun, berturut-turut, berasal       dikatakan thd seseorang yg mela- Visual check PDF halaman 466: lema \"turon\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تورون",
+ "halaman": {
+  "mulai": 466.0,
+  "selesai": 466.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "turon n turun, berturut-turut, berasal       dikatakan thd seseorang yg mela-",
+   "confidence": "low"
+  }
+ ]
+}

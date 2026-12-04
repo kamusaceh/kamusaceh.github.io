@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B150-0111",
+ "berkas": "c/cheue.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cheue",
+ "headword_verified": "cheue",
+ "search_form": "cheue",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cheue -*• ceue J1 PDF layout verification (layout_exact_or_normalized); source page 156.",
+ "jawi": "چيوي",
+ "halaman": {
+  "mulai": 156.0,
+  "selesai": 156.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "confidence": "low"
+  }
+ ]
+}

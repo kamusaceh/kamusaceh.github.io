@@ -1,0 +1,27 @@
+{
+ "id": "J2-E-B178-0047",
+ "berkas": "m/maloe-male.json",
+ "volume_id": "J2",
+ "section_id": "B178",
+ "headword_original": "maloe, male",
+ "headword_verified": "maloe, male",
+ "search_form": "maloe, male",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 17, baris 15; batch evaluasi 10 halaman; kutipan mentah: maloe, male n malai, untaian bunga           gung. Seekor anjuing menggigit- Visual check PDF halaman 17: lema \"maloe, male\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "مالوي, مالي",
+ "halaman": {
+  "mulai": 17.0,
+  "selesai": 17.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "maloe, male n malai, untaian bunga           gung. Seekor anjuing menggigit-",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0478",
+ "berkas": "e/ekeulaih.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "ekeulaih",
+ "headword_verified": "ekeulaih",
+ "search_form": "ekeulaih",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: ekeulaih a ikhlas, lurus, jujur J1 PDF layout verification (layout_exact_or_normalized); source page 216.",
+ "jawi": "يکيولايه",
+ "halaman": {
+  "mulai": "216",
+  "selesai": "216"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ikhlas, lurus, jujur",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B173-0023",
+ "berkas": "k/keulubong-klubong.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "keulubong, klubong",
+ "headword_verified": "keulubong, klubong",
+ "search_form": "keulubong, klubong",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 424, baris 10; kutipan mentah: keulubong, klubong zz selubung, ca         kan; fapew — teumpat duek, na J1 PDF layout verification (layout_exact_or_normalized); source page 424.",
+ "jawi": "کيولوبوڠ, کلوبوڠ",
+ "halaman": {
+  "mulai": 424.0,
+  "selesai": 424.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "keulubong, klubong zz selubung, ca         kan; fapew — teumpat duek, na",
+   "confidence": "low"
+  }
+ ]
+}

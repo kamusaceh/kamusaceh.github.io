@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B173-0124",
+ "berkas": "k/kia-peukia.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "kia, peukia",
+ "headword_verified": "kia, peukia",
+ "search_form": "kia, peukia",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 451, baris 32; kutipan mentah: kia, peukia v berkata pd seseorang          ia sendiri akan jatuh ke dalamnya J1 PDF layout verification (layout_exact_or_normalized); source page 451.",
+ "jawi": "کيا, ڤيوکيا",
+ "halaman": {
+  "mulai": 451.0,
+  "selesai": 451.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kia, peukia v berkata pd seseorang          ia sendiri akan jatuh ke dalamnya",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

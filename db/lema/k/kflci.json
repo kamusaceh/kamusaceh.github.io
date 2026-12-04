@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B173-0134",
+ "berkas": "k/kflci.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "kflci",
+ "headword_verified": "kflci",
+ "search_form": "kflci",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 453, baris 34; kutipan mentah: kflci zz kikir, mengikh, - awi si-            dawat ini berkilat sekah y gilab J1 PDF layout verification (layout_exact_or_normalized); source page 453.",
+ "jawi": "کفلچي",
+ "halaman": {
+  "mulai": 453.0,
+  "selesai": 453.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kflci zz kikir, mengikh, - awi si-            dawat ini berkilat sekah y gilab",
+   "confidence": "low"
+  }
+ ]
+}

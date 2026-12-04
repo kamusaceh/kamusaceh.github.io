@@ -1,0 +1,34 @@
+{
+ "id": "J1-E-A-0340",
+ "berkas": "a/ariet.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "ariet",
+ "headword_verified": "ariet",
+ "search_form": "ariet",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 58.",
+ "jawi": "ارييت",
+ "halaman": {
+  "mulai": "58",
+  "selesai": "58"
+ },
+ "makna": [
+  {
+   "definition_raw": "mengerat, memotong bulat; teutiee, mengerat tebu; meu-, memotong dl bentuk bulat",
+   "confidence": "high"
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P058-006",
+   "target_text": "subang",
+   "relation": "see_also",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 58; target belum dicocokkan."
+  }
+ ]
+}

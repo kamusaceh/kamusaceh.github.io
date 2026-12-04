@@ -1,0 +1,35 @@
+{
+ "id": "J1-E-A-0197",
+ "berkas": "a/ambat.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "ambat",
+ "headword_verified": "ambat",
+ "search_form": "ambat",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 44.",
+ "jawi": "امبات",
+ "halaman": {
+  "mulai": "44",
+  "selesai": "44"
+ },
+ "makna": [
+  {
+   "definition_raw": "lama-lama: bek — that tajak, taplueng! janganlah Anda lambat-lambat berjalan, larilah!",
+   "confidence": "high",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0097",
+     "example_raw": "bek — that tajak, taplueng!",
+     "translation_raw": "janganlah Anda lambat-lambat berjalan, larilah!",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    }
+   ]
+  }
+ ]
+}

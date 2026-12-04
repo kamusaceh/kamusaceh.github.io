@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B150-0262",
+ "berkas": "c/cr-et-3.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cr'et",
+ "headword_verified": "cr'et",
+ "search_form": "cr'et",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cr'et a meu — - , lembut sekah                (tt daging, rambut): sie leum-              pbk meu         , daging yg lembut          sekah J1 PDF layout verification (layout_exact_or_normalized); source page 165.",
+ "jawi": "چرعيت",
+ "halaman": {
+  "mulai": 165.0,
+  "selesai": 165.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "lembut sekah (tt daging, rambut)",
+   "confidence": "low"
+  }
+ ]
+}

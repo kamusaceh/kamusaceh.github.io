@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0150",
+ "berkas": "d/dalang.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "dalang",
+ "headword_verified": "dalang",
+ "search_form": "dalang",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: dalang zz dalang, sutradara pertun- jukan wayang, pencerita (dl hik): jikheun le - , dalang bercerita POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 179.",
+ "jawi": "دالاڠ",
+ "halaman": {
+  "mulai": "179",
+  "selesai": "179"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "dalang, sutradara pertunjukan wayang, pencerita (dl hik): jikheun le - , dalang bercerita",
+   "confidence": "low"
+  }
+ ]
+}

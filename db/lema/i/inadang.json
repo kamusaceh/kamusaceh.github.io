@@ -1,0 +1,27 @@
+{
+ "id": "J2-E-B177-0006",
+ "berkas": "i/inadang.json",
+ "volume_id": "J2",
+ "section_id": "B177",
+ "headword_original": "inadang",
+ "headword_verified": "inadang",
+ "search_form": "inadang",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat hasil evaluasi OCR dua kolom halaman 10, baris 23; kutipan mentah: maca padang mahsyar, hari peng- inadang n bahagia yg bermata kasar Visual check PDF halaman 10: lema inadang, kelas kata n, dan definisi terbaca jelas; batas entri tepat sebelum madat.",
+ "jawi": "يناداڠ",
+ "halaman": {
+  "mulai": 10.0,
+  "selesai": 10.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "maca padang mahsyar, hari peng- inadang n bahagia yg bermata kasar",
+   "label": "n",
+   "confidence": "medium"
+  }
+ ]
+}

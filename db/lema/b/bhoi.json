@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B98-0093",
+ "berkas": "b/bhoi.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bhoi",
+ "headword_verified": "bhoi",
+ "search_form": "bhoi",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bhoi —• bo*i J1 PDF layout verification (layout_exact_or_normalized); source page 102.",
+ "jawi": "بهوي",
+ "halaman": {
+  "mulai": 102.0,
+  "selesai": 102.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "J2-E-B178-0020",
+ "berkas": "m/makjud.json",
+ "volume_id": "J2",
+ "section_id": "B178",
+ "headword_original": "makjud",
+ "headword_verified": "makjud",
+ "search_form": "makjud",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 13, baris 17; batch evaluasi 10 halaman; kutipan mentah: makjud v dimakzulkan, diturunkan Visual check PDF halaman 13: lema \"makjud\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ماکجود",
+ "halaman": {
+  "mulai": 13.0,
+  "selesai": 13.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "makjud v dimakzulkan, diturunkan",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

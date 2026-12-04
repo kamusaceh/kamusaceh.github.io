@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B170-0071",
+ "berkas": "g/gureh.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "gureh",
+ "headword_verified": "gureh",
+ "search_form": "gureh",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 290, baris 19; kutipan mentah: gureh v gores: cuba ta - ligata, pak-        mew - (geumurbh, gumurdh), ber- J1 PDF layout verification (layout_exact_or_normalized); source page 290.",
+ "jawi": "گوريه",
+ "halaman": {
+  "mulai": 290.0,
+  "selesai": 290.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "gureh v gores: cuba ta - ligata, pak-        mew - (geumurbh, gumurdh), ber-",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

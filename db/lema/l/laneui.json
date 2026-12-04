@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B175-0005",
+ "berkas": "l/laneui.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "laneui",
+ "headword_verified": "laneui",
+ "search_form": "laneui",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 521, baris 34; kutipan mentah: laneui v bergerak pd, bergerak mela-            tepi pantai dan menghasilkan J1 PDF layout verification (layout_exact_or_normalized); source page 521.",
+ "jawi": "لانيوي",
+ "halaman": {
+  "mulai": 521.0,
+  "selesai": 521.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "laneui v bergerak pd, bergerak mela-            tepi pantai dan menghasilkan",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

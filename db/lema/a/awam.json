@@ -1,0 +1,43 @@
+{
+ "id": "J1-E-A-0388",
+ "berkas": "a/awam.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "awam",
+ "headword_verified": "awam",
+ "search_form": "awam",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 64.",
+ "jawi": "اوام",
+ "halaman": {
+  "mulai": "64",
+  "selesai": "64"
+ },
+ "makna": [
+  {
+   "definition_raw": "orang awam, orang umum, bukan ahli, khalayak ramai, tidak paham, tidak terpelajar: lon ureueng —, saya orang yg tidak terpelajar; salang ureueng malem geupubbuet barangkepeu, geutanyoe — siptoh seun treuk, sedang orang yg berilmu pun berbuat hal-hal yg tidak dibenarkan, kita sbg orang awam sepuluh kali akan berbuat demikian —• 'am",
+   "confidence": "medium",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0147",
+     "example_raw": "lon ureueng —",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "true"
+    }
+   ]
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P064-001",
+   "target_text": "'am",
+   "relation": "redirect",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 64; target belum dicocokkan."
+  }
+ ]
+}

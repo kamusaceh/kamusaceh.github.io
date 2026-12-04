@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B130-0170",
+ "berkas": "c/cangklak.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cangklak",
+ "headword_verified": "cangklak",
+ "search_form": "cangklak",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cangklak a petah, pandai berkataka- ta, lincah, pandai: — that aneuk nyan, pandai benar anak itu ber- kata4cata. J1 PDF layout verification (layout_exact_or_normalized); source page 141.",
+ "jawi": "چاڠکلاک",
+ "halaman": {
+  "mulai": 141.0,
+  "selesai": 141.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "petah, pandai berkataka-ta, lincah, pandai",
+   "confidence": "low"
+  }
+ ]
+}

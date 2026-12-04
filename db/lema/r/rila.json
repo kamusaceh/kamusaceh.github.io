@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B202-0015",
+ "berkas": "r/rila.json",
+ "volume_id": "J2",
+ "section_id": "B202",
+ "headword_original": "rila",
+ "headword_verified": "rila",
+ "search_form": "rila",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 252, baris 46; unit 251-260; kutipan mentah: rila a rela, sudi: lakee -, meminta           sebentar:    bek   meu-     keu   nan, Visual check PDF halaman 252: lema \"rila\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ريلا",
+ "halaman": {
+  "mulai": 252.0,
+  "selesai": 252.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "rila a rela, sudi: lakee -, meminta           sebentar:    bek   meu-     keu   nan,",
+   "confidence": "low"
+  }
+ ]
+}

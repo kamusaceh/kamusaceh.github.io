@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B201-0040",
+ "berkas": "r/ribee.json",
+ "volume_id": "J2",
+ "section_id": "B201",
+ "headword_original": "ribee",
+ "headword_verified": "ribee",
+ "search_form": "ribee",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 250, baris 46; unit 241-250; kutipan mentah: ribee n ribu, ribuan: si-, seribu; dua, Visual check PDF halaman 250: lema \"ribee\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ريبيي",
+ "halaman": {
+  "mulai": 250.0,
+  "selesai": 250.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ribee n ribu, ribuan: si-, seribu; dua,",
+   "confidence": "low"
+  }
+ ]
+}

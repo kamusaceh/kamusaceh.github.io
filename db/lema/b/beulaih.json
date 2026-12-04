@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B-0187",
+ "berkas": "b/beulaih.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "beulaih",
+ "headword_verified": "beulaih",
+ "search_form": "beulaih",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Candidate otomatis dari raw OCR; belum dipisahkan sempurna dari kolom; perlu visual check; tidak final. J1 PDF layout verification (layout_exact_or_normalized); source page 95.",
+ "jawi": "بيولايه",
+ "halaman": {
+  "mulai": "95",
+  "selesai": "95"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "beulaih a belas, belas kasihan —•*•",
+   "definition_verified": "beulaih a belas, belas kasihan —•*•",
+   "confidence": "low"
+  }
+ ]
+}

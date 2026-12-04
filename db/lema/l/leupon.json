@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B175-0138",
+ "berkas": "l/leupon.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "leupon",
+ "headword_verified": "leupon",
+ "search_form": "leupon",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 555, baris 20; kutipan mentah: leupon a lunak, lembut (terutama ke-          dan pertumbuhan anak-anak), J1 PDF layout verification (layout_exact_or_normalized); source page 555.",
+ "jawi": "ليوڤون",
+ "halaman": {
+  "mulai": 555.0,
+  "selesai": 555.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "leupon a lunak, lembut (terutama ke-          dan pertumbuhan anak-anak),",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

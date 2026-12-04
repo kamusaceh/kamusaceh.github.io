@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B175-0020",
+ "berkas": "l/ladt.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "ladt",
+ "headword_verified": "ladt",
+ "search_form": "ladt",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 526, baris 6; kutipan mentah: ladt n laut, nama tempat yg terletak           bayar uangnya?.zzazi'f geutanyoe J1 PDF layout verification (layout_exact_or_normalized); source page 526.",
+ "jawi": "لادت",
+ "halaman": {
+  "mulai": 526.0,
+  "selesai": 526.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ladt n laut, nama tempat yg terletak           bayar uangnya?.zzazi'f geutanyoe",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

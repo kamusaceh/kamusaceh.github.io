@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B175-0136",
+ "berkas": "l/lup-om-leub-om-lap-om.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "lup'om, leub'om, lap'om",
+ "headword_verified": "lup'om, leub'om, lap'om",
+ "search_form": "lup'om, leub'om, lap'om",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 555, baris 12; kutipan mentah: lup'om, leub'om, lap'om a gemuk               ngat cepat, sebentar saja sudah J1 PDF layout verification (layout_exact_or_normalized); source page 555.",
+ "jawi": "لوڤعوم, ليوبعوم, لاڤعوم",
+ "halaman": {
+  "mulai": 555.0,
+  "selesai": 555.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lup'om, leub'om, lap'om a gemuk               ngat cepat, sebentar saja sudah",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

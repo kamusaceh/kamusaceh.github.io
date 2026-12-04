@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B118-0010",
+ "berkas": "b/boiton.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "boiton",
+ "headword_verified": "boiton",
+ "search_form": "boiton",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; Evidence: boiton ->• boit J1 PDF layout verification (layout_exact_or_normalized); source page 118.",
+ "jawi": "بويتون",
+ "halaman": {
+  "mulai": 118.0,
+  "selesai": 118.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "confidence": "medium"
+  }
+ ]
+}

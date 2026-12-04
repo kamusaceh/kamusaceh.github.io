@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B193-0022",
+ "berkas": "p/pileuek-peuleuek-leuek.json",
+ "volume_id": "J2",
+ "section_id": "B193",
+ "headword_original": "pileuek, peuleuek, leuek",
+ "headword_verified": "pileuek, peuleuek, leuek",
+ "search_form": "pileuek, peuleuek, leuek",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 167, baris 26; unit 161-170; kutipan mentah: pileuek, peuleuek, leuek, v menguak      ka    -   gaki-gaki, Tadi si Polan Visual check PDF halaman 167: lema \"pileuek, peuleuek, leuek\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤيليويک, ڤيوليويک, ليويک",
+ "halaman": {
+  "mulai": 167.0,
+  "selesai": 167.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pileuek, peuleuek, leuek, v menguak      ka    -   gaki-gaki, Tadi si Polan",
+   "confidence": "low"
+  }
+ ]
+}

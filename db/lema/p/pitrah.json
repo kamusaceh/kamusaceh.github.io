@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B194-0014",
+ "berkas": "p/pitrah.json",
+ "volume_id": "J2",
+ "section_id": "B194",
+ "headword_original": "pitrah",
+ "headword_verified": "pitrah",
+ "search_form": "pitrah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 174, baris 18; unit 171-180; kutipan mentah: pitrah n fitrah, piterah: nyoe -             kan, kukoyakkan mulutmu (nan- Visual check PDF halaman 174: lema \"pitrah\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤيتراه",
+ "halaman": {
+  "mulai": 174.0,
+  "selesai": 174.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pitrah n fitrah, piterah: nyoe -             kan, kukoyakkan mulutmu (nan-",
+   "confidence": "low"
+  }
+ ]
+}

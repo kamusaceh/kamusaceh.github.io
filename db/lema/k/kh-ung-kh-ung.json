@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B173-0120",
+ "berkas": "k/kh-ung-kh-ung.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "kh'ung-kh'ung",
+ "headword_verified": "kh'ung-kh'ung",
+ "search_form": "kh'ung-kh'ung",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 451, baris 7; kutipan mentah: kh'ung-kh'ung v menggonggong, me-            Keributan apakah yg terjadi di J1 PDF layout verification (layout_exact_or_normalized); source page 451.",
+ "jawi": "خعوڠ-خعوڠ",
+ "halaman": {
+  "mulai": 451.0,
+  "selesai": 451.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kh'ung-kh'ung v menggonggong, me-            Keributan apakah yg terjadi di",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B174-0005",
+ "berkas": "k/krabjcrib.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "krabJcrib",
+ "headword_verified": "krabJcrib",
+ "search_form": "krabjcrib",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 471, baris 24; kutipan mentah: krabJcrib n berbagai-bagai gemersik,       tutnya Anda bagi, janganlah Anda J1 PDF layout verification (layout_exact_or_normalized); source page 471.",
+ "jawi": "کرابجچريب",
+ "halaman": {
+  "mulai": 471.0,
+  "selesai": 471.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "krabJcrib n berbagai-bagai gemersik,       tutnya Anda bagi, janganlah Anda",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

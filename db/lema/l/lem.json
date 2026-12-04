@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B175-0056",
+ "berkas": "l/lem.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "lem",
+ "headword_verified": "lem",
+ "search_form": "lem",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 537, baris 15; kutipan mentah: lem n (kep dr dalem), cwr - , (halus J1 PDF layout verification (layout_exact_or_normalized); source page 537.",
+ "jawi": "ليم",
+ "halaman": {
+  "mulai": 537.0,
+  "selesai": 537.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lem n (kep dr dalem), cwr - , (halus",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B170-0060",
+ "berkas": "g/gunca.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "gunca",
+ "headword_verified": "gunca",
+ "search_form": "gunca",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 287, baris 36; kutipan mentah: gunca zz ukurang utk benda4)enda ke-        sukkan dl karung goni J1 PDF layout verification (layout_exact_or_normalized); source page 287.",
+ "jawi": "گونچا",
+ "halaman": {
+  "mulai": 287.0,
+  "selesai": 287.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "gunca zz ukurang utk benda4)enda ke-        sukkan dl karung goni",
+   "confidence": "low"
+  }
+ ]
+}

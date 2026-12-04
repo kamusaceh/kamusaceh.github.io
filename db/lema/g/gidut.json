@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B169-0177",
+ "berkas": "g/gidut.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "gidut",
+ "headword_verified": "gidut",
+ "search_form": "gidut",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 264, baris 17; kutipan mentah: gidut ->• geutut J1 PDF layout verification (layout_exact_or_normalized); source page 264.",
+ "jawi": "گيدوت",
+ "halaman": {
+  "mulai": 264.0,
+  "selesai": 264.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "gidut ->• geutut",
+   "confidence": "low"
+  }
+ ]
+}

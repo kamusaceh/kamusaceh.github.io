@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B175-0145",
+ "berkas": "l/leutoih.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "leutoih",
+ "headword_verified": "leutoih",
+ "search_form": "leutoih",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 556, baris 19; kutipan mentah: leutoih zz letusan (ump senapan)           kah Anda menjarang-jarangkan ta- J1 PDF layout verification (layout_exact_or_normalized); source page 556.",
+ "jawi": "ليوتويه",
+ "halaman": {
+  "mulai": 556.0,
+  "selesai": 556.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "leutoih zz letusan (ump senapan)           kah Anda menjarang-jarangkan ta-",
+   "confidence": "low"
+  }
+ ]
+}

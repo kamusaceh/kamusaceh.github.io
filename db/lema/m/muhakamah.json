@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B183-0003",
+ "berkas": "m/muhakamah.json",
+ "volume_id": "J2",
+ "section_id": "B183",
+ "headword_original": "muhakamah",
+ "headword_verified": "muhakamah",
+ "search_form": "muhakamah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 61, baris 20; unit 61-70; kutipan mentah: muhakamah ->           meuhakamah. Visual check PDF halaman 61: lema \"muhakamah\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "موهاکاماه",
+ "halaman": {
+  "mulai": 61.0,
+  "selesai": 61.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "muhakamah ->           meuhakamah.",
+   "confidence": "low"
+  }
+ ]
+}

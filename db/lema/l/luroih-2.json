@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B176-0055",
+ "berkas": "l/luroih-2.json",
+ "volume_id": "J1",
+ "section_id": "B176",
+ "headword_original": "luroih",
+ "headword_verified": "luroih",
+ "search_form": "luroih",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 585, baris 8; kutipan mentah: luroih a lums, lempang, jujur, jalan:    lutdk a kotor, cemar, miskin, papa, J1 PDF layout verification (layout_exact_or_normalized); source page 585.",
+ "jawi": "لورويه",
+ "halaman": {
+  "mulai": 585.0,
+  "selesai": 585.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "luroih a lums, lempang, jujur, jalan:    lutdk a kotor, cemar, miskin, papa,",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

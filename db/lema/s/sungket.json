@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B212-0022",
+ "berkas": "s/sungket.json",
+ "volume_id": "J2",
+ "section_id": "B212",
+ "headword_original": "sungkét",
+ "headword_verified": "sungkét",
+ "search_form": "sungkét",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 354, baris 36; unit 351-360; kutipan mentah: sungkét v menyungkit: h 'an ék ta -, Visual check PDF halaman 354: lema \"sungkét\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سوڠکيت",
+ "halaman": {
+  "mulai": 354.0,
+  "selesai": 354.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sungkét v menyungkit: h 'an ék ta -,",
+   "confidence": "low"
+  }
+ ]
+}

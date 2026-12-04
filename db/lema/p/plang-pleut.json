@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B194-0022",
+ "berkas": "p/plang-pleut.json",
+ "volume_id": "J2",
+ "section_id": "B194",
+ "headword_original": "plang-pleut",
+ "headword_verified": "plang-pleut",
+ "search_form": "plang-pleut",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 175, baris 59; unit 171-180; kutipan mentah: plang-pleut -> plang, Visual check PDF halaman 175: lema \"plang-pleut\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤلاڠ-ڤليوت",
+ "halaman": {
+  "mulai": 175.0,
+  "selesai": 175.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "plang-pleut -> plang,",
+   "confidence": "low"
+  }
+ ]
+}

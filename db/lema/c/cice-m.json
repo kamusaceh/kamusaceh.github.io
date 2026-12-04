@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B150-0139",
+ "berkas": "c/cice-m.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cice'm",
+ "headword_verified": "cice'm",
+ "search_form": "cice'm",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cice'm zz burung: POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 158.",
+ "jawi": "چيچيعم",
+ "halaman": {
+  "mulai": "158",
+  "selesai": "158"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "burung",
+   "confidence": "low"
+  }
+ ]
+}

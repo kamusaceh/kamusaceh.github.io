@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B207-0050",
+ "berkas": "s/seulingkong.json",
+ "volume_id": "J2",
+ "section_id": "B207",
+ "headword_original": "seulingkông",
+ "headword_verified": "seulingkông",
+ "search_form": "seulingkông",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 306, baris 5; unit 301-310; kutipan mentah: seulingkông, n silingkông, lingkông            lisih paham sesama saudara, peu - Visual check PDF halaman 306: lema \"seulingkông\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيوليڠکوڠ",
+ "halaman": {
+  "mulai": 306.0,
+  "selesai": 306.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "seulingkông, n silingkông, lingkông            lisih paham sesama saudara, peu -",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0183",
+ "berkas": "d/danoh-nanoh.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "danoh, nanoh",
+ "headword_verified": "danoh, nanoh",
+ "search_form": "danoh, nanoh",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: danoh, nanoh zz nanah: lukaji nyan meu ~ sabe, Lukanya itu selalu bernanah J1 PDF layout verification (layout_exact_or_normalized); source page 182.",
+ "jawi": "دانوه, نانوه",
+ "halaman": {
+  "mulai": "182",
+  "selesai": "182"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "nanah",
+   "confidence": "low"
+  }
+ ]
+}

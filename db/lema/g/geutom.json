@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B169-0168",
+ "berkas": "g/geutom.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "geutom",
+ "headword_verified": "geutom",
+ "search_form": "geutom",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 262, baris 12; kutipan mentah: geutom zz sj guci besar J1 PDF layout verification (layout_exact_or_normalized); source page 262.",
+ "jawi": "گيوتوم",
+ "halaman": {
+  "mulai": 262.0,
+  "selesai": 262.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "geutom zz sj guci besar",
+   "confidence": "low"
+  }
+ ]
+}

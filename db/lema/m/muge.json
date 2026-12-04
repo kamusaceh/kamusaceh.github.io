@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B183-0006",
+ "berkas": "m/muge.json",
+ "volume_id": "J2",
+ "section_id": "B183",
+ "headword_original": "muge",
+ "headword_verified": "muge",
+ "search_form": "muge",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 61, baris 22; unit 61-70; kutipan mentah: muge n tengkulak, pembeli penganta-          Mat, Nabi Muhammad SAW. Visual check PDF halaman 61: lema \"muge\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "موگي",
+ "halaman": {
+  "mulai": 61.0,
+  "selesai": 61.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "muge n tengkulak, pembeli penganta-          Mat, Nabi Muhammad SAW.",
+   "confidence": "low"
+  }
+ ]
+}

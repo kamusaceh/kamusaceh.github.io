@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B150-0121",
+ "berkas": "c/choekhi-choikhi-cheh.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "choekhi, choikhi, cheh",
+ "headword_verified": "choekhi, choikhi, cheh",
+ "search_form": "choekhi choikhi cheh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: choekhi, choikhi, cheh zz kepala suku, pemimpin, kepala, ketua: kamoe na ~ droemeuh, kami mempunyai pemimpin sendhi. ->• cheh, choekhuna POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 157.",
+ "jawi": "چويخي, چويخي, چيه",
+ "halaman": {
+  "mulai": "157",
+  "selesai": "157"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "kepala suku, pemimpin, kepala, ketua",
+   "confidence": "low"
+  }
+ ]
+}

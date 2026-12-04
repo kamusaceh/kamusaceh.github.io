@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B171-0144",
+ "berkas": "j/jeupat-ceupat.json",
+ "volume_id": "J1",
+ "section_id": "B171",
+ "headword_original": "jeupat, ceupat",
+ "headword_verified": "jeupat, ceupat",
+ "search_form": "jeupat, ceupat",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 365, baris 33; kutipan mentah: jeupat, ceupat v memulas, memeras:              utk mehndungi jari ketika menja- J1 PDF layout verification (layout_exact_or_normalized); source page 365.",
+ "jawi": "جيوڤات, چيوڤات",
+ "halaman": {
+  "mulai": 365.0,
+  "selesai": 365.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "jeupat, ceupat v memulas, memeras:              utk mehndungi jari ketika menja-",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

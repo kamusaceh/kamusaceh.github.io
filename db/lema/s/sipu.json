@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B210-0021",
+ "berkas": "s/sipu.json",
+ "volume_id": "J2",
+ "section_id": "B210",
+ "headword_original": "sipu",
+ "headword_verified": "sipu",
+ "search_form": "sipu",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 334, baris 27; unit 331-340; kutipan mentah: sipu a sipu, malu; peu - droe, ber- Visual check PDF halaman 334: lema \"sipu\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيڤو",
+ "halaman": {
+  "mulai": 334.0,
+  "selesai": 334.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sipu a sipu, malu; peu - droe, ber-",
+   "confidence": "low"
+  }
+ ]
+}

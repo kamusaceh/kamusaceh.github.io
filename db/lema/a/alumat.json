@@ -1,0 +1,35 @@
+{
+ "id": "J1-E-A-0182",
+ "berkas": "a/alumat.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "'alumat",
+ "headword_verified": "'alumat",
+ "search_form": "'alumat",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 42.",
+ "jawi": "عالومات",
+ "halaman": {
+  "mulai": "42",
+  "selesai": "42"
+ },
+ "makna": [
+  {
+   "definition_raw": "keras, hebat: deumpék ngon surak that —, tempik dan sorak terdengar sangat keras.",
+   "confidence": "high",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0094",
+     "example_raw": "deumpék ngon surak that —",
+     "translation_raw": "tempik dan sorak terdengar sangat keras.",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    }
+   ]
+  }
+ ]
+}

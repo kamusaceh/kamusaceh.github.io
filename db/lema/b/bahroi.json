@@ -1,0 +1,34 @@
+{
+ "id": "J1-E-B-0052",
+ "berkas": "b/bahroi.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bahroi",
+ "headword_verified": "bahroi",
+ "search_form": "bahroi",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Printed redirect-only headword bahroi → bha; target retained unresolved pending matching. Staging. J1 PDF layout verification (layout_exact_or_normalized); source page 72.",
+ "jawi": "باهروي",
+ "halaman": {
+  "mulai": "72",
+  "selesai": "72"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "→ bha",
+   "confidence": "high"
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P072-009",
+   "target_text": "bha",
+   "relation": "redirect",
+   "resolution_status": "unresolved_target",
+   "notes": "Printed arrow redirect preserved from the scan; target not yet matched to a verified entry."
+  }
+ ]
+}

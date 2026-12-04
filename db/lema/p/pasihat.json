@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B189-0021",
+ "berkas": "p/pasihat.json",
+ "volume_id": "J2",
+ "section_id": "B189",
+ "headword_original": "pasihat",
+ "headword_verified": "pasihat",
+ "search_form": "pasihat",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 126, baris 42; unit 121-130; kutipan mentah: pasihat n fasihat atau pasihat, kepa-         membekukan air tebu yg telah Visual check PDF halaman 126: lema \"pasihat\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤاسيهات",
+ "halaman": {
+  "mulai": 126.0,
+  "selesai": 126.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pasihat n fasihat atau pasihat, kepa-         membekukan air tebu yg telah",
+   "confidence": "low"
+  }
+ ]
+}

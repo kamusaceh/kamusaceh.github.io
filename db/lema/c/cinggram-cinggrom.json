@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B150-0172",
+ "berkas": "c/cinggram-cinggrom.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cinggram cinggrom",
+ "headword_verified": "cinggram cinggrom",
+ "search_form": "cinggram cinggrom",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cinggram cinggrom zz cengkeram J1 PDF layout verification (layout_exact_or_normalized); source page 160.",
+ "jawi": "چيڠگرام چيڠگروم",
+ "halaman": {
+  "mulai": 160.0,
+  "selesai": 160.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "cengkeram",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B98-0257",
+ "berkas": "b/bieue.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bieue",
+ "headword_verified": "bieue",
+ "search_form": "bieue",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bieue n daerah yg berawa-rawa (yg kering di musim kering) J1 PDF layout verification (layout_exact_or_normalized); source page 115.",
+ "jawi": "بييوي",
+ "halaman": {
+  "mulai": 115.0,
+  "selesai": 115.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "daerah yg berawa-rawa (yg kering di musim kering)",
+   "confidence": "low"
+  }
+ ]
+}

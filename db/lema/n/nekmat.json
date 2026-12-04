@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B184-0035",
+ "berkas": "n/nekmat.json",
+ "volume_id": "J2",
+ "section_id": "B184",
+ "headword_original": "nèkmat",
+ "headword_verified": "nèkmat",
+ "search_form": "nèkmat",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 78, baris 28; unit 71-80; kutipan mentah: nèkmat n mikmat, pemberian, anu-          lakang kata benda (sbg kata Visual check PDF halaman 78: lema \"nèkmat\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "نيکمات",
+ "halaman": {
+  "mulai": 78.0,
+  "selesai": 78.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "nèkmat n mikmat, pemberian, anu-          lakang kata benda (sbg kata",
+   "confidence": "low"
+  }
+ ]
+}

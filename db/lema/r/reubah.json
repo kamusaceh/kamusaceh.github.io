@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B200-0013",
+ "berkas": "r/reubah.json",
+ "volume_id": "J2",
+ "section_id": "B200",
+ "headword_original": "reubah",
+ "headword_verified": "reubah",
+ "search_form": "reubah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 234, baris 36; unit 231-240; kutipan mentah: reubah a jatuh, rebah, miring, curam; Visual check PDF halaman 234: lema \"reubah\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ريوباه",
+ "halaman": {
+  "mulai": 234.0,
+  "selesai": 234.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "reubah a jatuh, rebah, miring, curam;",
+   "confidence": "low"
+  }
+ ]
+}

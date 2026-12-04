@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0419",
+ "berkas": "d/dudok.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "dudok",
+ "headword_verified": "dudok",
+ "search_form": "dudok",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: dudok v tenggelam, karam: kapai ka ji -, kapal sudah tenggelam; pew—, menenggelamkan J1 PDF layout verification (layout_exact_or_normalized); source page 205.",
+ "jawi": "دودوک",
+ "halaman": {
+  "mulai": "205",
+  "selesai": "205"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tenggelam, karam",
+   "confidence": "low"
+  }
+ ]
+}

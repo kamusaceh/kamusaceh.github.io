@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B203-0011",
+ "berkas": "r/ruboh.json",
+ "volume_id": "J2",
+ "section_id": "B203",
+ "headword_original": "ruboh",
+ "headword_verified": "ruboh",
+ "search_form": "ruboh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 263, baris 6; unit 261-270; kutipan mentah: ruboh a roboh, hancur, (dl cak ter-         secara membabi buta, tertipu, ter- Visual check PDF halaman 263: lema \"ruboh\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "روبوه",
+ "halaman": {
+  "mulai": 263.0,
+  "selesai": 263.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ruboh a roboh, hancur, (dl cak ter-         secara membabi buta, tertipu, ter-",
+   "confidence": "low"
+  }
+ ]
+}

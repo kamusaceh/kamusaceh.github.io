@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B192-0002",
+ "berkas": "p/peunyulek.json",
+ "volume_id": "J2",
+ "section_id": "B192",
+ "headword_original": "peunyulek",
+ "headword_verified": "peunyulek",
+ "search_form": "peunyulek",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 151, baris 9; unit 151-160; kutipan mentah: peunyulek n alat utk mengukir, pe-        rumah) Visual check PDF halaman 151: lema \"peunyulek\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤيوڽوليک",
+ "halaman": {
+  "mulai": 151.0,
+  "selesai": 151.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "peunyulek n alat utk mengukir, pe-        rumah)",
+   "confidence": "low"
+  }
+ ]
+}

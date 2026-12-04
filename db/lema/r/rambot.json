@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B198-0030",
+ "berkas": "r/rambot.json",
+ "volume_id": "J2",
+ "section_id": "B198",
+ "headword_original": "rambot",
+ "headword_verified": "rambot",
+ "search_form": "rambot",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 216, baris 45; unit 211-220; kutipan mentah: rambot n rambutan (Lt Naphelium           badan ji meu- that, Badannya se- Visual check PDF halaman 216: lema \"rambot\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "رامبوت",
+ "halaman": {
+  "mulai": 216.0,
+  "selesai": 216.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "rambot n rambutan (Lt Naphelium           badan ji meu- that, Badannya se-",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B170-0069",
+ "berkas": "b/biarkan.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "biarkan",
+ "headword_verified": "biarkan",
+ "search_form": "biarkan",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 289, baris 29; kutipan mentah: biarkan ->      gunjak. Bd gurak    guree zz pengajar, pemimpin rohani, J1 PDF layout verification (layout_exact_or_normalized); source page 289.",
+ "jawi": "بيارکان",
+ "halaman": {
+  "mulai": 289.0,
+  "selesai": 289.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "biarkan ->      gunjak. Bd gurak    guree zz pengajar, pemimpin rohani,",
+   "confidence": "low"
+  }
+ ]
+}

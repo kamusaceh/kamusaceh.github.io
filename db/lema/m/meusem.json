@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B181-0030",
+ "berkas": "m/meusem.json",
+ "volume_id": "J2",
+ "section_id": "B181",
+ "headword_original": "meusem",
+ "headword_verified": "meusem",
+ "search_form": "meusem",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 47, baris 33; unit 41-50; kutipan mentah: meusem -> misé Visual check PDF halaman 47: lema \"meusem\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ميوسيم",
+ "halaman": {
+  "mulai": 47.0,
+  "selesai": 47.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "meusem -> misé",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B172-0070",
+ "berkas": "k/kakbah-ka-bah.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "kakbah, ka'bah",
+ "headword_verified": "kakbah, ka'bah",
+ "search_form": "kakbah, ka'bah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 389, baris 24; kutipan mentah: kakbah, ka'bah zz ka'bah, kubus di te-         sanya asam (bungong —), rebung- J1 PDF layout verification (layout_exact_or_normalized); source page 389.",
+ "jawi": "کاکباه, کاعباه",
+ "halaman": {
+  "mulai": 389.0,
+  "selesai": 389.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kakbah, ka'bah zz ka'bah, kubus di te-         sanya asam (bungong —), rebung-",
+   "confidence": "low"
+  }
+ ]
+}

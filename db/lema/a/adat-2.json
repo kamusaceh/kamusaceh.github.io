@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-A-0047",
+ "berkas": "a/adat-2.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "3adat",
+ "headword_verified": "3adat",
+ "search_form": "adat",
+ "homonym_no": "3",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (manual_layout_review); source page 29.",
+ "jawi": "3ادات",
+ "halaman": {
+  "mulai": "29",
+  "selesai": "29"
+ },
+ "makna": [
+  {
+   "definition_raw": "iuran, pajak, cukai, hadiah, upah tetap, hak: - blang, pajak sawah; - buet umong, pajak utk pekerjaan-pekerjaan di sawah; - haria, iuran yg dipungut utk menjaga barang-barang yg disimpan di ruang-ruang pasar; - atau wase kuala cukai pelabuhan yg dipungut oleh Keujruen Kuala; - peukan, pajak pasar; - peu toe, juga dinamakan hak ganceng, uang jaminan yg dibayat di suatu perkara; - tandi, upah utk juru timbang di pasar; - tuha, hadiah utk orang yg dituakan yg menjadi anggota suatu sidang perkara; - Ihok, pajak yg dibayarkan kpd ulee-balang oleh para pemilik kapal yg berlabuh di teluk wilayah uleebalang itu; - peutua, pajak yg dipungut oleh peutua, kepala rantau penanaman lada, dr para penanam lada ketika lada diangkut dr kebun ke gudang",
+   "confidence": "medium"
+  }
+ ]
+}

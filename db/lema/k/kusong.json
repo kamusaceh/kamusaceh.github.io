@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B174-0100",
+ "berkas": "k/kusong.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "kusong",
+ "headword_verified": "kusong",
+ "search_form": "kusong",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 499, baris 7; kutipan mentah: kusong a kosong, lengang, sunyi (utk      dhi okh beberapa orang jika me- J1 PDF layout verification (layout_exact_or_normalized); source page 499.",
+ "jawi": "کوسوڠ",
+ "halaman": {
+  "mulai": 499.0,
+  "selesai": 499.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kusong a kosong, lengang, sunyi (utk      dhi okh beberapa orang jika me-",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

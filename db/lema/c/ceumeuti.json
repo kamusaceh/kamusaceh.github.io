@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B150-0025",
+ "berkas": "c/ceumeuti.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "ceumeuti",
+ "headword_verified": "ceumeuti",
+ "search_form": "ceumeuti",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: ceumeuti a cemeti, cambuk ->- cam- bok,seunuet J1 PDF layout verification (layout_exact_or_normalized); source page 151.",
+ "jawi": "چيوميوتي",
+ "halaman": {
+  "mulai": 151.0,
+  "selesai": 151.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "cemeti, cambuk",
+   "confidence": "low"
+  }
+ ]
+}

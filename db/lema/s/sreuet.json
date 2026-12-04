@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B211-0010",
+ "berkas": "s/sreuet.json",
+ "volume_id": "J2",
+ "section_id": "B211",
+ "headword_original": "sreuet",
+ "headword_verified": "sreuet",
+ "search_form": "sreuet",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 342, baris 32; unit 341-350; kutipan mentah: sreuet v mencampakkan, menyorong- Visual check PDF halaman 342: lema \"sreuet\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سريويت",
+ "halaman": {
+  "mulai": 342.0,
+  "selesai": 342.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sreuet v mencampakkan, menyorong-",
+   "confidence": "low"
+  }
+ ]
+}

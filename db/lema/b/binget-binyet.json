@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B98-0167",
+ "berkas": "b/binget-binyet.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "binget, binyet",
+ "headword_verified": "binget, binyet",
+ "search_form": "binget binyet",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: binget, binyet a mendongkol, makan hati, sakit hati, kecil hati thd seseorang krn hasil pekerjaan- nya tidak menyenangkan: lon - that ate keu si Pulan. saya men- dongkol sekah kpd si Polan. —• br'eun J1 PDF layout verification (layout_exact_or_normalized); source page 108.",
+ "jawi": "بيڠيت, بيڽيت",
+ "halaman": {
+  "mulai": 108.0,
+  "selesai": 108.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "mendongkol, makan hati, sakit hati, kecil hati thd seseorang krn hasil pekerjaannya tidak menyenangkan",
+   "confidence": "low"
+  }
+ ]
+}

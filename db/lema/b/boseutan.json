@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B118-0022",
+ "berkas": "b/boseutan.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "boseutan",
+ "headword_verified": "boseutan",
+ "search_form": "boseutan",
+ "part_of_speech": "Par n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: boseutan Par n kebun, taman, petunjuk, buku (yg berkenaan dng J1 PDF layout verification (layout_exact_or_normalized); source page 118.",
+ "jawi": "بوسيوتان",
+ "halaman": {
+  "mulai": 118.0,
+  "selesai": 118.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "kebun, taman, petunjuk, buku (yg berkenaan dng",
+   "confidence": "low"
+  }
+ ]
+}

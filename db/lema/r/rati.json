@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B204-0012",
+ "berkas": "r/rati.json",
+ "volume_id": "J2",
+ "section_id": "B204",
+ "headword_original": "rati",
+ "headword_verified": "rati",
+ "search_form": "rati",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 274, baris 5; unit 271-280; kutipan mentah: rati n roti, kue-kue, kue mari: - leu-       pang-ramping, koyak-koyak: ba- Visual check PDF halaman 274: lema \"rati\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "راتي",
+ "halaman": {
+  "mulai": 274.0,
+  "selesai": 274.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "rati n roti, kue-kue, kue mari: - leu-       pang-ramping, koyak-koyak: ba-",
+   "confidence": "low"
+  }
+ ]
+}

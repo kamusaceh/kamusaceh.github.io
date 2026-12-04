@@ -1,0 +1,34 @@
+{
+ "id": "J1-E-B-0054",
+ "berkas": "b/bahron.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bahron",
+ "headword_verified": "bahron",
+ "search_form": "bahron",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Printed redirect-only headword bahron → bha; target retained unresolved pending matching. Staging. J1 PDF layout verification (layout_exact_or_normalized); source page 72.",
+ "jawi": "باهرون",
+ "halaman": {
+  "mulai": "72",
+  "selesai": "72"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "→ bha",
+   "confidence": "high"
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P072-011",
+   "target_text": "bha",
+   "relation": "redirect",
+   "resolution_status": "unresolved_target",
+   "notes": "Printed arrow redirect preserved from the scan; target not yet matched to a verified entry."
+  }
+ ]
+}

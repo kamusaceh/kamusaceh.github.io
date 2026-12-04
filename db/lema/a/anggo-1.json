@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-A-0247",
+ "berkas": "a/anggo-1.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "anggo",
+ "headword_verified": "anggo",
+ "search_form": "anggo",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 52.",
+ "jawi": "اڠگو",
+ "halaman": {
+  "mulai": "52",
+  "selesai": "52"
+ },
+ "makna": [
+  {
+   "definition_raw": "bergerak ke satu arah. jhnggok ulee, ji - babo; ia menganggukkan kepalanya dan menggerakkan bahunya meu —, menanjak, bergerak: meu — si angen, bergerak sedikit,(ump dacing)",
+   "confidence": "medium"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B170-0101",
+ "berkas": "n/nama.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "nama",
+ "headword_verified": "nama",
+ "search_form": "nama",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 301, baris 22; kutipan mentah: nama zz hama, kutu ayam: ubi-, se-          teuhanta, Gunung bergerak-gerak, J1 PDF layout verification (layout_exact_or_normalized); source page 301.",
+ "jawi": "ناما",
+ "halaman": {
+  "mulai": 301.0,
+  "selesai": 301.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "nama zz hama, kutu ayam: ubi-, se-          teuhanta, Gunung bergerak-gerak,",
+   "confidence": "low"
+  }
+ ]
+}

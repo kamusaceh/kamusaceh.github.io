@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B209-0014",
+ "berkas": "s/sidab.json",
+ "volume_id": "J2",
+ "section_id": "B209",
+ "headword_original": "sidab",
+ "headword_verified": "sidab",
+ "search_form": "sidab",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 323, baris 8; unit 321-330; kutipan mentah: sidab a dingin; perasaan dingin:               sini — deh. dan si, hideh Visual check PDF halaman 323: lema \"sidab\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيداب",
+ "halaman": {
+  "mulai": 323.0,
+  "selesai": 323.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sidab a dingin; perasaan dingin:               sini — deh. dan si, hideh",
+   "confidence": "low"
+  }
+ ]
+}

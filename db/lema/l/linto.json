@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B176-0005",
+ "berkas": "l/linto.json",
+ "volume_id": "J1",
+ "section_id": "B176",
+ "headword_original": "linto",
+ "headword_verified": "linto",
+ "search_form": "linto",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 572, baris 39; kutipan mentah: linto zz pengantin laki-laki, laki-laki        insang ikan pari: - kajeueng, J1 PDF layout verification (layout_exact_or_normalized); source page 572.",
+ "jawi": "لينتو",
+ "halaman": {
+  "mulai": 572.0,
+  "selesai": 572.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "linto zz pengantin laki-laki, laki-laki        insang ikan pari: - kajeueng,",
+   "confidence": "low"
+  }
+ ]
+}

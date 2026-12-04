@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B168-0293",
+ "berkas": "d/deungoi.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "deungoi",
+ "headword_verified": "deungoi",
+ "search_form": "deungoi",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: deungoi, deungon ->• deungon, ngoi J1 PDF layout verification (layout_exact_or_normalized); source page 191.",
+ "jawi": "ديوڠوي",
+ "halaman": {
+  "mulai": "191",
+  "selesai": "191"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "confidence": "low"
+  }
+ ]
+}

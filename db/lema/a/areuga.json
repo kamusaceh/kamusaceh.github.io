@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-A-0335",
+ "berkas": "a/areuga.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "areuga",
+ "headword_verified": "areuga",
+ "search_form": "areuga",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 58.",
+ "jawi": "اريوگا",
+ "halaman": {
+  "mulai": "58",
+  "selesai": "58"
+ },
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P058-001",
+   "target_text": "hareuga",
+   "relation": "redirect",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 58; target belum dicocokkan."
+  }
+ ]
+}

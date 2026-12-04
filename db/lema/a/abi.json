@@ -1,0 +1,33 @@
+{
+ "id": "J1-E-A-0011",
+ "berkas": "a/abi.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "abi",
+ "headword_verified": "abi",
+ "search_form": "a-ayah",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "dua makna bernomor",
+ "jawi": "ابي",
+ "halaman": {
+  "mulai": "26",
+  "selesai": "26"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ayah, orang tua laki-laki",
+   "definition_verified": "ayah, orang tua laki-laki",
+   "confidence": "high"
+  },
+  {
+   "sense_no": "2",
+   "definition_raw": "nama diri",
+   "definition_verified": "nama diri",
+   "confidence": "high"
+  }
+ ]
+}

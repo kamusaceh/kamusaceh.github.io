@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B182-0062",
+ "berkas": "m/mudah.json",
+ "volume_id": "J2",
+ "section_id": "B182",
+ "headword_original": "mudah",
+ "headword_verified": "mudah",
+ "search_form": "mudah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 60, baris 25; unit 51-60; kutipan mentah: mudah a mudah dilakukan atau di-        ka dimasak, beras ini bertambah, Visual check PDF halaman 60: lema \"mudah\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "موداه",
+ "halaman": {
+  "mulai": 60.0,
+  "selesai": 60.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "mudah a mudah dilakukan atau di-        ka dimasak, beras ini bertambah,",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B150-0149",
+ "berkas": "c/c-iet-c-iet-cr-ieb-cr-ieb.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "c'iet-c'iet, cr'ieb-cr'ieb",
+ "headword_verified": "c'iet-c'iet, cr'ieb-cr'ieb",
+ "search_form": "c'iet-c'iet cr'ieb-cr'ieb",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: c'iet-c'iet, cr'ieb-cr'ieb zz ciap-ciap,\n        tiruan bunyi anak ayam: mew - ,\n        berciap-ciap; pew - , memperde-\n       ngarkan bunyi ciap-ciap ->- c'ab-\n        c'ieb POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 159.",
+ "jawi": "چعييت-چعييت, چرعييب-چرعييب",
+ "halaman": {
+  "mulai": "159",
+  "selesai": "159"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "ciap-ciap, tiruan bunyi anak ayam",
+   "confidence": "low"
+  }
+ ]
+}

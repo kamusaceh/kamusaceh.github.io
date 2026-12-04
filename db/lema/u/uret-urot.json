@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B226-0015",
+ "berkas": "u/uret-urot.json",
+ "volume_id": "J2",
+ "section_id": "B226",
+ "headword_original": "uret, urot",
+ "headword_verified": "uret, urot",
+ "search_form": "uret, urot",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 495, baris 15; unit 491-500; kutipan mentah: uret, urot n tanaman jalar; mengejar         orang patut-patut, (berketurunan Visual check PDF halaman 495: lema \"uret, urot\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "وريت, وروت",
+ "halaman": {
+  "mulai": 495.0,
+  "selesai": 495.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "uret, urot n tanaman jalar; mengejar         orang patut-patut, (berketurunan",
+   "confidence": "low"
+  }
+ ]
+}

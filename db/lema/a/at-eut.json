@@ -1,0 +1,33 @@
+{
+ "id": "J1-E-A-0370",
+ "berkas": "a/at-eut.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "'at-'eut",
+ "headword_verified": "'at-'eut",
+ "search_form": "at-eut",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 62.",
+ "jawi": "عات-عيوت",
+ "halaman": {
+  "mulai": "62",
+  "selesai": "62"
+ },
+ "makna": [
+  {
+   "definition_raw": "ia datang menjenguk kita; si — na si — tan, sekali ada, sekali tdk ada = Met, kleb, tem, rok",
+   "confidence": "medium",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0133",
+     "example_raw": "ia datang menjenguk kita; si — na si — tan",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "true"
+    }
+   ]
+  }
+ ]
+}

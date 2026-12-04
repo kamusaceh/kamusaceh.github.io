@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B191-0054",
+ "berkas": "p/peuningai.json",
+ "volume_id": "J2",
+ "section_id": "B191",
+ "headword_original": "peuningai",
+ "headword_verified": "peuningai",
+ "search_form": "peuningai",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 149, baris 7; unit 141-150; kutipan mentah: peuningai -> peuninggai. Visual check PDF halaman 149: lema \"peuningai\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤيونيڠاي",
+ "halaman": {
+  "mulai": 149.0,
+  "selesai": 149.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "peuningai -> peuninggai.",
+   "confidence": "low"
+  }
+ ]
+}

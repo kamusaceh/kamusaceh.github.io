@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B205-0037",
+ "berkas": "s/same.json",
+ "volume_id": "J2",
+ "section_id": "B205",
+ "headword_original": "same",
+ "headword_verified": "same",
+ "search_form": "same",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 286, baris 14; unit 281-290; kutipan mentah: same n samir, daun nipah yg dianyam      dan menjadi musuh bagi naga (di Visual check PDF halaman 286: lema \"same\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سامي",
+ "halaman": {
+  "mulai": 286.0,
+  "selesai": 286.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "same n samir, daun nipah yg dianyam      dan menjadi musuh bagi naga (di",
+   "confidence": "low"
+  }
+ ]
+}

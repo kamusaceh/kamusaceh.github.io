@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B195-0015",
+ "berkas": "p/pranseh.json",
+ "volume_id": "J2",
+ "section_id": "B195",
+ "headword_original": "pranséh",
+ "headword_verified": "pranséh",
+ "search_form": "pranséh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 184, baris 22; unit 181-190; kutipan mentah: pranséh -> prangséh Visual check PDF halaman 184: lema \"pranséh\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤرانسيه",
+ "halaman": {
+  "mulai": 184.0,
+  "selesai": 184.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pranséh -> prangséh",
+   "confidence": "low"
+  }
+ ]
+}

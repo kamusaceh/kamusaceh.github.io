@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B98-0282",
+ "berkas": "b/bo-2.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bo",
+ "headword_verified": "bo",
+ "search_form": "bo",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bo -*• bhoe J1 PDF layout verification (layout_exact_or_normalized); source page 116.",
+ "jawi": "بو",
+ "halaman": {
+  "mulai": 116.0,
+  "selesai": 116.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-A-0125",
+ "berkas": "a/aki.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "aki",
+ "headword_verified": "aki",
+ "search_form": "aki",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 37.",
+ "jawi": "اکي",
+ "halaman": {
+  "mulai": "37",
+  "selesai": "37"
+ },
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P037-003",
+   "target_text": "gaki",
+   "relation": "see",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 37; target belum dicocokkan."
+  }
+ ]
+}

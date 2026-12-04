@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B203-0020",
+ "berkas": "r/ruh-ot.json",
+ "volume_id": "J2",
+ "section_id": "B203",
+ "headword_original": "ruh'ot",
+ "headword_verified": "ruh'ot",
+ "search_form": "ruh'ot",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 266, baris 13; unit 261-270; kutipan mentah: ruh'ot —> ruh'ong Visual check PDF halaman 266: lema \"ruh'ot\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "روهعوت",
+ "halaman": {
+  "mulai": 266.0,
+  "selesai": 266.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ruh'ot —> ruh'ong",
+   "confidence": "low"
+  }
+ ]
+}

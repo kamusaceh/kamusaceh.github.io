@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B210-0046",
+ "berkas": "s/soe.json",
+ "volume_id": "J2",
+ "section_id": "B210",
+ "headword_original": "soe",
+ "headword_verified": "soe",
+ "search_form": "soe",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 338, baris 18; unit 331-340; kutipan mentah: soe n siapa: - nyan? Siapakah itu?             ka jimeu -, Orang-orang itu sudah Visual check PDF halaman 338: lema \"soe\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سوي",
+ "halaman": {
+  "mulai": 338.0,
+  "selesai": 338.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "soe n siapa: - nyan? Siapakah itu?             ka jimeu -, Orang-orang itu sudah",
+   "confidence": "low"
+  }
+ ]
+}

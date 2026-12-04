@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B184-0008",
+ "berkas": "n/naga.json",
+ "volume_id": "J2",
+ "section_id": "B184",
+ "headword_original": "naga",
+ "headword_verified": "naga",
+ "search_form": "naga",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 71, baris 53; unit 71-80; kutipan mentah: naga n naga, ular besar di dongeng:   orang-orang yg dangkal pengeta- Visual check PDF halaman 71: lema \"naga\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ناگا",
+ "halaman": {
+  "mulai": 71.0,
+  "selesai": 71.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "naga n naga, ular besar di dongeng:   orang-orang yg dangkal pengeta-",
+   "confidence": "low"
+  }
+ ]
+}

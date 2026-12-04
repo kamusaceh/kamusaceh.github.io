@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B175-0046",
+ "berkas": "l/layee.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "layee",
+ "headword_verified": "layee",
+ "search_form": "layee",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 534, baris 11; kutipan mentah: layee a layu, lisut, lesu dan pucat          (utk tanaman kelapa atau pinang); J1 PDF layout verification (layout_exact_or_normalized); source page 534.",
+ "jawi": "لاييي",
+ "halaman": {
+  "mulai": 534.0,
+  "selesai": 534.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "layee a layu, lisut, lesu dan pucat          (utk tanaman kelapa atau pinang);",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

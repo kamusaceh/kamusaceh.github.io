@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B208-0050",
+ "berkas": "s/seurideng.json",
+ "volume_id": "J2",
+ "section_id": "B208",
+ "headword_original": "seurideng",
+ "headword_verified": "seurideng",
+ "search_form": "seurideng",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 318, baris 28; unit 311-320; kutipan mentah: seurideng n seriding, nama sj ikan       seuriweuen, n sriweuen kandang Visual check PDF halaman 318: lema \"seurideng\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيوريديڠ",
+ "halaman": {
+  "mulai": 318.0,
+  "selesai": 318.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "seurideng n seriding, nama sj ikan       seuriweuen, n sriweuen kandang",
+   "confidence": "low"
+  }
+ ]
+}

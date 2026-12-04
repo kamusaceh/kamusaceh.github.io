@@ -1,0 +1,44 @@
+{
+ "id": "J1-E-A-0108",
+ "berkas": "a/akad.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "akad",
+ "headword_verified": "akad",
+ "search_form": "akad",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 35.",
+ "jawi": "اکاد",
+ "halaman": {
+  "mulai": "35",
+  "selesai": "35"
+ },
+ "makna": [
+  {
+   "definition_raw": "akad, perjanjian",
+   "confidence": "high",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0046",
+     "example_raw": "- nikah; ka geu -, sudah dinikahkan",
+     "translation_raw": "akad nikah; sudah dinikahkan",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    }
+   ]
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P035-005",
+   "target_text": "nikah",
+   "relation": "related",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 35; target belum dicocokkan."
+  }
+ ]
+}

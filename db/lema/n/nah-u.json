@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B184-0005",
+ "berkas": "n/nah-u.json",
+ "volume_id": "J2",
+ "section_id": "B184",
+ "headword_original": "nah'u",
+ "headword_verified": "nah'u",
+ "search_form": "nah'u",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 71, baris 47; unit 71-80; kutipan mentah: nah'u n nahu, ilmu mempelajari ba- Visual check PDF halaman 71: lema \"nah'u\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ناهعو",
+ "halaman": {
+  "mulai": 71.0,
+  "selesai": 71.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "nah'u n nahu, ilmu mempelajari ba-",
+   "confidence": "low"
+  }
+ ]
+}

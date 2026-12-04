@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B192-0017",
+ "berkas": "p/peureudami.json",
+ "volume_id": "J2",
+ "section_id": "B192",
+ "headword_original": "peureudami",
+ "headword_verified": "peureudami",
+ "search_form": "peureudami",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 153, baris 6; unit 151-160; kutipan mentah: peureudami n teriakan secara bersen-        sebuah     kenegerian    di daerah kepu- Visual check PDF halaman 153: lema \"peureudami\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤيوريودامي",
+ "halaman": {
+  "mulai": 153.0,
+  "selesai": 153.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "peureudami n teriakan secara bersen-        sebuah     kenegerian    di daerah kepu-",
+   "confidence": "low"
+  }
+ ]
+}

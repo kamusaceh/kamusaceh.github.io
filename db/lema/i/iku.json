@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B171-0032",
+ "berkas": "i/iku.json",
+ "volume_id": "J1",
+ "section_id": "B171",
+ "headword_original": "iku",
+ "headword_verified": "iku",
+ "search_form": "iku",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 333, baris 22; kutipan mentah: iku zz ekor, bagian belakang atau bu-         diberitahukan kpdnya ia tidak J1 PDF layout verification (layout_exact_or_normalized); source page 333.",
+ "jawi": "يکو",
+ "halaman": {
+  "mulai": 333.0,
+  "selesai": 333.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "iku zz ekor, bagian belakang atau bu-         diberitahukan kpdnya ia tidak",
+   "confidence": "low"
+  }
+ ]
+}

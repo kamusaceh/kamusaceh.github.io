@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B180-0028",
+ "berkas": "m/meukeusud.json",
+ "volume_id": "J2",
+ "section_id": "B180",
+ "headword_original": "meukeusud",
+ "headword_verified": "meukeusud",
+ "search_form": "meukeusud",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 38, baris 24; unit 31-40; kutipan mentah: meukeusud n maksud, tujuan, renca-      gukan menurut irama Malabar, me Visual check PDF halaman 38: lema \"meukeusud\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ميوکيوسود",
+ "halaman": {
+  "mulai": 38.0,
+  "selesai": 38.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "meukeusud n maksud, tujuan, renca-      gukan menurut irama Malabar, me",
+   "confidence": "low"
+  }
+ ]
+}

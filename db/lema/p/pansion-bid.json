@@ -1,0 +1,19 @@
+{
+ "id": "J2-RECON-P-0001",
+ "berkas": "p/pansion-bid.json",
+ "volume_id": "J2",
+ "section_id": "P",
+ "headword_original": "pansion (Bid)",
+ "headword_verified": "pansion (Bid)",
+ "search_form": "pansion (Bid)",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Rekonsiliasi independen PDF J2, halaman 119; lema terbaca eksplisit pada layout PDF dan tidak ditemukan pada DB sebelum penambahan. Jawi transliterasi heuristik otomatis, bukan validasi ahli.",
+ "jawi": "ڤنسيون (بيد)",
+ "halaman": {
+  "mulai": "119",
+  "selesai": "119"
+ }
+}

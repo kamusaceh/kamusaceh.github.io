@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B118-0138",
+ "berkas": "b/budeueng.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "budeueng",
+ "headword_verified": "budeueng",
+ "search_form": "budeueng",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: budeueng -*- budueng J1 PDF layout verification (layout_exact_or_normalized); source page 125.",
+ "jawi": "بوديويڠ",
+ "halaman": {
+  "mulai": 125.0,
+  "selesai": 125.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B215-0025",
+ "berkas": "t/tarakata.json",
+ "volume_id": "J2",
+ "section_id": "B215",
+ "headword_original": "tarakata",
+ "headword_verified": "tarakata",
+ "search_form": "tarakata",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 389, baris 5; unit 381-390; kutipan mentah: tarakata -> sarakata Visual check PDF halaman 389: lema \"tarakata\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تاراکاتا",
+ "halaman": {
+  "mulai": 389.0,
+  "selesai": 389.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tarakata -> sarakata",
+   "confidence": "low"
+  }
+ ]
+}

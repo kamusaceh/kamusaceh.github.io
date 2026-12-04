@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B208-0011",
+ "berkas": "s/seungeh.json",
+ "volume_id": "J2",
+ "section_id": "B208",
+ "headword_original": "seungèh",
+ "headword_verified": "seungèh",
+ "search_form": "seungèh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 311, baris 38; unit 311-320; kutipan mentah: seungèh v senyum yang ramah: Visual check PDF halaman 311: lema \"seungèh\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيوڠيه",
+ "halaman": {
+  "mulai": 311.0,
+  "selesai": 311.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "seungèh v senyum yang ramah:",
+   "confidence": "low"
+  }
+ ]
+}

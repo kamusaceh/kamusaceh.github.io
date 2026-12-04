@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B200-0033",
+ "berkas": "r/reujoh-reujah.json",
+ "volume_id": "J2",
+ "section_id": "B200",
+ "headword_original": "reujoh-reujah",
+ "headword_verified": "reujoh-reujah",
+ "search_form": "reujoh-reujah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 239, baris 21; unit 231-240; kutipan mentah: reujoh-reujah a bercucuran (tt air ma-   sekali meraba-raba Visual check PDF halaman 239: lema \"reujoh-reujah\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ريوجوه-ريوجاه",
+ "halaman": {
+  "mulai": 239.0,
+  "selesai": 239.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "reujoh-reujah a bercucuran (tt air ma-   sekali meraba-raba",
+   "confidence": "low"
+  }
+ ]
+}

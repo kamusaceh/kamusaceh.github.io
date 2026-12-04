@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B210-0037",
+ "berkas": "s/sitimama.json",
+ "volume_id": "J2",
+ "section_id": "B210",
+ "headword_original": "sitimama",
+ "headword_verified": "sitimama",
+ "search_form": "sitimama",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 336, baris 32; unit 331-340; kutipan mentah: sitimama ->. titimama Visual check PDF halaman 336: lema \"sitimama\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيتيماما",
+ "halaman": {
+  "mulai": 336.0,
+  "selesai": 336.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sitimama ->. titimama",
+   "confidence": "low"
+  }
+ ]
+}

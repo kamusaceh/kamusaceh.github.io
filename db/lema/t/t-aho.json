@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B198-0007",
+ "berkas": "t/t-aho.json",
+ "volume_id": "J2",
+ "section_id": "B198",
+ "headword_original": "T-aho",
+ "headword_verified": "T-aho",
+ "search_form": "t-aho",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 211, baris 43; unit 211-220; kutipan mentah: T-aho —> rahob Visual check PDF halaman 211: lema \"T-aho\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ت-اهو",
+ "halaman": {
+  "mulai": 211.0,
+  "selesai": 211.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "T-aho —> rahob",
+   "confidence": "low"
+  }
+ ]
+}

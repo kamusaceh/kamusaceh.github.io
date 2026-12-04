@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B184-0017",
+ "berkas": "n/nana.json",
+ "volume_id": "J2",
+ "section_id": "B184",
+ "headword_original": "nana",
+ "headword_verified": "nana",
+ "search_form": "nana",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 74, baris 16; unit 71-80; kutipan mentah: nana n kata sapaan kpd seorang Ke-        yi hubungan kelamin; uana cu- Visual check PDF halaman 74: lema \"nana\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "نانا",
+ "halaman": {
+  "mulai": 74.0,
+  "selesai": 74.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "nana n kata sapaan kpd seorang Ke-        yi hubungan kelamin; uana cu-",
+   "confidence": "low"
+  }
+ ]
+}

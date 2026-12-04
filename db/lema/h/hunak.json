@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B171-0004",
+ "berkas": "h/hunak.json",
+ "volume_id": "J1",
+ "section_id": "B171",
+ "headword_original": "hunak",
+ "headword_verified": "hunak",
+ "search_form": "hunak",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 323, baris 30; kutipan mentah: hunak ->- unak J1 PDF layout verification (layout_exact_or_normalized); source page 323.",
+ "jawi": "هوناک",
+ "halaman": {
+  "mulai": 323.0,
+  "selesai": 323.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "hunak ->- unak",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B169-0050",
+ "berkas": "g/g-am-g-um-gh-am-gh-um.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "g'am-g'um, gh'am-gh'um",
+ "headword_verified": "g'am-g'um, gh'am-gh'um",
+ "search_form": "g'am-g'um, gh'am-gh'um",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 235, baris 32; kutipan mentah: g'am-g'um, gh'am-gh'um zz bunyi ber    gambang n gambang, sj harmonika: J1 PDF layout verification (layout_exact_or_normalized); source page 235.",
+ "jawi": "گعام-گعوم, غعام-غعوم",
+ "halaman": {
+  "mulai": 235.0,
+  "selesai": 235.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "g'am-g'um, gh'am-gh'um zz bunyi ber    gambang n gambang, sj harmonika:",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B173-0174",
+ "berkas": "k/kom.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "kom",
+ "headword_verified": "kom",
+ "search_form": "kom",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 467, baris 24; kutipan mentah: kom a tidak mau terbuka, tidak mau        penyair Aceh bernama Do Karim, J1 PDF layout verification (layout_exact_or_normalized); source page 467.",
+ "jawi": "کوم",
+ "halaman": {
+  "mulai": 467.0,
+  "selesai": 467.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kom a tidak mau terbuka, tidak mau        penyair Aceh bernama Do Karim,",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

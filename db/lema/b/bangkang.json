@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B-0111",
+ "berkas": "b/bangkang.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bangkang",
+ "headword_verified": "bangkang",
+ "search_form": "bangkang",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Candidate otomatis dari raw OCR; belum dipisahkan sempurna dari kolom; perlu visual check; tidak final. J1 PDF layout verification (layout_exact_or_normalized); source page 80.",
+ "jawi": "باڠکاڠ",
+ "halaman": {
+  "mulai": "80",
+  "selesai": "80"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "bangkang v membangkang, mem-",
+   "definition_verified": "bangkang v membangkang, mem-",
+   "confidence": "low"
+  }
+ ]
+}

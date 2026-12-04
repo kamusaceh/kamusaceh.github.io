@@ -1,0 +1,35 @@
+{
+ "id": "J1-E-B-0011",
+ "berkas": "b/bacee.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bacèe",
+ "headword_verified": "bacèe",
+ "search_form": "bacee",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Raw headword preserves the accent-like mark as bacèe; arrow points to bambông. J1 PDF layout verification (layout_exact_or_normalized); source page 69.",
+ "jawi": "باچيي",
+ "halaman": {
+  "mulai": "69",
+  "selesai": "69"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sj tupai besar",
+   "confidence": "medium"
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P069-003",
+   "target_text": "bambông",
+   "relation": "redirect",
+   "resolution_status": "unresolved_target",
+   "notes": "Source arrow/list preserved from the visually checked scan; target has not yet been matched to a verified entry."
+  }
+ ]
+}

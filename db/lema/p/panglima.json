@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B188-0024",
+ "berkas": "p/panglima.json",
+ "volume_id": "J2",
+ "section_id": "B188",
+ "headword_original": "panglima",
+ "headword_verified": "panglima",
+ "search_form": "panglima",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 117, baris 5; unit 111-120; kutipan mentah: panglima n panglima, pemimpin ter-             - kujeb ie nyampang-nyampang Visual check PDF halaman 117: lema \"panglima\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤاڠليما",
+ "halaman": {
+  "mulai": 117.0,
+  "selesai": 117.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "panglima n panglima, pemimpin ter-             - kujeb ie nyampang-nyampang",
+   "confidence": "low"
+  }
+ ]
+}

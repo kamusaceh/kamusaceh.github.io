@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B170-0114",
+ "berkas": "h/hanyot-anyot.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "hanyot, anyot",
+ "headword_verified": "hanyot, anyot",
+ "search_form": "hanyot, anyot",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 304, baris 45; kutipan mentah: hanyot, anyot a hanyut, dibawa lalu,    haramlia -*- harap J1 PDF layout verification (layout_exact_or_normalized); source page 304.",
+ "jawi": "هاڽوت, اڽوت",
+ "halaman": {
+  "mulai": 304.0,
+  "selesai": 304.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "hanyot, anyot a hanyut, dibawa lalu,    haramlia -*- harap",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

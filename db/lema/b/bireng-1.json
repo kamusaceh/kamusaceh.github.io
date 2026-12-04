@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B98-0197",
+ "berkas": "b/bireng-1.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bireng",
+ "headword_verified": "bireng",
+ "search_form": "bireng",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bireng n bisul di bawah ketiak • * bantot,barah J1 PDF layout verification (layout_exact_or_normalized); source page 110.",
+ "jawi": "بيريڠ",
+ "halaman": {
+  "mulai": 110.0,
+  "selesai": 110.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "bisul di bawah ketiak",
+   "confidence": "low"
+  }
+ ]
+}

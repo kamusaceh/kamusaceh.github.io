@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B173-0116",
+ "berkas": "k/khofle.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "khofle",
+ "headword_verified": "khofle",
+ "search_form": "khofle",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 450, baris 20; kutipan mentah: khofle zz nabi Khidir. J1 PDF layout verification (layout_exact_or_normalized); source page 450.",
+ "jawi": "خوفلي",
+ "halaman": {
+  "mulai": 450.0,
+  "selesai": 450.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "khofle zz nabi Khidir.",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B173-0038",
+ "berkas": "k/keumpe.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "keumpe",
+ "headword_verified": "keumpe",
+ "search_form": "keumpe",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 428, baris 21; kutipan mentah: keumpe n kepil: few-, (dl hik)             kan pd sebuah balok kemudi, dan J1 PDF layout verification (layout_exact_or_normalized); source page 428.",
+ "jawi": "کيومڤي",
+ "halaman": {
+  "mulai": 428.0,
+  "selesai": 428.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "keumpe n kepil: few-, (dl hik)             kan pd sebuah balok kemudi, dan",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

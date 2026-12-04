@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B-0095",
+ "berkas": "b/baleh.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "balèh",
+ "headword_verified": "balèh",
+ "search_form": "baleh",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Contoh dan tanda kurung sumber dipertahankan dalam catatan. J1 PDF layout verification (layout_exact_or_normalized); source page 76.",
+ "jawi": "باليه",
+ "halaman": {
+  "mulai": "76",
+  "selesai": "76"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "(akil) baligh, dewasa; rab —, permulaan masa baligh; — rayek, mencapai masa dewasa penuh; — asée, — ôn krusông, — cut, permulaan masa baligh; — krusông, (hrf) baligh kerisik; ak(h)e —, sudah dewasa; mantong —, masih muda",
+   "definition_verified": "(akil) baligh, dewasa; rab —, permulaan masa baligh; — rayek, mencapai masa dewasa penuh; — asée, — ôn krusông, — cut, permulaan masa baligh; — krusông, (hrf) baligh kerisik; ak(h)e —, sudah dewasa; mantong —, masih muda",
+   "confidence": "high"
+  }
+ ]
+}

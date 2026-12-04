@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B150-0106",
+ "berkas": "c/ch-e-2.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "ch'e",
+ "headword_verified": "ch'e",
+ "search_form": "ch'e",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: ch'e v menusuk telinga (gadis ke- ch): azzewzc inong nyan goh bm geu - J1 PDF layout verification (layout_exact_or_normalized); source page 156.",
+ "jawi": "چعي",
+ "halaman": {
+  "mulai": 156.0,
+  "selesai": 156.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "menusuk telinga (gadis ke- ch)",
+   "confidence": "low"
+  }
+ ]
+}

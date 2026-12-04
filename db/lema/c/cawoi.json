@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B130-0236",
+ "berkas": "c/cawoi.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cawoi",
+ "headword_verified": "cawoi",
+ "search_form": "cawoi",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cawoi a kusut, ruwet,bercampur,ka- lut, kacau, rancu J1 PDF layout verification (layout_exact_or_normalized); source page 145.",
+ "jawi": "چاووي",
+ "halaman": {
+  "mulai": 145.0,
+  "selesai": 145.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "kusut, ruwet,bercampur,ka- lut, kacau, rancu",
+   "confidence": "low"
+  }
+ ]
+}

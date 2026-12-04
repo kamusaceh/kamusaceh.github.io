@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B173-0108",
+ "berkas": "k/khilaih.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "khilaih",
+ "headword_verified": "khilaih",
+ "search_form": "khilaih",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 449, baris 9; kutipan mentah: khilaih -> khileueh J1 PDF layout verification (layout_exact_or_normalized); source page 449.",
+ "jawi": "خيلايه",
+ "halaman": {
+  "mulai": 449.0,
+  "selesai": 449.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "khilaih -> khileueh",
+   "confidence": "low"
+  }
+ ]
+}

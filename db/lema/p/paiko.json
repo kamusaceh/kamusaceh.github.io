@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B187-0014",
+ "berkas": "p/paiko.json",
+ "volume_id": "J2",
+ "section_id": "B187",
+ "headword_original": "paiko",
+ "headword_verified": "paiko",
+ "search_form": "paiko",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 105, baris 20; unit 101-110; kutipan mentah: paiko n barau-barau, sj burung yg bu- Visual check PDF halaman 105: lema \"paiko\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤايکو",
+ "halaman": {
+  "mulai": 105.0,
+  "selesai": 105.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "paiko n barau-barau, sj burung yg bu-",
+   "confidence": "low"
+  }
+ ]
+}

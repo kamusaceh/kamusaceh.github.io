@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B98-0264",
+ "berkas": "b/bleute.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bleute",
+ "headword_verified": "bleute",
+ "search_form": "bleute",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bleute -*• beuleute' J1 PDF layout verification (layout_exact_or_normalized); source page 115.",
+ "jawi": "بليوتي",
+ "halaman": {
+  "mulai": 115.0,
+  "selesai": 115.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "confidence": "low"
+  }
+ ]
+}

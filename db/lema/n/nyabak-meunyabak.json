@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B185-0040",
+ "berkas": "n/nyabak-meunyabak.json",
+ "volume_id": "J2",
+ "section_id": "B185",
+ "headword_original": "nyabak, meunyabak",
+ "headword_verified": "nyabak, meunyabak",
+ "search_form": "nyabak, meunyabak",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 88, baris 35; unit 81-90; kutipan mentah: nyabak, meunyabak v meratap, me- Visual check PDF halaman 88: lema \"nyabak, meunyabak\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڽاباک, ميوڽاباک",
+ "halaman": {
+  "mulai": 88.0,
+  "selesai": 88.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "nyabak, meunyabak v meratap, me-",
+   "confidence": "low"
+  }
+ ]
+}

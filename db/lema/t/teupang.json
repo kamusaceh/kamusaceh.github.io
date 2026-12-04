@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B218-0011",
+ "berkas": "t/teupang.json",
+ "volume_id": "J2",
+ "section_id": "B218",
+ "headword_original": "teupang",
+ "headword_verified": "teupang",
+ "search_form": "teupang",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 414, baris 23; unit 411-420; kutipan mentah: teupang v memalang, memasang atau        memberitahukan, memperbaiki Visual check PDF halaman 414: lema \"teupang\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تيوڤاڠ",
+ "halaman": {
+  "mulai": 414.0,
+  "selesai": 414.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "teupang v memalang, memasang atau        memberitahukan, memperbaiki",
+   "confidence": "low"
+  }
+ ]
+}

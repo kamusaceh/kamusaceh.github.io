@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B195-0035",
+ "berkas": "p/proe.json",
+ "volume_id": "J2",
+ "section_id": "B195",
+ "headword_original": "proe",
+ "headword_verified": "proe",
+ "search_form": "proe",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 187, baris 42; unit 181-190; kutipan mentah: proe n peri, cara melakukan atau Visual check PDF halaman 187: lema \"proe\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤروي",
+ "halaman": {
+  "mulai": 187.0,
+  "selesai": 187.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "proe n peri, cara melakukan atau",
+   "confidence": "low"
+  }
+ ]
+}

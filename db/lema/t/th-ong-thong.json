@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B219-0009",
+ "berkas": "t/th-ong-thong.json",
+ "volume_id": "J2",
+ "section_id": "B219",
+ "headword_original": "th'ong, thong",
+ "headword_verified": "th'ong, thong",
+ "search_form": "th'ong, thong",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 425, baris 4; unit 421-430; kutipan mentah: th'ong, thong n pesak celana; - si-          ia berkelahi, meu -, melakukan Visual check PDF halaman 425: lema \"th'ong, thong\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تعوڠ, توڠ",
+ "halaman": {
+  "mulai": 425.0,
+  "selesai": 425.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "th'ong, thong n pesak celana; - si-          ia berkelahi, meu -, melakukan",
+   "confidence": "low"
+  }
+ ]
+}

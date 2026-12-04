@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B227-0018",
+ "berkas": "w/wah-2.json",
+ "volume_id": "J2",
+ "section_id": "B227",
+ "headword_original": "waH",
+ "headword_verified": "waH",
+ "search_form": "wah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 508, baris 30; unit 501-510; kutipan mentah: waH n wali, sehelai kain kecil               jika mengajak kita. ji      droe- Visual check PDF halaman 508: lema \"waH\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "واه",
+ "halaman": {
+  "mulai": 508.0,
+  "selesai": 508.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "waH n wali, sehelai kain kecil               jika mengajak kita. ji      droe-",
+   "confidence": "low"
+  }
+ ]
+}

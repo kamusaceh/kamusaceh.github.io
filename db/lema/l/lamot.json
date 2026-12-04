@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B174-0161",
+ "berkas": "l/lamot.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "lamot",
+ "headword_verified": "lamot",
+ "search_form": "lamot",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 518, baris 25; kutipan mentah: lamot zz pamur, campuran besi dng           pew - fin ya Tuhanku nibak ba- J1 PDF layout verification (layout_exact_or_normalized); source page 518.",
+ "jawi": "لاموت",
+ "halaman": {
+  "mulai": 518.0,
+  "selesai": 518.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lamot zz pamur, campuran besi dng           pew - fin ya Tuhanku nibak ba-",
+   "confidence": "low"
+  }
+ ]
+}

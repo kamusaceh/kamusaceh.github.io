@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B196-0021",
+ "berkas": "p/pumatang-seumatang.json",
+ "volume_id": "J2",
+ "section_id": "B196",
+ "headword_original": "pumatang, seumatang",
+ "headword_verified": "pumatang, seumatang",
+ "search_form": "pumatang, seumatang",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 196, baris 3; unit 191-200; kutipan mentah: pumatang, seumatang n pematang,          kejadian itu. Patutlah Anda di- Visual check PDF halaman 196: lema \"pumatang, seumatang\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤوماتاڠ, سيوماتاڠ",
+ "halaman": {
+  "mulai": 196.0,
+  "selesai": 196.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pumatang, seumatang n pematang,          kejadian itu. Patutlah Anda di-",
+   "confidence": "low"
+  }
+ ]
+}

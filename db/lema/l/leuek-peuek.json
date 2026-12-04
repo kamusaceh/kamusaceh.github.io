@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B175-0076",
+ "berkas": "l/leuek-peuek.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "leuek-peuek",
+ "headword_verified": "leuek-peuek",
+ "search_form": "leuek-peuek",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 542, baris 3; kutipan mentah: leuek-peuek —>          leuek4capheuek         meung teungeut, Saya terangguk- J1 PDF layout verification (layout_exact_or_normalized); source page 542.",
+ "jawi": "ليويک-ڤيويک",
+ "halaman": {
+  "mulai": 542.0,
+  "selesai": 542.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "leuek-peuek —>          leuek4capheuek         meung teungeut, Saya terangguk-",
+   "confidence": "low"
+  }
+ ]
+}

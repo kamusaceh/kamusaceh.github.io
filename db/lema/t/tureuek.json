@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B223-0019",
+ "berkas": "t/tureuek.json",
+ "volume_id": "J2",
+ "section_id": "B223",
+ "headword_original": "tureuek",
+ "headword_verified": "tureuek",
+ "search_form": "tureuek",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 466, baris 7; unit 461-470; kutipan mentah: tureuek n torak, tabung gelendong           sekari ia berkata-kata -> tron Visual check PDF halaman 466: lema \"tureuek\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "توريويک",
+ "halaman": {
+  "mulai": 466.0,
+  "selesai": 466.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tureuek n torak, tabung gelendong           sekari ia berkata-kata -> tron",
+   "confidence": "low"
+  }
+ ]
+}

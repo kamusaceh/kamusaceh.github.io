@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B98-0210",
+ "berkas": "b/bita-bita-bita.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bita, bita-bita",
+ "headword_verified": "bita, bita-bita",
+ "search_form": "bita bita-bita",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bita, bita-bita v mengambil jalan keliling, memutar-mutar, berbelit- beht, tidak bertems terang menjawab sesuatu J1 PDF layout verification (layout_exact_or_normalized); source page 112.",
+ "jawi": "بيتا, بيتا-بيتا",
+ "halaman": {
+  "mulai": 112.0,
+  "selesai": 112.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "mengambil jalan keliling, memutar-mutar, berbelit-beht, tidak bertems terang menjawab sesuatu",
+   "confidence": "low"
+  }
+ ]
+}

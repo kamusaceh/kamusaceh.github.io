@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B213-0031",
+ "berkas": "t/takok.json",
+ "volume_id": "J2",
+ "section_id": "B213",
+ "headword_original": "takok",
+ "headword_verified": "takok",
+ "search_form": "takok",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 368, baris 45; unit 361-370; kutipan mentah: takok v menakik, Visual check PDF halaman 368: lema \"takok\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تاکوک",
+ "halaman": {
+  "mulai": 368.0,
+  "selesai": 368.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "takok v menakik,",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "id": "J1-E-A-0196",
+ "berkas": "a/ambang.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "ambang",
+ "headword_verified": "ambang",
+ "search_form": "ambang",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 44.",
+ "jawi": "امباڠ",
+ "halaman": {
+  "mulai": "44",
+  "selesai": "44"
+ },
+ "makna": [
+  {
+   "definition_raw": "perawakan, keadaan lahir-lah, keadaan, letak: ureueng nyan — jih get, tapi akaiji h'an jeuet tangui, orang itu bagus perawakannya, tetapi perangainya tidak dapat diteladani. prahô nyoe get that — hak jidong, perahu ini timbang sekali keadaannya; rumoh nyoe kayée jih get, peuneuge-tjih pi get, tapi — jih hana get, rumah ini baik perkayuannya, buat-annya pun baik, tetapi letaknya tidak baik; inong nyan takalon di jeubh jroh that —, 'oh takalon toe prok muka, dr jauh wanita itu tampak cantik sekali, tetapi jika dilihat dr dekat mukanya bercapuk-capuk.",
+   "confidence": "medium"
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P044-005",
+   "target_text": "acak",
+   "relation": "see",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 44; target belum dicocokkan."
+  }
+ ]
+}

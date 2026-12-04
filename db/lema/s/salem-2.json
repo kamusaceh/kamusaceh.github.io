@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B205-0012",
+ "berkas": "s/salem-2.json",
+ "volume_id": "J2",
+ "section_id": "B205",
+ "headword_original": "salém",
+ "headword_verified": "salém",
+ "search_form": "salém",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 282, baris 30; unit 281-290; kutipan mentah: salém a tanpa cacat, tak berdosa, Visual check PDF halaman 282: lema \"salém\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ساليم",
+ "halaman": {
+  "mulai": 282.0,
+  "selesai": 282.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "salém a tanpa cacat, tak berdosa,",
+   "confidence": "low"
+  }
+ ]
+}

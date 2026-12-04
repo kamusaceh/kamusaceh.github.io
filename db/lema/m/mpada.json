@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B182-0045",
+ "berkas": "m/mpada.json",
+ "volume_id": "J2",
+ "section_id": "B182",
+ "headword_original": "mpada",
+ "headword_verified": "mpada",
+ "search_form": "mpada",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 58, baris 20; unit 51-60; kutipan mentah: mpada -> pada, Visual check PDF halaman 58: lema \"mpada\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "مڤادا",
+ "halaman": {
+  "mulai": 58.0,
+  "selesai": 58.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "mpada -> pada,",
+   "confidence": "low"
+  }
+ ]
+}

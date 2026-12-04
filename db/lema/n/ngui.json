@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B185-0016",
+ "berkas": "n/ngui.json",
+ "volume_id": "J2",
+ "section_id": "B185",
+ "headword_original": "ngui",
+ "headword_verified": "ngui",
+ "search_form": "ngui",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 84, baris 5; unit 81-90; kutipan mentah: ngui v memakai, mengenakan, mem-           tua: inong nyoe jeuet keu -, Visual check PDF halaman 84: lema \"ngui\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڠوي",
+ "halaman": {
+  "mulai": 84.0,
+  "selesai": 84.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ngui v memakai, mengenakan, mem-           tua: inong nyoe jeuet keu -,",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B130-0045",
+ "berkas": "u/usok.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "^usok",
+ "headword_verified": "^usok",
+ "search_form": "busok",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: ^usok n sj mata uang lama yg ter- J1 PDF layout verification (layout_exact_or_normalized); source page 132.",
+ "jawi": "^وسوک",
+ "halaman": {
+  "mulai": 132.0,
+  "selesai": 132.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "sj mata uang lama yg ter-",
+   "confidence": "low"
+  }
+ ]
+}

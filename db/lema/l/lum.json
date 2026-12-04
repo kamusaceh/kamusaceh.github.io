@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B176-0038",
+ "berkas": "l/lum.json",
+ "volume_id": "J1",
+ "section_id": "B176",
+ "headword_original": "lum",
+ "headword_verified": "lum",
+ "search_form": "lum",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 581, baris 36; kutipan mentah: lum zz daging buah yg terdapat di        lumbe J1 PDF layout verification (layout_exact_or_normalized); source page 581.",
+ "jawi": "لوم",
+ "halaman": {
+  "mulai": 581.0,
+  "selesai": 581.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lum zz daging buah yg terdapat di        lumbe",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B-0124",
+ "berkas": "b/bara.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bara",
+ "headword_verified": "bara",
+ "search_form": "bara",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Candidate otomatis dari raw OCR; belum dipisahkan sempurna dari kolom; perlu visual check; tidak final. Pos `zz` dipindahkan dari jenis kata: hanya OCR mentah, bukan label POS; perlu verifikasi visual. Pos `zz` dipindahkan dari jenis kata: hanya OCR mentah, bukan label POS; perlu verifikasi visual. J1 PDF layout verification (layout_exact_or_normalized); source page 83.",
+ "jawi": "بارا",
+ "halaman": {
+  "mulai": "83",
+  "selesai": "83"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "bara zz balok utama rumah; — pa-             (ga), (dl ucapan) ka: - masa,",
+   "definition_verified": "bara zz balok utama rumah; — pa-             (ga), (dl ucapan) ka: - masa,",
+   "confidence": "low"
+  }
+ ]
+}

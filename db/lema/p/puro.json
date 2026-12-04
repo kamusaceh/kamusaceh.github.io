@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B197-0003",
+ "berkas": "p/puro.json",
+ "volume_id": "J2",
+ "section_id": "B197",
+ "headword_original": "puro",
+ "headword_verified": "puro",
+ "search_form": "puro",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 201, baris 29; unit 201-210; kutipan mentah: puro n ikat pinggang lebar dr kain           bak that meuie ladt, jinoe yum Visual check PDF halaman 201: lema \"puro\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤورو",
+ "halaman": {
+  "mulai": 201.0,
+  "selesai": 201.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "puro n ikat pinggang lebar dr kain           bak that meuie ladt, jinoe yum",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "id": "J1-E-B-0038",
+ "berkas": "b/bagi.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bagi",
+ "headword_verified": "bagi",
+ "search_form": "bagi",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Sambungan PDF 70–71 lengkap sampai sebelum body headword bagia; running head tidak diimpor. Semua contoh dan rujukan beugi/weuek dipisahkan; satu contoh menyambung lintas halaman. J1 PDF layout verification (layout_exact_or_normalized); source page 70.",
+ "jawi": "باگي",
+ "halaman": {
+  "mulai": "70",
+  "selesai": "71"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "bagian, nasib",
+   "confidence": "medium",
+   "contoh": [
+    {
+     "example_id": "J1-EX-B-0073",
+     "example_raw": "ta — nyan (keu atau ateueh) lhee",
+     "translation_raw": "bagilah itu di tiga bagian",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0074",
+     "example_raw": "lôn hana — uroe nyoe, ka — lôn, maté aneuk lôn cut-cut",
+     "translation_raw": "hari ini saya tak bernasib baik, sudah nasib saya, anak saya meninggal selagi mereka masih kecil",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0075",
+     "example_raw": "meu —",
+     "translation_raw": "melakukan",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0076",
+     "example_raw": "ureueng mu — dua peukara, adak h'an mit, le",
+     "translation_raw": "orang yg membagi-bagikan sesuatu menghadapi dua kemungkinan, jika tidak sedikit, banyak",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0077",
+     "example_raw": "pu —, —",
+     "translation_raw": "membagi-bagikan",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "false"
+    }
+   ]
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P070-024",
+   "target_text": "beugi",
+   "relation": "see_also",
+   "resolution_status": "unresolved_target",
+   "notes": "Source reference preserved from scan; target not yet matched to a verified entry."
+  },
+  {
+   "reference_id": "J1-REF-P070-025",
+   "target_text": "weuek",
+   "relation": "see_also",
+   "resolution_status": "unresolved_target",
+   "notes": "Source reference preserved from scan; target not yet matched to a verified entry."
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B211-0032",
+ "berkas": "s/suak.json",
+ "volume_id": "J2",
+ "section_id": "B211",
+ "headword_original": "suak",
+ "headword_verified": "suak",
+ "search_form": "suak",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 346, baris 27; unit 341-350; kutipan mentah: suak n alur yg ketika air surut ber-       merica, udang, ikan kayu, bawang, Visual check PDF halaman 346: lema \"suak\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سواک",
+ "halaman": {
+  "mulai": 346.0,
+  "selesai": 346.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "suak n alur yg ketika air surut ber-       merica, udang, ikan kayu, bawang,",
+   "confidence": "low"
+  }
+ ]
+}

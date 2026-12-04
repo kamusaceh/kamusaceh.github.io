@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B224-0002",
+ "berkas": "u/ubeut.json",
+ "volume_id": "J2",
+ "section_id": "B224",
+ "headword_original": "ubeut",
+ "headword_verified": "ubeut",
+ "search_form": "ubeut",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 472, baris 6; unit 471-480; kutipan mentah: ubeut -> ubit Visual check PDF halaman 472: lema \"ubeut\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "وبيوت",
+ "halaman": {
+  "mulai": 472.0,
+  "selesai": 472.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ubeut -> ubit",
+   "confidence": "low"
+  }
+ ]
+}

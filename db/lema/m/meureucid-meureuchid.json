@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B181-0020",
+ "berkas": "m/meureucid-meureuchid.json",
+ "volume_id": "J2",
+ "section_id": "B181",
+ "headword_original": "meureucid, meureuchid",
+ "headword_verified": "meureucid, meureuchid",
+ "search_form": "meureucid, meureuchid",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 45, baris 9; unit 41-50; kutipan mentah: meureucid, meureuchid n mursyid,            sangat merdu Visual check PDF halaman 45: lema \"meureucid, meureuchid\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ميوريوچيد, ميوريوچيد",
+ "halaman": {
+  "mulai": 45.0,
+  "selesai": 45.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "meureucid, meureuchid n mursyid,            sangat merdu",
+   "confidence": "low"
+  }
+ ]
+}

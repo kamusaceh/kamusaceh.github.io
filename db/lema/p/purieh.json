@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B197-0002",
+ "berkas": "p/purieh.json",
+ "volume_id": "J2",
+ "section_id": "B197",
+ "headword_original": "purieh",
+ "headword_verified": "purieh",
+ "search_form": "purieh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 201, baris 25; unit 201-210; kutipan mentah: purieh n batang bambu yg cabang-              muda; ladang kamoe ka Iheueh Visual check PDF halaman 201: lema \"purieh\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤورييه",
+ "halaman": {
+  "mulai": 201.0,
+  "selesai": 201.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "purieh n batang bambu yg cabang-              muda; ladang kamoe ka Iheueh",
+   "confidence": "low"
+  }
+ ]
+}

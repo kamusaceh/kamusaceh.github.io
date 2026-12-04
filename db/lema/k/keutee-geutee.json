@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B173-0086",
+ "berkas": "k/keutee-geutee.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "keutee, geutee",
+ "headword_verified": "keutee, geutee",
+ "search_form": "keutee, geutee",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 441, baris 33; kutipan mentah: keutee, geutee zz bunyi benda-benda keut'euek, geut'euek v kotek, suara J1 PDF layout verification (layout_exact_or_normalized); source page 441.",
+ "jawi": "کيوتيي, گيوتيي",
+ "halaman": {
+  "mulai": 441.0,
+  "selesai": 441.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "keutee, geutee zz bunyi benda-benda keut'euek, geut'euek v kotek, suara",
+   "confidence": "low"
+  }
+ ]
+}

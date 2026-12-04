@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B184-0013",
+ "berkas": "n/naki.json",
+ "volume_id": "J2",
+ "section_id": "B184",
+ "headword_original": "naki",
+ "headword_verified": "naki",
+ "search_form": "naki",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 72, baris 31; unit 71-80; kutipan mentah: naki -> mongka Visual check PDF halaman 72: lema \"naki\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ناکي",
+ "halaman": {
+  "mulai": 72.0,
+  "selesai": 72.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "naki -> mongka",
+   "confidence": "low"
+  }
+ ]
+}

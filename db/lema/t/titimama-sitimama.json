@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B220-0022",
+ "berkas": "t/titimama-sitimama.json",
+ "volume_id": "J2",
+ "section_id": "B220",
+ "headword_original": "titimama, sitimama",
+ "headword_verified": "titimama, sitimama",
+ "search_form": "titimama, sitimama",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 437, baris 15; unit 431-440; kutipan mentah: titimama, sitimama n gantungan lo-      to; ranub to -> ranub Visual check PDF halaman 437: lema \"titimama, sitimama\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تيتيماما, سيتيماما",
+ "halaman": {
+  "mulai": 437.0,
+  "selesai": 437.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "titimama, sitimama n gantungan lo-      to; ranub to -> ranub",
+   "confidence": "low"
+  }
+ ]
+}

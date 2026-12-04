@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B172-0131",
+ "berkas": "k/kasad.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "kasad",
+ "headword_verified": "kasad",
+ "search_form": "kasad",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 406, baris 25; kutipan mentah: kasad zz kasad, niat, kehendak,                 cara umum: - euncien pirueh J1 PDF layout verification (layout_exact_or_normalized); source page 406.",
+ "jawi": "کاساد",
+ "halaman": {
+  "mulai": 406.0,
+  "selesai": 406.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kasad zz kasad, niat, kehendak,                 cara umum: - euncien pirueh",
+   "confidence": "low"
+  }
+ ]
+}

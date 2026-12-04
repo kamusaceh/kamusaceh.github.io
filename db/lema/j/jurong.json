@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B172-0041",
+ "berkas": "j/jurong.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "jurong",
+ "headword_verified": "jurong",
+ "search_form": "jurong",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 380, baris 34; kutipan mentah: jurong n lorong dl sebuah kampung             kukan pekerjaan membanting; J1 PDF layout verification (layout_exact_or_normalized); source page 380.",
+ "jawi": "جوروڠ",
+ "halaman": {
+  "mulai": 380.0,
+  "selesai": 380.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "jurong n lorong dl sebuah kampung             kukan pekerjaan membanting;",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

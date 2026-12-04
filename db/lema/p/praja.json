@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B195-0004",
+ "berkas": "p/praja.json",
+ "volume_id": "J2",
+ "section_id": "B195",
+ "headword_original": "praja",
+ "headword_verified": "praja",
+ "search_form": "praja",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 182, baris 4; unit 181-190; kutipan mentah: praja -> peuraja. Visual check PDF halaman 182: lema \"praja\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤراجا",
+ "halaman": {
+  "mulai": 182.0,
+  "selesai": 182.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "praja -> peuraja.",
+   "confidence": "low"
+  }
+ ]
+}

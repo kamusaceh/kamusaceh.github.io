@@ -1,0 +1,34 @@
+{
+ "id": "J1-E-B-0051",
+ "berkas": "b/bahri.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bahri",
+ "headword_verified": "bahri",
+ "search_form": "bahri",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Printed redirect-only headword bahri → bari; target retained unresolved pending matching. Staging. J1 PDF layout verification (layout_exact_or_normalized); source page 72.",
+ "jawi": "باهري",
+ "halaman": {
+  "mulai": "72",
+  "selesai": "72"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "→ bari",
+   "confidence": "high"
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P072-008",
+   "target_text": "bari",
+   "relation": "redirect",
+   "resolution_status": "unresolved_target",
+   "notes": "Printed arrow redirect preserved from the scan; target not yet matched to a verified entry."
+  }
+ ]
+}

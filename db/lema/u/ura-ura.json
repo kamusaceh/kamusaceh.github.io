@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B226-0013",
+ "berkas": "u/ura-ura.json",
+ "volume_id": "J2",
+ "section_id": "B226",
+ "headword_original": "ura-ura",
+ "headword_verified": "ura-ura",
+ "search_form": "ura-ura",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 493, baris 37; unit 491-500; kutipan mentah: ura-ura v mempertimbangkan, mem-           pakaian itu. jih nyong - maba Visual check PDF halaman 493: lema \"ura-ura\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ورا-ورا",
+ "halaman": {
+  "mulai": 493.0,
+  "selesai": 493.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ura-ura v mempertimbangkan, mem-           pakaian itu. jih nyong - maba",
+   "confidence": "low"
+  }
+ ]
+}

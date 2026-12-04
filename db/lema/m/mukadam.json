@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B183-0009",
+ "berkas": "m/mukadam.json",
+ "volume_id": "J2",
+ "section_id": "B183",
+ "headword_original": "mukadam",
+ "headword_verified": "mukadam",
+ "search_form": "mukadam",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 62, baris 24; unit 61-70; kutipan mentah: mukadam n mukadam, buku kecil             kenal, di antaranya ialah Alaedin Visual check PDF halaman 62: lema \"mukadam\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "موکادام",
+ "halaman": {
+  "mulai": 62.0,
+  "selesai": 62.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "mukadam n mukadam, buku kecil             kenal, di antaranya ialah Alaedin",
+   "confidence": "low"
+  }
+ ]
+}

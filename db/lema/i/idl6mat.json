@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B176-0015",
+ "berkas": "i/idl6mat.json",
+ "volume_id": "J1",
+ "section_id": "B176",
+ "headword_original": "Idl6mat",
+ "headword_verified": "Idl6mat",
+ "search_form": "idl6mat",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 576, baris 15; kutipan mentah: Idl6mat -> ldleumat J1 PDF layout verification (layout_exact_or_normalized); source page 576.",
+ "jawi": "يدل6مات",
+ "halaman": {
+  "mulai": 576.0,
+  "selesai": 576.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "Idl6mat -> ldleumat",
+   "confidence": "low"
+  }
+ ]
+}

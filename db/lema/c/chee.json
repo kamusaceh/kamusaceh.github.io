@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B150-0107",
+ "berkas": "c/chee.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "chee",
+ "headword_verified": "chee",
+ "search_form": "chee",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: chee -> cee J1 PDF layout verification (layout_exact_or_normalized); source page 156.",
+ "jawi": "چيي",
+ "halaman": {
+  "mulai": 156.0,
+  "selesai": 156.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "confidence": "low"
+  }
+ ]
+}

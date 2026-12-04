@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B172-0058",
+ "berkas": "k/kacu.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "kacu",
+ "headword_verified": "kacu",
+ "search_form": "kacu",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 386, baris 32; kutipan mentah: kacu zz jadam, pati hitam dl gaharu,        kadah, kaidah zz mangkok tanah J1 PDF layout verification (layout_exact_or_normalized); source page 386.",
+ "jawi": "کاچو",
+ "halaman": {
+  "mulai": 386.0,
+  "selesai": 386.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kacu zz jadam, pati hitam dl gaharu,        kadah, kaidah zz mangkok tanah",
+   "confidence": "low"
+  }
+ ]
+}

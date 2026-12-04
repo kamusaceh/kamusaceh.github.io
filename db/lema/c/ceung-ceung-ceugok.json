@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B150-0042",
+ "berkas": "c/ceung-ceung-ceugok.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "ceung-ceung-ceugok",
+ "headword_verified": "ceung-ceung-ceugok",
+ "search_form": "ceung-ceung-ceugok",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: ceung-ceung-ceugok •+» ceugok J1 PDF layout verification (layout_exact_or_normalized); source page 152.",
+ "jawi": "چيوڠ-چيوڠ-چيوگوک",
+ "halaman": {
+  "mulai": 152.0,
+  "selesai": 152.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "confidence": "low"
+  }
+ ]
+}

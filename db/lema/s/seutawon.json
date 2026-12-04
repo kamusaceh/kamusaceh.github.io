@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B208-0066",
+ "berkas": "s/seutawon.json",
+ "volume_id": "J2",
+ "section_id": "B208",
+ "headword_original": "seutawon",
+ "headword_verified": "seutawon",
+ "search_form": "seutawon",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 320, baris 7; unit 311-320; kutipan mentah: seutawon n setahun, nama sj tanam-      seuteumi—»- esseuteumi Visual check PDF halaman 320: lema \"seutawon\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيوتاوون",
+ "halaman": {
+  "mulai": 320.0,
+  "selesai": 320.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "seutawon n setahun, nama sj tanam-      seuteumi—»- esseuteumi",
+   "confidence": "low"
+  }
+ ]
+}

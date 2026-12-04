@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B-0096",
+ "berkas": "b/balek.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "balék",
+ "headword_verified": "balék",
+ "search_form": "balek",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Contoh panjang belum dipisah. J1 PDF layout verification (layout_exact_or_normalized); source page 76.",
+ "jawi": "باليک",
+ "halaman": {
+  "mulai": "76",
+  "selesai": "76"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "membalikkan, kembali menyeberang ke; — mata, balik mata; eleumèe — mata, ilmu sulap; — dada, jas buka; — batang, mempertimbangkan; — muka, menyeberang kpd musuh; meu —, berbalik; pu —, membalikkan; keu —, terbalik",
+   "definition_verified": "membalikkan, kembali menyeberang ke; — mata, balik mata; eleumèe — mata, ilmu sulap; — dada, jas buka; — batang, mempertimbangkan; — muka, menyeberang kpd musuh; meu —, berbalik; pu —, membalikkan; keu —, terbalik",
+   "confidence": "high"
+  }
+ ]
+}

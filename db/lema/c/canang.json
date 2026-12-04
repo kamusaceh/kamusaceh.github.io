@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B130-0150",
+ "berkas": "c/canang.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "canang",
+ "headword_verified": "canang",
+ "search_form": "canang",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; Evidence: canang zz canang, sj gong kecil yg\n   terbuat dr tembaga: cicem -,\n   sj burung J1 PDF layout verification (layout_exact_or_normalized); source page 139.",
+ "jawi": "چاناڠ",
+ "halaman": {
+  "mulai": 139.0,
+  "selesai": 139.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "canang, sj gong kecil yg terbuat dr tembaga",
+   "confidence": "medium"
+  }
+ ]
+}

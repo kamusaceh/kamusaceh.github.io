@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B173-0176",
+ "berkas": "k/kdng-kong.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "kdng-kong",
+ "headword_verified": "kdng-kong",
+ "search_form": "kdng-kong",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 469, baris 25; kutipan mentah: kdng-kong zz timan suara merang,           gung seseorang; keumeu -, mela- J1 PDF layout verification (layout_exact_or_normalized); source page 469.",
+ "jawi": "کدڠ-کوڠ",
+ "halaman": {
+  "mulai": 469.0,
+  "selesai": 469.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kdng-kong zz timan suara merang,           gung seseorang; keumeu -, mela-",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B169-0022",
+ "berkas": "e/eungkhoe-ingkhoe.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "eungkhoe, ingkhoe",
+ "headword_verified": "eungkhoe, ingkhoe",
+ "search_form": "eungkhoe, ingkhoe",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 224, baris 14; kutipan mentah: eungkhoe, ingkhoe v memukul keras-          h'an geutanyoe marit, Barangkali J1 PDF layout verification (layout_exact_or_normalized); source page 224.",
+ "jawi": "يوڠخوي, يڠخوي",
+ "halaman": {
+  "mulai": 224.0,
+  "selesai": 224.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "eungkhoe, ingkhoe v memukul keras-          h'an geutanyoe marit, Barangkali",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

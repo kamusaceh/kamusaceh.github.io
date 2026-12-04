@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B211-0001",
+ "berkas": "s/sr-am.json",
+ "volume_id": "J2",
+ "section_id": "B211",
+ "headword_original": "sr'am",
+ "headword_verified": "sr'am",
+ "search_form": "sr'am",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 341, baris 3; unit 341-350; kutipan mentah: sr'am, v sram seram, berdiri tegak,             rikui Visual check PDF halaman 341: lema \"sr'am\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سرعام",
+ "halaman": {
+  "mulai": 341.0,
+  "selesai": 341.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sr'am, v sram seram, berdiri tegak,             rikui",
+   "confidence": "low"
+  }
+ ]
+}

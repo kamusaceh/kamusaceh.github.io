@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B179-0026",
+ "berkas": "d/d.json",
+ "volume_id": "J2",
+ "section_id": "B179",
+ "headword_original": "d",
+ "headword_verified": "d",
+ "search_form": "d",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 27, baris 26; unit 21-30; kutipan mentah: d a j angan menempuh kematian pd Visual check PDF halaman 27: lema \"d\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "د",
+ "halaman": {
+  "mulai": 27.0,
+  "selesai": 27.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "d a j angan menempuh kematian pd",
+   "confidence": "low"
+  }
+ ]
+}

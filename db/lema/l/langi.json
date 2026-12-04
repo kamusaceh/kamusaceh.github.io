@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B175-0010",
+ "berkas": "l/langi.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "langi",
+ "headword_verified": "langi",
+ "search_form": "langi",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 523, baris 7; kutipan mentah: langi zz langir, tapal wangi yg diper-         mengetahui waktu baik atau ti- J1 PDF layout verification (layout_exact_or_normalized); source page 523.",
+ "jawi": "لاڠي",
+ "halaman": {
+  "mulai": 523.0,
+  "selesai": 523.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "langi zz langir, tapal wangi yg diper-         mengetahui waktu baik atau ti-",
+   "confidence": "low"
+  }
+ ]
+}

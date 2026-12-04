@@ -1,0 +1,36 @@
+{
+ "id": "J1-E-A-0193",
+ "berkas": "a/amat-1.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "amat",
+ "headword_verified": "amat",
+ "search_form": "amat",
+ "homonym_no": "1",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 44.",
+ "jawi": "امات",
+ "halaman": {
+  "mulai": "44",
+  "selesai": "44"
+ },
+ "makna": [
+  {
+   "definition_raw": "(dl hik) amat, sangat: ngon sakti — sangat, hékeumat si cilaka, ia seorang yg amat sakti serta mempunyai ilmu sihir, si celaka itu!",
+   "confidence": "high",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0096",
+     "example_raw": "ngon sakti — sangat",
+     "translation_raw": "ia seorang yg amat sakti serta mempunyai ilmu sihir, si celaka itu!",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    }
+   ]
+  }
+ ]
+}

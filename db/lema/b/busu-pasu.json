@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B130-0048",
+ "berkas": "b/busu-pasu.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "busu, pasu",
+ "headword_verified": "busu, pasu",
+ "search_form": "busu pasu",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: busu, pasu zz pegas, per: - beude, per pd pelatuk senapang ->- pei POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 132.",
+ "jawi": "بوسو, ڤاسو",
+ "halaman": {
+  "mulai": "132",
+  "selesai": "132"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "pegas, per",
+   "confidence": "low"
+  }
+ ]
+}

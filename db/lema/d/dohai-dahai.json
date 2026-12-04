@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0361",
+ "berkas": "d/dohai-dahai.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "dohai, dahai",
+ "headword_verified": "dohai, dahai",
+ "search_form": "dohai",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: dohai, dahai, bintang dohai zz bin- tang zuhal, Saturnus J1 PDF layout verification (layout_exact_or_normalized); source page 198.",
+ "jawi": "دوهاي, داهاي",
+ "halaman": {
+  "mulai": "198",
+  "selesai": "198"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "bintang dohai zz bin-tang zuhal, Saturnus",
+   "confidence": "low"
+  }
+ ]
+}

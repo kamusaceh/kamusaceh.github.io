@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B195-0007",
+ "berkas": "p/prak-prak.json",
+ "volume_id": "J2",
+ "section_id": "B195",
+ "headword_original": "prak-prak",
+ "headword_verified": "prak-prak",
+ "search_form": "prak-prak",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 182, baris 28; unit 181-190; kutipan mentah: prak-prak n sj permainan anak-anak Visual check PDF halaman 182: lema \"prak-prak\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤراک-ڤراک",
+ "halaman": {
+  "mulai": 182.0,
+  "selesai": 182.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "prak-prak n sj permainan anak-anak",
+   "confidence": "low"
+  }
+ ]
+}

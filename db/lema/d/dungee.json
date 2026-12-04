@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0444",
+ "berkas": "d/dungee.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "dungee",
+ "headword_verified": "dungee",
+ "search_form": "dungee",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: dungee, dungok a dungu, bodoh: ureueng nyan - that, Orang itu dungu sekah -*- bingong, J1 PDF layout verification (layout_exact_or_normalized); source page 209.",
+ "jawi": "دوڠيي",
+ "halaman": {
+  "mulai": "209",
+  "selesai": "209"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "dungu, bodoh",
+   "confidence": "low"
+  }
+ ]
+}

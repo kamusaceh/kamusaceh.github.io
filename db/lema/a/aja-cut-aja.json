@@ -1,0 +1,70 @@
+{
+ "id": "J1-E-A-0094",
+ "berkas": "a/aja-cut-aja.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "aja, cut aja",
+ "headword_verified": "aja, cut aja",
+ "search_form": "aja",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 34.",
+ "jawi": "اجا, چوت اجا",
+ "halaman": {
+  "mulai": "34",
+  "selesai": "34"
+ },
+ "makna": [
+  {
+   "definition_raw": "gelar wanita keturunan Nabi Muhammad saw.; sebutan kepada istri Teungku di Anjong di gampong Peulanggahan Banda Aceh",
+   "confidence": "high"
+  }
+ ],
+ "varian": [
+  {
+   "variant_id": "J1-VAR-A-0011",
+   "variant_original": "cut aja",
+   "variant_type": "orthographic_variant",
+   "confidence": "high"
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P034-004",
+   "target_text": "anjong",
+   "relation": "related",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 34; target belum dicocokkan."
+  },
+  {
+   "reference_id": "J1-REF-P034-005",
+   "target_text": "kanuri",
+   "relation": "related",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 34; target belum dicocokkan."
+  },
+  {
+   "reference_id": "J1-REF-P034-006",
+   "target_text": "saripah",
+   "relation": "related",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 34; target belum dicocokkan."
+  },
+  {
+   "reference_id": "J1-REF-P034-007",
+   "target_text": "sayed",
+   "relation": "related",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 34; target belum dicocokkan."
+  },
+  {
+   "reference_id": "J1-REF-P034-008",
+   "target_text": "wan",
+   "relation": "related",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 34; target belum dicocokkan."
+  }
+ ]
+}

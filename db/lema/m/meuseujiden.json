@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B181-0035",
+ "berkas": "m/meuseujiden.json",
+ "volume_id": "J2",
+ "section_id": "B181",
+ "headword_original": "meuseujiden",
+ "headword_verified": "meuseujiden",
+ "search_form": "meuseujiden",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 48, baris 7; unit 41-50; kutipan mentah: meuseujiden -> meuseujid Visual check PDF halaman 48: lema \"meuseujiden\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ميوسيوجيدين",
+ "halaman": {
+  "mulai": 48.0,
+  "selesai": 48.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "meuseujiden -> meuseujid",
+   "confidence": "low"
+  }
+ ]
+}

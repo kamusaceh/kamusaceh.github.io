@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B173-0056",
+ "berkas": "k/keurajeuen-kheurajeuen.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "keurajeuen, kheurajeuen",
+ "headword_verified": "keurajeuen, kheurajeuen",
+ "search_form": "keurajeuen, kheurajeuen",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 435, baris 11; kutipan mentah: keurajeuen, kheurajeuen zz kerjaan,       pun orang meninggal), bak hase J1 PDF layout verification (layout_exact_or_normalized); source page 435.",
+ "jawi": "کيوراجيوين, خيوراجيوين",
+ "halaman": {
+  "mulai": 435.0,
+  "selesai": 435.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "keurajeuen, kheurajeuen zz kerjaan,       pun orang meninggal), bak hase",
+   "confidence": "low"
+  }
+ ]
+}

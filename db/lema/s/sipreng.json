@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B210-0020",
+ "berkas": "s/sipreng.json",
+ "volume_id": "J2",
+ "section_id": "B210",
+ "headword_original": "sipréng",
+ "headword_verified": "sipréng",
+ "search_form": "sipréng",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 334, baris 22; unit 331-340; kutipan mentah: sipréng, n sipring (Ing spring), per-         giran kuku sendiri, ki sesuatu di- Visual check PDF halaman 334: lema \"sipréng\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيڤريڠ",
+ "halaman": {
+  "mulai": 334.0,
+  "selesai": 334.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sipréng, n sipring (Ing spring), per-         giran kuku sendiri, ki sesuatu di-",
+   "confidence": "low"
+  }
+ ]
+}

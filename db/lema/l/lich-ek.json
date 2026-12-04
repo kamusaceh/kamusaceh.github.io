@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B175-0162",
+ "berkas": "l/lich-ek.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "lich'ek",
+ "headword_verified": "lich'ek",
+ "search_form": "lich'ek",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 563, baris 41; kutipan mentah: lich'ek a bergetah, melengket pd se- J1 PDF layout verification (layout_exact_or_normalized); source page 563.",
+ "jawi": "ليچعيک",
+ "halaman": {
+  "mulai": 563.0,
+  "selesai": 563.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lich'ek a bergetah, melengket pd se-",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

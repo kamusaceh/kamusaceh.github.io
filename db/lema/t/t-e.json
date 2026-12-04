@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B216-0012",
+ "berkas": "t/t-e.json",
+ "volume_id": "J2",
+ "section_id": "B216",
+ "headword_original": "t'e",
+ "headword_verified": "t'e",
+ "search_form": "t'e",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 395, baris 11; unit 391-400; kutipan mentah: t'e -> 'e-'e, 'e-'o, Visual check PDF halaman 395: lema \"t'e\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تعي",
+ "halaman": {
+  "mulai": 395.0,
+  "selesai": 395.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "t'e -> 'e-'e, 'e-'o,",
+   "confidence": "low"
+  }
+ ]
+}

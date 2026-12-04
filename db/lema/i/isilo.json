@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B209-0071",
+ "berkas": "i/isilo.json",
+ "volume_id": "J2",
+ "section_id": "B209",
+ "headword_original": "Isilo",
+ "headword_verified": "Isilo",
+ "search_form": "isilo",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 328, baris 32; unit 321-330; kutipan mentah: Isilo n tali yang diikat pada sesuatu      -, menyuruh simak; peu - Visual check PDF halaman 328: lema \"Isilo\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "يسيلو",
+ "halaman": {
+  "mulai": 328.0,
+  "selesai": 328.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "Isilo n tali yang diikat pada sesuatu      -, menyuruh simak; peu -",
+   "confidence": "low"
+  }
+ ]
+}

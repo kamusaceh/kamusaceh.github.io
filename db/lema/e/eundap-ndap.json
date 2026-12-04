@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B169-0020",
+ "berkas": "e/eundap-ndap.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "eundap, ndap",
+ "headword_verified": "eundap, ndap",
+ "search_form": "eundap, ndap",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 223, baris 37; kutipan mentah: eundap, ndap v mengendap, mem-               jengkot, berjalan pincang: pakon J1 PDF layout verification (layout_exact_or_normalized); source page 223.",
+ "jawi": "يونداڤ, نداڤ",
+ "halaman": {
+  "mulai": 223.0,
+  "selesai": 223.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "eundap, ndap v mengendap, mem-               jengkot, berjalan pincang: pakon",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

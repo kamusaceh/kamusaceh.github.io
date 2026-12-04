@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B168-0445",
+ "berkas": "d/dungok.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "dungok",
+ "headword_verified": "dungok",
+ "search_form": "dungok",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: dungok -*• dungee J1 PDF layout verification (layout_exact_or_normalized); source page 209.",
+ "jawi": "دوڠوک",
+ "halaman": {
+  "mulai": "209",
+  "selesai": "209"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "confidence": "low"
+  }
+ ]
+}

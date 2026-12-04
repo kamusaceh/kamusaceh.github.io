@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B169-0055",
+ "berkas": "g/gampet.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "gampet",
+ "headword_verified": "gampet",
+ "search_form": "gampet",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 236, baris 43; kutipan mentah: gampet zz kampit, kantong atau ke-          pulang ke kampung; sipakat ban J1 PDF layout verification (layout_exact_or_normalized); source page 236.",
+ "jawi": "گامڤيت",
+ "halaman": {
+  "mulai": 236.0,
+  "selesai": 236.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "gampet zz kampit, kantong atau ke-          pulang ke kampung; sipakat ban",
+   "confidence": "low"
+  }
+ ]
+}

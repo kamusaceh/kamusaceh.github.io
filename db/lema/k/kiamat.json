@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B173-0121",
+ "berkas": "k/kiamat.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "kiamat",
+ "headword_verified": "kiamat",
+ "search_form": "kiamat",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 451, baris 14; kutipan mentah: kiamat zz kebangkitan, hancur-le- J1 PDF layout verification (layout_exact_or_normalized); source page 451.",
+ "jawi": "کيامات",
+ "halaman": {
+  "mulai": 451.0,
+  "selesai": 451.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kiamat zz kebangkitan, hancur-le-",
+   "confidence": "low"
+  }
+ ]
+}

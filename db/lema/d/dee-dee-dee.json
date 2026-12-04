@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0240",
+ "berkas": "d/dee-dee-dee.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "dee, dee-dee",
+ "headword_verified": "dee, dee-dee",
+ "search_form": "dee, dee-dee",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: dee, dee-dee a setengah gila, ku- rang waras: si Puhn bacut, si Polan kurang waras sedikit; pew droe, bersikap spt orang yg kurang waras -*• seudee J1 PDF layout verification (layout_exact_or_normalized); source page 187.",
+ "jawi": "ديي, ديي-ديي",
+ "halaman": {
+  "mulai": "187",
+  "selesai": "187"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "setengah gila, kurang waras: si Puhn bacut, si Polan kurang waras sedikit",
+   "confidence": "low"
+  }
+ ]
+}

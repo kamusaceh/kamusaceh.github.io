@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B169-0086",
+ "berkas": "g/gaseng.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "gaseng",
+ "headword_verified": "gaseng",
+ "search_form": "gaseng",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 243, baris 22; kutipan mentah: gaseng zz gasing, pemutar utk mena-            neuthee akai hambaNeu bandum, J1 PDF layout verification (layout_exact_or_normalized); source page 243.",
+ "jawi": "گاسيڠ",
+ "halaman": {
+  "mulai": 243.0,
+  "selesai": 243.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "gaseng zz gasing, pemutar utk mena-            neuthee akai hambaNeu bandum,",
+   "confidence": "low"
+  }
+ ]
+}

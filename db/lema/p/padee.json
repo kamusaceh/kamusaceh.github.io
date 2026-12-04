@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B187-0001",
+ "berkas": "p/padee.json",
+ "volume_id": "J2",
+ "section_id": "B187",
+ "headword_original": "padee",
+ "headword_verified": "padee",
+ "search_form": "padee",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 102, baris 29; unit 101-110; kutipan mentah: padee a terganggu, terhalang, keku-    yg hendak ditembakkan): gob- Visual check PDF halaman 102: lema \"padee\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤاديي",
+ "halaman": {
+  "mulai": 102.0,
+  "selesai": 102.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "padee a terganggu, terhalang, keku-    yg hendak ditembakkan): gob-",
+   "confidence": "low"
+  }
+ ]
+}

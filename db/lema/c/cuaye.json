@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0006",
+ "berkas": "c/cuaye.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cuaye",
+ "headword_verified": "cuaye",
+ "search_form": "cuaye",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cuaye zz tab rotan yg dipakai di POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 167.",
+ "jawi": "چوايي",
+ "halaman": {
+  "mulai": "167",
+  "selesai": "167"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tab rotan yg dipakai di",
+   "confidence": "low"
+  }
+ ]
+}

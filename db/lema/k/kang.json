@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B195-0011",
+ "berkas": "k/kang.json",
+ "volume_id": "J2",
+ "section_id": "B195",
+ "headword_original": "kang",
+ "headword_verified": "kang",
+ "search_form": "kang",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 184, baris 11; unit 181-190; kutipan mentah: kang v bercekcok, berbantah-           prawira -> pawira Visual check PDF halaman 184: lema \"kang\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "کاڠ",
+ "halaman": {
+  "mulai": 184.0,
+  "selesai": 184.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kang v bercekcok, berbantah-           prawira -> pawira",
+   "confidence": "low"
+  }
+ ]
+}

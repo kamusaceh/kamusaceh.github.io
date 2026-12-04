@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B217-0012",
+ "berkas": "t/teuka.json",
+ "volume_id": "J2",
+ "section_id": "B217",
+ "headword_original": "teuka",
+ "headword_verified": "teuka",
+ "search_form": "teuka",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 404, baris 25; unit 401-410; kutipan mentah: teuka v datang, tiba, muncul, timbul; Visual check PDF halaman 404: lema \"teuka\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تيوکا",
+ "halaman": {
+  "mulai": 404.0,
+  "selesai": 404.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "teuka v datang, tiba, muncul, timbul;",
+   "confidence": "low"
+  }
+ ]
+}

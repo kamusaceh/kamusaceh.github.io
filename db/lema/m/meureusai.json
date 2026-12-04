@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B181-0025",
+ "berkas": "m/meureusai.json",
+ "volume_id": "J2",
+ "section_id": "B181",
+ "headword_original": "meureusai",
+ "headword_verified": "meureusai",
+ "search_form": "meureusai",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 46, baris 26; unit 41-50; kutipan mentah: meureusai n mursal, rasul yg diutus Visual check PDF halaman 46: lema \"meureusai\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ميوريوساي",
+ "halaman": {
+  "mulai": 46.0,
+  "selesai": 46.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "meureusai n mursal, rasul yg diutus",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B174-0061",
+ "berkas": "k/kukoh.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "kukoh",
+ "headword_verified": "kukoh",
+ "search_form": "kukoh",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 487, baris 36; kutipan mentah: kukoh a kokoh, kuat (ump keadaan        keunulah, Siapakah yg membung- J1 PDF layout verification (layout_exact_or_normalized); source page 487.",
+ "jawi": "کوکوه",
+ "halaman": {
+  "mulai": 487.0,
+  "selesai": 487.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kukoh a kokoh, kuat (ump keadaan        keunulah, Siapakah yg membung-",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

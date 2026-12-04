@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B170-0135",
+ "berkas": "h/heut.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "heut",
+ "headword_verified": "heut",
+ "search_form": "heut",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 312, baris 5; kutipan mentah: heut a terlalu ramping, terlalu kums:       —, mengeluarkan suara bib4iib; J1 PDF layout verification (layout_exact_or_normalized); source page 312.",
+ "jawi": "هيوت",
+ "halaman": {
+  "mulai": 312.0,
+  "selesai": 312.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "heut a terlalu ramping, terlalu kums:       —, mengeluarkan suara bib4iib;",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

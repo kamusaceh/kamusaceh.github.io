@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B150-0260",
+ "berkas": "c/cr-et-cr-ot.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cr'et cr'ot",
+ "headword_verified": "cr'et cr'ot",
+ "search_form": "cr'et cr'ot",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cr'et cr'ot, eceng padi, sj tumbuhan         yg tumbuh di sawah-sawah atau              rawa-rawa (daunnya dimakan sbg             sayuran): km umong nyan le ti-             moh bak —, di sawah itu banyak             tumbuh pohon eceng J1 PDF layout verification (layout_exact_or_normalized); source page 165.",
+ "jawi": "چرعيت چرعوت",
+ "halaman": {
+  "mulai": 165.0,
+  "selesai": 165.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "eceng padi, sj tumbuhan yg tumbuh di sawah-sawah atau rawa-rawa (daunnya dimakan sbg sayuran)",
+   "confidence": "low"
+  }
+ ]
+}

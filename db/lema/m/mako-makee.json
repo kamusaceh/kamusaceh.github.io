@@ -1,0 +1,27 @@
+{
+ "id": "J2-E-B178-0032",
+ "berkas": "m/mako-makee.json",
+ "volume_id": "J2",
+ "section_id": "B178",
+ "headword_original": "mako, makee",
+ "headword_verified": "mako, makee",
+ "search_form": "mako, makee",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 14, baris 35; batch evaluasi 10 halaman; kutipan mentah: mako, makee n kota Macai: sutra - ,   maksiat; gata aneuk teungku, pa- Visual check PDF halaman 14: lema \"mako, makee\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ماکو, ماکيي",
+ "halaman": {
+  "mulai": 14.0,
+  "selesai": 14.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "mako, makee n kota Macai: sutra - ,   maksiat; gata aneuk teungku, pa-",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

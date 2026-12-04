@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B174-0103",
+ "berkas": "k/kuthang-keuteungga.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "kuthang, keuteungga",
+ "headword_verified": "kuthang, keuteungga",
+ "search_form": "kuthang, keuteungga",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 500, baris 22; kutipan mentah: kuthang, keuteungga zz sj pohon be-          kutob zz kutub, keramat tertinggi dl J1 PDF layout verification (layout_exact_or_normalized); source page 500.",
+ "jawi": "کوتاڠ, کيوتيوڠگا",
+ "halaman": {
+  "mulai": 500.0,
+  "selesai": 500.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kuthang, keuteungga zz sj pohon be-          kutob zz kutub, keramat tertinggi dl",
+   "confidence": "low"
+  }
+ ]
+}

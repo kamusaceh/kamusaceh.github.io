@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B179-0038",
+ "berkas": "m/me.json",
+ "volume_id": "J2",
+ "section_id": "B179",
+ "headword_original": "me",
+ "headword_verified": "me",
+ "search_form": "me",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 30, baris 8; unit 21-30; kutipan mentah: me n asam Jawa: boh - papeuen, sj           bersibuk-sibuk; bek tamu - Visual check PDF halaman 30: lema \"me\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "مي",
+ "halaman": {
+  "mulai": 30.0,
+  "selesai": 30.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "me n asam Jawa: boh - papeuen, sj           bersibuk-sibuk; bek tamu -",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B207-0067",
+ "berkas": "s/seumbilang.json",
+ "volume_id": "J2",
+ "section_id": "B207",
+ "headword_original": "seumbilang",
+ "headword_verified": "seumbilang",
+ "search_form": "seumbilang",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 308, baris 30; unit 301-310; kutipan mentah: seumbilang, n seumilang sembilang,          pumeugah      -y gah Visual check PDF halaman 308: lema \"seumbilang\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيومبيلاڠ",
+ "halaman": {
+  "mulai": 308.0,
+  "selesai": 308.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "seumbilang, n seumilang sembilang,          pumeugah      -y gah",
+   "confidence": "low"
+  }
+ ]
+}

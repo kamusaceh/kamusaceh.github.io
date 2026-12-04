@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B179-0028",
+ "berkas": "m/matan.json",
+ "volume_id": "J2",
+ "section_id": "B179",
+ "headword_original": "matan",
+ "headword_verified": "matan",
+ "search_form": "matan",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 27, baris 30; unit 21-30; kutipan mentah: matan n matan, teks: neucuba kheun         mati-matian pd pekerjaan itu? pu Visual check PDF halaman 27: lema \"matan\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ماتان",
+ "halaman": {
+  "mulai": 27.0,
+  "selesai": 27.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "matan n matan, teks: neucuba kheun         mati-matian pd pekerjaan itu? pu",
+   "confidence": "low"
+  }
+ ]
+}

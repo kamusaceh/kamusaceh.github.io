@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B182-0029",
+ "berkas": "m/mom.json",
+ "volume_id": "J2",
+ "section_id": "B182",
+ "headword_original": "mom",
+ "headword_verified": "mom",
+ "search_form": "mom",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 56, baris 8; unit 51-60; kutipan mentah: mom n buah dada wanita atau bina-         yg dalam pd paya tempat ber- Visual check PDF halaman 56: lema \"mom\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "موم",
+ "halaman": {
+  "mulai": 56.0,
+  "selesai": 56.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "mom n buah dada wanita atau bina-         yg dalam pd paya tempat ber-",
+   "confidence": "low"
+  }
+ ]
+}

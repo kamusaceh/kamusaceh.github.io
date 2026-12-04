@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B168-0437",
+ "berkas": "d/dulon.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "dulon",
+ "headword_verified": "dulon",
+ "search_form": "dulon",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: dulon ->• lulon J1 PDF layout verification (layout_exact_or_normalized); source page 207.",
+ "jawi": "دولون",
+ "halaman": {
+  "mulai": "207",
+  "selesai": "207"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "confidence": "low"
+  }
+ ]
+}

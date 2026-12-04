@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B169-0070",
+ "berkas": "g/ganong.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "ganong",
+ "headword_verified": "ganong",
+ "search_form": "ganong",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 239, baris 8; kutipan mentah: ganong zz jin, roh jahat yg menghuni         Anak yg masih kecil belum dapat J1 PDF layout verification (layout_exact_or_normalized); source page 239.",
+ "jawi": "گانوڠ",
+ "halaman": {
+  "mulai": 239.0,
+  "selesai": 239.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ganong zz jin, roh jahat yg menghuni         Anak yg masih kecil belum dapat",
+   "confidence": "low"
+  }
+ ]
+}

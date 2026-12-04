@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B130-0037",
+ "berkas": "b/buron-buren.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "buron, buren",
+ "headword_verified": "buron, buren",
+ "search_form": "buron buren",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: buron, buren v membuak, naik ke atas dng mengeluarkan udara J1 PDF layout verification (layout_exact_or_normalized); source page 132.",
+ "jawi": "بورون, بورين",
+ "halaman": {
+  "mulai": 132.0,
+  "selesai": 132.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "membuak, naik ke atas dng mengeluarkan udara",
+   "confidence": "low"
+  }
+ ]
+}

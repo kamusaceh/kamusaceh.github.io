@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B211-0061",
+ "berkas": "s/sukee.json",
+ "volume_id": "J2",
+ "section_id": "B211",
+ "headword_original": "sukee",
+ "headword_verified": "sukee",
+ "search_form": "sukee",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 350, baris 39; unit 341-350; kutipan mentah: sukee n perempat, perempat bagian,      suko _» cukô Visual check PDF halaman 350: lema \"sukee\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سوکيي",
+ "halaman": {
+  "mulai": 350.0,
+  "selesai": 350.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sukee n perempat, perempat bagian,      suko _» cukô",
+   "confidence": "low"
+  }
+ ]
+}

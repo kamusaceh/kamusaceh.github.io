@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-A-0254",
+ "berkas": "a/angkat.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "angkat",
+ "headword_verified": "angkat",
+ "search_form": "angkat",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 52.",
+ "jawi": "اڠکات",
+ "halaman": {
+  "mulai": "52",
+  "selesai": "52"
+ },
+ "makna": [
+  {
+   "definition_raw": "angkat (digunakan dl gabungan); adoe-, adik angkat; aneuk-, anak angkat; neuhkee idin bak duneuh—, ia meminta izin kpd ayah angkatnya",
+   "confidence": "medium"
+  }
+ ]
+}

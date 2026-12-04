@@ -1,0 +1,17 @@
+{
+ "id": "J1-STG-G-W001",
+ "berkas": "g/geulura-2.json",
+ "volume_id": "J1",
+ "section_id": "G",
+ "headword_original": "geulura",
+ "headword_verified": "geulura",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Lema terbaca pada render visual halaman PDF 251; definisi/segmentasi lengkap dan normalisasi belum final. J1 PDF layout verification (layout_global_match); source page 228.",
+ "jawi": "گيولورا",
+ "halaman": {
+  "mulai": "228",
+  "selesai": "228"
+ }
+}

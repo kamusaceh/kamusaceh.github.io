@@ -1,0 +1,27 @@
+{
+ "id": "J2-E-B178-0048",
+ "berkas": "m/maloeri-malairi.json",
+ "volume_id": "J2",
+ "section_id": "B178",
+ "headword_original": "maloeri, malairi",
+ "headword_verified": "maloeri, malairi",
+ "search_form": "maloeri, malairi",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 17, baris 20; batch evaluasi 10 halaman; kutipan mentah: maloeri, malairi n sj .pohon besar yg mameh a manis, (ki) ramah, menye- Visual check PDF halaman 17: lema \"maloeri, malairi\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "مالويري, مالايري",
+ "halaman": {
+  "mulai": 17.0,
+  "selesai": 17.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "maloeri, malairi n sj .pohon besar yg mameh a manis, (ki) ramah, menye-",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

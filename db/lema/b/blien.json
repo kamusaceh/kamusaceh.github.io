@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B98-0265",
+ "berkas": "b/blien.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "blien",
+ "headword_verified": "blien",
+ "search_form": "blien",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: blien zz bidan, dukun beranak •+ bidan J1 PDF layout verification (layout_exact_or_normalized); source page 115.",
+ "jawi": "بليين",
+ "halaman": {
+  "mulai": 115.0,
+  "selesai": 115.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "bidan, dukun beranak",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B217-0008",
+ "berkas": "t/teugah.json",
+ "volume_id": "J2",
+ "section_id": "B217",
+ "headword_original": "teugah",
+ "headword_verified": "teugah",
+ "search_form": "teugah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 403, baris 8; unit 401-410; kutipan mentah: teugah v menegah, melarang, mence-          sekali atau ketagihan makan spt Visual check PDF halaman 403: lema \"teugah\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تيوگاه",
+ "halaman": {
+  "mulai": 403.0,
+  "selesai": 403.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "teugah v menegah, melarang, mence-          sekali atau ketagihan makan spt",
+   "confidence": "low"
+  }
+ ]
+}

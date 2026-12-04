@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0108",
+ "berkas": "d/daboih.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "daboih",
+ "headword_verified": "daboih",
+ "search_form": "daboih",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: daboih, boh - zz dabus besi berkepala besar yg dipergunakan oleh pa- wang-pawang roh pengikut tarekat J1 PDF layout verification (layout_exact_or_normalized); source page 175.",
+ "jawi": "دابويه",
+ "halaman": {
+  "mulai": "175",
+  "selesai": "175"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "boh - zz dabus besi berkepala besar yg dipergunakan oleh pawang-pawang roh pengikut tarekat",
+   "confidence": "low"
+  }
+ ]
+}

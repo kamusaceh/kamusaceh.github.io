@@ -1,0 +1,37 @@
+{
+ "id": "J1-E-B-0033",
+ "berkas": "b/baet-1.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "1baét",
+ "headword_verified": "1baét",
+ "search_form": "baet",
+ "homonym_no": "1",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Aksen akut pada é dan homonim 1 terkonfirmasi. J1 PDF layout verification (manual_layout_review); source page 70.",
+ "jawi": "1بايت",
+ "halaman": {
+  "mulai": "70",
+  "selesai": "70"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "setia",
+   "confidence": "high",
+   "contoh": [
+    {
+     "example_id": "J1-EX-B-0059",
+     "example_raw": "si nyan — that keu geutannyoe",
+     "translation_raw": "orang itu sangat setia kpd kita",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    }
+   ]
+  }
+ ]
+}

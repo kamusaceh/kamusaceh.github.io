@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B169-0138",
+ "berkas": "g/geuratan-1.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "geuratan",
+ "headword_verified": "geuratan",
+ "search_form": "geuratan",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 256, baris 13; kutipan mentah: geuratan n sj balok pd rumah Aceh.          entak sesuatu ke atas dan keba- J1 PDF layout verification (layout_exact_or_normalized); source page 256.",
+ "jawi": "گيوراتان",
+ "halaman": {
+  "mulai": 256.0,
+  "selesai": 256.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "geuratan n sj balok pd rumah Aceh.          entak sesuatu ke atas dan keba-",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B185-0006",
+ "berkas": "n/ngirap.json",
+ "volume_id": "J2",
+ "section_id": "B185",
+ "headword_original": "ngirap",
+ "headword_verified": "ngirap",
+ "search_form": "ngirap",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 82, baris 10; unit 81-90; kutipan mentah: ngirap v mengirap, memukul: layeue Visual check PDF halaman 82: lema \"ngirap\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڠيراڤ",
+ "halaman": {
+  "mulai": 82.0,
+  "selesai": 82.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ngirap v mengirap, memukul: layeue",
+   "confidence": "low"
+  }
+ ]
+}

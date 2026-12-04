@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B210-0029",
+ "berkas": "s/siruncien.json",
+ "volume_id": "J2",
+ "section_id": "B210",
+ "headword_original": "siruncien",
+ "headword_verified": "siruncien",
+ "search_form": "siruncien",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 335, baris 33; unit 331-340; kutipan mentah: siruncien, n siruncieng, t(eu) run-        sisikat; n pisang sisikat, pisang sikat Visual check PDF halaman 335: lema \"siruncien\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيرونچيين",
+ "halaman": {
+  "mulai": 335.0,
+  "selesai": 335.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "siruncien, n siruncieng, t(eu) run-        sisikat; n pisang sisikat, pisang sikat",
+   "confidence": "low"
+  }
+ ]
+}

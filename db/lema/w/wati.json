@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B228-0002",
+ "berkas": "w/wati.json",
+ "volume_id": "J2",
+ "section_id": "B228",
+ "headword_original": "wati",
+ "headword_verified": "wati",
+ "search_form": "wati",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 511, baris 27; unit 511-520; kutipan mentah: wati n persetubuhan, melakukan            membanar petasan. mu — (-) Visual check PDF halaman 511: lema \"wati\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "واتي",
+ "halaman": {
+  "mulai": 511.0,
+  "selesai": 511.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "wati n persetubuhan, melakukan            membanar petasan. mu — (-)",
+   "confidence": "low"
+  }
+ ]
+}

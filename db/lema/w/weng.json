@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B228-0008",
+ "berkas": "w/weng.json",
+ "volume_id": "J2",
+ "section_id": "B228",
+ "headword_original": "weng",
+ "headword_verified": "weng",
+ "search_form": "weng",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 512, baris 21; unit 511-520; kutipan mentah: weng v menggiling (ump tebu), me-       — lagee iku asee, berkipas-kipas Visual check PDF halaman 512: lema \"weng\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ويڠ",
+ "halaman": {
+  "mulai": 512.0,
+  "selesai": 512.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "weng v menggiling (ump tebu), me-       — lagee iku asee, berkipas-kipas",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "J2-E-B178-0038",
+ "berkas": "m/malaikat.json",
+ "volume_id": "J2",
+ "section_id": "B178",
+ "headword_original": "malaikat",
+ "headword_verified": "malaikat",
+ "search_form": "malaikat",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 15, baris 27; batch evaluasi 10 halaman; kutipan mentah: malaikat n malaekat, roh orang yg te-        sikhan, top ulee leumah badan, Visual check PDF halaman 15: lema \"malaikat\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "مالايکات",
+ "halaman": {
+  "mulai": 15.0,
+  "selesai": 15.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "malaikat n malaekat, roh orang yg te-        sikhan, top ulee leumah badan,",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B-0236",
+ "berkas": "b/bhu-1.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bhu",
+ "headword_verified": "bhu",
+ "search_form": "bhu",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Candidate otomatis dari raw OCR; belum dipisahkan sempurna dari kolom; perlu visual check; tidak final. Pos `zz` dipindahkan dari jenis kata: hanya OCR mentah, bukan label POS; perlu verifikasi visual. Pos `zz` dipindahkan dari jenis kata: hanya OCR mentah, bukan label POS; perlu verifikasi visual. J1 PDF layout verification (layout_exact_or_normalized); source page 103.",
+ "jawi": "بهو",
+ "halaman": {
+  "mulai": "103",
+  "selesai": "103"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "bhu zz tiruan bunyi sayap kawanan         biaya n biaya, pengeluaran, pem-",
+   "definition_verified": "bhu zz tiruan bunyi sayap kawanan         biaya n biaya, pengeluaran, pem-",
+   "confidence": "low"
+  }
+ ]
+}

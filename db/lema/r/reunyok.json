@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B201-0019",
+ "berkas": "r/reunyok.json",
+ "volume_id": "J2",
+ "section_id": "B201",
+ "headword_original": "reunyok",
+ "headword_verified": "reunyok",
+ "search_form": "reunyok",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 245, baris 30; unit 241-250; kutipan mentah: reunyok v mengangkat kemudian               bersusah payah utk saya. peu-, Visual check PDF halaman 245: lema \"reunyok\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ريوڽوک",
+ "halaman": {
+  "mulai": 245.0,
+  "selesai": 245.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "reunyok v mengangkat kemudian               bersusah payah utk saya. peu-,",
+   "confidence": "low"
+  }
+ ]
+}

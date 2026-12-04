@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B173-0150",
+ "berkas": "k/khoh-2.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "khoh",
+ "headword_verified": "khoh",
+ "search_form": "khoh",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 457, baris 38; kutipan mentah: khoh a gempar, gaduh, gegar, hi-               rong ke sana ke mari, tidak ten- J1 PDF layout verification (layout_exact_or_normalized); source page 457.",
+ "jawi": "خوه",
+ "halaman": {
+  "mulai": 457.0,
+  "selesai": 457.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "khoh a gempar, gaduh, gegar, hi-               rong ke sana ke mari, tidak ten-",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

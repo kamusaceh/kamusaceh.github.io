@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B169-0126",
+ "berkas": "g/geumpa-1.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "geumpa",
+ "headword_verified": "geumpa",
+ "search_form": "geumpa",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 252, baris 18; kutipan mentah: geumpa zz gempa, gempar, gaduh: J1 PDF layout verification (layout_exact_or_normalized); source page 252.",
+ "jawi": "گيومڤا",
+ "halaman": {
+  "mulai": 252.0,
+  "selesai": 252.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "geumpa zz gempa, gempar, gaduh:",
+   "confidence": "low"
+  }
+ ]
+}

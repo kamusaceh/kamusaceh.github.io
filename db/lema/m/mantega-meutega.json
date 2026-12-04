@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B179-0008",
+ "berkas": "m/mantega-meutega.json",
+ "volume_id": "J2",
+ "section_id": "B179",
+ "headword_original": "mantega, meutega",
+ "headword_verified": "mantega, meutega",
+ "search_form": "mantega, meutega",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 22, baris 14; unit 21-30; kutipan mentah: mantega, meutega n mentega Visual check PDF halaman 22: lema \"mantega, meutega\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "مانتيگا, ميوتيگا",
+ "halaman": {
+  "mulai": 22.0,
+  "selesai": 22.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "mantega, meutega n mentega",
+   "confidence": "low"
+  }
+ ]
+}

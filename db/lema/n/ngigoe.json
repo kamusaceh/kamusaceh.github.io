@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B185-0012",
+ "berkas": "n/ngigoe.json",
+ "volume_id": "J2",
+ "section_id": "B185",
+ "headword_original": "ngigoe",
+ "headword_verified": "ngigoe",
+ "search_form": "ngigoe",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 82, baris 35; unit 81-90; kutipan mentah: ngigoe v mengigal, menari, berlagak        nenggelamkan        -» apôih Visual check PDF halaman 82: lema \"ngigoe\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڠيگوي",
+ "halaman": {
+  "mulai": 82.0,
+  "selesai": 82.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ngigoe v mengigal, menari, berlagak        nenggelamkan        -» apôih",
+   "confidence": "low"
+  }
+ ]
+}

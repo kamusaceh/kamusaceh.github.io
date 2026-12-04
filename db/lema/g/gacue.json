@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B169-0036",
+ "berkas": "g/gacue.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "gacue",
+ "headword_verified": "gacue",
+ "search_form": "gacue",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 228, baris 21; kutipan mentah: gacue v membuat, melakukan sesuatu J1 PDF layout verification (layout_exact_or_normalized); source page 228.",
+ "jawi": "گاچوي",
+ "halaman": {
+  "mulai": 228.0,
+  "selesai": 228.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "gacue v membuat, melakukan sesuatu",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

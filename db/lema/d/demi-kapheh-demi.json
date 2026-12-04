@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0252",
+ "berkas": "d/demi-kapheh-demi.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "demi, kapheh demi",
+ "headword_verified": "demi, kapheh demi",
+ "search_form": "demi, kapheh demi",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: demi, kapheh demi zz kafir zimmi yi para pemilik kitab yg tunduk kpd dan dihndungi oleh pemerintahan Islam, tetapi diharuskan memenuhi ketentuanketentuan tertentu POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 187.",
+ "jawi": "ديمي, کافيه ديمي",
+ "halaman": {
+  "mulai": "187",
+  "selesai": "187"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kafir zimmi yi para pemilik kitab yg tunduk kpd dan dihndungi oleh pemerintahan Islam, tetapi diharuskan memenuhi ketentuanketentuan tertentu",
+   "confidence": "low"
+  }
+ ]
+}

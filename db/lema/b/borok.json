@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B118-0020",
+ "berkas": "b/borok.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "borok",
+ "headword_verified": "borok",
+ "search_form": "borok",
+ "part_of_speech": "Bid n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; Evidence: borok Bid n jaminan, tanggungan J1 PDF layout verification (layout_exact_or_normalized); source page 118.",
+ "jawi": "بوروک",
+ "halaman": {
+  "mulai": 118.0,
+  "selesai": 118.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "jaminan, tanggungan: peuduek keu - , membuat sbg jaminan",
+   "confidence": "medium"
+  }
+ ]
+}

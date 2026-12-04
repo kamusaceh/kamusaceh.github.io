@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B130-0178",
+ "berkas": "c/cantoi.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cantoi",
+ "headword_verified": "cantoi",
+ "search_form": "cantoi",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; Evidence: cantoi -*- canteuen J1 PDF layout verification (layout_exact_or_normalized); source page 141.",
+ "jawi": "چانتوي",
+ "halaman": {
+  "mulai": 141.0,
+  "selesai": 141.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "confidence": "medium"
+  }
+ ]
+}

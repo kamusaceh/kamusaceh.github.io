@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B205-0051",
+ "berkas": "s/sanan.json",
+ "volume_id": "J2",
+ "section_id": "B205",
+ "headword_original": "'sanan",
+ "headword_verified": "'sanan",
+ "search_form": "'sanan",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 288, baris 5; unit 281-290; kutipan mentah: 'sanan n senama: bak si -, 6n si -, sandrông a kemasukkan, tertumbuk, Visual check PDF halaman 288: lema \"'sanan\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "عسانان",
+ "halaman": {
+  "mulai": 288.0,
+  "selesai": 288.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "'sanan n senama: bak si -, 6n si -, sandrông a kemasukkan, tertumbuk,",
+   "confidence": "low"
+  }
+ ]
+}

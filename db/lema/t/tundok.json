@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B222-0030",
+ "berkas": "t/tundok.json",
+ "volume_id": "J2",
+ "section_id": "B222",
+ "headword_original": "tundok",
+ "headword_verified": "tundok",
+ "search_form": "tundok",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 460, baris 18; unit 451-460; kutipan mentah: tundok v menundukkan (ump kepa-             pukang: — — mata ho laen, (ia Visual check PDF halaman 460: lema \"tundok\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "توندوک",
+ "halaman": {
+  "mulai": 460.0,
+  "selesai": 460.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tundok v menundukkan (ump kepa-             pukang: — — mata ho laen, (ia",
+   "confidence": "low"
+  }
+ ]
+}

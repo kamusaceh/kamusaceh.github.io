@@ -1,0 +1,35 @@
+{
+ "id": "J1-E-B-0090",
+ "berkas": "b/balam.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "balam",
+ "headword_verified": "balam",
+ "search_form": "balam",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Rujukan silang; bentuk sumber dipertahankan. J1 PDF layout verification (layout_exact_or_normalized); source page 75.",
+ "jawi": "بالام",
+ "halaman": {
+  "mulai": "75",
+  "selesai": "75"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "bak balam, sj pohon yg mengeluarkan getah perca → rambong",
+   "definition_verified": "bak balam, sj pohon yg mengeluarkan getah perca → rambong",
+   "confidence": "high"
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-B15-003",
+   "target_text": "rambong",
+   "relation": "see",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan tercetak; target belum dicocokkan."
+  }
+ ]
+}

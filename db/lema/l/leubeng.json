@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B175-0065",
+ "berkas": "l/leubeng.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "leubeng",
+ "headword_verified": "leubeng",
+ "search_form": "leubeng",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 540, baris 5; kutipan mentah: leubeng n sj kutu kecil, berwarna        leubie a hambar, tawar, tidak apa- J1 PDF layout verification (layout_exact_or_normalized); source page 540.",
+ "jawi": "ليوبيڠ",
+ "halaman": {
+  "mulai": 540.0,
+  "selesai": 540.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "leubeng n sj kutu kecil, berwarna        leubie a hambar, tawar, tidak apa-",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

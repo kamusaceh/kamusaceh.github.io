@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B130-0056",
+ "berkas": "b/but-ong.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "but'ong",
+ "headword_verified": "but'ong",
+ "search_form": "but'ong",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: but'ong n ghyang -, sj layangan dng sayap yg agak bulat J1 PDF layout verification (layout_exact_or_normalized); source page 132.",
+ "jawi": "بوتعوڠ",
+ "halaman": {
+  "mulai": 132.0,
+  "selesai": 132.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "ghyang -, sj layangan dng sayap yg agak bulat",
+   "confidence": "low"
+  }
+ ]
+}

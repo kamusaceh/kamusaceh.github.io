@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B221-0020",
+ "berkas": "t/tuba.json",
+ "volume_id": "J2",
+ "section_id": "B221",
+ "headword_original": "tuba",
+ "headword_verified": "tuba",
+ "search_form": "tuba",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 449, baris 19; unit 441-450; kutipan mentah: tuba n Toba, nama danau di negeri        -, tali pengikat bahagian bawah Visual check PDF halaman 449: lema \"tuba\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "توبا",
+ "halaman": {
+  "mulai": 449.0,
+  "selesai": 449.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tuba n Toba, nama danau di negeri        -, tali pengikat bahagian bawah",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B201-0028",
+ "berkas": "r/reuya-ria.json",
+ "volume_id": "J2",
+ "section_id": "B201",
+ "headword_original": "reuya, ria",
+ "headword_verified": "reuya, ria",
+ "search_form": "reuya, ria",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 248, baris 13; unit 241-250; kutipan mentah: reuya, ria a menampakkan kesalah-           pantai; gigoe -, pinggiran gelom- Visual check PDF halaman 248: lema \"reuya, ria\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ريويا, ريا",
+ "halaman": {
+  "mulai": 248.0,
+  "selesai": 248.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "reuya, ria a menampakkan kesalah-           pantai; gigoe -, pinggiran gelom-",
+   "confidence": "low"
+  }
+ ]
+}

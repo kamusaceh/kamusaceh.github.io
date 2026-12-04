@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-A-0365",
+ "berkas": "a/asi.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "asi",
+ "headword_verified": "asi",
+ "search_form": "asi",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 61.",
+ "jawi": "اسي",
+ "halaman": {
+  "mulai": "61",
+  "selesai": "61"
+ },
+ "makna": [
+  {
+   "definition_raw": "asi, sah, benar, siap, selesai, sudah, menerima, menyertai: ka asi, sudah siap; tato lon hana asi, kekalahan saya tidak sah. lon hana asi km kawan nyan, saya tdk dibenarkan di kelompok itu; meu-, menyatakan asi; jeunoe jeuet ta-meu-. sabab taron ka tabbh, sekarang kita sudah boleh bersikap utk memulai sebab taruhan sudah kita berikan; peu- bek ka peu- jih bak meuneu'en nyan! jangan engkau menyertai dia dl permainan itu",
+   "confidence": "medium"
+  }
+ ]
+}

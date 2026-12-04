@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B150-0083",
+ "berkas": "c/ceureumat.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "ceureumat",
+ "headword_verified": "ceureumat",
+ "search_form": "ceureumat",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: ceureumat a cermat, seksama, tehti, J1 PDF layout verification (layout_exact_or_normalized); source page 154.",
+ "jawi": "چيوريومات",
+ "halaman": {
+  "mulai": 154.0,
+  "selesai": 154.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "cermat, seksama, tehti, hemat, penuh perhatian thd hai yg sekecihkecilnya: himat - pangkal kaya, hemat dan cermat pangkal kaya (pb): - that buetji, Ia bekerja cermat sekah",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B203-0024",
+ "berkas": "r/rukyah.json",
+ "volume_id": "J2",
+ "section_id": "B203",
+ "headword_original": "rukyah",
+ "headword_verified": "rukyah",
+ "search_form": "rukyah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 267, baris 38; unit 261-270; kutipan mentah: rukyah n rukyat, hal melihat bulan        ngacaukan   (tt pidato), membatal- Visual check PDF halaman 267: lema \"rukyah\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "روکياه",
+ "halaman": {
+  "mulai": 267.0,
+  "selesai": 267.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "rukyah n rukyat, hal melihat bulan        ngacaukan   (tt pidato), membatal-",
+   "confidence": "low"
+  }
+ ]
+}

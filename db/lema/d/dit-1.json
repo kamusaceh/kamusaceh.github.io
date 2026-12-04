@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0344",
+ "berkas": "d/dit-1.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "dit",
+ "headword_verified": "dit",
+ "search_form": "dit",
+ "part_of_speech": "p",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: dit p sebutan utk suatu jumlah yg dianggap pantang: - that gaji lon, gaji saya sedikit sekah J1 PDF layout verification (layout_exact_or_normalized); source page 195.",
+ "jawi": "ديت",
+ "halaman": {
+  "mulai": "195",
+  "selesai": "195"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sebutan utk suatu jumlah yg dianggap pantang",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B130-0020",
+ "berkas": "b/bunot.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bunot",
+ "headword_verified": "bunot",
+ "search_form": "bunot",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bunot, beunot zz bak —, bunut, pe- naga, sj pohon yg kayunya di- pergunakan utk perahu J1 PDF layout verification (layout_exact_or_normalized); source page 131.",
+ "jawi": "بونوت",
+ "halaman": {
+  "mulai": 131.0,
+  "selesai": 131.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "beunot zz bak —, bunut, penaga, sj pohon yg kayunya dipergunakan utk perahu: — mewjanggot, sj pohon bunut yg berakar udara, ttp tidak sampai ke tanah",
+   "confidence": "low"
+  }
+ ]
+}

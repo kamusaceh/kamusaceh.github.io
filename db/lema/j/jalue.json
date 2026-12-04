@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B171-0083",
+ "berkas": "j/jalue.json",
+ "volume_id": "J1",
+ "section_id": "B171",
+ "headword_original": "jalue",
+ "headword_verified": "jalue",
+ "search_form": "jalue",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 347, baris 33; kutipan mentah: jalue n sj ikan laut berbentuk kecil         Badru'l-munir yg memerintah di J1 PDF layout verification (layout_exact_or_normalized); source page 347.",
+ "jawi": "جالوي",
+ "halaman": {
+  "mulai": 347.0,
+  "selesai": 347.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "jalue n sj ikan laut berbentuk kecil         Badru'l-munir yg memerintah di",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

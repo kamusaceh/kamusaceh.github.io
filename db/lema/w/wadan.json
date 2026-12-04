@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B227-0004",
+ "berkas": "w/wadan.json",
+ "volume_id": "J2",
+ "section_id": "B227",
+ "headword_original": "wadan",
+ "headword_verified": "wadan",
+ "search_form": "wadan",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 504, baris 27; unit 501-510; kutipan mentah: wadan n timbangan, kesamaan tim-         bek  ta       gob, Janganlah Anda Visual check PDF halaman 504: lema \"wadan\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "وادان",
+ "halaman": {
+  "mulai": 504.0,
+  "selesai": 504.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "wadan n timbangan, kesamaan tim-         bek  ta       gob, Janganlah Anda",
+   "confidence": "low"
+  }
+ ]
+}

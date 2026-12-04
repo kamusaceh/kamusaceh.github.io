@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B196-0030",
+ "berkas": "p/punggong.json",
+ "volume_id": "J2",
+ "section_id": "B196",
+ "headword_original": "punggong",
+ "headword_verified": "punggong",
+ "search_form": "punggong",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 197, baris 37; unit 191-200; kutipan mentah: punggong n pantat, bagian paling            kpd wanita itu! pu-, membuat Visual check PDF halaman 197: lema \"punggong\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤوڠگوڠ",
+ "halaman": {
+  "mulai": 197.0,
+  "selesai": 197.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "punggong n pantat, bagian paling            kpd wanita itu! pu-, membuat",
+   "confidence": "low"
+  }
+ ]
+}

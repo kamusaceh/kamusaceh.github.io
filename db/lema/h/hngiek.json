@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B175-0187",
+ "berkas": "h/hngiek.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "hngiek",
+ "headword_verified": "hngiek",
+ "search_form": "hngiek",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 569, baris 39; kutipan mentah: hngiek v menggelengkan sesuatu, J1 PDF layout verification (layout_exact_or_normalized); source page 569.",
+ "jawi": "هڠييک",
+ "halaman": {
+  "mulai": 569.0,
+  "selesai": 569.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "hngiek v menggelengkan sesuatu,",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

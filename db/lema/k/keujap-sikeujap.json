@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B173-0003",
+ "berkas": "k/keujap-sikeujap.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "keujap, sikeujap",
+ "headword_verified": "keujap, sikeujap",
+ "search_form": "keujap, sikeujap",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 421, baris 33; kutipan mentah: keujap, sikeujap a sekejap, sebentar,        (juga) gelar moyang uleebalang II J1 PDF layout verification (layout_exact_or_normalized); source page 421.",
+ "jawi": "کيوجاڤ, سيکيوجاڤ",
+ "halaman": {
+  "mulai": 421.0,
+  "selesai": 421.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "keujap, sikeujap a sekejap, sebentar,        (juga) gelar moyang uleebalang II",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

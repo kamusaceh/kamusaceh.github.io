@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B228-0003",
+ "berkas": "w/wawoe.json",
+ "volume_id": "J2",
+ "section_id": "B228",
+ "headword_original": "wawoe",
+ "headword_verified": "wawoe",
+ "search_form": "wawoe",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 511, baris 30; unit 511-520; kutipan mentah: wawoe -> wahwoe Visual check PDF halaman 511: lema \"wawoe\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "واووي",
+ "halaman": {
+  "mulai": 511.0,
+  "selesai": 511.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "wawoe -> wahwoe",
+   "confidence": "low"
+  }
+ ]
+}

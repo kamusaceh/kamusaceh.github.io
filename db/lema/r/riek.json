@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B202-0002",
+ "berkas": "r/riek.json",
+ "volume_id": "J2",
+ "section_id": "B202",
+ "headword_original": "riek",
+ "headword_verified": "riek",
+ "search_form": "riek",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 251, baris 8; unit 251-260; kutipan mentah: riek a masak dan kering sekali, me-             - meukab); peu-, menyusun se- Visual check PDF halaman 251: lema \"riek\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "رييک",
+ "halaman": {
+  "mulai": 251.0,
+  "selesai": 251.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "riek a masak dan kering sekali, me-             - meukab); peu-, menyusun se-",
+   "confidence": "low"
+  }
+ ]
+}

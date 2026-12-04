@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B187-0025",
+ "berkas": "p/paksina.json",
+ "volume_id": "J2",
+ "section_id": "B187",
+ "headword_original": "paksina",
+ "headword_verified": "paksina",
+ "search_form": "paksina",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 108, baris 42; unit 101-110; kutipan mentah: paksina n paksina, Utara, sebelah        palang-paleng, balang-baleng n peluru Visual check PDF halaman 108: lema \"paksina\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤاکسينا",
+ "halaman": {
+  "mulai": 108.0,
+  "selesai": 108.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "paksina n paksina, Utara, sebelah        palang-paleng, balang-baleng n peluru",
+   "confidence": "low"
+  }
+ ]
+}

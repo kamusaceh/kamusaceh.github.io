@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B150-0278",
+ "berkas": "c/cr-ingkacr-ang-cr-ing4tacr-ing-cr-ang.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cr'ingkacr'ang, cr'ing4tacr'ing-cr'ang",
+ "headword_verified": "cr'ingkacr'ang, cr'ing4tacr'ing-cr'ang",
+ "search_form": "cr'ingkacr'ang cr'ing4tacr'ing-cr'ang",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cr'ingkacr'ang, cr'ing4tacr'ing-cr'ang n berkali-kali bunyi cr'ing dan cr'ing, tiruan bunyi dering: meusu geunta ~ , bunyi genta terdengar berdering; mew ~ , memperdengarkan bunyi cr'ing-kacr'ang; •*• cr'ang-cr'ing J1 PDF layout verification (layout_exact_or_normalized); source page 166.",
+ "jawi": "چرعيڠکاچرعاڠ, چرعيڠ4تاچرعيڠ-چرعاڠ",
+ "halaman": {
+  "mulai": 166.0,
+  "selesai": 166.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "berkali-kali bunyi cr'ing dan cr'ing, tiruan bunyi dering: meusu geunta ~ , bunyi genta terdengar berdering; mew ~ , memperdengarkan bunyi cr'ing-kacr'ang",
+   "confidence": "low"
+  }
+ ]
+}

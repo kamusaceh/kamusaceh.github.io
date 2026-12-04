@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B169-0150",
+ "berkas": "g/geureuntang.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "geureuntang",
+ "headword_verified": "geureuntang",
+ "search_form": "geureuntang",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 258, baris 40; kutipan mentah: geureuntang zz kertang, tempat yg geurudoe, gurudoe.grudoe zz gurdi, sj J1 PDF layout verification (layout_exact_or_normalized); source page 258.",
+ "jawi": "گيوريونتاڠ",
+ "halaman": {
+  "mulai": 258.0,
+  "selesai": 258.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "geureuntang zz kertang, tempat yg geurudoe, gurudoe.grudoe zz gurdi, sj",
+   "confidence": "low"
+  }
+ ]
+}

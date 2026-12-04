@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B211-0031",
+ "berkas": "s/su-adah.json",
+ "volume_id": "J2",
+ "section_id": "B211",
+ "headword_original": "su'adah",
+ "headword_verified": "su'adah",
+ "search_form": "su'adah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 346, baris 21; unit 341-350; kutipan mentah: su'adah n sa'adah, sa'adat, bahagian:       meu - mantong muda, Semua Visual check PDF halaman 346: lema \"su'adah\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سوعاداه",
+ "halaman": {
+  "mulai": 346.0,
+  "selesai": 346.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "su'adah n sa'adah, sa'adat, bahagian:       meu - mantong muda, Semua",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B225-0009",
+ "berkas": "u/umbak.json",
+ "volume_id": "J2",
+ "section_id": "B225",
+ "headword_original": "umbak",
+ "headword_verified": "umbak",
+ "search_form": "umbak",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 484, baris 35; unit 481-490; kutipan mentah: umbak n ombak: meu - (-), ber- umom, umum (jarang) a umum, Visual check PDF halaman 484: lema \"umbak\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ومباک",
+ "halaman": {
+  "mulai": 484.0,
+  "selesai": 484.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "umbak n ombak: meu - (-), ber- umom, umum (jarang) a umum,",
+   "confidence": "low"
+  }
+ ]
+}

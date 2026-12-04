@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B214-0027",
+ "berkas": "t/tanden.json",
+ "volume_id": "J2",
+ "section_id": "B214",
+ "headword_original": "tanden",
+ "headword_verified": "tanden",
+ "search_form": "tanden",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 380, baris 15; unit 371-380; kutipan mentah: tanden n pemisahan sesuatu yg                tuh sesamanya), memperdengar- Visual check PDF halaman 380: lema \"tanden\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تاندين",
+ "halaman": {
+  "mulai": 380.0,
+  "selesai": 380.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tanden n pemisahan sesuatu yg                tuh sesamanya), memperdengar-",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-A-0317",
+ "berkas": "a/ara-iri-2.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "ara-iri",
+ "headword_verified": "ara-iri",
+ "search_form": "ara-iri",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Hyphenated reading is retained as printed. J1 PDF layout verification (layout_exact_or_normalized); source page 56.",
+ "jawi": "ارا-يري",
+ "halaman": {
+  "mulai": "56",
+  "selesai": "56"
+ },
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P056-010",
+   "target_text": "reusam",
+   "relation": "redirect",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 56; target belum dicocokkan."
+  }
+ ]
+}

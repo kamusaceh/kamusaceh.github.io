@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B173-0019",
+ "berkas": "k/keulakuan.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "keulakuan",
+ "headword_verified": "keulakuan",
+ "search_form": "keulakuan",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 423, baris 34; kutipan mentah: keulakuan zz kelakuan, tingkah laku.          orang membuat periuk belanga J1 PDF layout verification (layout_exact_or_normalized); source page 423.",
+ "jawi": "کيولاکوان",
+ "halaman": {
+  "mulai": 423.0,
+  "selesai": 423.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "keulakuan zz kelakuan, tingkah laku.          orang membuat periuk belanga",
+   "confidence": "low"
+  }
+ ]
+}

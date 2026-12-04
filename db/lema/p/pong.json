@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B173-0092",
+ "berkas": "p/pong.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "pong",
+ "headword_verified": "pong",
+ "search_form": "pong",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 444, baris 2; kutipan mentah: pong n buah kelapa tua yg jatuh     khay kheue J1 PDF layout verification (layout_exact_or_normalized); source page 444.",
+ "jawi": "ڤوڠ",
+ "halaman": {
+  "mulai": 444.0,
+  "selesai": 444.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pong n buah kelapa tua yg jatuh     khay kheue",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

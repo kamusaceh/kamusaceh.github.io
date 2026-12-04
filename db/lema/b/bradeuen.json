@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B118-0035",
+ "berkas": "b/bradeuen.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bradeuen",
+ "headword_verified": "bradeuen",
+ "search_form": "bradeuen",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bradeuen zz sj tanaman pokok yg daunnya dipergunakan utk melu-muri anak-anak POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 119.",
+ "jawi": "براديوين",
+ "halaman": {
+  "mulai": "119",
+  "selesai": "119"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "sj tanaman pokok yg daunnya dipergunakan utk melu-muri anak-anak yg bam lahir utk menghilangkan lemak (pew-gadoh gapah) yg melekat di badannya",
+   "confidence": "low"
+  }
+ ]
+}

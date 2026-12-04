@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B180-0027",
+ "berkas": "m/meukat.json",
+ "volume_id": "J2",
+ "section_id": "B180",
+ "headword_original": "meukat",
+ "headword_verified": "meukat",
+ "search_form": "meukat",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 38, baris 9; unit 31-40; kutipan mentah: meukat v menjual, menjaja, (ki) men-     droe! Kita semua adalah makhluk Visual check PDF halaman 38: lema \"meukat\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ميوکات",
+ "halaman": {
+  "mulai": 38.0,
+  "selesai": 38.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "meukat v menjual, menjaja, (ki) men-     droe! Kita semua adalah makhluk",
+   "confidence": "low"
+  }
+ ]
+}

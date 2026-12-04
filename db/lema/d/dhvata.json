@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0352",
+ "berkas": "d/dhvata.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "dhvata",
+ "headword_verified": "dhvata",
+ "search_form": "dhvata",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: dhvata, burong dhvata zz sj bumng sakti pembawa berita percintaan J1 PDF layout verification (layout_exact_or_normalized); source page 197.",
+ "jawi": "ضۏاتا",
+ "halaman": {
+  "mulai": "197",
+  "selesai": "197"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "burong dhvata zz sj bumng sakti pembawa berita percintaan dsb dl dongeng, nama bumng lain yg berperan sbg pembawa berita spt bayeuen, nuri, seurin-det,cempala",
+   "confidence": "low"
+  }
+ ]
+}

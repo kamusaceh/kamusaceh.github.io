@@ -1,0 +1,35 @@
+{
+ "id": "J1-E-A-0227",
+ "berkas": "a/ancak.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "ancak",
+ "headword_verified": "ancak",
+ "search_form": "ancak",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 48.",
+ "jawi": "انچاک",
+ "halaman": {
+  "mulai": "48",
+  "selesai": "48"
+ },
+ "makna": [
+  {
+   "definition_raw": "para-para segi empat, terbuat dr bambu, tempat menjemur gading, ikan dsb: meu —, mempunyai para-para; meu -, mempunyai banyak para-para; sie geuadee meu —, daging dijemur berpara-para",
+   "confidence": "high",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0108",
+     "example_raw": "sie geuadee meu —",
+     "translation_raw": "daging dijemur berpara-para",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    }
+   ]
+  }
+ ]
+}

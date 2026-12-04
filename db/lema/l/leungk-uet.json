@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B175-0119",
+ "berkas": "l/leungk-uet.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "leungk'uet",
+ "headword_verified": "leungk'uet",
+ "search_form": "leungk'uet",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 550, baris 21; kutipan mentah: leungk'uet zz katul, sisa-sisa beras        teungku, bak git tapeu-, apa J1 PDF layout verification (layout_exact_or_normalized); source page 550.",
+ "jawi": "ليوڠکعويت",
+ "halaman": {
+  "mulai": 550.0,
+  "selesai": 550.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "leungk'uet zz katul, sisa-sisa beras        teungku, bak git tapeu-, apa",
+   "confidence": "low"
+  }
+ ]
+}

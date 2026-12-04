@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B192-0031",
+ "berkas": "p/peureunama-peunama.json",
+ "volume_id": "J2",
+ "section_id": "B192",
+ "headword_original": "peureunama,        peunama",
+ "headword_verified": "peureunama,        peunama",
+ "search_form": "peureunama,        peunama",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 155, baris 26; unit 151-160; kutipan mentah: peureunama,        peunama n purnama, peureusèn n (Bid) persen, hadiah, Visual check PDF halaman 155: lema \"peureunama,        peunama\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤيوريوناما,        ڤيوناما",
+ "halaman": {
+  "mulai": 155.0,
+  "selesai": 155.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "peureunama,        peunama n purnama, peureusèn n (Bid) persen, hadiah,",
+   "confidence": "low"
+  }
+ ]
+}

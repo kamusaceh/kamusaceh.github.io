@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B192-0047",
+ "berkas": "p/peut-euek.json",
+ "volume_id": "J2",
+ "section_id": "B192",
+ "headword_original": "peut'euek",
+ "headword_verified": "peut'euek",
+ "search_form": "peut'euek",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 158, baris 37; unit 151-160; kutipan mentah: peut'euek v tampak sebentar di atas Visual check PDF halaman 158: lema \"peut'euek\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤيوتعيويک",
+ "halaman": {
+  "mulai": 158.0,
+  "selesai": 158.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "peut'euek v tampak sebentar di atas",
+   "confidence": "low"
+  }
+ ]
+}

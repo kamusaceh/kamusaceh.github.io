@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-A-0276",
+ "berkas": "a/ak-ok.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "ak-ok",
+ "headword_verified": "ak-ok",
+ "search_form": "ak-ok",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 53.",
+ "jawi": "اک-وک",
+ "halaman": {
+  "mulai": "53",
+  "selesai": "53"
+ },
+ "makna": [
+  {
+   "definition_raw": "suara orang-orang memang-gji",
+   "confidence": "low"
+  }
+ ]
+}

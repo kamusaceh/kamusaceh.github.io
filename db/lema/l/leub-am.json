@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B175-0062",
+ "berkas": "l/leub-am.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "leub'am",
+ "headword_verified": "leub'am",
+ "search_form": "leub'am",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 539, baris 3; kutipan mentah: leub'am n debam, bunyi benda berat        Ieubeh a lebih, terkemuka, disayangi J1 PDF layout verification (layout_exact_or_normalized); source page 539.",
+ "jawi": "ليوبعام",
+ "halaman": {
+  "mulai": 539.0,
+  "selesai": 539.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "leub'am n debam, bunyi benda berat        Ieubeh a lebih, terkemuka, disayangi",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

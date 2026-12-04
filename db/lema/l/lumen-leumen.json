@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B176-0041",
+ "berkas": "l/lumen-leumen.json",
+ "volume_id": "J1",
+ "section_id": "B176",
+ "headword_original": "lumen, leumen",
+ "headword_verified": "lumen, leumen",
+ "search_form": "lumen, leumen",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 582, baris 19; kutipan mentah: lumen, leumen v (biasanya diganda-             orang    yg  dapat menumpang atau J1 PDF layout verification (layout_exact_or_normalized); source page 582.",
+ "jawi": "لومين, ليومين",
+ "halaman": {
+  "mulai": 582.0,
+  "selesai": 582.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lumen, leumen v (biasanya diganda-             orang    yg  dapat menumpang atau",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

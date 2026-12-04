@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B196-0020",
+ "berkas": "p/pulet.json",
+ "volume_id": "J2",
+ "section_id": "B196",
+ "headword_original": "pulèt",
+ "headword_verified": "pulèt",
+ "search_form": "pulèt",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 195, baris 35; unit 191-200; kutipan mentah: pulèt v membengkokkan, melipat           daun pisang lalu dipanggang; -+ Visual check PDF halaman 195: lema \"pulèt\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤوليت",
+ "halaman": {
+  "mulai": 195.0,
+  "selesai": 195.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pulèt v membengkokkan, melipat           daun pisang lalu dipanggang; -+",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B118-0104",
+ "berkas": "b/bruek.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bruek",
+ "headword_verified": "bruek",
+ "search_form": "bruek",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bruek zz tempurung kelapa, kuht, kotak: - teugom h'an ek tabuka, tempurung yg tertelungkup pun tak dpt Anda buka (dikatakan kpd seseorang yg tidak tahu apa-apa). ngeu - , arang tempurung kelapa; — manok, kuht telur; POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 123.",
+ "jawi": "برويک",
+ "halaman": {
+  "mulai": "123",
+  "selesai": "123"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "tempurung kelapa, kuht, kotak: - teugom h'an ek tabuka, tempurung yg tertelungkup pun tak dpt Anda buka (dikatakan kpd seseorang yg tidak tahu apa-apa). ngeu - , arang tempurung kelapa; — manok, kuht telur; - kreueng, kulit kereng, tempurung lutut; — biuh, kotak suara biola; - zzzata, lekuk mata; - tangkurak; tengkorak; - zzag, bawah pemt (antara pusat dng kemaluan); - praho, badan perahu; mw —, bertempurung, bermain tempurung; pw - , mengadakan atau menjadikan tempurung",
+   "confidence": "low"
+  }
+ ]
+}

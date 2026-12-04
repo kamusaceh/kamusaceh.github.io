@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B174-0129",
+ "berkas": "l/lah-2.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "lah",
+ "headword_verified": "lah",
+ "search_form": "lah",
+ "part_of_speech": "adv",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 509, baris 16; kutipan mentah: lah adv km, utunglah: - droeneu h' lahuri zz sj permadani, ditenun di ko- J1 PDF layout verification (layout_exact_or_normalized); source page 509.",
+ "jawi": "لاه",
+ "halaman": {
+  "mulai": 509.0,
+  "selesai": 509.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lah adv km, utunglah: - droeneu h' lahuri zz sj permadani, ditenun di ko-",
+   "label": "adv",
+   "confidence": "low"
+  }
+ ]
+}

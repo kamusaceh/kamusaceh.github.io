@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B169-0193",
+ "berkas": "g/gleh-jleh.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "gleh, jleh",
+ "headword_verified": "gleh, jleh",
+ "search_form": "gleh, jleh",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 269, baris 5; kutipan mentah: gleh, jleh a bersih, suci: ija -, kain       menangis hamph-hampir lemas. J1 PDF layout verification (layout_exact_or_normalized); source page 269.",
+ "jawi": "گليه, جليه",
+ "halaman": {
+  "mulai": 269.0,
+  "selesai": 269.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "gleh, jleh a bersih, suci: ija -, kain       menangis hamph-hampir lemas.",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

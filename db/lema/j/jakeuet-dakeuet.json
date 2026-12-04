@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B171-0074",
+ "berkas": "j/jakeuet-dakeuet.json",
+ "volume_id": "J1",
+ "section_id": "B171",
+ "headword_original": "jakeuet, dakeuet",
+ "headword_verified": "jakeuet, dakeuet",
+ "search_form": "jakeuet, dakeuet",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 345, baris 14; kutipan mentah: jakeuet, dakeuet zz zakat: - pade,              jeng si -, badan meutrieng bkng, J1 PDF layout verification (layout_exact_or_normalized); source page 345.",
+ "jawi": "جاکيويت, داکيويت",
+ "halaman": {
+  "mulai": 345.0,
+  "selesai": 345.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "jakeuet, dakeuet zz zakat: - pade,              jeng si -, badan meutrieng bkng,",
+   "confidence": "low"
+  }
+ ]
+}

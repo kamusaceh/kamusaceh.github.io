@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B173-0059",
+ "berkas": "k/keureubeh.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "keureubeh",
+ "headword_verified": "keureubeh",
+ "search_form": "keureubeh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 435, baris 24; kutipan mentah: keureubeh zz sj menthnun: boh -           tika mengunyah-ngunyah tulang, J1 PDF layout verification (layout_exact_or_normalized); source page 435.",
+ "jawi": "کيوريوبيه",
+ "halaman": {
+  "mulai": 435.0,
+  "selesai": 435.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "keureubeh zz sj menthnun: boh -           tika mengunyah-ngunyah tulang,",
+   "confidence": "low"
+  }
+ ]
+}

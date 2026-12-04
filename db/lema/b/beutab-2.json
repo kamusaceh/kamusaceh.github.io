@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B98-0070",
+ "berkas": "b/beutab-2.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "beutab",
+ "headword_verified": "beutab",
+ "search_form": "beutab",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: beutab a sangat rajin (dl hai ber- cocok tanam dll) J1 PDF layout verification (layout_exact_or_normalized); source page 101.",
+ "jawi": "بيوتاب",
+ "halaman": {
+  "mulai": 101.0,
+  "selesai": 101.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "sangat rajin (dl hai bercocok tanam dll)",
+   "confidence": "low"
+  }
+ ]
+}

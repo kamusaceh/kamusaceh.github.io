@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B172-0111",
+ "berkas": "z/zar-berkaul.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "zar, berkaul",
+ "headword_verified": "zar, berkaul",
+ "search_form": "zar, berkaul",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 400, baris 6; kutipan mentah: zar, berkaul -> hajat, kawoi         kape y kaphe' J1 PDF layout verification (layout_exact_or_normalized); source page 400.",
+ "jawi": "زار, بيرکاول",
+ "halaman": {
+  "mulai": 400.0,
+  "selesai": 400.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "zar, berkaul -> hajat, kawoi         kape y kaphe'",
+   "confidence": "low"
+  }
+ ]
+}

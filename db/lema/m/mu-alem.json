@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B182-0060",
+ "berkas": "m/mu-alem.json",
+ "volume_id": "J2",
+ "section_id": "B182",
+ "headword_original": "mu'além",
+ "headword_verified": "mu'além",
+ "search_form": "mu'além",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 59, baris 29; unit 51-60; kutipan mentah: mu'além n mualim, guru, pengajar,         syrik Visual check PDF halaman 59: lema \"mu'além\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "موعاليم",
+ "halaman": {
+  "mulai": 59.0,
+  "selesai": 59.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "mu'além n mualim, guru, pengajar,         syrik",
+   "confidence": "low"
+  }
+ ]
+}

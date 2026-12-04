@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B174-0106",
+ "berkas": "k/kutri.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "kutri",
+ "headword_verified": "kutri",
+ "search_form": "kutri",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 501, baris 11; kutipan mentah: kutri zz kuteri, kumng di kapal da-     rang-barang dl jumlah besar ter- J1 PDF layout verification (layout_exact_or_normalized); source page 501.",
+ "jawi": "کوتري",
+ "halaman": {
+  "mulai": 501.0,
+  "selesai": 501.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kutri zz kuteri, kumng di kapal da-     rang-barang dl jumlah besar ter-",
+   "confidence": "low"
+  }
+ ]
+}

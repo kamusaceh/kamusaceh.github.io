@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B223-0033",
+ "berkas": "t/tutuen-tuntuen.json",
+ "volume_id": "J2",
+ "section_id": "B223",
+ "headword_original": "tutuen, tuntuen",
+ "headword_verified": "tutuen, tuntuen",
+ "search_form": "tutuen, tuntuen",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 468, baris 6; unit 461-470; kutipan mentah: tutuen, tuntuen n buah pisang yg ke-          sekali. Ion - Ion ba kitab, Saya Visual check PDF halaman 468: lema \"tutuen, tuntuen\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "توتوين, تونتوين",
+ "halaman": {
+  "mulai": 468.0,
+  "selesai": 468.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tutuen, tuntuen n buah pisang yg ke-          sekali. Ion - Ion ba kitab, Saya",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B207-0025",
+ "berkas": "s/seukat.json",
+ "volume_id": "J2",
+ "section_id": "B207",
+ "headword_original": "seukat",
+ "headword_verified": "seukat",
+ "search_form": "seukat",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 303, baris 27; unit 301-310; kutipan mentah: seukat a tersesat, kurang Hein; wéng     seulaboh     n keguguran: meu -, mem- Visual check PDF halaman 303: lema \"seukat\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيوکات",
+ "halaman": {
+  "mulai": 303.0,
+  "selesai": 303.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "seukat a tersesat, kurang Hein; wéng     seulaboh     n keguguran: meu -, mem-",
+   "confidence": "low"
+  }
+ ]
+}

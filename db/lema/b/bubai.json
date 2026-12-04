@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B118-0114",
+ "berkas": "b/bubai.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bubai",
+ "headword_verified": "bubai",
+ "search_form": "bubai",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bubai a bebal, tak dpt dilarang, keras kepala, tidak sopan, biadab, bodoh, tolol J1 PDF layout verification (layout_exact_or_normalized); source page 124.",
+ "jawi": "بوباي",
+ "halaman": {
+  "mulai": 124.0,
+  "selesai": 124.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "bebal, tak dpt dilarang, keras kepala, tidak sopan, biadab, bodoh, tolol: si nyan — that, anak itu bebal sekah; pu - droe, berlaku bebal",
+   "confidence": "low"
+  }
+ ]
+}

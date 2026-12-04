@@ -1,0 +1,60 @@
+{
+ "id": "J1-E-B-0072",
+ "berkas": "b/bakai.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bakai",
+ "headword_verified": "bakai",
+ "search_form": "bakai",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Printed definition “tampak kasar, tidak sopan, belum berpengalaman, belum pandai”. Four examples; complete entry ends at bottom of PDF74 printed page51 left column. Printed translation “jasar” retained verbatim and logged as open uncertainty pending review. Staging. J1 PDF layout verification (layout_exact_or_normalized); source page 74.",
+ "jawi": "باکاي",
+ "halaman": {
+  "mulai": "74",
+  "selesai": "74"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tampak kasar, tidak sopan, belum berpengalaman, belum pandai",
+   "confidence": "high",
+   "contoh": [
+    {
+     "example_id": "J1-EX-B-0196",
+     "example_raw": "nyoe mantong — that",
+     "translation_raw": "ini masih jasar sekali",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0197",
+     "example_raw": "utôih —",
+     "translation_raw": "tukang yg belum berpengalaman",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0198",
+     "example_raw": "pu —",
+     "translation_raw": "membuat dl bentuk kasar",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0199",
+     "example_raw": "tahu — dilee, dudoe lôn peugle",
+     "translation_raw": "perbuatlah dahulu bentuk kasarnya, nanti akan saya haluskan",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    }
+   ]
+  }
+ ]
+}

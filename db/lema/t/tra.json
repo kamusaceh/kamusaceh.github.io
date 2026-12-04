@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B169-0065",
+ "berkas": "t/tra.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "tra",
+ "headword_verified": "tra",
+ "search_form": "tra",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 238, baris 15; kutipan mentah: tra zz perbandingan dl pertamhan       saya kemari, nanti jatuh ke ba- J1 PDF layout verification (layout_exact_or_normalized); source page 238.",
+ "jawi": "ترا",
+ "halaman": {
+  "mulai": 238.0,
+  "selesai": 238.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tra zz perbandingan dl pertamhan       saya kemari, nanti jatuh ke ba-",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B175-0097",
+ "berkas": "l/leulah.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "leulah",
+ "headword_verified": "leulah",
+ "search_form": "leulah",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 546, baris 3; kutipan mentah: leulah a lelah, penat, capek (hik); -         tampak; buleuen-lon jak u gam- J1 PDF layout verification (layout_exact_or_normalized); source page 546.",
+ "jawi": "ليولاه",
+ "halaman": {
+  "mulai": 546.0,
+  "selesai": 546.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "leulah a lelah, penat, capek (hik); -         tampak; buleuen-lon jak u gam-",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

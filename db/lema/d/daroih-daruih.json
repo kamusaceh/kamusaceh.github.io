@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0203",
+ "berkas": "d/daroih-daruih.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "daroih, daruih",
+ "headword_verified": "daroih, daruih",
+ "search_form": "daroih, daruih",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: daroih, daruih zz dams, pembacaan Qur-an secara berganti-gatian J1 PDF layout verification (layout_exact_or_normalized); source page 184.",
+ "jawi": "دارويه, دارويه",
+ "halaman": {
+  "mulai": "184",
+  "selesai": "184"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "dams, pembacaan Qur-an secara berganti-gatian yg biasanya dilakukan pd bulan puasa setelah sembahyang traweh",
+   "confidence": "low"
+  }
+ ]
+}

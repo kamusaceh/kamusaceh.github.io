@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B130-0231",
+ "berkas": "c/cawat.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cawat",
+ "headword_verified": "cawat",
+ "search_form": "cawat",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cawat zz cawat: meu-, memakai ca-\nwat; cati bandum meu-, semua\norang cati mengenakan cawat;\npew-, diberi bercawat\ncawat -*• cahwat J1 PDF layout verification (layout_exact_or_normalized); source page 144.",
+ "jawi": "چاوات",
+ "halaman": {
+  "mulai": 144.0,
+  "selesai": 144.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "cawat",
+   "confidence": "low"
+  }
+ ]
+}

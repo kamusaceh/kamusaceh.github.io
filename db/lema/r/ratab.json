@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B199-0023",
+ "berkas": "r/ratab.json",
+ "volume_id": "J2",
+ "section_id": "B199",
+ "headword_original": "ratab",
+ "headword_verified": "ratab",
+ "search_form": "ratab",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 228, baris 15; unit 221-230; kutipan mentah: ratab v menyamakan, memotong,           nyong — , Barang siapa melihat Visual check PDF halaman 228: lema \"ratab\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "راتاب",
+ "halaman": {
+  "mulai": 228.0,
+  "selesai": 228.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ratab v menyamakan, memotong,           nyong — , Barang siapa melihat",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B204-0036",
+ "berkas": "s/saga.json",
+ "volume_id": "J2",
+ "section_id": "B204",
+ "headword_original": "saga",
+ "headword_verified": "saga",
+ "search_form": "saga",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 278, baris 17; unit 271-280; kutipan mentah: saga n saga, sj tanaman jalar, bijinya Visual check PDF halaman 278: lema \"saga\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ساگا",
+ "halaman": {
+  "mulai": 278.0,
+  "selesai": 278.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "saga n saga, sj tanaman jalar, bijinya",
+   "confidence": "low"
+  }
+ ]
+}

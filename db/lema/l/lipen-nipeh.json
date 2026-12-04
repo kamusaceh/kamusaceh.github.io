@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B176-0007",
+ "berkas": "l/lipen-nipeh.json",
+ "volume_id": "J1",
+ "section_id": "B176",
+ "headword_original": "lipen, nipeh",
+ "headword_verified": "lipen, nipeh",
+ "search_form": "lipen, nipeh",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 573, baris 19; kutipan mentah: lipen, nipeh a tipis, halus: - bibi, bi-       ta- bak sore, hamparkan yg sama; J1 PDF layout verification (layout_exact_or_normalized); source page 573.",
+ "jawi": "ليڤين, نيڤيه",
+ "halaman": {
+  "mulai": 573.0,
+  "selesai": 573.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lipen, nipeh a tipis, halus: - bibi, bi-       ta- bak sore, hamparkan yg sama;",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

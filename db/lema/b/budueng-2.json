@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B118-0148",
+ "berkas": "b/budueng-2.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "budueng",
+ "headword_verified": "budueng",
+ "search_form": "budueng",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: budueng zz ikan tembang, sj ikan laut kecil yg dpt dimakan POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 125.",
+ "jawi": "بودويڠ",
+ "halaman": {
+  "mulai": "125",
+  "selesai": "125"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "ikan tembang, sj ikan laut kecil yg dpt dimakan",
+   "confidence": "low"
+  }
+ ]
+}

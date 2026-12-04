@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B212-0017",
+ "berkas": "s/sumpai.json",
+ "volume_id": "J2",
+ "section_id": "B212",
+ "headword_original": "sumpai",
+ "headword_verified": "sumpai",
+ "search_form": "sumpai",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 353, baris 35; unit 351-360; kutipan mentah: sumpai v menyumpal, menyumbat:         sunat, n sunah anjuran; — rasul, Visual check PDF halaman 353: lema \"sumpai\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سومڤاي",
+ "halaman": {
+  "mulai": 353.0,
+  "selesai": 353.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sumpai v menyumpal, menyumbat:         sunat, n sunah anjuran; — rasul,",
+   "confidence": "low"
+  }
+ ]
+}

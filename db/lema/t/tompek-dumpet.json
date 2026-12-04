@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B220-0034",
+ "berkas": "t/tompek-dumpet.json",
+ "volume_id": "J2",
+ "section_id": "B220",
+ "headword_original": "tompek, dumpet",
+ "headword_verified": "tompek, dumpet",
+ "search_form": "tompek, dumpet",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 440, baris 35; unit 431-440; kutipan mentah: tompek, dumpet n dompet model Visual check PDF halaman 440: lema \"tompek, dumpet\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تومڤيک, دومڤيت",
+ "halaman": {
+  "mulai": 440.0,
+  "selesai": 440.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tompek, dumpet n dompet model",
+   "confidence": "low"
+  }
+ ]
+}

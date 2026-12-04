@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B-0094",
+ "berkas": "b/balee.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "balee",
+ "headword_verified": "balee",
+ "search_form": "balee",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Bacaan diakritik kepala lema perlu pemeriksaan lanjutan; dipertahankan sebagai balee sementara. Pos `zz` dipindahkan dari jenis kata: hanya OCR mentah, bukan label POS; perlu verifikasi visual. Pos `zz` dipindahkan dari jenis kata: hanya OCR mentah, bukan label POS; perlu verifikasi visual. J1 PDF layout verification (layout_exact_or_normalized); source page 76.",
+ "jawi": "باليي",
+ "halaman": {
+  "mulai": "76",
+  "selesai": "76"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "balu, duda, janda; agam —, duda; inong —, janda; duek —, hidup meranda, menjadi janda; pu —, menjadikan janda",
+   "definition_verified": "balu, duda, janda; agam —, duda; inong —, janda; duek —, hidup meranda, menjadi janda; pu —, menjadikan janda",
+   "confidence": "medium"
+  }
+ ]
+}

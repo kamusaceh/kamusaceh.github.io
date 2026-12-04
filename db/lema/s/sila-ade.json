@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B209-0060",
+ "berkas": "s/sila-ade.json",
+ "volume_id": "J2",
+ "section_id": "B209",
+ "headword_original": "sila-adè",
+ "headword_verified": "sila-adè",
+ "search_form": "sila-adè",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 327, baris 22; unit 321-330; kutipan mentah: sila-adè, n silang-adè, sidang adè              that teu - pucok reuncong nyoe, Visual check PDF halaman 327: lema \"sila-adè\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيلا-ادي",
+ "halaman": {
+  "mulai": 327.0,
+  "selesai": 327.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sila-adè, n silang-adè, sidang adè              that teu - pucok reuncong nyoe,",
+   "confidence": "low"
+  }
+ ]
+}

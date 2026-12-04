@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B221-0008",
+ "berkas": "t/tro.json",
+ "volume_id": "J2",
+ "section_id": "B221",
+ "headword_original": "tro",
+ "headword_verified": "tro",
+ "search_form": "tro",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 444, baris 16; unit 441-450; kutipan mentah: tro v dicurahkan, mengaur: - ie ma-          serahkan kpd seseorang utk disim- Visual check PDF halaman 444: lema \"tro\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ترو",
+ "halaman": {
+  "mulai": 444.0,
+  "selesai": 444.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tro v dicurahkan, mengaur: - ie ma-          serahkan kpd seseorang utk disim-",
+   "confidence": "low"
+  }
+ ]
+}

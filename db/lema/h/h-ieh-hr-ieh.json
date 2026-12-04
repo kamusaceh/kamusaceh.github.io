@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B170-0139",
+ "berkas": "h/h-ieh-hr-ieh.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "h'ieh, hr'ieh",
+ "headword_verified": "h'ieh, hr'ieh",
+ "search_form": "h'ieh, hr'ieh",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 313, baris 7; kutipan mentah: h'ieh, hr'ieh v mengesang, membuang       hikayat zz hikayat, cerita: di Aceh le J1 PDF layout verification (layout_exact_or_normalized); source page 313.",
+ "jawi": "هعييه, هرعييه",
+ "halaman": {
+  "mulai": 313.0,
+  "selesai": 313.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "h'ieh, hr'ieh v mengesang, membuang       hikayat zz hikayat, cerita: di Aceh le",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

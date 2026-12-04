@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B204-0003",
+ "berkas": "r/rungkhom-rungkom.json",
+ "volume_id": "J2",
+ "section_id": "B204",
+ "headword_original": "rungkhom, rungkom",
+ "headword_verified": "rungkhom, rungkom",
+ "search_form": "rungkhom, rungkom",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 271, baris 41; unit 271-280; kutipan mentah: rungkhom, rungkom v menerkam,              nya menjadi bungkuk, jimeu'en Visual check PDF halaman 271: lema \"rungkhom, rungkom\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "روڠخوم, روڠکوم",
+ "halaman": {
+  "mulai": 271.0,
+  "selesai": 271.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "rungkhom, rungkom v menerkam,              nya menjadi bungkuk, jimeu'en",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B173-0171",
+ "berkas": "k/ko.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "ko",
+ "headword_verified": "ko",
+ "search_form": "ko",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 465, baris 7; kutipan mentah: ko zz seman pd sejenis permainan            pan, me ..oklah ia krn ketaku- J1 PDF layout verification (layout_exact_or_normalized); source page 465.",
+ "jawi": "کو",
+ "halaman": {
+  "mulai": 465.0,
+  "selesai": 465.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ko zz seman pd sejenis permainan            pan, me ..oklah ia krn ketaku-",
+   "confidence": "low"
+  }
+ ]
+}

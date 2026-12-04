@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B199-0007",
+ "berkas": "r/rangkab.json",
+ "volume_id": "J2",
+ "section_id": "B199",
+ "headword_original": "rangkab",
+ "headword_verified": "rangkab",
+ "search_form": "rangkab",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 222, baris 5; unit 221-230; kutipan mentah: rangkab n keranjang bambu yg ber- Visual check PDF halaman 222: lema \"rangkab\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "راڠکاب",
+ "halaman": {
+  "mulai": 222.0,
+  "selesai": 222.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "rangkab n keranjang bambu yg ber-",
+   "confidence": "low"
+  }
+ ]
+}

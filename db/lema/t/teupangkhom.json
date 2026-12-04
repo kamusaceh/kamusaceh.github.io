@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B188-0023",
+ "berkas": "t/teupangkhom.json",
+ "volume_id": "J2",
+ "section_id": "B188",
+ "headword_original": "teupangkhom",
+ "headword_verified": "teupangkhom",
+ "search_form": "teupangkhom",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 116, baris 37; unit 111-120; kutipan mentah: teupangkhom v tersungkur, (ja- Visual check PDF halaman 116: lema \"teupangkhom\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تيوڤاڠخوم",
+ "halaman": {
+  "mulai": 116.0,
+  "selesai": 116.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "teupangkhom v tersungkur, (ja-",
+   "confidence": "low"
+  }
+ ]
+}

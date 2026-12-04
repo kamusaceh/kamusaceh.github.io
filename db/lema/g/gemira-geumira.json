@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B170-0055",
+ "berkas": "g/gemira-geumira.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "gemira, geumira",
+ "headword_verified": "gemira, geumira",
+ "search_form": "gemira, geumira",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 286, baris 6; kutipan mentah: gemira, geumira a gembira, bersema-       gumpie zz tika-tika (ump benang, tali) J1 PDF layout verification (layout_exact_or_normalized); source page 286.",
+ "jawi": "گيميرا, گيوميرا",
+ "halaman": {
+  "mulai": 286.0,
+  "selesai": 286.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "gemira, geumira a gembira, bersema-       gumpie zz tika-tika (ump benang, tali)",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

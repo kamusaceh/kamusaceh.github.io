@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B195-0045",
+ "berkas": "p/prunoe.json",
+ "volume_id": "J2",
+ "section_id": "B195",
+ "headword_original": "prunoe",
+ "headword_verified": "prunoe",
+ "search_form": "prunoe",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 190, baris 15; unit 181-190; kutipan mentah: prunoe -> runoe. Visual check PDF halaman 190: lema \"prunoe\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤرونوي",
+ "halaman": {
+  "mulai": 190.0,
+  "selesai": 190.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "prunoe -> runoe.",
+   "confidence": "low"
+  }
+ ]
+}

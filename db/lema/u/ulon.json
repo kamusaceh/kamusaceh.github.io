@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B225-0005",
+ "berkas": "u/ulon.json",
+ "volume_id": "J2",
+ "section_id": "B225",
+ "headword_original": "ulon",
+ "headword_verified": "ulon",
+ "search_form": "ulon",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 483, baris 20; unit 481-490; kutipan mentah: ulon n hamba, sahaya (laki-laki atau         ujang-reujang that —, Kerbau itu Visual check PDF halaman 483: lema \"ulon\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ولون",
+ "halaman": {
+  "mulai": 483.0,
+  "selesai": 483.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ulon n hamba, sahaya (laki-laki atau         ujang-reujang that —, Kerbau itu",
+   "confidence": "low"
+  }
+ ]
+}

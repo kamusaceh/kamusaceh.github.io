@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0491",
+ "berkas": "e/eieumee-eleumee.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "eieumee, eleumee",
+ "headword_verified": "eieumee, eleumee",
+ "search_form": "eieumee, eleumee",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: eieumee, eleumee n ilmu pengetahu-an: mita - (tuntut -); mencari atau menuntut ilmu pengetahuan J1 PDF layout verification (layout_exact_or_normalized); source page 217.",
+ "jawi": "يييوميي, يليوميي",
+ "halaman": {
+  "mulai": "217",
+  "selesai": "217"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ilmu pengetahuan",
+   "confidence": "low"
+  }
+ ]
+}

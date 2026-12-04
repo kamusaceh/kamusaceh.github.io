@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B169-0172",
+ "berkas": "g/geutuet.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "geutuet",
+ "headword_verified": "geutuet",
+ "search_form": "geutuet",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 262, baris 28; kutipan mentah: geutuet zz kutil di tangan atau kaki:          pazze leumbeng nyoe srbt u leuen J1 PDF layout verification (layout_exact_or_normalized); source page 262.",
+ "jawi": "گيوتويت",
+ "halaman": {
+  "mulai": 262.0,
+  "selesai": 262.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "geutuet zz kutil di tangan atau kaki:          pazze leumbeng nyoe srbt u leuen",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B198-0029",
+ "berkas": "r/rambong.json",
+ "volume_id": "J2",
+ "section_id": "B198",
+ "headword_original": "rambong",
+ "headword_verified": "rambong",
+ "search_form": "rambong",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 216, baris 42; unit 211-220; kutipan mentah: rambong n rambung, pohon karet,        rambuih —-> rambui Visual check PDF halaman 216: lema \"rambong\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "رامبوڠ",
+ "halaman": {
+  "mulai": 216.0,
+  "selesai": 216.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "rambong n rambung, pohon karet,        rambuih —-> rambui",
+   "confidence": "low"
+  }
+ ]
+}

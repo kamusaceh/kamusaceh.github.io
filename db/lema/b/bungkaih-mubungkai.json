@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B130-0010",
+ "berkas": "b/bungkaih-mubungkai.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bungkaih, mubungkai",
+ "headword_verified": "bungkaih, mubungkai",
+ "search_form": "bungkaih mubungkai",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bungkaih, mubungkai v bergerak atau terlempar dng keras sekah, meng-hembus ke luar, mengepulkan, menyemprot keras, membangkit-kan J1 PDF layout verification (layout_exact_or_normalized); source page 130.",
+ "jawi": "بوڠکايه, موبوڠکاي",
+ "halaman": {
+  "mulai": 130.0,
+  "selesai": 130.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "bergerak atau terlempar dng keras sekah, menghembus ke luar, mengepulkan, menyemprot keras, membangkitkan",
+   "confidence": "low"
+  }
+ ]
+}

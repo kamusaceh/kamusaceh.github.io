@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B171-0101",
+ "berkas": "j/jangkeueb.json",
+ "volume_id": "J1",
+ "section_id": "B171",
+ "headword_original": "jangkeueb",
+ "headword_verified": "jangkeueb",
+ "search_form": "jangkeueb",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 353, baris 38; kutipan mentah: jangkeueb zz gelinding tanduk atau la-       mengikat sapi di sawah; mew - J1 PDF layout verification (layout_exact_or_normalized); source page 353.",
+ "jawi": "جاڠکيويب",
+ "halaman": {
+  "mulai": 353.0,
+  "selesai": 353.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "jangkeueb zz gelinding tanduk atau la-       mengikat sapi di sawah; mew -",
+   "confidence": "low"
+  }
+ ]
+}

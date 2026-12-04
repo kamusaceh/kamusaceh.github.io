@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B130-0232",
+ "berkas": "c/cawe-sawe.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cawe', sawe'",
+ "headword_verified": "cawe', sawe'",
+ "search_form": "cawe' sawe'",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cawe', sawe' v memndingkan, memu-\nsyawarahkan, memikhkan, mere-\nnungkan: meu-, bermupakat, ber-\nmusyawarah; baranggapeue buet\nbak tameu- dilee, apa pun yg\nAnda kerjakan hendaklah anda\nbermusyawarah dahulu; ta — —\ndilee narit iSn nyan, pikir-pikhlan\ndahulu ucapan saya itu J1 PDF layout verification (layout_exact_or_normalized); source page 144.",
+ "jawi": "چاويع, ساويع",
+ "halaman": {
+  "mulai": 144.0,
+  "selesai": 144.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "memndingkan, memusyawarahkan, memikhkan, merenungkan",
+   "confidence": "low"
+  }
+ ]
+}

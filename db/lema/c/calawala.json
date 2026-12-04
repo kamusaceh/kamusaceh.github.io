@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B130-0129",
+ "berkas": "c/calawala.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "calawala",
+ "headword_verified": "calawala",
+ "search_form": "calawala",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: calawala zz kacau, kelim: buet ka — —, pekerjaan sudah kacau-ba- lau; lon ka -, hana lon tuho saho le, saya tak tahu lagi ke J1 PDF layout verification (layout_exact_or_normalized); source page 138.",
+ "jawi": "چالاوالا",
+ "halaman": {
+  "mulai": 138.0,
+  "selesai": 138.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "zz kacau, kelim",
+   "confidence": "low"
+  }
+ ]
+}

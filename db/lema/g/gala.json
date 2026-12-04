@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B169-0046",
+ "berkas": "g/gala.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "gala",
+ "headword_verified": "gala",
+ "search_form": "gala",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 232, baris 33; kutipan mentah: gala v gadaian, petaruh: - meuh-         galagaro n sj gaharu yg tergolong J1 PDF layout verification (layout_exact_or_normalized); source page 232.",
+ "jawi": "گالا",
+ "halaman": {
+  "mulai": 232.0,
+  "selesai": 232.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "gala v gadaian, petaruh: - meuh-         galagaro n sj gaharu yg tergolong",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

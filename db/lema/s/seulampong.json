@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B207-0032",
+ "berkas": "s/seulampong.json",
+ "volume_id": "J2",
+ "section_id": "B207",
+ "headword_original": "seulampông",
+ "headword_verified": "seulampông",
+ "search_form": "seulampông",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 304, baris 24; unit 301-310; kutipan mentah: seulampông —> lampông Visual check PDF halaman 304: lema \"seulampông\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيولامڤوڠ",
+ "halaman": {
+  "mulai": 304.0,
+  "selesai": 304.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "seulampông —> lampông",
+   "confidence": "low"
+  }
+ ]
+}

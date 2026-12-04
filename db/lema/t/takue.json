@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B213-0034",
+ "berkas": "t/takue.json",
+ "volume_id": "J2",
+ "section_id": "B213",
+ "headword_original": "takue",
+ "headword_verified": "takue",
+ "search_form": "takue",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 369, baris 11; unit 361-370; kutipan mentah: takue n leher, tengkuk, kuduk:           bak teupat-teupat! Jangan Anda Visual check PDF halaman 369: lema \"takue\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تاکوي",
+ "halaman": {
+  "mulai": 369.0,
+  "selesai": 369.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "takue n leher, tengkuk, kuduk:           bak teupat-teupat! Jangan Anda",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B199-0006",
+ "berkas": "r/rang.json",
+ "volume_id": "J2",
+ "section_id": "B199",
+ "headword_original": "rang",
+ "headword_verified": "rang",
+ "search_form": "rang",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 221, baris 29; unit 221-230; kutipan mentah: rang n tiang tengah rumah Aceh yg Visual check PDF halaman 221: lema \"rang\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "راڠ",
+ "halaman": {
+  "mulai": 221.0,
+  "selesai": 221.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "rang n tiang tengah rumah Aceh yg",
+   "confidence": "low"
+  }
+ ]
+}

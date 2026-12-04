@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B170-0077",
+ "berkas": "g/gutee-1.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "gutee",
+ "headword_verified": "gutee",
+ "search_form": "gutee",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 291, baris 37; kutipan mentah: gutee zz kutu: - ok (-ulee), kuku gutie v memintal (tah): teungoh ji - J1 PDF layout verification (layout_exact_or_normalized); source page 291.",
+ "jawi": "گوتيي",
+ "halaman": {
+  "mulai": 291.0,
+  "selesai": 291.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "gutee zz kutu: - ok (-ulee), kuku gutie v memintal (tah): teungoh ji -",
+   "confidence": "low"
+  }
+ ]
+}

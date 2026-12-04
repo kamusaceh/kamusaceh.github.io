@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B98-0098",
+ "berkas": "b/bhom-2.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bhom",
+ "headword_verified": "bhom",
+ "search_form": "bhom",
+ "part_of_speech": "Bid n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bhom Bid n dermaga, tempat kapal merapat, bandar dsb: J1 PDF layout verification (layout_exact_or_normalized); source page 103.",
+ "jawi": "بهوم",
+ "halaman": {
+  "mulai": 103.0,
+  "selesai": 103.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "dermaga, tempat kapal merapat, bandar dsb",
+   "confidence": "low"
+  }
+ ]
+}

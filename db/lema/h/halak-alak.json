@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B170-0093",
+ "berkas": "h/halak-alak.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "halak, alak",
+ "headword_verified": "halak, alak",
+ "search_form": "halak, alak",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 299, baris 33; kutipan mentah: halak, alak v keadaan yg terhampar           jipeu - prumou yahji, Seorang la- J1 PDF layout verification (layout_exact_or_normalized); source page 299.",
+ "jawi": "هالاک, الاک",
+ "halaman": {
+  "mulai": 299.0,
+  "selesai": 299.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "halak, alak v keadaan yg terhampar           jipeu - prumou yahji, Seorang la-",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

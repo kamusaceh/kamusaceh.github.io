@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B172-0140",
+ "berkas": "k/kawan.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "kawan",
+ "headword_verified": "kawan",
+ "search_form": "kawan",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 408, baris 15; kutipan mentah: kawan zz kawanan, kelompok, kawan,         — Zzwe, - tunda, juga — riwang, J1 PDF layout verification (layout_exact_or_normalized); source page 408.",
+ "jawi": "کاوان",
+ "halaman": {
+  "mulai": 408.0,
+  "selesai": 408.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kawan zz kawanan, kelompok, kawan,         — Zzwe, - tunda, juga — riwang,",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B211-0005",
+ "berkas": "s/srampang.json",
+ "volume_id": "J2",
+ "section_id": "B211",
+ "headword_original": "srampang",
+ "headword_verified": "srampang",
+ "search_form": "srampang",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 341, baris 23; unit 341-350; kutipan mentah: srampang, n seurampang serampang,              berada di laut (krn dianggap pan- Visual check PDF halaman 341: lema \"srampang\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سرامڤاڠ",
+ "halaman": {
+  "mulai": 341.0,
+  "selesai": 341.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "srampang, n seurampang serampang,              berada di laut (krn dianggap pan-",
+   "confidence": "low"
+  }
+ ]
+}

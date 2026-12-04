@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B182-0010",
+ "berkas": "m/mintra-meuntra.json",
+ "volume_id": "J2",
+ "section_id": "B182",
+ "headword_original": "mintra, meuntra",
+ "headword_verified": "mintra, meuntra",
+ "search_form": "mintra, meuntra",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 52, baris 24; unit 51-60; kutipan mentah: mintra, meuntra n mantera, meman-       kepala susu kerbau yg dimasak Visual check PDF halaman 52: lema \"mintra, meuntra\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "مينترا, ميونترا",
+ "halaman": {
+  "mulai": 52.0,
+  "selesai": 52.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "mintra, meuntra n mantera, meman-       kepala susu kerbau yg dimasak",
+   "confidence": "low"
+  }
+ ]
+}

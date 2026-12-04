@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B217-0021",
+ "berkas": "t/teumalang.json",
+ "volume_id": "J2",
+ "section_id": "B217",
+ "headword_original": "teumalang",
+ "headword_verified": "teumalang",
+ "search_form": "teumalang",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 407, baris 21; unit 401-410; kutipan mentah: teumalang n temalang, sj timba ter- Visual check PDF halaman 407: lema \"teumalang\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تيومالاڠ",
+ "halaman": {
+  "mulai": 407.0,
+  "selesai": 407.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "teumalang n temalang, sj timba ter-",
+   "confidence": "low"
+  }
+ ]
+}

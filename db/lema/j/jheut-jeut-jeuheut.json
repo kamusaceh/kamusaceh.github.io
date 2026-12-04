@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B171-0161",
+ "berkas": "j/jheut-jeut-jeuheut.json",
+ "volume_id": "J1",
+ "section_id": "B171",
+ "headword_original": "jheut, jeut, jeuheut",
+ "headword_verified": "jheut, jeut, jeuheut",
+ "search_form": "jheut, jeut, jeuheut",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 367, baris 21; kutipan mentah: jheut, jeut, jeuheut a jahat, buruk:         orang, enyahkan saja kpd sanak J1 PDF layout verification (layout_exact_or_normalized); source page 367.",
+ "jawi": "جهيوت, جيوت, جيوهيوت",
+ "halaman": {
+  "mulai": 367.0,
+  "selesai": 367.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "jheut, jeut, jeuheut a jahat, buruk:         orang, enyahkan saja kpd sanak",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

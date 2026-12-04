@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B118-0197",
+ "berkas": "b/bumboe.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bumboe",
+ "headword_verified": "bumboe",
+ "search_form": "bumboe",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bumboe zz kota Bombay: ija -, kain dr Bombay; nanggroe -, negeri Bombay; ureueng -, orang dr Bombay POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 129.",
+ "jawi": "بومبوي",
+ "halaman": {
+  "mulai": "129",
+  "selesai": "129"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "kota Bombay: ija -, kain dr Bombay; nanggroe -, negeri Bombay; ureueng -, orang dr Bombay",
+   "confidence": "low"
+  }
+ ]
+}

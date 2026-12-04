@@ -1,0 +1,27 @@
+{
+ "id": "J2-E-B178-0068",
+ "berkas": "m/mangkong.json",
+ "volume_id": "J2",
+ "section_id": "B178",
+ "headword_original": "mangkong",
+ "headword_verified": "mangkong",
+ "search_form": "mangkong",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 20, baris 29; batch evaluasi 10 halaman; kutipan mentah: mangkong n mangkok besar yg tidak         keempat jenis bibit manusia Visual check PDF halaman 20: lema \"mangkong\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ماڠکوڠ",
+ "halaman": {
+  "mulai": 20.0,
+  "selesai": 20.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "mangkong n mangkok besar yg tidak         keempat jenis bibit manusia",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

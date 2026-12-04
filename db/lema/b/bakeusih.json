@@ -1,0 +1,45 @@
+{
+ "id": "J1-E-B-0075",
+ "berkas": "b/bakeusih.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bakeusih",
+ "headword_verified": "bakeusih",
+ "search_form": "bakeusih",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Printed definition “hadiah”. One example followed by printed arrow cross-reference “payah, peureusen, teubée”; next headword is bakeuti. Staging. J1 PDF layout verification (layout_exact_or_normalized); source page 74.",
+ "jawi": "باکيوسيه",
+ "halaman": {
+  "mulai": "74",
+  "selesai": "74"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "hadiah",
+   "confidence": "high",
+   "contoh": [
+    {
+     "example_id": "J1-EX-B-0211",
+     "example_raw": "toh — bacut",
+     "translation_raw": "nama hadiah sedikit",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    }
+   ]
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P074-002",
+   "target_text": "payah, peureusen, teubée",
+   "relation": "see_also",
+   "resolution_status": "unresolved_target",
+   "notes": "Printed arrow list retained verbatim; target(s) not yet confirmed in live entries. Review spelling/target linkage later; do not split or normalize the source phrase silently."
+  }
+ ]
+}

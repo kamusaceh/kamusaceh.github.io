@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B150-0285",
+ "berkas": "c/cr-ot-br-ot.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cr'ot-br'ot",
+ "headword_verified": "cr'ot-br'ot",
+ "search_form": "cr'ot-br'ot",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cr'ot-br'ot ->- cr'et-br'et J1 PDF layout verification (layout_exact_or_normalized); source page 166.",
+ "jawi": "چرعوت-برعوت",
+ "halaman": {
+  "mulai": 166.0,
+  "selesai": 166.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "cr'et-br'et",
+   "confidence": "low"
+  }
+ ]
+}

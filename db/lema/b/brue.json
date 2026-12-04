@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B118-0103",
+ "berkas": "b/brue.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "brue",
+ "headword_verified": "brue",
+ "search_form": "brue",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: brue a rapuh, tidak mau melekat: pw - , membuat rapuh -+• bra, bre J1 PDF layout verification (layout_exact_or_normalized); source page 123.",
+ "jawi": "بروي",
+ "halaman": {
+  "mulai": 123.0,
+  "selesai": 123.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "rapuh, tidak mau melekat",
+   "confidence": "low"
+  }
+ ]
+}

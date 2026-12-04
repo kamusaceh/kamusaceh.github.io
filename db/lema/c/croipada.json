@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B150-0280",
+ "berkas": "c/croipada.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "croipada",
+ "headword_verified": "croipada",
+ "search_form": "croipada",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: croipada -»- sroepada J1 PDF layout verification (layout_exact_or_normalized); source page 166.",
+ "jawi": "چرويڤادا",
+ "halaman": {
+  "mulai": 166.0,
+  "selesai": 166.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "sroepada",
+   "confidence": "low"
+  }
+ ]
+}

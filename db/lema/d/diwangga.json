@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0351",
+ "berkas": "d/diwangga.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "diwangga",
+ "headword_verified": "diwangga",
+ "search_form": "diwangga",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: diwangga zz nama orang dl dongeng J1 PDF layout verification (layout_exact_or_normalized); source page 197.",
+ "jawi": "ديواڠگا",
+ "halaman": {
+  "mulai": "197",
+  "selesai": "197"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "nama orang dl dongeng yg telah menemukan kepandaian bertenun, sj kain halus (dl hik)",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B205-0053",
+ "berkas": "s/sanat-2.json",
+ "volume_id": "J2",
+ "section_id": "B205",
+ "headword_original": "sanat",
+ "headword_verified": "sanat",
+ "search_form": "sanat",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 288, baris 14; unit 281-290; kutipan mentah: sanat —> seunat Visual check PDF halaman 288: lema \"sanat\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سانات",
+ "halaman": {
+  "mulai": 288.0,
+  "selesai": 288.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sanat —> seunat",
+   "confidence": "low"
+  }
+ ]
+}

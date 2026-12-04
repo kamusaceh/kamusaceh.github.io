@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B209-0018",
+ "berkas": "s/sidalupa.json",
+ "volume_id": "J2",
+ "section_id": "B209",
+ "headword_original": "sidalupa",
+ "headword_verified": "sidalupa",
+ "search_form": "sidalupa",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 323, baris 24; unit 321-330; kutipan mentah: sidalupa -> dalupa Visual check PDF halaman 323: lema \"sidalupa\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيدالوڤا",
+ "halaman": {
+  "mulai": 323.0,
+  "selesai": 323.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sidalupa -> dalupa",
+   "confidence": "low"
+  }
+ ]
+}

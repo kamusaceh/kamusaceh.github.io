@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B172-0006",
+ "berkas": "c/ceupeudak.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "ceupeudak",
+ "headword_verified": "ceupeudak",
+ "search_form": "ceupeudak",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 372, baris 31; kutipan mentah: ceupeudak ->• kawi J1 PDF layout verification (layout_exact_or_normalized); source page 372.",
+ "jawi": "چيوڤيوداک",
+ "halaman": {
+  "mulai": 372.0,
+  "selesai": 372.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ceupeudak ->• kawi",
+   "confidence": "low"
+  }
+ ]
+}

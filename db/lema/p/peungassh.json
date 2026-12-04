@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B191-0039",
+ "berkas": "p/peungassh.json",
+ "volume_id": "J2",
+ "section_id": "B191",
+ "headword_original": "peungasSh",
+ "headword_verified": "peungasSh",
+ "search_form": "peungassh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 147, baris 22; unit 141-150; kutipan mentah: peungasSh n pengasuh, atau inong         - are, terang hati, cepat dpt Visual check PDF halaman 147: lema \"peungasSh\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤيوڠاسسه",
+ "halaman": {
+  "mulai": 147.0,
+  "selesai": 147.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "peungasSh n pengasuh, atau inong         - are, terang hati, cepat dpt",
+   "confidence": "low"
+  }
+ ]
+}

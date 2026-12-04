@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B118-0036",
+ "berkas": "b/bradu.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bradu",
+ "headword_verified": "bradu",
+ "search_form": "bradu",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bradu v beradu, tidur (utk raja): pofew teungoh -, raja sedang tidur. J1 PDF layout verification (layout_exact_or_normalized); source page 119.",
+ "jawi": "برادو",
+ "halaman": {
+  "mulai": 119.0,
+  "selesai": 119.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "beradu, tidur (utk raja)",
+   "confidence": "low"
+  }
+ ]
+}

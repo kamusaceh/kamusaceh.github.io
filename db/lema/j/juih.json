@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B172-0023",
+ "berkas": "j/juih.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "juih",
+ "headword_verified": "juih",
+ "search_form": "juih",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 376, baris 13; kutipan mentah: juih zz juz, salah satu dr 30 bagian dl julab zz sj minuman pencahar atau J1 PDF layout verification (layout_exact_or_normalized); source page 376.",
+ "jawi": "جويه",
+ "halaman": {
+  "mulai": 376.0,
+  "selesai": 376.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "juih zz juz, salah satu dr 30 bagian dl julab zz sj minuman pencahar atau",
+   "confidence": "low"
+  }
+ ]
+}

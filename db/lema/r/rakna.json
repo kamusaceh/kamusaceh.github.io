@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B198-0015",
+ "berkas": "r/rakna.json",
+ "volume_id": "J2",
+ "section_id": "B198",
+ "headword_original": "rakna",
+ "headword_verified": "rakna",
+ "search_form": "rakna",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 214, baris 30; unit 211-220; kutipan mentah: rakna n ratna, pertama (dl hik)            nyan le that-, keurajeuçn pi Visual check PDF halaman 214: lema \"rakna\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "راکنا",
+ "halaman": {
+  "mulai": 214.0,
+  "selesai": 214.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "rakna n ratna, pertama (dl hik)            nyan le that-, keurajeuçn pi",
+   "confidence": "low"
+  }
+ ]
+}

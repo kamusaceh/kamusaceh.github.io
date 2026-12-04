@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-A-0282",
+ "berkas": "a/apeng.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "apeng",
+ "headword_verified": "apeng",
+ "search_form": "apeng",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "boundary_uncertain J1 PDF layout verification (layout_exact_or_normalized); source page 53.",
+ "jawi": "اڤيڠ",
+ "halaman": {
+  "mulai": "53",
+  "selesai": "53"
+ },
+ "makna": [
+  {
+   "definition_raw": "nama sj hiasan dl bentuk daun: bungong-, hiasan dr bunga",
+   "confidence": "medium"
+  }
+ ]
+}

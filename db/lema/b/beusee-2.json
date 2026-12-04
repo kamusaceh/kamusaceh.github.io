@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B98-0067",
+ "berkas": "b/beusee-2.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "beusee",
+ "headword_verified": "beusee",
+ "search_form": "beusee",
+ "homonym_no": "2",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Visual PDF101: beusee homonim 2 (besi); operator Manus-lonaliakbar. J1 PDF layout verification (layout_exact_or_normalized); source page 101.",
+ "jawi": "بيوسيي",
+ "halaman": {
+  "mulai": "101",
+  "selesai": "101"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "besi",
+   "confidence": "low"
+  }
+ ]
+}

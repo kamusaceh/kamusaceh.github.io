@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B183-0014",
+ "berkas": "m/mulok.json",
+ "volume_id": "J2",
+ "section_id": "B183",
+ "headword_original": "mulok",
+ "headword_verified": "mulok",
+ "search_form": "mulok",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 63, baris 26; unit 61-70; kutipan mentah: mulok n muluk, malik, kerajaan, ra- Visual check PDF halaman 63: lema \"mulok\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "مولوک",
+ "halaman": {
+  "mulai": 63.0,
+  "selesai": 63.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "mulok n muluk, malik, kerajaan, ra-",
+   "confidence": "low"
+  }
+ ]
+}

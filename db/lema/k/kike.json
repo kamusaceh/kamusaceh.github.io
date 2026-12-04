@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B173-0132",
+ "berkas": "k/kike.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "kike",
+ "headword_verified": "kike",
+ "search_form": "kike",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 453, baris 17; kutipan mentah: kike a kikir, peht (dl hik): ureueng          patan yg sangat cepat); jiplueng J1 PDF layout verification (layout_exact_or_normalized); source page 453.",
+ "jawi": "کيکي",
+ "halaman": {
+  "mulai": 453.0,
+  "selesai": 453.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kike a kikir, peht (dl hik): ureueng          patan yg sangat cepat); jiplueng",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

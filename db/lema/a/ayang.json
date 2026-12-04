@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-A-0403",
+ "berkas": "a/ayang.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "ayang",
+ "headword_verified": "ayang",
+ "search_form": "ayang",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 66.",
+ "jawi": "اياڠ",
+ "halaman": {
+  "mulai": "66",
+  "selesai": "66"
+ },
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P066-004",
+   "target_text": "wayang",
+   "relation": "redirect",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 66; target belum dicocokkan."
+  }
+ ]
+}

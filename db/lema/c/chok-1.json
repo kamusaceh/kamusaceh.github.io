@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B150-0116",
+ "berkas": "c/chok-1.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "chok",
+ "headword_verified": "chok",
+ "search_form": "chok",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; Evidence: *chok v menumbuk (sirih) dl lesung atau tabung sirih: - ranub hm kubek, menumbuk sirih dl tabung sirih -*• kuchok,kubek J1 PDF layout verification (layout_exact_or_normalized); source page 157.",
+ "jawi": "چوک",
+ "halaman": {
+  "mulai": 157.0,
+  "selesai": 157.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "menumbuk (sirih) dl lesung atau tabung sirih",
+   "confidence": "medium"
+  }
+ ]
+}

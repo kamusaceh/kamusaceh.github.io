@@ -1,0 +1,38 @@
+{
+ "id": "J1-E-A-0027",
+ "berkas": "a/achek-achek.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "achek, 'achek",
+ "headword_verified": "achèk, ’achèk",
+ "search_form": "achek",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Scan PDF27 cetak p.4 pada 500 dpi mengonfirmasi lema `achèk, ’achèk`, definisi lengkap dan batas entri. Baris `’achèk → achèk` yang langsung mengikuti definisi adalah redirect terpisah; tidak digabung ke entri ini.",
+ "jawi": "اچيک, عاچيک",
+ "halaman": {
+  "mulai": "27",
+  "selesai": "27"
+ },
+ "makna": [
+  {
+   "definition_raw": "asyik, terpikat, terpukau: Ek - tadeungo gobnyan beuet, Kita asyik mendengar ia membaca Alquran. pakon gata — that keu gamba nyan? mengapa Anda terpikat benar dng gambar itu peu -, membuat asyik",
+   "definition_verified": "asyik, terpikat, terpukau: Ek — tadeungo gobnyan beuet, Kita asyik mendengar ia membaca Alquran. pakon gata — that keu gamba nyan? mengapa Anda terpikat benar dng gambar itu peu —, membuat asyik",
+   "confidence": "high",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0002",
+     "example_raw": "Ek - tadeungo gobnyan beuet; pakon gata — that keu gamba nyan?",
+     "example_verified": "Ek — tadeungo gobnyan beuet; pakon gata — that keu gamba nyan?",
+     "translation_raw": "Kita asyik mendengar ia membaca Alquran; mengapa Anda terpikat benar dng gambar itu?",
+     "translation_verified": "Kita asyik mendengar ia membaca Alquran; mengapa Anda terpikat benar dng gambar itu",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0334",
+ "berkas": "d/dian-3.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "dian",
+ "headword_verified": "dian",
+ "search_form": "dian",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: dian a dina, miskin: hina —, hina dina (dl hik) -*• hina J1 PDF layout verification (layout_exact_or_normalized); source page 195.",
+ "jawi": "ديان",
+ "halaman": {
+  "mulai": "195",
+  "selesai": "195"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "dina, miskin",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B207-0078",
+ "berkas": "s/seunak.json",
+ "volume_id": "J2",
+ "section_id": "B207",
+ "headword_original": "seunak",
+ "headword_verified": "seunak",
+ "search_form": "seunak",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 310, baris 20; unit 301-310; kutipan mentah: seunak a senak, terasa sesak (di dada)     seunangké -y seulangke' Visual check PDF halaman 310: lema \"seunak\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيوناک",
+ "halaman": {
+  "mulai": 310.0,
+  "selesai": 310.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "seunak a senak, terasa sesak (di dada)     seunangké -y seulangke'",
+   "confidence": "low"
+  }
+ ]
+}

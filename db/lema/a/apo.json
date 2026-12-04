@@ -1,0 +1,33 @@
+{
+ "id": "J1-E-A-0290",
+ "berkas": "a/apo.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "apo",
+ "headword_verified": "apo",
+ "search_form": "apo",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "POS artifact removed: original part_of_speech=adv. retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 54.",
+ "jawi": "اڤو",
+ "halaman": {
+  "mulai": "54",
+  "selesai": "54"
+ },
+ "makna": [
+  {
+   "definition_raw": "jika, sekiranya → adat",
+   "confidence": "high"
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P054-012",
+   "target_text": "adat",
+   "relation": "see_also",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 54; target belum dicocokkan."
+  }
+ ]
+}

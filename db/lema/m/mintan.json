@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B182-0009",
+ "berkas": "m/mintan.json",
+ "volume_id": "J2",
+ "section_id": "B182",
+ "headword_original": "mintan",
+ "headword_verified": "mintan",
+ "search_form": "mintan",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 52, baris 21; unit 51-60; kutipan mentah: mintan n, bajèe mintan, baju pendek     makan; - meujeum'uek— meu- Visual check PDF halaman 52: lema \"mintan\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "مينتان",
+ "halaman": {
+  "mulai": 52.0,
+  "selesai": 52.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "mintan n, bajèe mintan, baju pendek     makan; - meujeum'uek— meu-",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B225-0017",
+ "berkas": "u/uneu.json",
+ "volume_id": "J2",
+ "section_id": "B225",
+ "headword_original": "uneu",
+ "headword_verified": "uneu",
+ "search_form": "uneu",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 487, baris 34; unit 481-490; kutipan mentah: uneu n tingkah; gata bek le that -         (seseorang): jime -, suka dibu- Visual check PDF halaman 487: lema \"uneu\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ونيو",
+ "halaman": {
+  "mulai": 487.0,
+  "selesai": 487.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "uneu n tingkah; gata bek le that -         (seseorang): jime -, suka dibu-",
+   "confidence": "low"
+  }
+ ]
+}

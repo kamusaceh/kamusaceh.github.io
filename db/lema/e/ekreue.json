@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0485",
+ "berkas": "e/ekreue.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "ekreue",
+ "headword_verified": "ekreue",
+ "search_form": "ekreue",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: ekreue zz ikrar,pengakuan,mengaku: POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 216.",
+ "jawi": "يکريوي",
+ "halaman": {
+  "mulai": "216",
+  "selesai": "216"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ikrar,pengakuan,mengaku",
+   "confidence": "low"
+  }
+ ]
+}

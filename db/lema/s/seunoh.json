@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B208-0018",
+ "berkas": "s/seunoh.json",
+ "volume_id": "J2",
+ "section_id": "B208",
+ "headword_original": "seunoh",
+ "headword_verified": "seunoh",
+ "search_form": "seunoh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 313, baris 23; unit 311-320; kutipan mentah: seunoh v berusaha menguasai, meng-         seuntèesa a sentosa, aman, tentram Visual check PDF halaman 313: lema \"seunoh\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيونوه",
+ "halaman": {
+  "mulai": 313.0,
+  "selesai": 313.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "seunoh v berusaha menguasai, meng-         seuntèesa a sentosa, aman, tentram",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B171-0103",
+ "berkas": "j/ja-pa.json",
+ "volume_id": "J1",
+ "section_id": "B171",
+ "headword_original": "ja'pa",
+ "headword_verified": "ja'pa",
+ "search_form": "ja'pa",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 354, baris 27; kutipan mentah: ja'pa zz Ja'far, nama laki-laki: - sadeZc    puk-cepuk air, saya tidak dapat J1 PDF layout verification (layout_exact_or_normalized); source page 354.",
+ "jawi": "جاعڤا",
+ "halaman": {
+  "mulai": 354.0,
+  "selesai": 354.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ja'pa zz Ja'far, nama laki-laki: - sadeZc    puk-cepuk air, saya tidak dapat",
+   "confidence": "low"
+  }
+ ]
+}

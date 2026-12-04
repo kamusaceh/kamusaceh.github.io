@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B98-0101",
+ "berkas": "b/bhot.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bhot",
+ "headword_verified": "bhot",
+ "search_form": "bhot",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bhot - * bot J1 PDF layout verification (layout_exact_or_normalized); source page 103.",
+ "jawi": "بهوت",
+ "halaman": {
+  "mulai": 103.0,
+  "selesai": 103.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "confidence": "low"
+  }
+ ]
+}

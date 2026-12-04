@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B98-0095",
+ "berkas": "b/bhom-1.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bhom,",
+ "headword_verified": "bhom,",
+ "search_form": "bhom",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bhom,                                                                  bibeue\n  debar-debar.     , bunyi debaran J1 PDF layout verification (layout_exact_or_normalized); source page 103.",
+ "jawi": "بهوم,",
+ "halaman": {
+  "mulai": 103.0,
+  "selesai": 103.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "debar-debar. , bunyi debaran jantung yg keras",
+   "confidence": "low"
+  }
+ ]
+}

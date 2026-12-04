@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0302",
+ "berkas": "d/deut.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "deut",
+ "headword_verified": "deut",
+ "search_form": "deut",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: deut n sj ikan bloso yg enak rasanya yg terdapat dl air payau J1 PDF layout verification (layout_exact_or_normalized); source page 192.",
+ "jawi": "ديوت",
+ "halaman": {
+  "mulai": "192",
+  "selesai": "192"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sj ikan bloso yg enak rasanya yg terdapat dl air payau; - gu-da, ikan payau yg besar bentuk-",
+   "confidence": "low"
+  }
+ ]
+}

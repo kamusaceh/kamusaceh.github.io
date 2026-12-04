@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B192-0051",
+ "berkas": "p/peuteumuen.json",
+ "volume_id": "J2",
+ "section_id": "B192",
+ "headword_original": "peuteumuen",
+ "headword_verified": "peuteumuen",
+ "search_form": "peuteumuen",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 159, baris 23; unit 151-160; kutipan mentah: peuteumuen n pertemuan, takdir utk Visual check PDF halaman 159: lema \"peuteumuen\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤيوتيوموين",
+ "halaman": {
+  "mulai": 159.0,
+  "selesai": 159.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "peuteumuen n pertemuan, takdir utk",
+   "confidence": "low"
+  }
+ ]
+}

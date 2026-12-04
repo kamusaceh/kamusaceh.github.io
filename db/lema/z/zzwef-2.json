@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B175-0080",
+ "berkas": "z/zzwef-2.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "Zzwef",
+ "headword_verified": "Zzwef",
+ "search_form": "zzwef",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 542, baris 30; kutipan mentah: Zzwef Zzazza — sagai, nyoe goh             sang lalu dikukus J1 PDF layout verification (layout_exact_or_normalized); source page 542.",
+ "jawi": "ززويف",
+ "halaman": {
+  "mulai": 542.0,
+  "selesai": 542.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "Zzwef Zzazza — sagai, nyoe goh             sang lalu dikukus",
+   "confidence": "low"
+  }
+ ]
+}

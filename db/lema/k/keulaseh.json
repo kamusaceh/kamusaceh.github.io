@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B173-0013",
+ "berkas": "k/keulaseh.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "keulaseh",
+ "headword_verified": "keulaseh",
+ "search_form": "keulaseh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 423, baris 6; kutipan mentah: keulaseh -> seulaseh J1 PDF layout verification (layout_exact_or_normalized); source page 423.",
+ "jawi": "کيولاسيه",
+ "halaman": {
+  "mulai": 423.0,
+  "selesai": 423.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "keulaseh -> seulaseh",
+   "confidence": "low"
+  }
+ ]
+}

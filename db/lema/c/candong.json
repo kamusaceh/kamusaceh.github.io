@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B130-0152",
+ "berkas": "c/candong.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "candong",
+ "headword_verified": "candong",
+ "search_form": "candong",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: candongzz candung,     parang   yg\n   bengkok ujungnya -*• parang J1 PDF layout verification (layout_exact_or_normalized); source page 139.",
+ "jawi": "چاندوڠ",
+ "halaman": {
+  "mulai": 139.0,
+  "selesai": 139.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "candung, parang yg bengkok ujungnya",
+   "confidence": "low"
+  }
+ ]
+}

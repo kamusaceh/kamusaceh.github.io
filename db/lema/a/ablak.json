@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-A-0015",
+ "berkas": "a/ablak.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "ablak",
+ "headword_verified": "ablak",
+ "search_form": "ablak",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "makna mika",
+ "jawi": "ابلاک",
+ "halaman": {
+  "mulai": "26",
+  "selesai": "26"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "mika",
+   "definition_verified": "mika",
+   "confidence": "high"
+  }
+ ]
+}

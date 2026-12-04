@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B98-0075",
+ "berkas": "b/beu-to.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "beu to",
+ "headword_verified": "beu to",
+ "search_form": "beu to",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: beu to zz jenis rotan; awe -, rotan besar POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 101.",
+ "jawi": "بيو تو",
+ "halaman": {
+  "mulai": "101",
+  "selesai": "101"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "jenis rotan",
+   "confidence": "low"
+  }
+ ]
+}

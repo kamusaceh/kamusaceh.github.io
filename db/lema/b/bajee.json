@@ -1,0 +1,76 @@
+{
+ "id": "J1-E-B-0063",
+ "berkas": "b/bajee.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bajèe",
+ "headword_verified": "bajèe",
+ "search_form": "bajee",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "600-dpi scan confirms grave accent on the first e: bajèe; raw OCR bajee omits it, correction J1-COR-B-0017. Six printed examples/frases preserved. Staging. J1 PDF layout verification (layout_exact_or_normalized); source page 72.",
+ "jawi": "باجيي",
+ "halaman": {
+  "mulai": "72",
+  "selesai": "72"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "baju",
+   "confidence": "high",
+   "contoh": [
+    {
+     "example_id": "J1-EX-B-0123",
+     "example_raw": "— Aceh",
+     "translation_raw": "baju Aceh",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0124",
+     "example_raw": "— bandông",
+     "translation_raw": "baju kebaya pendek",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0125",
+     "example_raw": "— jaih",
+     "translation_raw": "baju jas",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0126",
+     "example_raw": "— krôt jaroe",
+     "translation_raw": "baju kemeja",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0127",
+     "example_raw": "mu —",
+     "translation_raw": "berbaju, berselaput",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0128",
+     "example_raw": "doe tob breueh nyoe, pakon mu —? hana gléh",
+     "translation_raw": "siapa yg menumbuk beras ini, mengapa masih berselaput? tidak bersih",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    }
+   ]
+  }
+ ]
+}

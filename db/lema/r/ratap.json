@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B199-0025",
+ "berkas": "r/ratap.json",
+ "volume_id": "J2",
+ "section_id": "B199",
+ "headword_original": "ratap",
+ "headword_verified": "ratap",
+ "search_form": "ratap",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 228, baris 27; unit 221-230; kutipan mentah: ratap v meratap, menyabak, (lebih        — , lalu ia mengambil sesuatu Visual check PDF halaman 228: lema \"ratap\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "راتاڤ",
+ "halaman": {
+  "mulai": 228.0,
+  "selesai": 228.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ratap v meratap, menyabak, (lebih        — , lalu ia mengambil sesuatu",
+   "confidence": "low"
+  }
+ ]
+}

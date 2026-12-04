@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B191-0045",
+ "berkas": "p/peungeuroe.json",
+ "volume_id": "J2",
+ "section_id": "B191",
+ "headword_original": "peungeuroe",
+ "headword_verified": "peungeuroe",
+ "search_form": "peungeuroe",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 148, baris 10; unit 141-150; kutipan mentah: peungeuroe a tampan, cakap, me-            ngon peunuleh, du'a peunuléh, Visual check PDF halaman 148: lema \"peungeuroe\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤيوڠيوروي",
+ "halaman": {
+  "mulai": 148.0,
+  "selesai": 148.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "peungeuroe a tampan, cakap, me-            ngon peunuleh, du'a peunuléh,",
+   "confidence": "low"
+  }
+ ]
+}

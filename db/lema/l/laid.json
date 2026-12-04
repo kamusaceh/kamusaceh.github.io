@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B174-0144",
+ "berkas": "l/laid.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "laid",
+ "headword_verified": "laid",
+ "search_form": "laid",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 514, baris 20; kutipan mentah: laid -> lalu J1 PDF layout verification (layout_exact_or_normalized); source page 514.",
+ "jawi": "لايد",
+ "halaman": {
+  "mulai": 514.0,
+  "selesai": 514.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "laid -> lalu",
+   "confidence": "low"
+  }
+ ]
+}

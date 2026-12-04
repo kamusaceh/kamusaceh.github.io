@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B205-0036",
+ "berkas": "s/sambat.json",
+ "volume_id": "J2",
+ "section_id": "B205",
+ "headword_original": "sambat",
+ "headword_verified": "sambat",
+ "search_form": "sambat",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 285, baris 37; unit 281-290; kutipan mentah: sambat v menyambung dng sesuatu, Visual check PDF halaman 285: lema \"sambat\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سامبات",
+ "halaman": {
+  "mulai": 285.0,
+  "selesai": 285.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sambat v menyambung dng sesuatu,",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B198-0032",
+ "berkas": "r/rameune.json",
+ "volume_id": "J2",
+ "section_id": "B198",
+ "headword_original": "rameune",
+ "headword_verified": "rameune",
+ "search_form": "rameune",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 217, baris 22; unit 211-220; kutipan mentah: rameune n dalih, alasan-alasan bo-           tamasya besok? Visual check PDF halaman 217: lema \"rameune\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "راميوني",
+ "halaman": {
+  "mulai": 217.0,
+  "selesai": 217.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "rameune n dalih, alasan-alasan bo-           tamasya besok?",
+   "confidence": "low"
+  }
+ ]
+}

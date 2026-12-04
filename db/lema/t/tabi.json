@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B213-0005",
+ "berkas": "t/tabi.json",
+ "volume_id": "J2",
+ "section_id": "B213",
+ "headword_original": "tabi",
+ "headword_verified": "tabi",
+ "search_form": "tabi",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 362, baris 6; unit 361-370; kutipan mentah: tabi n memukul dng tangan ter-               teumabu, melakukan tabu; musem Visual check PDF halaman 362: lema \"tabi\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تابي",
+ "halaman": {
+  "mulai": 362.0,
+  "selesai": 362.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tabi n memukul dng tangan ter-               teumabu, melakukan tabu; musem",
+   "confidence": "low"
+  }
+ ]
+}

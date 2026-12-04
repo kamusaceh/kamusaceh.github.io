@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B168-0251",
+ "berkas": "d/deh-dok.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "deh-dok",
+ "headword_verified": "deh-dok",
+ "search_form": "deh-dok",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: deh-dok -v dhak dhok J1 PDF layout verification (layout_exact_or_normalized); source page 187.",
+ "jawi": "ديه-دوک",
+ "halaman": {
+  "mulai": "187",
+  "selesai": "187"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "confidence": "low"
+  }
+ ]
+}

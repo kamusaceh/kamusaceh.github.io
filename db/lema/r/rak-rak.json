@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B198-0011",
+ "berkas": "r/rak-rak.json",
+ "volume_id": "J2",
+ "section_id": "B198",
+ "headword_original": "rak-rak",
+ "headword_verified": "rak-rak",
+ "search_form": "rak-rak",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 213, baris 31; unit 211-220; kutipan mentah: rak-rak n sj tumbuhan, juga dinama-           inong nyan, Si Polan sudah ber- Visual check PDF halaman 213: lema \"rak-rak\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "راک-راک",
+ "halaman": {
+  "mulai": 213.0,
+  "selesai": 213.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "rak-rak n sj tumbuhan, juga dinama-           inong nyan, Si Polan sudah ber-",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B98-0078",
+ "berkas": "b/beutom-2.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "beutom",
+ "headword_verified": "beutom",
+ "search_form": "beutom",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Visual scan dikonfirmasi; record kanonik; operator Manus-lonaliakbar. J1 PDF layout verification (layout_exact_or_normalized); source page 102.",
+ "jawi": "بيوتوم",
+ "halaman": {
+  "mulai": "102",
+  "selesai": "102"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "tak bercacat, tingkat dan watak seseorang yg benar, - that! benar sekah! pw—, membetulkan, membenarkan, dsb",
+   "confidence": "low"
+  }
+ ]
+}

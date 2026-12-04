@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B175-0112",
+ "berkas": "l/leumueng-mueng.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "leumueng, mueng",
+ "headword_verified": "leumueng, mueng",
+ "search_form": "leumueng, mueng",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 548, baris 20; kutipan mentah: leumueng, mueng zz haribaan, pang-           pah; pakon neupeu-         daweuet J1 PDF layout verification (layout_exact_or_normalized); source page 548.",
+ "jawi": "ليومويڠ, مويڠ",
+ "halaman": {
+  "mulai": 548.0,
+  "selesai": 548.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "leumueng, mueng zz haribaan, pang-           pah; pakon neupeu-         daweuet",
+   "confidence": "low"
+  }
+ ]
+}

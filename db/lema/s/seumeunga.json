@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B207-0071",
+ "berkas": "s/seumeunga.json",
+ "volume_id": "J2",
+ "section_id": "B207",
+ "headword_original": "seumeunga",
+ "headword_verified": "seumeunga",
+ "search_form": "seumeunga",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 309, baris 16; unit 301-310; kutipan mentah: seumeunga a terasa panas, bercahaya,      seumong v menyambung, menambah, Visual check PDF halaman 309: lema \"seumeunga\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيوميوڠا",
+ "halaman": {
+  "mulai": 309.0,
+  "selesai": 309.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "seumeunga a terasa panas, bercahaya,      seumong v menyambung, menambah,",
+   "confidence": "low"
+  }
+ ]
+}

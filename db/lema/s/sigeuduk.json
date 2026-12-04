@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B209-0036",
+ "berkas": "s/sigeuduk.json",
+ "volume_id": "J2",
+ "section_id": "B209",
+ "headword_original": "sigeuduk",
+ "headword_verified": "sigeuduk",
+ "search_form": "sigeuduk",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 324, baris 47; unit 321-330; kutipan mentah: sigeuduk n sj kera kecil yang berte- Visual check PDF halaman 324: lema \"sigeuduk\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيگيودوک",
+ "halaman": {
+  "mulai": 324.0,
+  "selesai": 324.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sigeuduk n sj kera kecil yang berte-",
+   "confidence": "low"
+  }
+ ]
+}

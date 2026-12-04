@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B210-0052",
+ "berkas": "s/soleubi.json",
+ "volume_id": "J2",
+ "section_id": "B210",
+ "headword_original": "sôleubi",
+ "headword_verified": "sôleubi",
+ "search_form": "sôleubi",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 339, baris 14; unit 331-340; kutipan mentah: sôleubi n, saleubi, seuleubi tulang       kacir, celana-celana mereka ber- Visual check PDF halaman 339: lema \"sôleubi\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سوليوبي",
+ "halaman": {
+  "mulai": 339.0,
+  "selesai": 339.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sôleubi n, saleubi, seuleubi tulang       kacir, celana-celana mereka ber-",
+   "confidence": "low"
+  }
+ ]
+}

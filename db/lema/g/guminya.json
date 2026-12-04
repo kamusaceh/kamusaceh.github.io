@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B170-0054",
+ "berkas": "g/guminya.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "guminya",
+ "headword_verified": "guminya",
+ "search_form": "guminya",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 286, baris 4; kutipan mentah: guminya zz dinding kecil tegak di be-         - (—), bergumpal-gumpal (ump J1 PDF layout verification (layout_exact_or_normalized); source page 286.",
+ "jawi": "گوميڽا",
+ "halaman": {
+  "mulai": 286.0,
+  "selesai": 286.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "guminya zz dinding kecil tegak di be-         - (—), bergumpal-gumpal (ump",
+   "confidence": "low"
+  }
+ ]
+}

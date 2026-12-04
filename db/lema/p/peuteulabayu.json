@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B192-0050",
+ "berkas": "p/peuteulabayu.json",
+ "volume_id": "J2",
+ "section_id": "B192",
+ "headword_original": "peuteulabayu",
+ "headword_verified": "peuteulabayu",
+ "search_form": "peuteulabayu",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 159, baris 21; unit 151-160; kutipan mentah: peuteulabayu ->         peutalabayu. Visual check PDF halaman 159: lema \"peuteulabayu\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤيوتيولابايو",
+ "halaman": {
+  "mulai": 159.0,
+  "selesai": 159.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "peuteulabayu ->         peutalabayu.",
+   "confidence": "low"
+  }
+ ]
+}

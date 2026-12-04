@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B169-0114",
+ "berkas": "g/geukaraih.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "geukaraih",
+ "headword_verified": "geukaraih",
+ "search_form": "geukaraih",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 250, baris 3; kutipan mentah: geukaraih ->• keukaraih J1 PDF layout verification (layout_exact_or_normalized); source page 250.",
+ "jawi": "گيوکارايه",
+ "halaman": {
+  "mulai": 250.0,
+  "selesai": 250.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "geukaraih ->• keukaraih",
+   "confidence": "low"
+  }
+ ]
+}

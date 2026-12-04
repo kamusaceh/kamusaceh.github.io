@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B194-0012",
+ "berkas": "p/piti.json",
+ "volume_id": "J2",
+ "section_id": "B194",
+ "headword_original": "piti",
+ "headword_verified": "piti",
+ "search_form": "piti",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 174, baris 7; unit 171-180; kutipan mentah: piti n sj burung pemakan padi:               yakkan (-dijadikan) mulut, diberi Visual check PDF halaman 174: lema \"piti\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤيتي",
+ "halaman": {
+  "mulai": 174.0,
+  "selesai": 174.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "piti n sj burung pemakan padi:               yakkan (-dijadikan) mulut, diberi",
+   "confidence": "low"
+  }
+ ]
+}

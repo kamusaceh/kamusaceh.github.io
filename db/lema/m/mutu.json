@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B183-0042",
+ "berkas": "m/mutu.json",
+ "volume_id": "J2",
+ "section_id": "B183",
+ "headword_original": "mutu",
+ "headword_verified": "mutu",
+ "search_form": "mutu",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 68, baris 4; unit 61-70; kutipan mentah: mutu n matu, drajat pd skala per- Visual check PDF halaman 68: lema \"mutu\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "موتو",
+ "halaman": {
+  "mulai": 68.0,
+  "selesai": 68.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "mutu n matu, drajat pd skala per-",
+   "confidence": "low"
+  }
+ ]
+}

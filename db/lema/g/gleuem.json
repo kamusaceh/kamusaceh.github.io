@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B169-0197",
+ "berkas": "g/gleuem.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "gleuem",
+ "headword_verified": "gleuem",
+ "search_form": "gleuem",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 269, baris 33; kutipan mentah: gleuem zz gelam, sj pohon yg kulit-         sangga, sawek, taloe J1 PDF layout verification (layout_exact_or_normalized); source page 269.",
+ "jawi": "گليويم",
+ "halaman": {
+  "mulai": 269.0,
+  "selesai": 269.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "gleuem zz gelam, sj pohon yg kulit-         sangga, sawek, taloe",
+   "confidence": "low"
+  }
+ ]
+}

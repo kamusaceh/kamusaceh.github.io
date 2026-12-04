@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B183-0017",
+ "berkas": "m/mumeunyet.json",
+ "volume_id": "J2",
+ "section_id": "B183",
+ "headword_original": "mumeunyet",
+ "headword_verified": "mumeunyet",
+ "search_form": "mumeunyet",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 63, baris 40; unit 61-70; kutipan mentah: mumeunyet -> mumida. Visual check PDF halaman 63: lema \"mumeunyet\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "موميوڽيت",
+ "halaman": {
+  "mulai": 63.0,
+  "selesai": 63.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "mumeunyet -> mumida.",
+   "confidence": "low"
+  }
+ ]
+}

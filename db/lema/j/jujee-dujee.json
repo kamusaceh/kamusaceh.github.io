@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B172-0018",
+ "berkas": "j/jujee-dujee.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "jujee, dujee",
+ "headword_verified": "jujee, dujee",
+ "search_form": "jujee, dujee",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 374, baris 35; kutipan mentah: jujee, dujee n kayu api, kayu api utk judo zz jodoh, pasangan, suami atau J1 PDF layout verification (layout_exact_or_normalized); source page 374.",
+ "jawi": "جوجيي, دوجيي",
+ "halaman": {
+  "mulai": 374.0,
+  "selesai": 374.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "jujee, dujee n kayu api, kayu api utk judo zz jodoh, pasangan, suami atau",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

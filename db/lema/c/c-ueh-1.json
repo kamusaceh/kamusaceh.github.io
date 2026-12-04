@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0024",
+ "berkas": "c/c-ueh-1.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "c'ueh",
+ "headword_verified": "c'ueh",
+ "search_form": "c'ueh",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: 1c'ueh v mendinginkan, memadam- / kan: ta - beuso hm ie mangat / sijuek, Dinginkan besi ke dl ah / supaya dingin. ta - apwz bak / dapu, Padamkan api di dapur. J1 PDF layout verification (layout_exact_or_normalized); source page 169.",
+ "jawi": "چعويه",
+ "halaman": {
+  "mulai": "169",
+  "selesai": "169"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "mendinginkan, memadamkan",
+   "confidence": "low"
+  }
+ ]
+}

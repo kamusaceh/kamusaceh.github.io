@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B187-0009",
+ "berkas": "p/pagu.json",
+ "volume_id": "J2",
+ "section_id": "B187",
+ "headword_original": "pagu",
+ "headword_verified": "pagu",
+ "search_form": "pagu",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 104, baris 33; unit 101-110; kutipan mentah: pagu n pagu, loteng yg tidak didiami Visual check PDF halaman 104: lema \"pagu\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤاگو",
+ "halaman": {
+  "mulai": 104.0,
+  "selesai": 104.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pagu n pagu, loteng yg tidak didiami",
+   "confidence": "low"
+  }
+ ]
+}

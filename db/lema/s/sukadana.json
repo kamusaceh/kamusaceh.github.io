@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B211-0058",
+ "berkas": "s/sukadana.json",
+ "volume_id": "J2",
+ "section_id": "B211",
+ "headword_original": "sukadana",
+ "headword_verified": "sukadana",
+ "search_form": "sukadana",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 350, baris 14; unit 341-350; kutipan mentah: sukadana n nama kota di Kalimantan           halb a; golongan JB sedikit-sedikit, Visual check PDF halaman 350: lema \"sukadana\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سوکادانا",
+ "halaman": {
+  "mulai": 350.0,
+  "selesai": 350.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sukadana n nama kota di Kalimantan           halb a; golongan JB sedikit-sedikit,",
+   "confidence": "low"
+  }
+ ]
+}

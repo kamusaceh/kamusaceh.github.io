@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B186-0012",
+ "berkas": "o/oh.json",
+ "volume_id": "J2",
+ "section_id": "B186",
+ "headword_original": "'oh",
+ "headword_verified": "'oh",
+ "search_form": "'oh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 95, baris 17; unit 91-100; kutipan mentah: 'oh a panjangnya, tingginya, jarak,        dang sore. jih hana meu - sagai, Visual check PDF halaman 95: lema \"'oh\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "عوه",
+ "halaman": {
+  "mulai": 95.0,
+  "selesai": 95.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "'oh a panjangnya, tingginya, jarak,        dang sore. jih hana meu - sagai,",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "id": "J1-E-B-0061",
+ "berkas": "b/bajak-2.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "2bajak",
+ "headword_verified": "2bajak",
+ "search_form": "bajak",
+ "homonym_no": "2",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Body homonym 2. No explicit part-of-speech label is visible after the headword, so POS is left blank rather than inferred. Four examples and two arrow references are preserved; targets unresolved. Staging. J1 PDF layout verification (layout_exact_or_normalized); source page 72.",
+ "jawi": "2باجاک",
+ "halaman": {
+  "mulai": "72",
+  "selesai": "72"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pajak, tempat penjualan; membeli dl jumlah besar",
+   "confidence": "medium",
+   "contoh": [
+    {
+     "example_id": "J1-EX-B-0118",
+     "example_raw": "— candu",
+     "translation_raw": "tempat penjualan candu (pemerintah pd masa dahulu)",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0119",
+     "example_raw": "— bu",
+     "translation_raw": "rumah makan",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0120",
+     "example_raw": "jinoe h'an jeuet tabloe eungkot le', ka ji —",
+     "translation_raw": "sekarang kita tidak dapat membeli ikan lagi, sudah dipajak (dibeli dl jumlah besar)",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0121",
+     "example_raw": "pu —",
+     "translation_raw": "memajakkan (menjual dl jumlah besar kpd seseorang)",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "false"
+    }
+   ]
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P072-015",
+   "target_text": "pak",
+   "relation": "see_also",
+   "resolution_status": "unresolved_target",
+   "notes": "Arrow reference preserved; target not yet matched to a verified entry."
+  },
+  {
+   "reference_id": "J1-REF-P072-016",
+   "target_text": "upat",
+   "relation": "see_also",
+   "resolution_status": "unresolved_target",
+   "notes": "Arrow reference preserved; target not yet matched to a verified entry."
+  }
+ ]
+}

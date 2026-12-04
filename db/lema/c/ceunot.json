@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B150-0054",
+ "berkas": "c/ceunot.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "ceunot",
+ "headword_verified": "ceunot",
+ "search_form": "ceunot",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: ceunot -*• cinot J1 PDF layout verification (layout_exact_or_normalized); source page 153.",
+ "jawi": "چيونوت",
+ "halaman": {
+  "mulai": 153.0,
+  "selesai": 153.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B211-0017",
+ "berkas": "i/i.json",
+ "volume_id": "J2",
+ "section_id": "B211",
+ "headword_original": "i",
+ "headword_verified": "i",
+ "search_form": "i",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 343, baris 27; unit 341-350; kutipan mentah: i a seri, balui, tidak kalah tidak    sriphiek —* seuripheek Visual check PDF halaman 343: lema \"i\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ي",
+ "halaman": {
+  "mulai": 343.0,
+  "selesai": 343.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "i a seri, balui, tidak kalah tidak    sriphiek —* seuripheek",
+   "confidence": "low"
+  }
+ ]
+}

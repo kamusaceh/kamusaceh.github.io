@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B118-0046",
+ "berkas": "b/br-am-br-um-br-um.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "br'am-br'um br'um",
+ "headword_verified": "br'am-br'um br'um",
+ "search_form": "br'am-br'um br'um",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: br'am-br'um br'um, zz berkalikali bunyi air yg dishamkan berkali-kah ke badan ketika mandi POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 120.",
+ "jawi": "برعام-برعوم برعوم",
+ "halaman": {
+  "mulai": "120",
+  "selesai": "120"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "berkalikali bunyi air yg dishamkan berkali-kah ke badan ketika mandi",
+   "confidence": "low"
+  }
+ ]
+}

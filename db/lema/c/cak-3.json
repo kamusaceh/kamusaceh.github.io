@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B130-0105",
+ "berkas": "c/cak-3.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cak",
+ "headword_verified": "cak",
+ "search_form": "cak",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; Evidence: cak zz sapaan utk orang kedua dan ketiga kpd kemenakan yg lebih tua POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 137.",
+ "jawi": "چاک",
+ "halaman": {
+  "mulai": "137",
+  "selesai": "137"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "sapaan utk orang kedua dan ketiga kpd kemenakan yg lebih tua",
+   "confidence": "medium"
+  }
+ ]
+}

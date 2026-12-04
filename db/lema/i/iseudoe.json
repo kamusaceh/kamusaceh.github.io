@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B207-0004",
+ "berkas": "i/iseudoe.json",
+ "volume_id": "J2",
+ "section_id": "B207",
+ "headword_original": "Iseudoe",
+ "headword_verified": "Iseudoe",
+ "search_form": "iseudoe",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 301, baris 17; unit 301-310; kutipan mentah: Iseudoe v makan, telan (utk bina- Visual check PDF halaman 301: lema \"Iseudoe\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "يسيودوي",
+ "halaman": {
+  "mulai": 301.0,
+  "selesai": 301.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "Iseudoe v makan, telan (utk bina-",
+   "confidence": "low"
+  }
+ ]
+}

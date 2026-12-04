@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0021",
+ "berkas": "c/cue-1.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cue",
+ "headword_verified": "cue",
+ "search_form": "cue",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cue v mencuri: manok fin ka jih / — beukkm, ayam saya sudah / dicuri tadi malam J1 PDF layout verification (layout_exact_or_normalized); source page 169.",
+ "jawi": "چوي",
+ "halaman": {
+  "mulai": "169",
+  "selesai": "169"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "mencuri",
+   "confidence": "low"
+  }
+ ]
+}

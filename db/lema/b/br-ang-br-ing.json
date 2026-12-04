@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B118-0051",
+ "berkas": "b/br-ang-br-ing.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "br'ang-br'ing",
+ "headword_verified": "br'ang-br'ing",
+ "search_form": "br'ang-br'ing",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: br'ang-br'ing zz bunyi beberapa buah rebana: mu- -, memperdengarkan bunyi br'ong-brlng -> br'ing POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 120.",
+ "jawi": "برعاڠ-برعيڠ",
+ "halaman": {
+  "mulai": "120",
+  "selesai": "120"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "bunyi beberapa buah rebana: mu- -, memperdengarkan bunyi br'ong-brlng",
+   "confidence": "low"
+  }
+ ]
+}

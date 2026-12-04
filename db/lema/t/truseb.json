@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B221-0015",
+ "berkas": "t/truseb.json",
+ "volume_id": "J2",
+ "section_id": "B221",
+ "headword_original": "truseb",
+ "headword_verified": "truseb",
+ "search_form": "truseb",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 447, baris 8; unit 441-450; kutipan mentah: truseb n sj tanaman Visual check PDF halaman 447: lema \"truseb\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تروسيب",
+ "halaman": {
+  "mulai": 447.0,
+  "selesai": 447.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "truseb n sj tanaman",
+   "confidence": "low"
+  }
+ ]
+}

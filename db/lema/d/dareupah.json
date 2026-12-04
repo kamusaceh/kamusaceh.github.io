@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0198",
+ "berkas": "d/dareupah.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "dareupah",
+ "headword_verified": "dareupah",
+ "search_form": "dareupah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: dareupah zz jirafah, sj binatang yg panjang kaki dan lehernya di benua Afrika POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 183.",
+ "jawi": "داريوڤاه",
+ "halaman": {
+  "mulai": "183",
+  "selesai": "183"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "jirafah, sj binatang yg panjang kaki dan lehernya di benua Afrika, (dl hik) sj binatang ajaib yg dpt terbang",
+   "confidence": "low"
+  }
+ ]
+}

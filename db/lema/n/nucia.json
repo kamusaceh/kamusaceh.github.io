@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B179-0007",
+ "berkas": "n/nucia.json",
+ "volume_id": "J2",
+ "section_id": "B179",
+ "headword_original": "nucia",
+ "headword_verified": "nucia",
+ "search_form": "nucia",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 22, baris 9; unit 21-30; kutipan mentah: nucia n manusia: ulon -, kon Visual check PDF halaman 22: lema \"nucia\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "نوچيا",
+ "halaman": {
+  "mulai": 22.0,
+  "selesai": 22.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "nucia n manusia: ulon -, kon",
+   "confidence": "low"
+  }
+ ]
+}

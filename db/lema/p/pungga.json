@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B196-0026",
+ "berkas": "p/pungga.json",
+ "volume_id": "J2",
+ "section_id": "B196",
+ "headword_original": "pungga",
+ "headword_verified": "pungga",
+ "search_form": "pungga",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 196, baris 31; unit 191-200; kutipan mentah: pungga n batu arang: - baue, Visual check PDF halaman 196: lema \"pungga\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤوڠگا",
+ "halaman": {
+  "mulai": 196.0,
+  "selesai": 196.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pungga n batu arang: - baue,",
+   "confidence": "low"
+  }
+ ]
+}

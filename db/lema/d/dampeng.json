@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0168",
+ "berkas": "d/dampeng.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "dampeng",
+ "headword_verified": "dampeng",
+ "search_form": "dampeng",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: dampeng v mendampingi, bergaul ra-pat dng seseorang, menandingi, -> ri: gobnyan hana - ngon fin J1 PDF layout verification (layout_exact_or_normalized); source page 181.",
+ "jawi": "دامڤيڠ",
+ "halaman": {
+  "mulai": "181",
+  "selesai": "181"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "mendampingi, bergaul rapat dng seseorang, menandingi; meu-, berdampingan; dumnan tameu —, h'an cit ek get; pew — droe ngon, mencari persahabatan dng seseorang Bd ramaih 2",
+   "confidence": "low"
+  }
+ ]
+}

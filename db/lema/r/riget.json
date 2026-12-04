@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B202-0005",
+ "berkas": "r/riget.json",
+ "volume_id": "J2",
+ "section_id": "B202",
+ "headword_original": "riget",
+ "headword_verified": "riget",
+ "search_form": "riget",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 251, baris 28; unit 251-260; kutipan mentah: riget a koyak sedikit, sumbing, ca-             jahat; 2 angen mirah n penyakit Visual check PDF halaman 251: lema \"riget\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ريگيت",
+ "halaman": {
+  "mulai": 251.0,
+  "selesai": 251.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "riget a koyak sedikit, sumbing, ca-             jahat; 2 angen mirah n penyakit",
+   "confidence": "low"
+  }
+ ]
+}

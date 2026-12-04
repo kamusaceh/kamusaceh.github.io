@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B150-0069",
+ "berkas": "c/ceuradi-cradi.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "ceuradi, cradi",
+ "headword_verified": "ceuradi, cradi",
+ "search_form": "ceuradi",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: ceuradi, cradi zz sj pola hiasan terdhi dr kainkain kecil dl berbagai bentuk yg digunakan pd pelamin, kelambu, pintu, dsb POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 153.",
+ "jawi": "چيورادي, چرادي",
+ "halaman": {
+  "mulai": "153",
+  "selesai": "153"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "sj pola hiasan terdhi dr kainkain kecil dl berbagai bentuk yg digunakan pd pelamin, kelambu, pintu, dsb",
+   "confidence": "low"
+  }
+ ]
+}

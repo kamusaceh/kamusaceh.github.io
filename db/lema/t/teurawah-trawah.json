@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B218-0018",
+ "berkas": "t/teurawah-trawah.json",
+ "volume_id": "J2",
+ "section_id": "B218",
+ "headword_original": "teurawah, trawah",
+ "headword_verified": "teurawah, trawah",
+ "search_form": "teurawah, trawah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 417, baris 17; unit 411-420; kutipan mentah: teurawah, trawah n jenis kayu:                dipakai oleh orang-orang Turki; Visual check PDF halaman 417: lema \"teurawah, trawah\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تيوراواه, تراواه",
+ "halaman": {
+  "mulai": 417.0,
+  "selesai": 417.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "teurawah, trawah n jenis kayu:                dipakai oleh orang-orang Turki;",
+   "confidence": "low"
+  }
+ ]
+}

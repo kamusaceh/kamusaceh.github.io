@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B172-0027",
+ "berkas": "j/junjdng.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "junjdng",
+ "headword_verified": "junjdng",
+ "search_form": "junjdng",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 377, baris 11; kutipan mentah: junjdng v menjunjung, menghormati, J1 PDF layout verification (layout_exact_or_normalized); source page 377.",
+ "jawi": "جونجدڠ",
+ "halaman": {
+  "mulai": 377.0,
+  "selesai": 377.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "junjdng v menjunjung, menghormati,",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

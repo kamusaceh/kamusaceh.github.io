@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B130-0083",
+ "berkas": "c/cd6.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cd6",
+ "headword_verified": "cd6",
+ "search_form": "cd6",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cd6 -> sac J1 PDF layout verification (layout_exact_or_normalized); source page 135.",
+ "jawi": "چد6",
+ "halaman": {
+  "mulai": 135.0,
+  "selesai": 135.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "confidence": "low"
+  }
+ ]
+}

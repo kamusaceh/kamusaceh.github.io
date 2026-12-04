@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B181-0011",
+ "berkas": "m/meunteue.json",
+ "volume_id": "J2",
+ "section_id": "B181",
+ "headword_original": "meunteue",
+ "headword_verified": "meunteue",
+ "search_form": "meunteue",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 43, baris 32; unit 41-50; kutipan mentah: meunteue -> munteue Visual check PDF halaman 43: lema \"meunteue\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ميونتيوي",
+ "halaman": {
+  "mulai": 43.0,
+  "selesai": 43.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "meunteue -> munteue",
+   "confidence": "low"
+  }
+ ]
+}

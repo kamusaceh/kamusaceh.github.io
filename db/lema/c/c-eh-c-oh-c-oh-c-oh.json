@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B130-0258",
+ "berkas": "c/c-eh-c-oh-c-oh-c-oh.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "c'eh-c'oh, c'oh-c'oh",
+ "headword_verified": "c'eh-c'oh, c'oh-c'oh",
+ "search_form": "c'eh-c'oh c'oh-c'oh",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: c'eh-c'oh, c'oh-c'oh a sibuk, tidak tenang J1 PDF layout verification (layout_exact_or_normalized); source page 146.",
+ "jawi": "چعيه-چعوه, چعوه-چعوه",
+ "halaman": {
+  "mulai": 146.0,
+  "selesai": 146.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "sibuk, tidak tenang (tt duduk berjalan), suka memegang apa yg tampak (tt anak-anak): kah bek ~ that di keue gob, jangan engkau ke sana ke mari di depan orang lain, mew ~ , sibuk dsb; pew ~ , menyibukkan; pew ~ droe, meu ~ , sengaja menyibukkan",
+   "confidence": "low"
+  }
+ ]
+}

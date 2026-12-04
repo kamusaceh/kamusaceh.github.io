@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B198-0043",
+ "berkas": "r/rampuet-rumpuet.json",
+ "volume_id": "J2",
+ "section_id": "B198",
+ "headword_original": "rampuet, rumpuet",
+ "headword_verified": "rampuet, rumpuet",
+ "search_form": "rampuet, rumpuet",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 219, baris 35; unit 211-220; kutipan mentah: rampuet, rumpuet v merebut, mena-          spt ketika melakukan hajat besar Visual check PDF halaman 219: lema \"rampuet, rumpuet\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "رامڤويت, رومڤويت",
+ "halaman": {
+  "mulai": 219.0,
+  "selesai": 219.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "rampuet, rumpuet v merebut, mena-          spt ketika melakukan hajat besar",
+   "confidence": "low"
+  }
+ ]
+}

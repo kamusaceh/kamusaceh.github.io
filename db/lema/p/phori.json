@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B193-0008",
+ "berkas": "p/phori.json",
+ "volume_id": "J2",
+ "section_id": "B193",
+ "headword_original": "phöri",
+ "headword_verified": "phöri",
+ "search_form": "phöri",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 162, baris 18; unit 161-170; kutipan mentah: phöri n permulaan, awal, asal, perta-        memberi hormat kpd seseorang, Visual check PDF halaman 162: lema \"phöri\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "فوري",
+ "halaman": {
+  "mulai": 162.0,
+  "selesai": 162.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "phöri n permulaan, awal, asal, perta-        memberi hormat kpd seseorang,",
+   "confidence": "low"
+  }
+ ]
+}

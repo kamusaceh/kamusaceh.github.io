@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B210-0011",
+ "berkas": "s/sinyata.json",
+ "volume_id": "J2",
+ "section_id": "B210",
+ "headword_original": "sinyata",
+ "headword_verified": "sinyata",
+ "search_form": "sinyata",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 333, baris 17; unit 331-340; kutipan mentah: sinyata, n seunyata: alat -, alat per-        nya air; meu -, teu -, disipat, Visual check PDF halaman 333: lema \"sinyata\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيڽاتا",
+ "halaman": {
+  "mulai": 333.0,
+  "selesai": 333.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sinyata, n seunyata: alat -, alat per-        nya air; meu -, teu -, disipat,",
+   "confidence": "low"
+  }
+ ]
+}

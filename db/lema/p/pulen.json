@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B196-0019",
+ "berkas": "p/pulen.json",
+ "volume_id": "J2",
+ "section_id": "B196",
+ "headword_original": "pulen",
+ "headword_verified": "pulen",
+ "search_form": "pulen",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 195, baris 34; unit 191-200; kutipan mentah: pulen -> pulan Visual check PDF halaman 195: lema \"pulen\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤولين",
+ "halaman": {
+  "mulai": 195.0,
+  "selesai": 195.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pulen -> pulan",
+   "confidence": "low"
+  }
+ ]
+}

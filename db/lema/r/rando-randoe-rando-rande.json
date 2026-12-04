@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B199-0002",
+ "berkas": "r/rando-randoe-rando-rande.json",
+ "volume_id": "J2",
+ "section_id": "B199",
+ "headword_original": "rando-randoe, rando-rande",
+ "headword_verified": "rando-randoe, rando-rande",
+ "search_form": "rando-randoe, rando-rande",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 221, baris 14; unit 221-230; kutipan mentah: rando-randoe, rando-rande a bercu- Irangginoe n sj pohon Visual check PDF halaman 221: lema \"rando-randoe, rando-rande\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "راندو-راندوي, راندو-راندي",
+ "halaman": {
+  "mulai": 221.0,
+  "selesai": 221.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "rando-randoe, rando-rande a bercu- Irangginoe n sj pohon",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B193-0004",
+ "berkas": "p/phee.json",
+ "volume_id": "J2",
+ "section_id": "B193",
+ "headword_original": "phèe",
+ "headword_verified": "phèe",
+ "search_form": "phèe",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 161, baris 16; unit 161-170; kutipan mentah: phèe n tiruan bunyi lecutan cambuk           terkangkang    (ump   kaki);bek tapu Visual check PDF halaman 161: lema \"phèe\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "فيي",
+ "halaman": {
+  "mulai": 161.0,
+  "selesai": 161.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "phèe n tiruan bunyi lecutan cambuk           terkangkang    (ump   kaki);bek tapu",
+   "confidence": "low"
+  }
+ ]
+}

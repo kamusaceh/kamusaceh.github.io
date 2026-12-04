@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B209-0013",
+ "berkas": "s/siboe.json",
+ "volume_id": "J2",
+ "section_id": "B209",
+ "headword_original": "siboe",
+ "headword_verified": "siboe",
+ "search_form": "siboe",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 322, baris 42; unit 321-330; kutipan mentah: siboe v memelihara, mengurus, me-      sida (Skrt sidha) n sida, calon pem- Visual check PDF halaman 322: lema \"siboe\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيبوي",
+ "halaman": {
+  "mulai": 322.0,
+  "selesai": 322.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "siboe v memelihara, mengurus, me-      sida (Skrt sidha) n sida, calon pem-",
+   "confidence": "low"
+  }
+ ]
+}

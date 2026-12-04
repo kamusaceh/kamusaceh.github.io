@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B169-0034",
+ "berkas": "g/gabai.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "gabai",
+ "headword_verified": "gabai",
+ "search_form": "gabai",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 227, baris 23; kutipan mentah: gabai a kasar, tebal jika diraba, tum- gabra, gubra a ribut: gata bek - that! J1 PDF layout verification (layout_exact_or_normalized); source page 227.",
+ "jawi": "گاباي",
+ "halaman": {
+  "mulai": 227.0,
+  "selesai": 227.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "gabai a kasar, tebal jika diraba, tum- gabra, gubra a ribut: gata bek - that!",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

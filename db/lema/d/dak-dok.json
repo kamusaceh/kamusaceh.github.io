@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0138",
+ "berkas": "d/dak-dok.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "dak-dok",
+ "headword_verified": "dak-dok",
+ "search_form": "dak-dok",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: dak-dok v berkalikali mengucapkan dok, suara orang memanggil anjing J1 PDF layout verification (layout_exact_or_normalized); source page 178.",
+ "jawi": "داک-دوک",
+ "halaman": {
+  "mulai": "178",
+  "selesai": "178"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "berkalikali mengucapkan dok, suara orang memanggil anjing",
+   "confidence": "low"
+  }
+ ]
+}

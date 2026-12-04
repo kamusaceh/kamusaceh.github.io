@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B170-0089",
+ "berkas": "h/hakki.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "hakki",
+ "headword_verified": "hakki",
+ "search_form": "hakki",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 299, baris 5; kutipan mentah: hakki zz benar, sesungguhnya: ujud           ligoe, halaman istana -y     leuen J1 PDF layout verification (layout_exact_or_normalized); source page 299.",
+ "jawi": "هاککي",
+ "halaman": {
+  "mulai": 299.0,
+  "selesai": 299.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "hakki zz benar, sesungguhnya: ujud           ligoe, halaman istana -y     leuen",
+   "confidence": "low"
+  }
+ ]
+}

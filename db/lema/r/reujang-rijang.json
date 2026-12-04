@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B200-0032",
+ "berkas": "r/reujang-rijang.json",
+ "volume_id": "J2",
+ "section_id": "B200",
+ "headword_original": "reujang, rijang",
+ "headword_verified": "reujang, rijang",
+ "search_form": "reujang, rijang",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 239, baris 12; unit 231-240; kutipan mentah: reujang, rijang a segera, cepat, lekas:  belum hcin diketam; ji— — ban Visual check PDF halaman 239: lema \"reujang, rijang\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ريوجاڠ, ريجاڠ",
+ "halaman": {
+  "mulai": 239.0,
+  "selesai": 239.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "reujang, rijang a segera, cepat, lekas:  belum hcin diketam; ji— — ban",
+   "confidence": "low"
+  }
+ ]
+}

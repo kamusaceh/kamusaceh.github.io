@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B172-0160",
+ "berkas": "z/zzwef-1.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "Zzwef",
+ "headword_verified": "Zzwef",
+ "search_form": "zzwef",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 417, baris 12; kutipan mentah: Zzwef z'zzozzg zz>»azz mew- that,       tanya yg agak bengkok: -»jrabat, POS artifact removed: original part_of_speech=z retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 417.",
+ "jawi": "ززويف",
+ "halaman": {
+  "mulai": "417",
+  "selesai": "417"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "Zzwef z'zzozzg zz>»azz mew- that,       tanya yg agak bengkok: -»jrabat,",
+   "label": "z",
+   "confidence": "low"
+  }
+ ]
+}

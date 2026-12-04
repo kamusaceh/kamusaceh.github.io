@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B118-0068",
+ "berkas": "b/brek-brok.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "brek-brok",
+ "headword_verified": "brek-brok",
+ "search_form": "brek-brok",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; Evidence: brek-brok -+- prek-prok J1 PDF layout verification (layout_exact_or_normalized); source page 121.",
+ "jawi": "بريک-بروک",
+ "halaman": {
+  "mulai": 121.0,
+  "selesai": 121.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "confidence": "medium"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B187-0002",
+ "berkas": "p/padit.json",
+ "volume_id": "J2",
+ "section_id": "B187",
+ "headword_original": "padit",
+ "headword_verified": "padit",
+ "search_form": "padit",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 103, baris 5; unit 101-110; kutipan mentah: padit -> dit. Visual check PDF halaman 103: lema \"padit\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤاديت",
+ "halaman": {
+  "mulai": 103.0,
+  "selesai": 103.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "padit -> dit.",
+   "confidence": "low"
+  }
+ ]
+}

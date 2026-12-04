@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B205-0030",
+ "berkas": "s/samarani.json",
+ "volume_id": "J2",
+ "section_id": "B205",
+ "headword_original": "samarani",
+ "headword_verified": "samarani",
+ "search_form": "samarani",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 284, baris 36; unit 281-290; kutipan mentah: samarani n semberani: guda -, kuda Visual check PDF halaman 284: lema \"samarani\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ساماراني",
+ "halaman": {
+  "mulai": 284.0,
+  "selesai": 284.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "samarani n semberani: guda -, kuda",
+   "confidence": "low"
+  }
+ ]
+}

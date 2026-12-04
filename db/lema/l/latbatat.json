@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B175-0033",
+ "berkas": "l/latbatat.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "latbatat",
+ "headword_verified": "latbatat",
+ "search_form": "latbatat",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 530, baris 27; kutipan mentah: latbatat zz segala macam makhluk            makanan suami Anda J1 PDF layout verification (layout_exact_or_normalized); source page 530.",
+ "jawi": "لاتباتات",
+ "halaman": {
+  "mulai": 530.0,
+  "selesai": 530.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "latbatat zz segala macam makhluk            makanan suami Anda",
+   "confidence": "low"
+  }
+ ]
+}

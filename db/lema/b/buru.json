@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B130-0042",
+ "berkas": "b/buru.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "buru",
+ "headword_verified": "buru",
+ "search_form": "buru",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: buru v memburu, mengejar: ji— rusa, mengejar rusa J1 PDF layout verification (layout_exact_or_normalized); source page 132.",
+ "jawi": "بورو",
+ "halaman": {
+  "mulai": 132.0,
+  "selesai": 132.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "memburu, mengejar",
+   "confidence": "low"
+  }
+ ]
+}

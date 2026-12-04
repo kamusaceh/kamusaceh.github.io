@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B175-0035",
+ "berkas": "l/lawala.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "lawala",
+ "headword_verified": "lawala",
+ "search_form": "lawala",
+ "part_of_speech": "adv",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 531, baris 18; kutipan mentah: lawala adv tidak sungguh-sungguh,           praho nyoe hana ji- tameuh- J1 PDF layout verification (layout_exact_or_normalized); source page 531.",
+ "jawi": "لاوالا",
+ "halaman": {
+  "mulai": 531.0,
+  "selesai": 531.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lawala adv tidak sungguh-sungguh,           praho nyoe hana ji- tameuh-",
+   "label": "adv",
+   "confidence": "low"
+  }
+ ]
+}

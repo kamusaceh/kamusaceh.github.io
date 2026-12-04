@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B175-0156",
+ "berkas": "l/lhik-lok.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "lhik, lok",
+ "headword_verified": "lhik, lok",
+ "search_form": "lhik, lok",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 561, baris 21; kutipan mentah: lhik, lok a dl, dlnya, jurang yg ter-       leumo, sengkarutlah tali ke leher J1 PDF layout verification (layout_exact_or_normalized); source page 561.",
+ "jawi": "لهيک, لوک",
+ "halaman": {
+  "mulai": 561.0,
+  "selesai": 561.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lhik, lok a dl, dlnya, jurang yg ter-       leumo, sengkarutlah tali ke leher",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

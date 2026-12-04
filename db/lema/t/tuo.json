@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B223-0014",
+ "berkas": "t/tuo.json",
+ "volume_id": "J2",
+ "section_id": "B223",
+ "headword_original": "tuo",
+ "headword_verified": "tuo",
+ "search_form": "tuo",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 465, baris 8; unit 461-470; kutipan mentah: tuo -> tuwo Visual check PDF halaman 465: lema \"tuo\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "توو",
+ "halaman": {
+  "mulai": 465.0,
+  "selesai": 465.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tuo -> tuwo",
+   "confidence": "low"
+  }
+ ]
+}

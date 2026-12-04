@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B208-0056",
+ "berkas": "s/seusak.json",
+ "volume_id": "J2",
+ "section_id": "B208",
+ "headword_original": "seusak",
+ "headword_verified": "seusak",
+ "search_form": "seusak",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 319, baris 23; unit 311-320; kutipan mentah: seusak a sesak, penuh sekali, sem- Visual check PDF halaman 319: lema \"seusak\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيوساک",
+ "halaman": {
+  "mulai": 319.0,
+  "selesai": 319.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "seusak a sesak, penuh sekali, sem-",
+   "confidence": "low"
+  }
+ ]
+}

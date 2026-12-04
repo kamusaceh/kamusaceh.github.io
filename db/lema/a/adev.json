@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-A-0053",
+ "berkas": "a/adev.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "2adev",
+ "headword_verified": "2adev",
+ "search_form": "adev",
+ "homonym_no": "2",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 30.",
+ "jawi": "2اديۏ",
+ "halaman": {
+  "mulai": "30",
+  "selesai": "30"
+ },
+ "makna": [
+  {
+   "definition_raw": "bak ade sj tanaman belukar: bak si , Tt* si ade-ade",
+   "confidence": "low"
+  }
+ ]
+}

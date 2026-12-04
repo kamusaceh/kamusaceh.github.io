@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B227-0029",
+ "berkas": "w/warna.json",
+ "volume_id": "J2",
+ "section_id": "B227",
+ "headword_original": "warna",
+ "headword_verified": "warna",
+ "search_form": "warna",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 510, baris 25; unit 501-510; kutipan mentah: warna -> wareuna. Visual check PDF halaman 510: lema \"warna\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "وارنا",
+ "halaman": {
+  "mulai": 510.0,
+  "selesai": 510.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "warna -> wareuna.",
+   "confidence": "low"
+  }
+ ]
+}

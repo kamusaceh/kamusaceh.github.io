@@ -1,0 +1,50 @@
+{
+ "id": "J1-E-A-0391",
+ "berkas": "a/awek.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "awek",
+ "headword_verified": "awek",
+ "search_form": "awek",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Lema awek “bengkok”; label POS a dipisahkan dari headword berdasarkan scan. Separate lemma: adjective “bengkok”; awe (rotan) is prior entry. J1 PDF layout verification (layout_exact_or_normalized); source page 65.",
+ "jawi": "اويک",
+ "halaman": {
+  "mulai": "65",
+  "selesai": "65"
+ },
+ "makna": [
+  {
+   "definition_raw": "bengkok (utk tangan, tanduk); keubeue -, kerbau yg tanduknya sebelah melengkung ke atas dan yg sebelah lagi melengkung ke bawah; ureueng -, orang yg tangannya bengkok; jaroe ^, tangan bengkok",
+   "confidence": "medium",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0150",
+     "example_raw": "keubeue -, kerbau yg tanduknya sebelah melengkung ke atas dan yg sebelah lagi melengkung ke bawah; ureueng -, orang yg tangannya bengkok; jaroe ^, tangan bengkok",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "true"
+    }
+   ]
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P065-001",
+   "target_text": "capang",
+   "relation": "see_also",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 65; target belum dicocokkan."
+  },
+  {
+   "reference_id": "J1-REF-P065-002",
+   "target_text": "rungkom",
+   "relation": "see_also",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 65; target belum dicocokkan."
+  }
+ ]
+}

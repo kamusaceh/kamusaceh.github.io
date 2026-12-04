@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B214-0003",
+ "berkas": "t/talo.json",
+ "volume_id": "J2",
+ "section_id": "B214",
+ "headword_original": "talo",
+ "headword_verified": "talo",
+ "search_form": "talo",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 371, baris 31; unit 371-380; kutipan mentah: talo a kalah (di sesuatu permainan,         perahu, tali yg dipasang pd lu- Visual check PDF halaman 371: lema \"talo\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تالو",
+ "halaman": {
+  "mulai": 371.0,
+  "selesai": 371.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "talo a kalah (di sesuatu permainan,         perahu, tali yg dipasang pd lu-",
+   "confidence": "low"
+  }
+ ]
+}

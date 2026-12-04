@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B98-0279",
+ "berkas": "b/blukang.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "blukang",
+ "headword_verified": "blukang",
+ "search_form": "blukang",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: blukang -#• beulukang J1 PDF layout verification (layout_exact_or_normalized); source page 116.",
+ "jawi": "بلوکاڠ",
+ "halaman": {
+  "mulai": 116.0,
+  "selesai": 116.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B224-0022",
+ "berkas": "u/uja.json",
+ "volume_id": "J2",
+ "section_id": "B224",
+ "headword_original": "uja",
+ "headword_verified": "uja",
+ "search_form": "uja",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 476, baris 25; unit 471-480; kutipan mentah: uja v ujar, berkata (dl hik); jfco« tuan- ujob, 'ujob a uju, bersifat segala ge- Visual check PDF halaman 476: lema \"uja\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "وجا",
+ "halaman": {
+  "mulai": 476.0,
+  "selesai": 476.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "uja v ujar, berkata (dl hik); jfco« tuan- ujob, 'ujob a uju, bersifat segala ge-",
+   "confidence": "low"
+  }
+ ]
+}

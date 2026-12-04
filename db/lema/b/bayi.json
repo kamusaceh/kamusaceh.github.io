@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B-0154",
+ "berkas": "b/bayi.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bayi",
+ "headword_verified": "bayi",
+ "search_form": "bayi",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Candidate otomatis dari raw OCR; belum dipisahkan sempurna dari kolom; perlu visual check; tidak final. J1 PDF layout verification (layout_exact_or_normalized); source page 90.",
+ "jawi": "بايي",
+ "halaman": {
+  "mulai": "90",
+  "selesai": "90"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "bayi n batang saga kerban, bak -,           dng, tapeusa - jeuem gata ngon",
+   "definition_verified": "bayi n batang saga kerban, bak -,           dng, tapeusa - jeuem gata ngon",
+   "confidence": "low"
+  }
+ ]
+}

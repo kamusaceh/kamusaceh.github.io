@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B170-0028",
+ "berkas": "g/grueb.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "grueb",
+ "headword_verified": "grueb",
+ "search_form": "grueb",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 281, baris 3; kutipan mentah: grueb v memijit dng sebelah atau dua        po meurah, sigo, Bersuaralah seka- J1 PDF layout verification (layout_exact_or_normalized); source page 281.",
+ "jawi": "گرويب",
+ "halaman": {
+  "mulai": 281.0,
+  "selesai": 281.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "grueb v memijit dng sebelah atau dua        po meurah, sigo, Bersuaralah seka-",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

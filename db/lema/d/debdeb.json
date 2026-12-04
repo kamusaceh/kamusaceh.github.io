@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0238",
+ "berkas": "d/debdeb.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "debdeb",
+ "headword_verified": "debdeb",
+ "search_form": "debdeb",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: debdeb v menyembah (dikatakan\n kpd anak-anak kecil, dl hik): J1 PDF layout verification (layout_exact_or_normalized); source page 186.",
+ "jawi": "ديبديب",
+ "halaman": {
+  "mulai": "186",
+  "selesai": "186"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "menyembah (dikatakan kpd anak-anak kecil, dl hik)",
+   "confidence": "low"
+  }
+ ]
+}

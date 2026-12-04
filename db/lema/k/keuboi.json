@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B172-0157",
+ "berkas": "k/keuboi.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "keuboi",
+ "headword_verified": "keuboi",
+ "search_form": "keuboi",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 416, baris 30; kutipan mentah: keuboi -> keupoi J1 PDF layout verification (layout_exact_or_normalized); source page 416.",
+ "jawi": "کيوبوي",
+ "halaman": {
+  "mulai": 416.0,
+  "selesai": 416.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "keuboi -> keupoi",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B179-0034",
+ "berkas": "m/mawaih.json",
+ "volume_id": "J2",
+ "section_id": "B179",
+ "headword_original": "mawaih",
+ "headword_verified": "mawaih",
+ "search_form": "mawaih",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 28, baris 26; unit 21-30; kutipan mentah: mawaih n mawas, sj orang hutan yg .         membiarkan mengembik-ngembik; Visual check PDF halaman 28: lema \"mawaih\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ماوايه",
+ "halaman": {
+  "mulai": 28.0,
+  "selesai": 28.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "mawaih n mawas, sj orang hutan yg .         membiarkan mengembik-ngembik;",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B174-0091",
+ "berkas": "k/kurangan.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "kurangan",
+ "headword_verified": "kurangan",
+ "search_form": "kurangan",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 496, baris 17; kutipan mentah: kurangan zz karangan, bahagian dl hi-      ta - nyan bik meu —, few - pape- J1 PDF layout verification (layout_exact_or_normalized); source page 496.",
+ "jawi": "کوراڠان",
+ "halaman": {
+  "mulai": 496.0,
+  "selesai": 496.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kurangan zz karangan, bahagian dl hi-      ta - nyan bik meu —, few - pape-",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B175-0181",
+ "berkas": "l/lili.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "lili",
+ "headword_verified": "lili",
+ "search_form": "lili",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 567, baris 42; kutipan mentah: lili zz pipa tembaga kecil tempat        pun menemukan sekantong emas. J1 PDF layout verification (layout_exact_or_normalized); source page 567.",
+ "jawi": "ليلي",
+ "halaman": {
+  "mulai": 567.0,
+  "selesai": 567.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lili zz pipa tembaga kecil tempat        pun menemukan sekantong emas.",
+   "confidence": "low"
+  }
+ ]
+}

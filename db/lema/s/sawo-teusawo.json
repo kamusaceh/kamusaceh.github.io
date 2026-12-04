@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B206-0049",
+ "berkas": "s/sawo-teusawo.json",
+ "volume_id": "J2",
+ "section_id": "B206",
+ "headword_original": "sawo, teusawo",
+ "headword_verified": "sawo, teusawo",
+ "search_form": "sawo, teusawo",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 296, baris 31; unit 291-300; kutipan mentah: sawo, teusawo n anggapan, sangka-            naruh sayang dsb ; peu -, menya- Visual check PDF halaman 296: lema \"sawo, teusawo\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ساوو, تيوساوو",
+ "halaman": {
+  "mulai": 296.0,
+  "selesai": 296.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sawo, teusawo n anggapan, sangka-            naruh sayang dsb ; peu -, menya-",
+   "confidence": "low"
+  }
+ ]
+}

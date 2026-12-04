@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B175-0123",
+ "berkas": "l/leuntek.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "leuntek",
+ "headword_verified": "leuntek",
+ "search_form": "leuntek",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 551, baris 43; kutipan mentah: leuntek a lentik, bengkok, (ke arah              jalan, badannya melampai-lampai. J1 PDF layout verification (layout_exact_or_normalized); source page 551.",
+ "jawi": "ليونتيک",
+ "halaman": {
+  "mulai": 551.0,
+  "selesai": 551.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "leuntek a lentik, bengkok, (ke arah              jalan, badannya melampai-lampai.",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

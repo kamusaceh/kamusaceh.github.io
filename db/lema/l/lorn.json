@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B176-0016",
+ "berkas": "l/lorn.json",
+ "volume_id": "J1",
+ "section_id": "B176",
+ "headword_original": "lorn",
+ "headword_verified": "lorn",
+ "search_form": "lorn",
+ "part_of_speech": "adv",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 576, baris 16; kutipan mentah: lorn adv lagi, sekali lagi, lagi pula,       tama tunggal dan jamak (dl hai J1 PDF layout verification (layout_exact_or_normalized); source page 576.",
+ "jawi": "لورن",
+ "halaman": {
+  "mulai": 576.0,
+  "selesai": 576.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lorn adv lagi, sekali lagi, lagi pula,       tama tunggal dan jamak (dl hai",
+   "label": "adv",
+   "confidence": "low"
+  }
+ ]
+}

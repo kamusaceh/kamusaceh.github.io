@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-A-0412",
+ "berkas": "a/ayu-ayu.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "ayu-ayu",
+ "headword_verified": "ayu-ayu",
+ "search_form": "ayu-ayu",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 67.",
+ "jawi": "ايو-ايو",
+ "halaman": {
+  "mulai": "67",
+  "selesai": "67"
+ },
+ "makna": [
+  {
+   "definition_raw": "hiasan pinggir pd langit-langit, tirai dsb",
+   "confidence": "high"
+  }
+ ]
+}

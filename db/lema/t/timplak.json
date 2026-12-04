@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B220-0003",
+ "berkas": "t/timplak.json",
+ "volume_id": "J2",
+ "section_id": "B220",
+ "headword_original": "timplak",
+ "headword_verified": "timplak",
+ "search_form": "timplak",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 431, baris 20; unit 431-440; kutipan mentah: timplak v menempelak, mencela; timpueng a tidak mau, enggan, Visual check PDF halaman 431: lema \"timplak\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تيمڤلاک",
+ "halaman": {
+  "mulai": 431.0,
+  "selesai": 431.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "timplak v menempelak, mencela; timpueng a tidak mau, enggan,",
+   "confidence": "low"
+  }
+ ]
+}

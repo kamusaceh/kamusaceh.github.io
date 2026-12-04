@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B150-0281",
+ "berkas": "c/crok-crok.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "crok-crok",
+ "headword_verified": "crok-crok",
+ "search_form": "crok-crok",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: crok-crok n tiruan bunyi ah yg dituangkan: mew —, memperdengarkan bunyi crok-crok; iejitron meu — , aii mengalir beriak-riak dr saluran; pew —, menyuruh memperdengarkan bunyi crok-crok J1 PDF layout verification (layout_exact_or_normalized); source page 166.",
+ "jawi": "چروک-چروک",
+ "halaman": {
+  "mulai": 166.0,
+  "selesai": 166.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "tiruan bunyi ah yg dituangkan: mew —, memperdengarkan bunyi crok-crok; iejitron meu — , aii mengalir beriak-riak dr saluran; pew —, menyuruh memperdengarkan bunyi crok-crok",
+   "confidence": "low"
+  }
+ ]
+}

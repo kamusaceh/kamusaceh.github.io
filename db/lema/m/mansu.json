@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B179-0005",
+ "berkas": "m/mansu.json",
+ "volume_id": "J2",
+ "section_id": "B179",
+ "headword_original": "mansu",
+ "headword_verified": "mansu",
+ "search_form": "mansu",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 22, baris 4; unit 21-30; kutipan mentah: mansu -> manso. Visual check PDF halaman 22: lema \"mansu\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "مانسو",
+ "halaman": {
+  "mulai": 22.0,
+  "selesai": 22.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "mansu -> manso.",
+   "confidence": "low"
+  }
+ ]
+}

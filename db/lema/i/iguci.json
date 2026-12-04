@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B170-0038",
+ "berkas": "i/iguci.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "Iguci",
+ "headword_verified": "Iguci",
+ "search_form": "iguci",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 282, baris 36; kutipan mentah: Iguci n guci besar dr tanah dng atau         musuh sudah melarikan diri; mew J1 PDF layout verification (layout_exact_or_normalized); source page 282.",
+ "jawi": "يگوچي",
+ "halaman": {
+  "mulai": 282.0,
+  "selesai": 282.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "Iguci n guci besar dr tanah dng atau         musuh sudah melarikan diri; mew",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

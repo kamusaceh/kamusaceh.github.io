@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B224-0030",
+ "berkas": "u/ulak-alek.json",
+ "volume_id": "J2",
+ "section_id": "B224",
+ "headword_original": "ulak-alek",
+ "headword_verified": "ulak-alek",
+ "search_form": "ulak-alek",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 479, baris 17; unit 471-480; kutipan mentah: ulak-alek a berubah-ubah, tidak da-         hendaklah        Anda       kembali ke mari. Visual check PDF halaman 479: lema \"ulak-alek\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ولاک-اليک",
+ "halaman": {
+  "mulai": 479.0,
+  "selesai": 479.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ulak-alek a berubah-ubah, tidak da-         hendaklah        Anda       kembali ke mari.",
+   "confidence": "low"
+  }
+ ]
+}

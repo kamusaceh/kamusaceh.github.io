@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-A-0364",
+ "berkas": "a/aseutagpirollah.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "aseutagpirollah",
+ "headword_verified": "aseutagpirollah",
+ "search_form": "aseutagpirollah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 61.",
+ "jawi": "اسيوتاگڤيروللاه",
+ "halaman": {
+  "mulai": "61",
+  "selesai": "61"
+ },
+ "makna": [
+  {
+   "definition_raw": "saya meminta ampun kpd Allah; mucab-, mengucapkan astagfar",
+   "confidence": "low"
+  }
+ ]
+}

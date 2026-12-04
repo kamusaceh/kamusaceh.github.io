@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B222-0015",
+ "berkas": "t/tuloih.json",
+ "volume_id": "J2",
+ "section_id": "B222",
+ "headword_original": "tuloih",
+ "headword_verified": "tuloih",
+ "search_form": "tuloih",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 455, baris 31; unit 451-460; kutipan mentah: tuloih a tulus, jujur, lurus, sungguh-         an tulong, pertolongan, bantuan; Visual check PDF halaman 455: lema \"tuloih\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تولويه",
+ "halaman": {
+  "mulai": 455.0,
+  "selesai": 455.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tuloih a tulus, jujur, lurus, sungguh-         an tulong, pertolongan, bantuan;",
+   "confidence": "low"
+  }
+ ]
+}

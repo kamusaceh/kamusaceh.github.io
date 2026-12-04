@@ -1,0 +1,142 @@
+{
+ "id": "J1-E-A-0063",
+ "berkas": "a/adi-1.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "adi",
+ "headword_verified": "adi",
+ "search_form": "adi",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 31.",
+ "jawi": "ادي",
+ "halaman": {
+  "mulai": "31",
+  "selesai": "31"
+ },
+ "makna": [
+  {
+   "definition_raw": "memukul, melemparkan sesuatu pd: treuk ku - bak uleekue! nanti kupukul di kepalamu.",
+   "confidence": "high",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0018",
+     "example_raw": "treuk ku - bak uleekue!",
+     "translation_raw": "nanti kupukul di kepalamu",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    }
+   ]
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P031-005",
+   "target_text": "Bd kuetok",
+   "relation": "see",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 31; target belum dicocokkan."
+  },
+  {
+   "reference_id": "J1-REF-P031-006",
+   "target_text": "kiloe",
+   "relation": "see",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 31; target belum dicocokkan."
+  },
+  {
+   "reference_id": "J1-REF-P031-007",
+   "target_text": "lago",
+   "relation": "see",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 31; target belum dicocokkan."
+  },
+  {
+   "reference_id": "J1-REF-P031-008",
+   "target_text": "paloe",
+   "relation": "see",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 31; target belum dicocokkan."
+  },
+  {
+   "reference_id": "J1-REF-P031-009",
+   "target_text": "poh",
+   "relation": "see",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 31; target belum dicocokkan."
+  },
+  {
+   "reference_id": "J1-REF-P031-010",
+   "target_text": "sakai",
+   "relation": "see",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 31; target belum dicocokkan."
+  },
+  {
+   "reference_id": "J1-REF-P031-011",
+   "target_text": "seukok",
+   "relation": "see",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 31; target belum dicocokkan."
+  },
+  {
+   "reference_id": "J1-REF-P031-012",
+   "target_text": "seupot",
+   "relation": "see",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 31; target belum dicocokkan."
+  },
+  {
+   "reference_id": "J1-REF-P031-013",
+   "target_text": "seureuku",
+   "relation": "see",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 31; target belum dicocokkan."
+  },
+  {
+   "reference_id": "J1-REF-P031-014",
+   "target_text": "soh",
+   "relation": "see",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 31; target belum dicocokkan."
+  },
+  {
+   "reference_id": "J1-REF-P031-015",
+   "target_text": "tabi",
+   "relation": "see",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 31; target belum dicocokkan."
+  },
+  {
+   "reference_id": "J1-REF-P031-016",
+   "target_text": "tadi",
+   "relation": "see",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 31; target belum dicocokkan."
+  },
+  {
+   "reference_id": "J1-REF-P031-017",
+   "target_text": "tago",
+   "relation": "see",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 31; target belum dicocokkan."
+  },
+  {
+   "reference_id": "J1-REF-P031-018",
+   "target_text": "tampa",
+   "relation": "see",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 31; target belum dicocokkan."
+  },
+  {
+   "reference_id": "J1-REF-P031-019",
+   "target_text": "tapek",
+   "relation": "see",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 31; target belum dicocokkan."
+  }
+ ]
+}

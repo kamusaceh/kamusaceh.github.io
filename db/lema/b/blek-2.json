@@ -1,0 +1,28 @@
+{
+ "id": "J1-E-B98-0240",
+ "berkas": "b/blek-2.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "blèk",
+ "headword_verified": "blèk",
+ "search_form": "blek",
+ "homonym_no": "2",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Visual scan PDF113 printed p90: terbaca “²blèk a”; arti: mublek-blek, berkedip-kedip; mw-, berkedip-kedip mata; pw-, mengedip-ngedipkan. J1 PDF layout verification (layout_exact_or_normalized); source page 113.",
+ "jawi": "بليک",
+ "halaman": {
+  "mulai": 113.0,
+  "selesai": 113.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "mublek-blek, berkedip-kedip; mw-, berkedip-kedip mata; pw-, mengedip-ngedipkan",
+   "definition_verified": "mublek-blek, berkedip-kedip; mw-, berkedip-kedip mata; pw-, mengedip-ngedipkan",
+   "confidence": "high"
+  }
+ ]
+}

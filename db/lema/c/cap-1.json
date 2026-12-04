@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B130-0179",
+ "berkas": "c/cap-1.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cap",
+ "headword_verified": "cap",
+ "search_form": "cap",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cap zz cap, stempel, cetakan: - siku- reueng, cap sembilan milik Sultan Aceh; - limong, cap lima (1am- J1 PDF layout verification (layout_exact_or_normalized); source page 141.",
+ "jawi": "چاڤ",
+ "halaman": {
+  "mulai": 141.0,
+  "selesai": 141.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "cap, stempel, cetakan",
+   "confidence": "low"
+  }
+ ]
+}

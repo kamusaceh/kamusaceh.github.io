@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B170-0110",
+ "berkas": "h/hantu-euntu.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "hantu, euntu",
+ "headword_verified": "hantu, euntu",
+ "search_form": "hantu, euntu",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 304, baris 7; kutipan mentah: hantu, euntu zz sj hantu jahat yg          apa engkau pergi ke rumah orang, J1 PDF layout verification (layout_exact_or_normalized); source page 304.",
+ "jawi": "هانتو, يونتو",
+ "halaman": {
+  "mulai": 304.0,
+  "selesai": 304.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "hantu, euntu zz sj hantu jahat yg          apa engkau pergi ke rumah orang,",
+   "confidence": "low"
+  }
+ ]
+}

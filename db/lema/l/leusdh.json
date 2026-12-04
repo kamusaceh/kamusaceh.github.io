@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B175-0137",
+ "berkas": "l/leusdh.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "leusdh",
+ "headword_verified": "leusdh",
+ "search_form": "leusdh",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 555, baris 19; kutipan mentah: leusdh a segar, subur (utk tanaman J1 PDF layout verification (layout_exact_or_normalized); source page 555.",
+ "jawi": "ليوسض",
+ "halaman": {
+  "mulai": 555.0,
+  "selesai": 555.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "leusdh a segar, subur (utk tanaman",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B172-0129",
+ "berkas": "k/karonya.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "karonya",
+ "headword_verified": "karonya",
+ "search_form": "karonya",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 405, baris 32; kutipan mentah: karonya zz kurnia (dr Tuhan atau             akan ditenun atau disulam, juga J1 PDF layout verification (layout_exact_or_normalized); source page 405.",
+ "jawi": "کاروڽا",
+ "halaman": {
+  "mulai": 405.0,
+  "selesai": 405.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "karonya zz kurnia (dr Tuhan atau             akan ditenun atau disulam, juga",
+   "confidence": "low"
+  }
+ ]
+}

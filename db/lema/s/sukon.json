@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B211-0062",
+ "berkas": "s/sukon.json",
+ "volume_id": "J2",
+ "section_id": "B211",
+ "headword_original": "sukôn",
+ "headword_verified": "sukôn",
+ "search_form": "sukôn",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 350, baris 46; unit 341-350; kutipan mentah: sukôn n ketenangan, istirahat, pem- Visual check PDF halaman 350: lema \"sukôn\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سوکون",
+ "halaman": {
+  "mulai": 350.0,
+  "selesai": 350.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sukôn n ketenangan, istirahat, pem-",
+   "confidence": "low"
+  }
+ ]
+}

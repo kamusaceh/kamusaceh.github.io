@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B221-0007",
+ "berkas": "t/trimong.json",
+ "volume_id": "J2",
+ "section_id": "B221",
+ "headword_original": "trimong",
+ "headword_verified": "trimong",
+ "search_form": "trimong",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 444, baris 4; unit 441-450; kutipan mentah: trimong v menerima, menyetujui,              -, menyuruh troh, mempertaruh- Visual check PDF halaman 444: lema \"trimong\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تريموڠ",
+ "halaman": {
+  "mulai": 444.0,
+  "selesai": 444.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "trimong v menerima, menyetujui,              -, menyuruh troh, mempertaruh-",
+   "confidence": "low"
+  }
+ ]
+}

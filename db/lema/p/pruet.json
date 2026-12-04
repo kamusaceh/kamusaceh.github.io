@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B195-0043",
+ "berkas": "p/pruet.json",
+ "volume_id": "J2",
+ "section_id": "B195",
+ "headword_original": "pruet",
+ "headword_verified": "pruet",
+ "search_form": "pruet",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 189, baris 29; unit 181-190; kutipan mentah: pruet n perut, usus, jeroan, bahagian      - - lurôh boh kayèe, buah- Visual check PDF halaman 189: lema \"pruet\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤرويت",
+ "halaman": {
+  "mulai": 189.0,
+  "selesai": 189.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pruet n perut, usus, jeroan, bahagian      - - lurôh boh kayèe, buah-",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0258",
+ "berkas": "d/deng-2.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "deng 2",
+ "headword_verified": "deng 2",
+ "search_form": "deng 2",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: 2\n deng 2 a kp ceudeng J1 PDF layout verification (layout_exact_or_normalized); source page 188.",
+ "jawi": "ديڠ 2",
+ "halaman": {
+  "mulai": "188",
+  "selesai": "188"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kp ceudeng",
+   "confidence": "low"
+  }
+ ]
+}

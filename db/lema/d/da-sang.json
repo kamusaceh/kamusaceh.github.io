@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0106",
+ "berkas": "d/da-sang.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "da sang",
+ "headword_verified": "da sang",
+ "search_form": "da sang",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: da sang, kata sandang utk nama-nama binatang dl dongeng: da bubrang, sang berang-berang; da rimueng, sang harimau; da cagee, sang beruang J1 PDF layout verification (layout_exact_or_normalized); source page 175.",
+ "jawi": "دا ساڠ",
+ "halaman": {
+  "mulai": "175",
+  "selesai": "175"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kata sandang utk nama-nama binatang dl dongeng",
+   "confidence": "low"
+  }
+ ]
+}

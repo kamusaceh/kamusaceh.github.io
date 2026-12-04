@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B170-0031",
+ "berkas": "g/grupai.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "grupai",
+ "headword_verified": "grupai",
+ "search_form": "grupai",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 282, baris 12; kutipan mentah: grupai zz sj batang yg wangi kulitnya:        ung kapreh sht? gob teungoh me- J1 PDF layout verification (layout_exact_or_normalized); source page 282.",
+ "jawi": "گروڤاي",
+ "halaman": {
+  "mulai": 282.0,
+  "selesai": 282.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "grupai zz sj batang yg wangi kulitnya:        ung kapreh sht? gob teungoh me-",
+   "confidence": "low"
+  }
+ ]
+}

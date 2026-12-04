@@ -1,0 +1,27 @@
+{
+ "id": "J2-E-B178-0037",
+ "berkas": "m/malaih.json",
+ "volume_id": "J2",
+ "section_id": "B178",
+ "headword_original": "malaih",
+ "headword_verified": "malaih",
+ "search_form": "malaih",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 15, baris 23; batch evaluasi 10 halaman; kutipan mentah: malaih a malas, lamban: pu - droe,            anak Visual check PDF halaman 15: lema \"malaih\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "مالايه",
+ "halaman": {
+  "mulai": 15.0,
+  "selesai": 15.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "malaih a malas, lamban: pu - droe,            anak",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

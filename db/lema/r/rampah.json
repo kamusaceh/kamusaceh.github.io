@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B198-0035",
+ "berkas": "r/rampah.json",
+ "volume_id": "J2",
+ "section_id": "B198",
+ "headword_original": "rampah",
+ "headword_verified": "rampah",
+ "search_form": "rampah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 218, baris 10; unit 211-220; kutipan mentah: rampah          -> rampaih            rampasan —-> rampaih Visual check PDF halaman 218: lema \"rampah\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "رامڤاه",
+ "halaman": {
+  "mulai": 218.0,
+  "selesai": 218.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "rampah          -> rampaih            rampasan —-> rampaih",
+   "confidence": "low"
+  }
+ ]
+}

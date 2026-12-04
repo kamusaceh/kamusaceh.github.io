@@ -1,0 +1,35 @@
+{
+ "id": "J1-E-A-0029",
+ "berkas": "a/achia.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "achia",
+ "headword_verified": "achia",
+ "search_form": "achia",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Scan PDF27 cetak p.4 mengonfirmasi lema `achia`, POS n, definisi, dan batas sebelum entri `achiheum`. Panah `→ choe` dicatat sebagai see-reference terpisah; target belum dipetakan ke entri live dan tetap unresolved.",
+ "jawi": "اچيا",
+ "halaman": {
+  "mulai": "27",
+  "selesai": "27"
+ },
+ "makna": [
+  {
+   "definition_raw": "hal, soal berbagai-bagai (dipergunakan hanya dl hik)",
+   "definition_verified": "hal, soal berbagai-bagai (dipergunakan hanya dl hik)",
+   "confidence": "high"
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P027-003",
+   "target_text": "choe",
+   "relation": "see",
+   "resolution_status": "unresolved_target",
+   "notes": "Visual scan PDF27 p.4 confirms printed see-reference `achia … → choe`; literal target text is legible, but no exact `choe` headword/search_form appears in the current entries snapshot. Keep target_entry_id blank and status unresolved_target until independently matched."
+  }
+ ]
+}

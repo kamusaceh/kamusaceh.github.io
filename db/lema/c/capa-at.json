@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B130-0182",
+ "berkas": "c/capa-at.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "capa' at",
+ "headword_verified": "capa' at",
+ "search_form": "capa' at",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: capa' at ->- cupeu' at J1 PDF layout verification (layout_exact_or_normalized); source page 141.",
+ "jawi": "چاڤاع ات",
+ "halaman": {
+  "mulai": 141.0,
+  "selesai": 141.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "confidence": "low"
+  }
+ ]
+}

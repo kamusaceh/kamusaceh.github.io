@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B178-0069",
+ "berkas": "m/mangkri-barangkri-mangkri.json",
+ "volume_id": "J2",
+ "section_id": "B178",
+ "headword_original": "mangkri, barangkri-mangkri",
+ "headword_verified": "mangkri, barangkri-mangkri",
+ "search_form": "mangkri, barangkri-mangkri",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 20, baris 34; batch evaluasi 10 halaman; kutipan mentah: mangkri, barangkri-mangkri -> kri.         bek sagai-sagai tapu - aneukteu, Visual check PDF halaman 20: lema \"mangkri, barangkri-mangkri\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ماڠکري, باراڠکري-ماڠکري",
+ "halaman": {
+  "mulai": 20.0,
+  "selesai": 20.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "mangkri, barangkri-mangkri -> kri.         bek sagai-sagai tapu - aneukteu,",
+   "confidence": "low"
+  }
+ ]
+}

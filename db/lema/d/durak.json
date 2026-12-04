@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B168-0447",
+ "berkas": "d/durak.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "durak",
+ "headword_verified": "durak",
+ "search_form": "durak",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: durak •+. turak J1 PDF layout verification (layout_exact_or_normalized); source page 209.",
+ "jawi": "دوراک",
+ "halaman": {
+  "mulai": "209",
+  "selesai": "209"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B222-0026",
+ "berkas": "t/tumpok.json",
+ "volume_id": "J2",
+ "section_id": "B222",
+ "headword_original": "tumpok",
+ "headword_verified": "tumpok",
+ "search_form": "tumpok",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 459, baris 9; unit 451-460; kutipan mentah: tumpok n tumpukan, susunan, ke-           atu jangka waktu dan taruham ter- Visual check PDF halaman 459: lema \"tumpok\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تومڤوک",
+ "halaman": {
+  "mulai": 459.0,
+  "selesai": 459.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tumpok n tumpukan, susunan, ke-           atu jangka waktu dan taruham ter-",
+   "confidence": "low"
+  }
+ ]
+}

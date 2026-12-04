@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B173-0095",
+ "berkas": "k/khalek.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "khalek",
+ "headword_verified": "khalek",
+ "search_form": "khalek",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 445, baris 13; kutipan mentah: khalek zz Khalik (salah satu nama          khali (hanya terdapat dl hai yg me- J1 PDF layout verification (layout_exact_or_normalized); source page 445.",
+ "jawi": "خاليک",
+ "halaman": {
+  "mulai": 445.0,
+  "selesai": 445.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "khalek zz Khalik (salah satu nama          khali (hanya terdapat dl hai yg me-",
+   "confidence": "low"
+  }
+ ]
+}

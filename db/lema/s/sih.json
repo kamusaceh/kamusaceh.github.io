@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B209-0042",
+ "berkas": "s/sih.json",
+ "volume_id": "J2",
+ "section_id": "B209",
+ "headword_original": "sih",
+ "headword_verified": "sih",
+ "search_form": "sih",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 325, baris 18; unit 321-330; kutipan mentah: sih p seruan untuk mengusir kerbau;             alirkan air rendaman beras dengan Visual check PDF halaman 325: lema \"sih\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيه",
+ "halaman": {
+  "mulai": 325.0,
+  "selesai": 325.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sih p seruan untuk mengusir kerbau;             alirkan air rendaman beras dengan",
+   "confidence": "low"
+  }
+ ]
+}

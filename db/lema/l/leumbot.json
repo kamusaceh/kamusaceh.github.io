@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B175-0108",
+ "berkas": "l/leumbot.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "leumbot",
+ "headword_verified": "leumbot",
+ "search_form": "leumbot",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 547, baris 27; kutipan mentah: leumbot a lembut, lemah (utk badan,       Jawa; mata-, mata sapi, sj siput J1 PDF layout verification (layout_exact_or_normalized); source page 547.",
+ "jawi": "ليومبوت",
+ "halaman": {
+  "mulai": 547.0,
+  "selesai": 547.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "leumbot a lembut, lemah (utk badan,       Jawa; mata-, mata sapi, sj siput",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

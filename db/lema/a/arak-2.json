@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-A-0319",
+ "berkas": "a/arak-2.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "arak",
+ "headword_verified": "arak",
+ "search_form": "arak",
+ "homonym_no": "2",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Homonim dinomori 2–4 setelah memasukkan lema 1 (v) yang dimulai pada PDF 56. J1 PDF layout verification (layout_exact_or_normalized); source page 57.",
+ "jawi": "اراک",
+ "halaman": {
+  "mulai": "57",
+  "selesai": "57"
+ },
+ "makna": [
+  {
+   "definition_raw": "arak, brendi, jenever, minuman keras: Cina, arak Cina; Blanda, arak Belanda; meu-, meminum arak; ureueng meu-, peminum arak",
+   "confidence": "high"
+  }
+ ]
+}

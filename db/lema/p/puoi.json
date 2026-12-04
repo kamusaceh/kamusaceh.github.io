@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B196-0037",
+ "berkas": "p/puoi.json",
+ "volume_id": "J2",
+ "section_id": "B196",
+ "headword_original": "puoi",
+ "headword_verified": "puoi",
+ "search_form": "puoi",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 199, baris 21; unit 191-200; kutipan mentah: puoi n pekerjaan yg dilakukan oleh      nyit, kelapa hijau Visual check PDF halaman 199: lema \"puoi\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤووي",
+ "halaman": {
+  "mulai": 199.0,
+  "selesai": 199.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "puoi n pekerjaan yg dilakukan oleh      nyit, kelapa hijau",
+   "confidence": "low"
+  }
+ ]
+}

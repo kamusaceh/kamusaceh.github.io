@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B192-0054",
+ "berkas": "p/phak-phuk.json",
+ "volume_id": "J2",
+ "section_id": "B192",
+ "headword_original": "phak-phuk",
+ "headword_verified": "phak-phuk",
+ "search_form": "phak-phuk",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 160, baris 33; unit 151-160; kutipan mentah: phak-phuk n berkali-kali phak dan             di Malaysia): timon -, mentimun Visual check PDF halaman 160: lema \"phak-phuk\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "فاک-فوک",
+ "halaman": {
+  "mulai": 160.0,
+  "selesai": 160.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "phak-phuk n berkali-kali phak dan             di Malaysia): timon -, mentimun",
+   "confidence": "low"
+  }
+ ]
+}

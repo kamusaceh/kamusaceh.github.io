@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B202-0009",
+ "berkas": "r/rim.json",
+ "volume_id": "J2",
+ "section_id": "B202",
+ "headword_original": "rim",
+ "headword_verified": "rim",
+ "search_form": "rim",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 252, baris 7; unit 251-260; kutipan mentah: rim   a biasa, sama dgn orang banyak, Visual check PDF halaman 252: lema \"rim\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ريم",
+ "halaman": {
+  "mulai": 252.0,
+  "selesai": 252.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "rim   a biasa, sama dgn orang banyak,",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B170-0152",
+ "berkas": "h/hob4i6b.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "hob4i6b",
+ "headword_verified": "hob4i6b",
+ "search_form": "hob4i6b",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 318, baris 11; kutipan mentah: hob4i6b v memaki-maki, memarahi:        gr'ang, uroh, tawok J1 PDF layout verification (layout_exact_or_normalized); source page 318.",
+ "jawi": "هوب4ي6ب",
+ "halaman": {
+  "mulai": 318.0,
+  "selesai": 318.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "hob4i6b v memaki-maki, memarahi:        gr'ang, uroh, tawok",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B118-0159",
+ "berkas": "b/bugak.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bugak",
+ "headword_verified": "bugak",
+ "search_form": "bugak",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; Evidence: bugak n kepayang, pangi, sj pohon / buahnya dijadikan rempah-rem- J1 PDF layout verification (layout_exact_or_normalized); source page 126.",
+ "jawi": "بوگاک",
+ "halaman": {
+  "mulai": 126.0,
+  "selesai": 126.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "kepayang, pangi, sj pohon",
+   "confidence": "medium"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B196-0031",
+ "berkas": "p/punjot-punyot.json",
+ "volume_id": "J2",
+ "section_id": "B196",
+ "headword_original": "punjôt, punyot",
+ "headword_verified": "punjôt, punyot",
+ "search_form": "punjôt, punyot",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 198, baris 6; unit 191-200; kutipan mentah: punjôt, punyot v menunjutkan,              menggal, memarang, memuntung- Visual check PDF halaman 198: lema \"punjôt, punyot\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤونجوت, ڤوڽوت",
+ "halaman": {
+  "mulai": 198.0,
+  "selesai": 198.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "punjôt, punyot v menunjutkan,              menggal, memarang, memuntung-",
+   "confidence": "low"
+  }
+ ]
+}

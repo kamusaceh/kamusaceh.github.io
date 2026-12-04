@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B215-0018",
+ "berkas": "t/tanjak.json",
+ "volume_id": "J2",
+ "section_id": "B215",
+ "headword_original": "tanjak",
+ "headword_verified": "tanjak",
+ "search_form": "tanjak",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 385, baris 28; unit 381-390; kutipan mentah: tanjak v menanjak, naik ke atas, ma-       nyai hak di atasnya; - raja, ta- Visual check PDF halaman 385: lema \"tanjak\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تانجاک",
+ "halaman": {
+  "mulai": 385.0,
+  "selesai": 385.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tanjak v menanjak, naik ke atas, ma-       nyai hak di atasnya; - raja, ta-",
+   "confidence": "low"
+  }
+ ]
+}

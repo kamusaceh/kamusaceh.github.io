@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B210-0056",
+ "berkas": "s/srahet.json",
+ "volume_id": "J2",
+ "section_id": "B210",
+ "headword_original": "srahét",
+ "headword_verified": "srahét",
+ "search_form": "srahét",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 340, baris 5; unit 331-340; kutipan mentah: srahét, n seurahét, sirahét sj tumbuh- Visual check PDF halaman 340: lema \"srahét\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سراهيت",
+ "halaman": {
+  "mulai": 340.0,
+  "selesai": 340.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "srahét, n seurahét, sirahét sj tumbuh-",
+   "confidence": "low"
+  }
+ ]
+}

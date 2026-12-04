@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B98-0295",
+ "berkas": "b/boi-zz-bolu.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "boi zz bolu",
+ "headword_verified": "boi zz bolu",
+ "search_form": "boi zz bolu",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: boi zz bolu, sj juadah terbuat dr\n                                                            tepung beras: acuan -, acuan\n                                                            utk membakar bolu J1 PDF layout verification (layout_exact_or_normalized); source page 117.",
+ "jawi": "بوي زز بولو",
+ "halaman": {
+  "mulai": 117.0,
+  "selesai": 117.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "sj juadah terbuat dr tepung beras: acuan -, acuan utk membakar bolu",
+   "confidence": "low"
+  }
+ ]
+}

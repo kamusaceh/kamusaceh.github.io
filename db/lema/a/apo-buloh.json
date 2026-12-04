@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-A-0291",
+ "berkas": "a/apo-buloh.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "apo buloh",
+ "headword_verified": "apo buloh",
+ "search_form": "apo buloh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 54.",
+ "jawi": "اڤو بولوه",
+ "halaman": {
+  "mulai": "54",
+  "selesai": "54"
+ },
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P054-013",
+   "target_text": "buloh",
+   "relation": "redirect",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 54; target belum dicocokkan."
+  }
+ ]
+}

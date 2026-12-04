@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B98-0169",
+ "berkas": "b/bingke.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bingke",
+ "headword_verified": "bingke",
+ "search_form": "bingke",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bingke zz bingkai, tepi, kerangka: mw-, berbingkai, bertepi; pw-, memberi bingkai —• bineh, geuet POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 109.",
+ "jawi": "بيڠکي",
+ "halaman": {
+  "mulai": "109",
+  "selesai": "109"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "bingkai, tepi, kerangka",
+   "confidence": "low"
+  }
+ ]
+}

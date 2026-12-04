@@ -1,0 +1,51 @@
+{
+ "id": "J1-E-A-0036",
+ "berkas": "a/adab.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "adab",
+ "headword_verified": "adab",
+ "search_form": "adab",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 28.",
+ "jawi": "اداب",
+ "halaman": {
+  "mulai": "28",
+  "selesai": "28"
+ },
+ "makna": [
+  {
+   "definition_raw": "adab, kesopanan, budi bahasa: meu -, beradab, berpendidikan, berkesopanan; hana meu - sagai gata, Anda tidak beradat sekali; Anda seorang yang sangat tidak sopan; bri -, memberi penghormatan",
+   "confidence": "medium",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0007",
+     "example_raw": "hana meu - sagai gata",
+     "translation_raw": "Anda tidak beradat sekali; Anda seorang yang sangat tidak sopan",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "true"
+    }
+   ]
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P028-003",
+   "target_text": "adat edat",
+   "relation": "see",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 28; target belum dicocokkan."
+  },
+  {
+   "reference_id": "J1-REF-P028-004",
+   "target_text": "horeumat",
+   "relation": "see",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 28; target belum dicocokkan."
+  }
+ ]
+}

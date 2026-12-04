@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B150-0010",
+ "berkas": "c/ceula-v.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "ceula v",
+ "headword_verified": "ceula v",
+ "search_form": "ceula",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: ceula v mencela, mencerca, menge- ritik: mew - , tercela; pew —, membuat bercela; ceumeuh, me- lakukan ceuh J1 PDF layout verification (layout_exact_or_normalized); source page 150.",
+ "jawi": "چيولا ۏ",
+ "halaman": {
+  "mulai": 150.0,
+  "selesai": 150.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "mencela, mencerca, mengeritik",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0245",
+ "berkas": "m/meu.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "meu—",
+ "headword_verified": "meu—",
+ "search_form": "meu—",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: meu—, berdosa; gafa hana tameu - bak fin, Anda tak bersalah pd saya. J1 PDF layout verification (layout_exact_or_normalized); source page 187.",
+ "jawi": "ميو—",
+ "halaman": {
+  "mulai": "187",
+  "selesai": "187"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "berdosa; gafa hana tameu- bak fin, Anda tak bersalah pd saya.",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B188-0007",
+ "berkas": "p/pancawareuna-pancarona.json",
+ "volume_id": "J2",
+ "section_id": "B188",
+ "headword_original": "pancawareuna, pancarona",
+ "headword_verified": "pancawareuna, pancarona",
+ "search_form": "pancawareuna, pancarona",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 113, baris 9; unit 111-120; kutipan mentah: pancawareuna, pancarona n panca-         menyerbu benteng musuh, sj atap Visual check PDF halaman 113: lema \"pancawareuna, pancarona\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤانچاواريونا, ڤانچارونا",
+ "halaman": {
+  "mulai": 113.0,
+  "selesai": 113.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pancawareuna, pancarona n panca-         menyerbu benteng musuh, sj atap",
+   "confidence": "low"
+  }
+ ]
+}

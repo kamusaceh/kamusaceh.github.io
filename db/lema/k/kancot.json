@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B172-0102",
+ "berkas": "k/kancot.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "kancot",
+ "headword_verified": "kancot",
+ "search_form": "kancot",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 395, baris 37; kutipan mentah: kancot v menjahit: ta - gampit, ja-             le, meugantung - ban siseun ling- J1 PDF layout verification (layout_exact_or_normalized); source page 395.",
+ "jawi": "کانچوت",
+ "halaman": {
+  "mulai": 395.0,
+  "selesai": 395.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kancot v menjahit: ta - gampit, ja-             le, meugantung - ban siseun ling-",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

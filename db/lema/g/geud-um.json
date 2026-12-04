@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B169-0107",
+ "berkas": "g/geud-um.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "geud'um",
+ "headword_verified": "geud'um",
+ "search_form": "geud'um",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 249, baris 13; kutipan mentah: geud'um zz bunyi benda berat yg          geugajoe ->- gogajoe J1 PDF layout verification (layout_exact_or_normalized); source page 249.",
+ "jawi": "گيودعوم",
+ "halaman": {
+  "mulai": 249.0,
+  "selesai": 249.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "geud'um zz bunyi benda berat yg          geugajoe ->- gogajoe",
+   "confidence": "low"
+  }
+ ]
+}

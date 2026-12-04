@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B188-0003",
+ "berkas": "p/panaih.json",
+ "volume_id": "J2",
+ "section_id": "B188",
+ "headword_original": "panaih",
+ "headword_verified": "panaih",
+ "search_form": "panaih",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 112, baris 14; unit 111-120; kutipan mentah: panaih n buah nangka: - beureuka,        genggaman tangannya); Saya tidak Visual check PDF halaman 112: lema \"panaih\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤانايه",
+ "halaman": {
+  "mulai": 112.0,
+  "selesai": 112.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "panaih n buah nangka: - beureuka,        genggaman tangannya); Saya tidak",
+   "confidence": "low"
+  }
+ ]
+}

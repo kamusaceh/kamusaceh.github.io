@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B173-0133",
+ "berkas": "k/kikeh-kikeh.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "kikeh, kikeh",
+ "headword_verified": "kikeh, kikeh",
+ "search_form": "kikeh, kikeh",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 453, baris 21; kutipan mentah: kikeh, kikeh v menggaruk, mengi-              jing; // - (-) di kot malam J1 PDF layout verification (layout_exact_or_normalized); source page 453.",
+ "jawi": "کيکيه, کيکيه",
+ "halaman": {
+  "mulai": 453.0,
+  "selesai": 453.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kikeh, kikeh v menggaruk, mengi-              jing; // - (-) di kot malam",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-A-0141",
+ "berkas": "a/alaedin.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "alaedin",
+ "headword_verified": "alaedin",
+ "search_form": "alaedin",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 38.",
+ "jawi": "الايدين",
+ "halaman": {
+  "mulai": "38",
+  "selesai": "38"
+ },
+ "makna": [
+  {
+   "definition_raw": "nama laki-laki: Alauddin",
+   "confidence": "high"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B171-0111",
+ "berkas": "j/jawa.json",
+ "volume_id": "J1",
+ "section_id": "B171",
+ "headword_original": "jawa",
+ "headword_verified": "jawa",
+ "search_form": "jawa",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 357, baris 20; kutipan mentah: jawa zz sj serangga yg hidup di re- J1 PDF layout verification (layout_exact_or_normalized); source page 357.",
+ "jawi": "جاوا",
+ "halaman": {
+  "mulai": 357.0,
+  "selesai": 357.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "jawa zz sj serangga yg hidup di re-",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B173-0083",
+ "berkas": "k/keutanggi.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "keutanggi",
+ "headword_verified": "keutanggi",
+ "search_form": "keutanggi",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 441, baris 7; kutipan mentah: keutanggi zz setanggi atau istanggi,        rang anak yg mulai berjalan): J1 PDF layout verification (layout_exact_or_normalized); source page 441.",
+ "jawi": "کيوتاڠگي",
+ "halaman": {
+  "mulai": 441.0,
+  "selesai": 441.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "keutanggi zz setanggi atau istanggi,        rang anak yg mulai berjalan):",
+   "confidence": "low"
+  }
+ ]
+}

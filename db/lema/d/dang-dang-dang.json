@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0176",
+ "berkas": "d/dang-dang-dang.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "dang, dang-dang",
+ "headword_verified": "dang, dang-dang",
+ "search_form": "dang, dang-dang",
+ "part_of_speech": "adv",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: dang, dang-dang adv sedang, selagi, sementara: ~ tapreh teuku, tapeusapat li rakyat, Selagi Anda menanti kedatangan teuku, kumpulkanlah rakyat! J1 PDF layout verification (layout_exact_or_normalized); source page 181.",
+ "jawi": "داڠ, داڠ-داڠ",
+ "halaman": {
+  "mulai": "181",
+  "selesai": "181"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sedang, selagi, sementara; ~ geucob, sedang dijahit; ~ ufin pike, sedang saya pikhkan; ~ fin eh di sramoe, teuka le jamee, Selagi saya tertidur di serambi, tibalah tamu. ~ ka fin kheun bunoe bek, pakon tapubuet? Bukankah tadi saya katakan jangan, mengapa Anda melakukannya juga? ~ na ~ tan, selagi masiu ada, sedang tidak =",
+   "confidence": "low"
+  }
+ ]
+}

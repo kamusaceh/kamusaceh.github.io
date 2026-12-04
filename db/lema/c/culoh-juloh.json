@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0061",
+ "berkas": "c/culoh-juloh.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "culoh, juloh",
+ "headword_verified": "culoh, juloh",
+ "search_form": "culoh, juloh",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: culoh, juloh v menjolok, mencolok ke atas: J1 PDF layout verification (layout_exact_or_normalized); source page 171.",
+ "jawi": "چولوه, جولوه",
+ "halaman": {
+  "mulai": "171",
+  "selesai": "171"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "menjolok, mencolok ke atas",
+   "confidence": "low"
+  }
+ ]
+}

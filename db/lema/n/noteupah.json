@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B185-0035",
+ "berkas": "n/noteupah.json",
+ "volume_id": "J2",
+ "section_id": "B185",
+ "headword_original": "noteupah",
+ "headword_verified": "noteupah",
+ "search_form": "noteupah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 87, baris 35; unit 81-90; kutipan mentah: noteupah n nutfah, air mani; -»ra-        jab bak tanoh, bèk keunong Visual check PDF halaman 87: lema \"noteupah\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "نوتيوڤاه",
+ "halaman": {
+  "mulai": 87.0,
+  "selesai": 87.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "noteupah n nutfah, air mani; -»ra-        jab bak tanoh, bèk keunong",
+   "confidence": "low"
+  }
+ ]
+}

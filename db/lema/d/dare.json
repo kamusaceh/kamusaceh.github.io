@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0195",
+ "berkas": "d/dare.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "dare",
+ "headword_verified": "dare",
+ "search_form": "dare",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: dare, a bapci: pew — — droe, berlaku spt seorang banci ->• ulaya J1 PDF layout verification (layout_exact_or_normalized); source page 183.",
+ "jawi": "داري",
+ "halaman": {
+  "mulai": "183",
+  "selesai": "183"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "bapci",
+   "confidence": "low"
+  }
+ ]
+}

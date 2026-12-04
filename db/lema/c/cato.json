@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B130-0224",
+ "berkas": "c/cato.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cato",
+ "headword_verified": "cato",
+ "search_form": "cato",
+ "part_of_speech": "Skr v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cato Skr v menjahit sedemikian rupa\n   sehingga terjadi petak-petak perse-\n   gi empat (ump kasur), sj perma-\n   inan catur: rapat that - tihm, ja-\n   hitan petak-petak segi empat tilam\n   itu rapat sekah. ureueng nyan te-\n   ungoh geumeu'en—, orang itu se-\n   dang bermain catur J1 PDF layout verification (layout_exact_or_normalized); source page 144.",
+ "jawi": "چاتو",
+ "halaman": {
+  "mulai": 144.0,
+  "selesai": 144.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "menjahit sedemikian rupa sehingga terjadi petak-petak persegi empat (ump kasur), sj permainan catur",
+   "confidence": "low"
+  }
+ ]
+}

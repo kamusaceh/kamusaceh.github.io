@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B183-0031",
+ "berkas": "m/muri.json",
+ "volume_id": "J2",
+ "section_id": "B183",
+ "headword_original": "muri",
+ "headword_verified": "muri",
+ "search_form": "muri",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 66, baris 19; unit 61-70; kutipan mentah: muri n ija muri kain mori, sj kain yg   nya   panjang; on-, daun kelor (pb Visual check PDF halaman 66: lema \"muri\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "موري",
+ "halaman": {
+  "mulai": 66.0,
+  "selesai": 66.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "muri n ija muri kain mori, sj kain yg   nya   panjang; on-, daun kelor (pb",
+   "confidence": "low"
+  }
+ ]
+}

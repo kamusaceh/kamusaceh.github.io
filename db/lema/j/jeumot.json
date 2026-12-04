@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B171-0135",
+ "berkas": "j/jeumot.json",
+ "volume_id": "J1",
+ "section_id": "B171",
+ "headword_original": "jeumot",
+ "headword_verified": "jeumot",
+ "search_form": "jeumot",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 363, baris 25; kutipan mentah: jeumot a rajin: meu-, berlaku rajin;       rasanya, juga dinamakan bruek J1 PDF layout verification (layout_exact_or_normalized); source page 363.",
+ "jawi": "جيوموت",
+ "halaman": {
+  "mulai": 363.0,
+  "selesai": 363.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "jeumot a rajin: meu-, berlaku rajin;       rasanya, juga dinamakan bruek",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

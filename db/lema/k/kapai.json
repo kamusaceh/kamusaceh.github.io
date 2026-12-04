@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B172-0113",
+ "berkas": "k/kapai.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "kapai",
+ "headword_verified": "kapai",
+ "search_form": "kapai",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 400, baris 13; kutipan mentah: kapai zz kapal: - apwz, kapal api;         dara jalang, mita agam kreueh J1 PDF layout verification (layout_exact_or_normalized); source page 400.",
+ "jawi": "کاڤاي",
+ "halaman": {
+  "mulai": 400.0,
+  "selesai": 400.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kapai zz kapal: - apwz, kapal api;         dara jalang, mita agam kreueh",
+   "confidence": "low"
+  }
+ ]
+}

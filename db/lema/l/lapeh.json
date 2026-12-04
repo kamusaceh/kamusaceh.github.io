@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B175-0023",
+ "berkas": "l/lapeh.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "lapeh",
+ "headword_verified": "lapeh",
+ "search_form": "lapeh",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 527, baris 21; kutipan mentah: lapeh n lapis, salut, lapisan, lapik          getahnya beracun, dapat membu- J1 PDF layout verification (layout_exact_or_normalized); source page 527.",
+ "jawi": "لاڤيه",
+ "halaman": {
+  "mulai": 527.0,
+  "selesai": 527.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lapeh n lapis, salut, lapisan, lapik          getahnya beracun, dapat membu-",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

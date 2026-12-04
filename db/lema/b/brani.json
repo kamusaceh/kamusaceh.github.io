@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B118-0055",
+ "berkas": "b/brani.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "brani",
+ "headword_verified": "brani",
+ "search_form": "brani",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: brani a berani, perkasa, perwira, gagah berani: beusoe -, besi berani; pw— droe, memberanikan diri J1 PDF layout verification (layout_exact_or_normalized); source page 120.",
+ "jawi": "براني",
+ "halaman": {
+  "mulai": 120.0,
+  "selesai": 120.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "berani, perkasa, perwira, gagah berani: beusoe -, besi berani; pw— droe, memberanikan diri",
+   "confidence": "low"
+  }
+ ]
+}

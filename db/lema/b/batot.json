@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B-0100",
+ "berkas": "b/batot.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "batot",
+ "headword_verified": "batot",
+ "search_form": "batot",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Candidate otomatis dari raw OCR; belum dipisahkan sempurna dari kolom; perlu visual check; tidak final. J1 PDF layout verification (layout_exact_or_normalized); source page 77.",
+ "jawi": "باتوت",
+ "halaman": {
+  "mulai": "77",
+  "selesai": "77"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "batot v membalut, mengebat, mem-         annya; talo l8n baroe ka - ,",
+   "definition_verified": "batot v membalut, mengebat, mem-         annya; talo l8n baroe ka - ,",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B172-0012",
+ "berkas": "j/ju-alah.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "ju'alah",
+ "headword_verified": "ju'alah",
+ "search_form": "ju'alah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 373, baris 35; kutipan mentah: ju'alah zz sj serangga yg menyorong J1 PDF layout verification (layout_exact_or_normalized); source page 373.",
+ "jawi": "جوعالاه",
+ "halaman": {
+  "mulai": 373.0,
+  "selesai": 373.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ju'alah zz sj serangga yg menyorong",
+   "confidence": "low"
+  }
+ ]
+}

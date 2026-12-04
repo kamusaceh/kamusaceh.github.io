@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B171-0080",
+ "berkas": "j/jah-jali.json",
+ "volume_id": "J1",
+ "section_id": "B171",
+ "headword_original": "jah, jali",
+ "headword_verified": "jah, jali",
+ "search_form": "jah, jali",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 346, baris 37; kutipan mentah: jah, jali a mahabesar, mahakuasa,          - (dagu iku -)' ruang segi tiga J1 PDF layout verification (layout_exact_or_normalized); source page 346.",
+ "jawi": "جاه, جالي",
+ "halaman": {
+  "mulai": 346.0,
+  "selesai": 346.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "jah, jali a mahabesar, mahakuasa,          - (dagu iku -)' ruang segi tiga",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

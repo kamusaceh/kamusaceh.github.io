@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-A-0211",
+ "berkas": "a/amin.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "amin",
+ "headword_verified": "amin",
+ "search_form": "amin",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 46.",
+ "jawi": "امين",
+ "halaman": {
+  "mulai": "46",
+  "selesai": "46"
+ },
+ "makna": [
+  {
+   "definition_raw": "amin: leueng —, menengadah-kan kedua tangan ke atas sambil menyebutkan —, nama laki-laki: si amin; Muhamad —; Nyak —",
+   "confidence": "medium"
+  }
+ ]
+}

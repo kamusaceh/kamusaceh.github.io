@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0369",
+ "berkas": "d/doitun-doiton.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "doitun, doiton",
+ "headword_verified": "doitun, doiton",
+ "search_form": "doitun",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: doitun, doiton zz buah zaitun: mi- nyeuk -, minyak zaitun J1 PDF layout verification (layout_exact_or_normalized); source page 198.",
+ "jawi": "دويتون, دويتون",
+ "halaman": {
+  "mulai": "198",
+  "selesai": "198"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "zz buah zaitun",
+   "confidence": "low"
+  }
+ ]
+}

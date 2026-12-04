@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0275",
+ "berkas": "d/deuih-deuh.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "deuih, deuh",
+ "headword_verified": "deuih, deuh",
+ "search_form": "deuih, deuh",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: deuih, deuh a jelas, tampak jelas, jelas terdengar, dpt dipahami dng baik J1 PDF layout verification (layout_exact_or_normalized); source page 189.",
+ "jawi": "ديويه, ديوه",
+ "halaman": {
+  "mulai": "189",
+  "selesai": "189"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "jelas, tampak jelas, jelas terdengar, dpt dipahami dng baik: — that leumaah, tampak- nya jelas sekah; hana - k lon keumalon, saya tak dpt melihat dng jelas lagi; tube glunyueng h'an - tameuleungo, pekak telinga sehingga kita tak dpt mendengar; taleungo beu - peue nyang fin peugah, dengarlah baik-baik apa yg saya k-takan! pew, memperhatikan, melihat baik-baik; atra nyan ka lon peu - keudroe, jeuet tabloe ngon dumnan yum, barang itu sudah saya tehti sendiri, Anda boleh membelinya seharga itu; cuba peu - pat jidong buleuen? coba Anda jelaskan di mana bulan berada? meuyue peu - bek sok sangka, ia menyuruh jelaskan spy tidak was-was terhadapnya",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B118-0123",
+ "berkas": "b/bubee.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bubee",
+ "headword_verified": "bubee",
+ "search_form": "bubee",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bubee zz bubu: - darat (-krueng), bubu darat, bubu sungai J1 PDF layout verification (layout_exact_or_normalized); source page 124.",
+ "jawi": "بوبيي",
+ "halaman": {
+  "mulai": 124.0,
+  "selesai": 124.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "bubu: - darat (-krueng), bubu darat, bubu sungai; mw - , mempunyai bubu, memasang bubu",
+   "confidence": "low"
+  }
+ ]
+}

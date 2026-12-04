@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B185-0017",
+ "berkas": "n/nideh.json",
+ "volume_id": "J2",
+ "section_id": "B185",
+ "headword_original": "nidéh",
+ "headword_verified": "nidéh",
+ "search_form": "nidéh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 84, baris 29; unit 81-90; kutipan mentah: nidéh adv dr sana; -*' ni, déh Visual check PDF halaman 84: lema \"nidéh\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "نيديه",
+ "halaman": {
+  "mulai": 84.0,
+  "selesai": 84.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "nidéh adv dr sana; -*' ni, déh",
+   "confidence": "low"
+  }
+ ]
+}

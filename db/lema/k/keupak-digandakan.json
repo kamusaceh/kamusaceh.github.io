@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B173-0049",
+ "berkas": "k/keupak-digandakan.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "keupak, digandakan",
+ "headword_verified": "keupak, digandakan",
+ "search_form": "keupak, digandakan",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 433, baris 16; kutipan mentah: keupak, digandakan v mengepak              lu): - droe, menggoyang-goyang J1 PDF layout verification (layout_exact_or_normalized); source page 433.",
+ "jawi": "کيوڤاک, ديگانداکان",
+ "halaman": {
+  "mulai": 433.0,
+  "selesai": 433.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "keupak, digandakan v mengepak              lu): - droe, menggoyang-goyang",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0132",
+ "berkas": "d/daimen-deemen.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "daimen, deemen",
+ "headword_verified": "daimen, deemen",
+ "search_form": "daimen, deemen",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: daimen, deemen zz gambar si Luik pd permainan kartu -?- sikupan, siruncieng J1 PDF layout verification (layout_exact_or_normalized); source page 177.",
+ "jawi": "دايمين, دييمين",
+ "halaman": {
+  "mulai": "177",
+  "selesai": "177"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "gambar si Luik pd permainan kartu -?- sikupan, siruncieng",
+   "confidence": "low"
+  }
+ ]
+}

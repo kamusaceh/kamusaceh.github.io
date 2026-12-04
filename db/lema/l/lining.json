@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B176-0008",
+ "berkas": "l/lining.json",
+ "volume_id": "J1",
+ "section_id": "B176",
+ "headword_original": "lining",
+ "headword_verified": "lining",
+ "search_form": "lining",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 573, baris 27; kutipan mentah: lining v memotong sesuatu sepan-               badan, soe bri -, gaki, jaroe? J1 PDF layout verification (layout_exact_or_normalized); source page 573.",
+ "jawi": "لينيڠ",
+ "halaman": {
+  "mulai": 573.0,
+  "selesai": 573.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lining v memotong sesuatu sepan-               badan, soe bri -, gaki, jaroe?",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

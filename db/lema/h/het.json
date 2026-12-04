@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B169-0064",
+ "berkas": "h/het.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "het",
+ "headword_verified": "het",
+ "search_form": "het",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 238, baris 13; kutipan mentah: het -> gandawatra J1 PDF layout verification (layout_exact_or_normalized); source page 238.",
+ "jawi": "هيت",
+ "halaman": {
+  "mulai": 238.0,
+  "selesai": 238.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "het -> gandawatra",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B173-0022",
+ "berkas": "k/keuluarga.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "keuluarga",
+ "headword_verified": "keuluarga",
+ "search_form": "keuluarga",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 424, baris 8; kutipan mentah: keuluarga zz keluarga, ahli famili, ka     berkemas, bersiap-siap; pew-, J1 PDF layout verification (layout_exact_or_normalized); source page 424.",
+ "jawi": "کيولوارگا",
+ "halaman": {
+  "mulai": 424.0,
+  "selesai": 424.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "keuluarga zz keluarga, ahli famili, ka     berkemas, bersiap-siap; pew-,",
+   "confidence": "low"
+  }
+ ]
+}

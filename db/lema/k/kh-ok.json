@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B173-0118",
+ "berkas": "k/kh-ok.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "kh'ok",
+ "headword_verified": "kh'ok",
+ "search_form": "kh'ok",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 450, baris 26; kutipan mentah: kh'ok v menyerodok (dng moncong)             meu -, memperdengarkan bunyi J1 PDF layout verification (layout_exact_or_normalized); source page 450.",
+ "jawi": "خعوک",
+ "halaman": {
+  "mulai": 450.0,
+  "selesai": 450.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kh'ok v menyerodok (dng moncong)             meu -, memperdengarkan bunyi",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

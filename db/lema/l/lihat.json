@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B175-0169",
+ "berkas": "l/lihat.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "lihat",
+ "headword_verified": "lihat",
+ "search_form": "lihat",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 565, baris 33; kutipan mentah: lihat v lihat, tengok: pew - , memper-        bawakan atau melagukan like; - J1 PDF layout verification (layout_exact_or_normalized); source page 565.",
+ "jawi": "ليهات",
+ "halaman": {
+  "mulai": 565.0,
+  "selesai": 565.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lihat v lihat, tengok: pew - , memper-        bawakan atau melagukan like; -",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

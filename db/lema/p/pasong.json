@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B189-0017",
+ "berkas": "p/pasong.json",
+ "volume_id": "J2",
+ "section_id": "B189",
+ "headword_original": "pasong",
+ "headword_verified": "pasong",
+ "search_form": "pasong",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 126, baris 18; unit 121-130; kutipan mentah: pasong n pasung, balok utk me- Visual check PDF halaman 126: lema \"pasong\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤاسوڠ",
+ "halaman": {
+  "mulai": 126.0,
+  "selesai": 126.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pasong n pasung, balok utk me-",
+   "confidence": "low"
+  }
+ ]
+}

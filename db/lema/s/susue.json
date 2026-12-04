@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B212-0047",
+ "berkas": "s/susue.json",
+ "volume_id": "J2",
+ "section_id": "B212",
+ "headword_original": "susue",
+ "headword_verified": "susue",
+ "search_form": "susue",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 359, baris 33; unit 351-360; kutipan mentah: susue a terlepas, tidak terikat: mata        tambahan Bd sayong Visual check PDF halaman 359: lema \"susue\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سوسوي",
+ "halaman": {
+  "mulai": 359.0,
+  "selesai": 359.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "susue a terlepas, tidak terikat: mata        tambahan Bd sayong",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B224-0020",
+ "berkas": "u/ugoh.json",
+ "volume_id": "J2",
+ "section_id": "B224",
+ "headword_original": "ugoh",
+ "headword_verified": "ugoh",
+ "search_form": "ugoh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 476, baris 2; unit 471-480; kutipan mentah: ugoh a congkak, sombong, gagah, li-            bergerimis, jika kita lari sakit paha Visual check PDF halaman 476: lema \"ugoh\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "وگوه",
+ "halaman": {
+  "mulai": 476.0,
+  "selesai": 476.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ugoh a congkak, sombong, gagah, li-            bergerimis, jika kita lari sakit paha",
+   "confidence": "low"
+  }
+ ]
+}

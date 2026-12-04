@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B207-0027",
+ "berkas": "s/seukati.json",
+ "volume_id": "J2",
+ "section_id": "B207",
+ "headword_original": "seukati",
+ "headword_verified": "seukati",
+ "search_form": "seukati",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 303, baris 31; unit 301-310; kutipan mentah: seukati, n sukari (Jw sekaten), sekati,      kapa, bangsal terbuki — sa Visual check PDF halaman 303: lema \"seukati\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيوکاتي",
+ "halaman": {
+  "mulai": 303.0,
+  "selesai": 303.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "seukati, n sukari (Jw sekaten), sekati,      kapa, bangsal terbuki — sa",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B98-0005",
+ "berkas": "b/beungkire-2.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "beungkire",
+ "headword_verified": "beungkire",
+ "search_form": "beungkire",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: beungkire —• beumkire J1 PDF layout verification (layout_exact_or_normalized); source page 98.",
+ "jawi": "بيوڠکيري",
+ "halaman": {
+  "mulai": 98.0,
+  "selesai": 98.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "confidence": "low"
+  }
+ ]
+}

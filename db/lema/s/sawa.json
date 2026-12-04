@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B206-0041",
+ "berkas": "s/sawa.json",
+ "volume_id": "J2",
+ "section_id": "B206",
+ "headword_original": "sawa",
+ "headword_verified": "sawa",
+ "search_form": "sawa",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 295, baris 30; unit 291-300; kutipan mentah: sawa n sj hantu penunggu bunyinya             asin (= saya ini seorang petualang Visual check PDF halaman 295: lema \"sawa\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ساوا",
+ "halaman": {
+  "mulai": 295.0,
+  "selesai": 295.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sawa n sj hantu penunggu bunyinya             asin (= saya ini seorang petualang",
+   "confidence": "low"
+  }
+ ]
+}

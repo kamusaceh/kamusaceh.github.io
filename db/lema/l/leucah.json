@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B175-0074",
+ "berkas": "l/leucah.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "leucah",
+ "headword_verified": "leucah",
+ "search_form": "leucah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 541, baris 43; kutipan mentah: leucah —> licah J1 PDF layout verification (layout_exact_or_normalized); source page 541.",
+ "jawi": "ليوچاه",
+ "halaman": {
+  "mulai": 541.0,
+  "selesai": 541.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "leucah —> licah",
+   "confidence": "low"
+  }
+ ]
+}

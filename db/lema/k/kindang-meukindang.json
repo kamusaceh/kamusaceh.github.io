@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B173-0143",
+ "berkas": "k/kindang-meukindang.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "kindang, meukindang",
+ "headword_verified": "kindang, meukindang",
+ "search_form": "kindang, meukindang",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 455, baris 47; kutipan mentah: kindang, meukindang n ber keu- J1 PDF layout verification (layout_exact_or_normalized); source page 455.",
+ "jawi": "کينداڠ, ميوکينداڠ",
+ "halaman": {
+  "mulai": 455.0,
+  "selesai": 455.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kindang, meukindang n ber keu-",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

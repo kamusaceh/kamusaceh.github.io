@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B204-0048",
+ "berkas": "s/saheh.json",
+ "volume_id": "J2",
+ "section_id": "B204",
+ "headword_original": "sahèh",
+ "headword_verified": "sahèh",
+ "search_form": "sahèh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 279, baris 40; unit 271-280; kutipan mentah: sahèh n sahih, benar, sempurna, tiada        membisikkan Visual check PDF halaman 279: lema \"sahèh\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ساهيه",
+ "halaman": {
+  "mulai": 279.0,
+  "selesai": 279.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sahèh n sahih, benar, sempurna, tiada        membisikkan",
+   "confidence": "low"
+  }
+ ]
+}

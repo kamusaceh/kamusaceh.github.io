@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B206-0074",
+ "berkas": "s/seudadu.json",
+ "volume_id": "J2",
+ "section_id": "B206",
+ "headword_original": "seudadu",
+ "headword_verified": "seudadu",
+ "search_form": "seudadu",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 300, baris 23; unit 291-300; kutipan mentah: seudadu n, sidadu, sereudadu, serda-         bersedekah Visual check PDF halaman 300: lema \"seudadu\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيودادو",
+ "halaman": {
+  "mulai": 300.0,
+  "selesai": 300.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "seudadu n, sidadu, sereudadu, serda-         bersedekah",
+   "confidence": "low"
+  }
+ ]
+}

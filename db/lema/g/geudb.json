@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B169-0104",
+ "berkas": "g/geudb.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "'geudb",
+ "headword_verified": "'geudb",
+ "search_form": "'geudb",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 248, baris 33; kutipan mentah: 'geudb v mengentakkan kaki ke ta-         itu? J1 PDF layout verification (layout_exact_or_normalized); source page 248.",
+ "jawi": "عگيودب",
+ "halaman": {
+  "mulai": 248.0,
+  "selesai": 248.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "'geudb v mengentakkan kaki ke ta-         itu?",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

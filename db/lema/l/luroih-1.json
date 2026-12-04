@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B176-0052",
+ "berkas": "l/luroih-1.json",
+ "volume_id": "J1",
+ "section_id": "B176",
+ "headword_original": "luroih",
+ "headword_verified": "luroih",
+ "search_form": "luroih",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 584, baris 21; kutipan mentah: luroih -> luroh. J1 PDF layout verification (layout_exact_or_normalized); source page 584.",
+ "jawi": "لورويه",
+ "halaman": {
+  "mulai": 584.0,
+  "selesai": 584.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "luroih -> luroh.",
+   "confidence": "low"
+  }
+ ]
+}

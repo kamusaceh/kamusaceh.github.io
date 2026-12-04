@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B176-0001",
+ "berkas": "l/lingkong-2.json",
+ "volume_id": "J1",
+ "section_id": "B176",
+ "headword_original": "lingkong",
+ "headword_verified": "lingkong",
+ "search_form": "lingkong",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 571, baris 4; kutipan mentah: lingkong v mengepung (musuh): mew              mk nipis, kesepuluh buah belbn- J1 PDF layout verification (layout_exact_or_normalized); source page 571.",
+ "jawi": "ليڠکوڠ",
+ "halaman": {
+  "mulai": 571.0,
+  "selesai": 571.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lingkong v mengepung (musuh): mew              mk nipis, kesepuluh buah belbn-",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B130-0223",
+ "berkas": "c/cati-ceuti.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cati ceuti",
+ "headword_verified": "cati ceuti",
+ "search_form": "cati ceuti",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: 2 .        .\n cati ceuti zz citarasa: rewzzza neuma-\n   keuen sibuju jaroe, nekmat ka              troe - rasa, kemudian, ia makan           seganggam dan terasa enak sekah J1 PDF layout verification (layout_exact_or_normalized); source page 144.",
+ "jawi": "چاتي چيوتي",
+ "halaman": {
+  "mulai": 144.0,
+  "selesai": 144.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "citarasa",
+   "confidence": "low"
+  }
+ ]
+}

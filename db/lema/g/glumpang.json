@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B170-0007",
+ "berkas": "g/glumpang.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "glumpang",
+ "headword_verified": "glumpang",
+ "search_form": "glumpang",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 272, baris 14; kutipan mentah: glumpang zz pohon kelumpang                lah sembuh lukanya: mew - , ber- J1 PDF layout verification (layout_exact_or_normalized); source page 272.",
+ "jawi": "گلومڤاڠ",
+ "halaman": {
+  "mulai": 272.0,
+  "selesai": 272.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "glumpang zz pohon kelumpang                lah sembuh lukanya: mew - , ber-",
+   "confidence": "low"
+  }
+ ]
+}

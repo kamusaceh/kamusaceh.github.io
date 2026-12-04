@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B170-0104",
+ "berkas": "h/hamamah.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "hamamah",
+ "headword_verified": "hamamah",
+ "search_form": "hamamah",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 301, baris 27; kutipan mentah: hamamah n burung merpati (dl hik)           buleuen, Perempuan itu sudah ha- J1 PDF layout verification (layout_exact_or_normalized); source page 301.",
+ "jawi": "هاماماه",
+ "halaman": {
+  "mulai": 301.0,
+  "selesai": 301.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "hamamah n burung merpati (dl hik)           buleuen, Perempuan itu sudah ha-",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B130-0297",
+ "berkas": "c/ceudoih-cidoih-ceudoh-cidoh.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "ceudoih, cidoih, ceudoh, cidoh",
+ "headword_verified": "ceudoih, cidoih, ceudoh, cidoh",
+ "search_form": "ceudoih cidoih ceudoh cidoh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: ceudoih, cidoih, ceudoh, cidoh zz kuk pinggang yg ditempatkan di belakang penenun POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 148.",
+ "jawi": "چيودويه, چيدويه, چيودوه, چيدوه",
+ "halaman": {
+  "mulai": "148",
+  "selesai": "148"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "kuk pinggang yg ditempatkan di belakang penenun",
+   "confidence": "low"
+  }
+ ]
+}

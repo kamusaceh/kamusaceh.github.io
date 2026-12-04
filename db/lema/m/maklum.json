@@ -1,0 +1,27 @@
+{
+ "id": "J2-E-B178-0023",
+ "berkas": "m/maklum.json",
+ "volume_id": "J2",
+ "section_id": "B178",
+ "headword_original": "maklum",
+ "headword_verified": "maklum",
+ "search_form": "maklum",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 13, baris 29; batch evaluasi 10 halaman; kutipan mentah: maklum v maklum, mengetahui: loh Visual check PDF halaman 13: lema \"maklum\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ماکلوم",
+ "halaman": {
+  "mulai": 13.0,
+  "selesai": 13.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "maklum v maklum, mengetahui: loh",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

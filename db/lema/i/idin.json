@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B171-0018",
+ "berkas": "i/idin.json",
+ "volume_id": "J1",
+ "section_id": "B171",
+ "headword_original": "idin",
+ "headword_verified": "idin",
+ "search_form": "idin",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 327, baris 10; kutipan mentah: idin zz izin, keizinan: meung na -               teungoh jiteuka, Air sedang pa- J1 PDF layout verification (layout_exact_or_normalized); source page 327.",
+ "jawi": "يدين",
+ "halaman": {
+  "mulai": 327.0,
+  "selesai": 327.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "idin zz izin, keizinan: meung na -               teungoh jiteuka, Air sedang pa-",
+   "confidence": "low"
+  }
+ ]
+}

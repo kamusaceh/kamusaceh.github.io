@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B198-0014",
+ "berkas": "r/rakyat.json",
+ "volume_id": "J2",
+ "section_id": "B198",
+ "headword_original": "rakyat",
+ "headword_verified": "rakyat",
+ "search_form": "rakyat",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 214, baris 29; unit 211-220; kutipan mentah: rakyat n rakyat, (juga) tentara: raja Visual check PDF halaman 214: lema \"rakyat\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "راکيات",
+ "halaman": {
+  "mulai": 214.0,
+  "selesai": 214.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "rakyat n rakyat, (juga) tentara: raja",
+   "confidence": "low"
+  }
+ ]
+}

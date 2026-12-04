@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B218-0020",
+ "berkas": "t/teureubang.json",
+ "volume_id": "J2",
+ "section_id": "B218",
+ "headword_original": "teureubang",
+ "headword_verified": "teureubang",
+ "search_form": "teureubang",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 417, baris 36; unit 411-420; kutipan mentah: teureubang v terbang (dl hik dan          teureujoe n sj penyakit kulit, sj Visual check PDF halaman 417: lema \"teureubang\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تيوريوباڠ",
+ "halaman": {
+  "mulai": 417.0,
+  "selesai": 417.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "teureubang v terbang (dl hik dan          teureujoe n sj penyakit kulit, sj",
+   "confidence": "low"
+  }
+ ]
+}

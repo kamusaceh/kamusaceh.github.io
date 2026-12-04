@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B169-0194",
+ "berkas": "g/glek-ghk.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "glek, ghk",
+ "headword_verified": "glek, ghk",
+ "search_form": "glek, ghk",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 269, baris 16; kutipan mentah: glek, ghk v mengelak, menggehtik:           bentuk bulat; — meusagoe, ge- J1 PDF layout verification (layout_exact_or_normalized); source page 269.",
+ "jawi": "گليک, غک",
+ "halaman": {
+  "mulai": 269.0,
+  "selesai": 269.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "glek, ghk v mengelak, menggehtik:           bentuk bulat; — meusagoe, ge-",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

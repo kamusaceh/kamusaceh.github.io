@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B227-0022",
+ "berkas": "w/wang.json",
+ "volume_id": "J2",
+ "section_id": "B227",
+ "headword_original": "wang",
+ "headword_verified": "wang",
+ "search_form": "wang",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 509, baris 10; unit 501-510; kutipan mentah: wang a pengkar, kaki yg bengkok Visual check PDF halaman 509: lema \"wang\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "واڠ",
+ "halaman": {
+  "mulai": 509.0,
+  "selesai": 509.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "wang a pengkar, kaki yg bengkok",
+   "confidence": "low"
+  }
+ ]
+}

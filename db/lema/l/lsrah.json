@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B210-0060",
+ "berkas": "l/lsrah.json",
+ "volume_id": "J2",
+ "section_id": "B210",
+ "headword_original": "lsrah",
+ "headword_verified": "lsrah",
+ "search_form": "lsrah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 340, baris 25; unit 331-340; kutipan mentah: lsrah V rhah mencuci, membasuh,              kayee, Ia memanjat pohon, meu - Visual check PDF halaman 340: lema \"lsrah\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "لسراه",
+ "halaman": {
+  "mulai": 340.0,
+  "selesai": 340.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lsrah V rhah mencuci, membasuh,              kayee, Ia memanjat pohon, meu -",
+   "confidence": "low"
+  }
+ ]
+}

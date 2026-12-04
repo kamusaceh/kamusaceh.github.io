@@ -1,0 +1,35 @@
+{
+ "id": "J1-E-A-0310",
+ "berkas": "a/apui-2.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "apui",
+ "headword_verified": "apui",
+ "search_form": "apui",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 56.",
+ "jawi": "اڤوي",
+ "halaman": {
+  "mulai": "56",
+  "selesai": "56"
+ },
+ "makna": [
+  {
+   "definition_raw": "api",
+   "confidence": "medium",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0122",
+     "example_raw": "batee-, batu api; bungong-, bunga api; gunong-, gunung berapi; gritan-, kereta api keh—, korek api; sidon—, sj semut merah yg sangat beracun; pudeh-, menghidupkan api; proh—, menyalakan api; hbon-, mematikan api; meu-, berapi, mengeluarkan api-api; jimeulho meu-, mereka berkelahi sem sekali (seolah-olah mengeluarkan api); peu-, menghidupkan api, peu-bu, menghidupkan api utk memasuk nasi",
+     "translation_raw": "batu api; bunga api; gunung berapi; kereta api; korek api; sejenis semut merah yg sangat beracun; menghidupkan api; menyalakan api; mematikan api; berapi/mengeluarkan api-api; mereka berkelahi ...; menghidupkan api untuk memasak nasi",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "true"
+    }
+   ]
+  }
+ ]
+}

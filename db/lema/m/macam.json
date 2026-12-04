@@ -1,0 +1,27 @@
+{
+ "id": "J2-E-B177-0008",
+ "berkas": "m/macam.json",
+ "volume_id": "J2",
+ "section_id": "B177",
+ "headword_original": "macam",
+ "headword_verified": "macam",
+ "search_form": "macam",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat hasil evaluasi OCR dua kolom halaman 10, baris 28; kutipan mentah: macam n macam, jenis, contoh, cara, ureueng p'ieb -, pengisap madat; Visual check PDF halaman 10: lema macam, kelas kata n, definisi, contoh, dan turunan terbaca jelas; batas entri tepat sebelum mad.",
+ "jawi": "ماچام",
+ "halaman": {
+  "mulai": 10.0,
+  "selesai": 10.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "macam n macam, jenis, contoh, cara,     ureueng   p'ieb    -,   pengisap  madat;",
+   "label": "n",
+   "confidence": "medium"
+  }
+ ]
+}

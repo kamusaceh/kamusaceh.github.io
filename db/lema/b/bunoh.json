@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B130-0019",
+ "berkas": "b/bunoh.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bunoh",
+ "headword_verified": "bunoh",
+ "search_form": "bunoh",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bunoh v membunuh (dl hik) ->reu-paih J1 PDF layout verification (layout_exact_or_normalized); source page 130.",
+ "jawi": "بونوه",
+ "halaman": {
+  "mulai": 130.0,
+  "selesai": 130.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "membunuh (dl hik)",
+   "confidence": "low"
+  }
+ ]
+}

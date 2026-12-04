@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B205-0023",
+ "berkas": "s/samak.json",
+ "volume_id": "J2",
+ "section_id": "B205",
+ "headword_original": "samak",
+ "headword_verified": "samak",
+ "search_form": "samak",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 284, baris 6; unit 281-290; kutipan mentah: samak n mengawetkan, menyamak: Visual check PDF halaman 284: lema \"samak\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ساماک",
+ "halaman": {
+  "mulai": 284.0,
+  "selesai": 284.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "samak n mengawetkan, menyamak:",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B210-0047",
+ "berkas": "s/soe-gumoe.json",
+ "volume_id": "J2",
+ "section_id": "B210",
+ "headword_original": "soe-gumoe",
+ "headword_verified": "soe-gumoe",
+ "search_form": "soe-gumoe",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 338, baris 37; unit 331-340; kutipan mentah: soe-gumoe v meusoe-gumoe bercam-            soida n tuan, majikan > sioden, Visual check PDF halaman 338: lema \"soe-gumoe\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سوي-گوموي",
+ "halaman": {
+  "mulai": 338.0,
+  "selesai": 338.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "soe-gumoe v meusoe-gumoe bercam-            soida n tuan, majikan > sioden,",
+   "confidence": "low"
+  }
+ ]
+}

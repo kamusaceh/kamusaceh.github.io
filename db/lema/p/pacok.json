@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B186-0027",
+ "berkas": "p/pacok.json",
+ "volume_id": "J2",
+ "section_id": "B186",
+ "headword_original": "pacok",
+ "headword_verified": "pacok",
+ "search_form": "pacok",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 99, baris 7; unit 91-100; kutipan mentah: pacok v: mu-, saling bertumbuk, Visual check PDF halaman 99: lema \"pacok\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤاچوک",
+ "halaman": {
+  "mulai": 99.0,
+  "selesai": 99.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pacok v: mu-, saling bertumbuk,",
+   "confidence": "low"
+  }
+ ]
+}

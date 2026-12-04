@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-A-0306",
+ "berkas": "a/arak-3.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "arak",
+ "headword_verified": "arak",
+ "search_form": "arak",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "boundary_uncertain J1 PDF layout verification (layout_exact_or_normalized); source page 55.",
+ "jawi": "اراک",
+ "halaman": {
+  "mulai": "55",
+  "selesai": "55"
+ },
+ "makna": [
+  {
+   "definition_raw": "arak, berjalan beramai-ramai, mengantarkan, beriring-iring: linto ngon dara baro geu - hm gampong, penganten laki-laki dan pe- [continues beyond supplied page]",
+   "confidence": "medium"
+  }
+ ]
+}

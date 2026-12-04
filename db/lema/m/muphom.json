@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B183-0029",
+ "berkas": "m/muphom.json",
+ "volume_id": "J2",
+ "section_id": "B183",
+ "headword_original": "muphom",
+ "headword_verified": "muphom",
+ "search_form": "muphom",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 65, baris 31; unit 61-70; kutipan mentah: muphom v mafhum, mengerti: ka -          an suci, tt bermain dng dua cara Visual check PDF halaman 65: lema \"muphom\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "موفوم",
+ "halaman": {
+  "mulai": 65.0,
+  "selesai": 65.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "muphom v mafhum, mengerti: ka -          an suci, tt bermain dng dua cara",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B172-0019",
+ "berkas": "j/judue-jadoi.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "judue, jadoi",
+ "headword_verified": "judue, jadoi",
+ "search_form": "judue, jadoi",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 375, baris 20; kutipan mentah: judue, jadoi n jadwal, kolom, daftar,        sj juha yg panjang bentuknya J1 PDF layout verification (layout_exact_or_normalized); source page 375.",
+ "jawi": "جودوي, جادوي",
+ "halaman": {
+  "mulai": 375.0,
+  "selesai": 375.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "judue, jadoi n jadwal, kolom, daftar,        sj juha yg panjang bentuknya",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

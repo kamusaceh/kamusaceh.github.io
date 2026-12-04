@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B169-0042",
+ "berkas": "a/a-o-gabra-huru4iara-kir6h-rioh-gagap.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "a-o, gabra, huru4iara,kir6h, rioh,   gagap",
+ "headword_verified": "a-o, gabra, huru4iara,kir6h, rioh,   gagap",
+ "search_form": "a-o, gabra, huru4iara,kir6h, rioh,   gagap",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 230, baris 27; kutipan mentah: a-o, gabra, huru4iara,kir6h, rioh,   gagap zz gagap: jih -, (a gagap. ure- J1 PDF layout verification (layout_exact_or_normalized); source page 230.",
+ "jawi": "ا-و, گابرا, هورو4يارا,کير6ه, ريوه,   گاگاڤ",
+ "halaman": {
+  "mulai": 230.0,
+  "selesai": 230.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "a-o, gabra, huru4iara,kir6h, rioh,   gagap zz gagap: jih -, (a gagap. ure-",
+   "confidence": "low"
+  }
+ ]
+}

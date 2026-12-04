@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B205-0071",
+ "berkas": "s/sangkalasa.json",
+ "volume_id": "J2",
+ "section_id": "B205",
+ "headword_original": "sangkalasa",
+ "headword_verified": "sangkalasa",
+ "search_form": "sangkalasa",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 290, baris 24; unit 281-290; kutipan mentah: sangkalasa n pileh sangkaloe, jenis           seunangkôt, sangkutan = - atau Visual check PDF halaman 290: lema \"sangkalasa\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ساڠکالاسا",
+ "halaman": {
+  "mulai": 290.0,
+  "selesai": 290.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sangkalasa n pileh sangkaloe, jenis           seunangkôt, sangkutan = - atau",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "id": "J1-E-A-0174",
+ "berkas": "a/aloh-alah.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "aloh-alah",
+ "headword_verified": "aloh-alah",
+ "search_form": "aloh-alah",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "boundary_uncertain J1 PDF layout verification (layout_exact_or_normalized); source page 41.",
+ "jawi": "الوه-الاه",
+ "halaman": {
+  "mulai": "41",
+  "selesai": "41"
+ },
+ "makna": [
+  {
+   "definition_raw": "terus-menerus menyebut 'Allah', mengaduh, mendayu",
+   "confidence": "medium",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0093",
+     "example_raw": "peue",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "true"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B219-0003",
+ "berkas": "t/tham.json",
+ "volume_id": "J2",
+ "section_id": "B219",
+ "headword_original": "tham",
+ "headword_verified": "tham",
+ "search_form": "tham",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 421, baris 44; unit 421-430; kutipan mentah: tham v menahan, mencegah, mela-           jak!    kendatipun     Anda berjalan Visual check PDF halaman 421: lema \"tham\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تام",
+ "halaman": {
+  "mulai": 421.0,
+  "selesai": 421.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tham v menahan, mencegah, mela-           jak!    kendatipun     Anda berjalan",
+   "confidence": "low"
+  }
+ ]
+}

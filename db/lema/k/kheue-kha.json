@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B173-0105",
+ "berkas": "k/kheue-kha.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "kheue, kha",
+ "headword_verified": "kheue, kha",
+ "search_form": "kheue, kha",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 447, baris 34; kutipan mentah: kheue, kha zz kekuatan, kekuasaan,           sanya digandakan),          membaca J1 PDF layout verification (layout_exact_or_normalized); source page 447.",
+ "jawi": "خيوي, خا",
+ "halaman": {
+  "mulai": 447.0,
+  "selesai": 447.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kheue, kha zz kekuatan, kekuasaan,           sanya digandakan),          membaca",
+   "confidence": "low"
+  }
+ ]
+}

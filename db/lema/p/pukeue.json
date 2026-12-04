@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B196-0014",
+ "berkas": "p/pukeue.json",
+ "volume_id": "J2",
+ "section_id": "B196",
+ "headword_original": "pukeue",
+ "headword_verified": "pukeue",
+ "search_form": "pukeue",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 193, baris 21; unit 191-200; kutipan mentah: pukeue v memukau, membius:              uang, semua dpt diperoleh, mu-, Visual check PDF halaman 193: lema \"pukeue\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤوکيوي",
+ "halaman": {
+  "mulai": 193.0,
+  "selesai": 193.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pukeue v memukau, membius:              uang, semua dpt diperoleh, mu-,",
+   "confidence": "low"
+  }
+ ]
+}

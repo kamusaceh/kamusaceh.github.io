@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B98-0094",
+ "berkas": "b/bhok-bok.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bhok, bok",
+ "headword_verified": "bhok, bok",
+ "search_form": "bhok bok",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bhok, bok a debaran jantung yg keras J1 PDF layout verification (layout_exact_or_normalized); source page 102.",
+ "jawi": "بهوک, بوک",
+ "halaman": {
+  "mulai": 102.0,
+  "selesai": 102.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "debaran jantung yg keras",
+   "confidence": "low"
+  }
+ ]
+}

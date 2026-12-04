@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B173-0102",
+ "berkas": "k/khek-khek.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "khek-khek",
+ "headword_verified": "khek-khek",
+ "search_form": "khek-khek",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 447, baris 10; kutipan mentah: khek-khek a berkekeh-kekeh, suara           peng -, Ia pergi ke tanah Arab J1 PDF layout verification (layout_exact_or_normalized); source page 447.",
+ "jawi": "خيک-خيک",
+ "halaman": {
+  "mulai": 447.0,
+  "selesai": 447.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "khek-khek a berkekeh-kekeh, suara           peng -, Ia pergi ke tanah Arab",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

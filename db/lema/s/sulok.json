@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B212-0008",
+ "berkas": "s/sulok.json",
+ "volume_id": "J2",
+ "section_id": "B212",
+ "headword_original": "sulôk",
+ "headword_verified": "sulôk",
+ "search_form": "sulôk",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Visual check PDF352 printed p906; kutipan OCR “übe-” dikoreksi ke bacaan visual “ubé-”; headword sulôk dipertahankan.",
+ "jawi": "سولوک",
+ "halaman": {
+  "mulai": 352.0,
+  "selesai": 352.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sulôk n suluk, menjalani jalan yg              penguat ban sulu; Ion jak übe-,",
+   "confidence": "low"
+  }
+ ]
+}

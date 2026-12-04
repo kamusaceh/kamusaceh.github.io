@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B202-0022",
+ "berkas": "r/reuleh.json",
+ "volume_id": "J2",
+ "section_id": "B202",
+ "headword_original": "reuleh",
+ "headword_verified": "reuleh",
+ "search_form": "reuleh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 254, baris 35; unit 251-260; kutipan mentah: reuleh n sj tanaman pandan di daerah     meu-, Rakyat berdiri menyerupai Visual check PDF halaman 254: lema \"reuleh\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ريوليه",
+ "halaman": {
+  "mulai": 254.0,
+  "selesai": 254.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "reuleh n sj tanaman pandan di daerah     meu-, Rakyat berdiri menyerupai",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "id": "J1-E-A-0223",
+ "berkas": "a/an-2.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "'an 2",
+ "headword_verified": "'an 2",
+ "search_form": "an",
+ "homonym_no": "2",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_global_match); source page 48.",
+ "jawi": "عان 2",
+ "halaman": {
+  "mulai": "48",
+  "selesai": "48"
+ },
+ "makna": [
+  {
+   "definition_raw": "akhiran -an (pengaruh bahasa Indonesia): tulehsan, tulisan; bungkoihsan, bungkusan",
+   "confidence": "high",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0105",
+     "example_raw": "tulehsan, tulisan; bungkoihsan, bungkusan",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    }
+   ]
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P048-004",
+   "target_text": "'an",
+   "relation": "see_also",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 48; target belum dicocokkan."
+  }
+ ]
+}

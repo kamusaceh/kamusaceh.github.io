@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B209-0040",
+ "berkas": "s/sijin.json",
+ "volume_id": "J2",
+ "section_id": "B209",
+ "headword_original": "sijin",
+ "headword_verified": "sijin",
+ "search_form": "sijin",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 325, baris 14; unit 321-330; kutipan mentah: sijin n gulungan kertas, regiter (da- Visual check PDF halaman 325: lema \"sijin\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيجين",
+ "halaman": {
+  "mulai": 325.0,
+  "selesai": 325.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sijin n gulungan kertas, regiter (da-",
+   "confidence": "low"
+  }
+ ]
+}

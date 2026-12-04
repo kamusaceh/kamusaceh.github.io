@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B169-0113",
+ "berkas": "g/geuhon.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "geuhon",
+ "headword_verified": "geuhon",
+ "search_form": "geuhon",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 249, baris 46; kutipan mentah: geuhon ->- ghon J1 PDF layout verification (layout_exact_or_normalized); source page 249.",
+ "jawi": "گيوهون",
+ "halaman": {
+  "mulai": 249.0,
+  "selesai": 249.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "geuhon ->- ghon",
+   "confidence": "low"
+  }
+ ]
+}

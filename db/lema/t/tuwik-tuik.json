@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B223-0035",
+ "berkas": "t/tuwik-tuik.json",
+ "volume_id": "J2",
+ "section_id": "B223",
+ "headword_original": "tuwik, tuik",
+ "headword_verified": "tuwik, tuik",
+ "search_form": "tuwik, tuik",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 468, baris 20; unit 461-470; kutipan mentah: tuwik, tuik n benang yg diolah dr             Ion, Jangan Anda memegang se- Visual check PDF halaman 468: lema \"tuwik, tuik\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "توويک, تويک",
+ "halaman": {
+  "mulai": 468.0,
+  "selesai": 468.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tuwik, tuik n benang yg diolah dr             Ion, Jangan Anda memegang se-",
+   "confidence": "low"
+  }
+ ]
+}

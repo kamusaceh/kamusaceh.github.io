@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B178-0052",
+ "berkas": "m/mamot.json",
+ "volume_id": "J2",
+ "section_id": "B178",
+ "headword_original": "mamot",
+ "headword_verified": "mamot",
+ "search_form": "mamot",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 18, baris 6; batch evaluasi 10 halaman; kutipan mentah: mamot -> mahmud Visual check PDF halaman 18: lema \"mamot\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ماموت",
+ "halaman": {
+  "mulai": 18.0,
+  "selesai": 18.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "mamot -> mahmud",
+   "confidence": "low"
+  }
+ ]
+}

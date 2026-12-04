@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B150-0022",
+ "berkas": "c/ceumboi.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "ceumboi",
+ "headword_verified": "ceumboi",
+ "search_form": "ceumboi",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: ceumboi zz cembul, kotak kecil ber- bentuk bulat yg terbuat dr perak POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 151.",
+ "jawi": "چيومبوي",
+ "halaman": {
+  "mulai": "151",
+  "selesai": "151"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "cembul, kotak kecil berbentuk bulat yg terbuat dr perak atau suasa tempat menyimpan tembakau, gambh, dan cengkeh",
+   "confidence": "low"
+  }
+ ]
+}

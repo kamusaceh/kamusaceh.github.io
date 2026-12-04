@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B200-0035",
+ "berkas": "r/reukam.json",
+ "volume_id": "J2",
+ "section_id": "B200",
+ "headword_original": "reukam",
+ "headword_verified": "reukam",
+ "search_form": "reukam",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 239, baris 35; unit 231-240; kutipan mentah: reukam a sakit, menimbulkan perasa-      kerongkongan (dikatakan kpd se- Visual check PDF halaman 239: lema \"reukam\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ريوکام",
+ "halaman": {
+  "mulai": 239.0,
+  "selesai": 239.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "reukam a sakit, menimbulkan perasa-      kerongkongan (dikatakan kpd se-",
+   "confidence": "low"
+  }
+ ]
+}

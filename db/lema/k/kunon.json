@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B174-0084",
+ "berkas": "k/kunon.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "kunon",
+ "headword_verified": "kunon",
+ "search_form": "kunon",
+ "part_of_speech": "adv",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 494, baris 29; kutipan mentah: kunon adv konon, istilah untuk men-        kunyet n kunyit: inong -, umbi ku- J1 PDF layout verification (layout_exact_or_normalized); source page 494.",
+ "jawi": "کونون",
+ "halaman": {
+  "mulai": 494.0,
+  "selesai": 494.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kunon adv konon, istilah untuk men-        kunyet n kunyit: inong -, umbi ku-",
+   "label": "adv",
+   "confidence": "low"
+  }
+ ]
+}

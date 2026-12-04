@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B203-0018",
+ "berkas": "r/ruhok.json",
+ "volume_id": "J2",
+ "section_id": "B203",
+ "headword_original": "ruhok",
+ "headword_verified": "ruhok",
+ "search_form": "ruhok",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 265, baris 39; unit 261-270; kutipan mentah: ruhok —> luhok Visual check PDF halaman 265: lema \"ruhok\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "روهوک",
+ "halaman": {
+  "mulai": 265.0,
+  "selesai": 265.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ruhok —> luhok",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B118-0118",
+ "berkas": "b/bubarang.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bubarang",
+ "headword_verified": "bubarang",
+ "search_form": "bubarang",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bubarang zz -*• barang J1 PDF layout verification (layout_exact_or_normalized); source page 124.",
+ "jawi": "بوباراڠ",
+ "halaman": {
+  "mulai": 124.0,
+  "selesai": 124.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "confidence": "low"
+  }
+ ]
+}

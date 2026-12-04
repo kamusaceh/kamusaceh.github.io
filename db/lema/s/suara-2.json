@@ -1,0 +1,17 @@
+{
+ "id": "J1-STG-G-W165",
+ "berkas": "s/suara-2.json",
+ "volume_id": "J1",
+ "section_id": "G",
+ "headword_original": "suara",
+ "headword_verified": "suara",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat kata/varian terpetik dari halaman PDF 257; belum dipastikan sebagai lema mandiri dan tidak boleh diperlakukan sebagai transkripsi final. J1 PDF layout verification (layout_exact_or_normalized); source page 234.",
+ "jawi": "سوارا",
+ "halaman": {
+  "mulai": "234",
+  "selesai": "234"
+ }
+}

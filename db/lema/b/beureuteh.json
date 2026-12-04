@@ -1,0 +1,35 @@
+{
+ "id": "J1-E-B98-0054",
+ "berkas": "b/beureuteh.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "beureuteh",
+ "headword_verified": "beureuteh",
+ "search_form": "beureuteh",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: beureuteh zz bertih, memecah (bunyi letup suatu benda yg pecah ump padi, nala, dsb yg digoreng d) kuali), putus satu-satu (tt tali yg dipintal): padi ka -, padi ^yg digoreng) sudah meme-cah; ban - nala, spt nala yg me-mecah (persamaan bunyi letusan senapang); reuteuek ka - pucbk, tanaman kacang sudah menge-luarkan pucuknya. mw-, meme-cah, dsb, pw-, memecahkan, r.iembertihkan, dsb. —• beureu-toh, keumang Visual PDF100 300dpi dikonfirmasi; operator Manus-lonaliakbar; POS zz tidak digunakan; tetap staging. J1 PDF layout verification (layout_exact_or_normalized); source page 100.",
+ "jawi": "بيوريوتيه",
+ "halaman": {
+  "mulai": "100",
+  "selesai": "100"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "bertih, memecah (bunyi letup suatu benda yg pecah ump padi, nala, dsb yg digoreng d) kuali), putus satu-satu (tt tali yg dipintal): mw-, memecah, dsb, pw-, memecahkan, r.iembertihkan, dsb.",
+   "confidence": "low"
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-B40-002",
+   "target_text": "beureutoh",
+   "relation": "see",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan silang tercetak; target belum dicocokkan."
+  }
+ ]
+}

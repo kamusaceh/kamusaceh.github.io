@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B171-0171",
+ "berkas": "j/jinamee-jeunamee.json",
+ "volume_id": "J1",
+ "section_id": "B171",
+ "headword_original": "jinamee, jeunamee",
+ "headword_verified": "jinamee, jeunamee",
+ "search_form": "jinamee, jeunamee",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 369, baris 13; kutipan mentah: jinamee, jeunamee zz mas kawin, ma            sagai-sagai tamubeungih-beungih J1 PDF layout verification (layout_exact_or_normalized); source page 369.",
+ "jawi": "جيناميي, جيوناميي",
+ "halaman": {
+  "mulai": 369.0,
+  "selesai": 369.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "jinamee, jeunamee zz mas kawin, ma            sagai-sagai tamubeungih-beungih",
+   "confidence": "low"
+  }
+ ]
+}

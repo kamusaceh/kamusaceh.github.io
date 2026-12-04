@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B175-0028",
+ "berkas": "l/lare-h.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "lare'h",
+ "headword_verified": "lare'h",
+ "search_form": "lare'h",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 529, baris 12; kutipan mentah: lare'h a laris, disukai, sangat laku          kuda yg larinya kencang J1 PDF layout verification (layout_exact_or_normalized); source page 529.",
+ "jawi": "لاريعه",
+ "halaman": {
+  "mulai": 529.0,
+  "selesai": 529.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lare'h a laris, disukai, sangat laku          kuda yg larinya kencang",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

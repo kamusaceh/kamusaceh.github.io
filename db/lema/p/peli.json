@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B190-0013",
+ "berkas": "p/peli.json",
+ "volume_id": "J2",
+ "section_id": "B190",
+ "headword_original": "peli",
+ "headword_verified": "peli",
+ "search_form": "peli",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 134, baris 39; unit 131-140; kutipan mentah: peli v menggiling halus, melumatkan           yang dinamakan meuitam-putéh, Visual check PDF halaman 134: lema \"peli\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤيلي",
+ "halaman": {
+  "mulai": 134.0,
+  "selesai": 134.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "peli v menggiling halus, melumatkan           yang dinamakan meuitam-putéh,",
+   "confidence": "low"
+  }
+ ]
+}

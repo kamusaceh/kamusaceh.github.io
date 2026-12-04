@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0220",
+ "berkas": "d/daweuet-dakweuet-n.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "daweuet, dakweuet n",
+ "headword_verified": "daweuet, dakweuet n",
+ "search_form": "daweuet, dakweuet",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: daweuet, dakweuet n dawat, tinda. J1 PDF layout verification (layout_exact_or_normalized); source page 185.",
+ "jawi": "داويويت, داکويويت ن",
+ "halaman": {
+  "mulai": "185",
+  "selesai": "185"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "dawat, tinta.",
+   "confidence": "low"
+  }
+ ]
+}

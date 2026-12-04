@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B173-0029",
+ "berkas": "k/keumaree.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "keumaree",
+ "headword_verified": "keumaree",
+ "search_form": "keumaree",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 425, baris 27; kutipan mentah: keumaree zz kemarau, musim kering         (juga) bersatu, berganda: azzewZc - , J1 PDF layout verification (layout_exact_or_normalized); source page 425.",
+ "jawi": "کيوماريي",
+ "halaman": {
+  "mulai": 425.0,
+  "selesai": 425.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "keumaree zz kemarau, musim kering         (juga) bersatu, berganda: azzewZc - ,",
+   "confidence": "low"
+  }
+ ]
+}

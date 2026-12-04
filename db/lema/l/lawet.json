@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B175-0038",
+ "berkas": "l/lawet.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "Lawet",
+ "headword_verified": "Lawet",
+ "search_form": "lawet",
+ "part_of_speech": "adv",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 532, baris 14; kutipan mentah: Lawet adv selama, berlalu lama:            buet gata, Cobalah Anda usahakan J1 PDF layout verification (layout_exact_or_normalized); source page 532.",
+ "jawi": "لاويت",
+ "halaman": {
+  "mulai": 532.0,
+  "selesai": 532.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "Lawet adv selama, berlalu lama:            buet gata, Cobalah Anda usahakan",
+   "label": "adv",
+   "confidence": "low"
+  }
+ ]
+}

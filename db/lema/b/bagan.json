@@ -1,0 +1,75 @@
+{
+ "id": "J1-E-B-0036",
+ "berkas": "b/bagan.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bagan",
+ "headword_verified": "bagan",
+ "search_form": "bagan",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Contoh èk dan iek serta rujukan krueng, likôt, mon disalin dari scan. J1 PDF layout verification (layout_exact_or_normalized); source page 70.",
+ "jawi": "باگان",
+ "halaman": {
+  "mulai": "70",
+  "selesai": "70"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kakus, jamban",
+   "confidence": "high",
+   "contoh": [
+    {
+     "example_id": "J1-EX-B-0069",
+     "example_raw": "— èk",
+     "translation_raw": "kakus tempat orang membuang air besar",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0070",
+     "example_raw": "— iek",
+     "translation_raw": "kakus tempat orang membuang air kecil",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0071",
+     "example_raw": "jak u —",
+     "translation_raw": "pergi ke kakus",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    }
+   ]
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P070-021",
+   "target_text": "krueng",
+   "relation": "see_also",
+   "resolution_status": "unresolved_target",
+   "notes": "Source reference preserved from scan; target not yet matched to a verified entry."
+  },
+  {
+   "reference_id": "J1-REF-P070-022",
+   "target_text": "likôt",
+   "relation": "see_also",
+   "resolution_status": "unresolved_target",
+   "notes": "Source reference preserved from scan; target not yet matched to a verified entry."
+  },
+  {
+   "reference_id": "J1-REF-P070-023",
+   "target_text": "mon",
+   "relation": "see_also",
+   "resolution_status": "unresolved_target",
+   "notes": "Source reference preserved from scan; target not yet matched to a verified entry."
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B169-0190",
+ "berkas": "g/glanggang-geulanggang.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "glanggang, geulanggang",
+ "headword_verified": "glanggang, geulanggang",
+ "search_form": "glanggang, geulanggang",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 268, baris 26; kutipan mentah: glanggang, geulanggang n gelanggang         -), menerbangkan atau menaikan J1 PDF layout verification (layout_exact_or_normalized); source page 268.",
+ "jawi": "گلاڠگاڠ, گيولاڠگاڠ",
+ "halaman": {
+  "mulai": 268.0,
+  "selesai": 268.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "glanggang, geulanggang n gelanggang         -), menerbangkan atau menaikan",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

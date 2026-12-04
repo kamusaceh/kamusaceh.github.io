@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B201-0001",
+ "berkas": "r/reuncong-rincong-lincong.json",
+ "volume_id": "J2",
+ "section_id": "B201",
+ "headword_original": "reuncong, rincong, lincong",
+ "headword_verified": "reuncong, rincong, lincong",
+ "search_form": "reuncong, rincong, lincong",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 241, baris 3; unit 241-250; kutipan mentah: reuncong, rincong, lincong n sj sen-     lam ie, Kain saya sudah te- Visual check PDF halaman 241: lema \"reuncong, rincong, lincong\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ريونچوڠ, رينچوڠ, لينچوڠ",
+ "halaman": {
+  "mulai": 241.0,
+  "selesai": 241.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "reuncong, rincong, lincong n sj sen-     lam ie, Kain saya sudah te-",
+   "confidence": "low"
+  }
+ ]
+}

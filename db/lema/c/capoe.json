@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B130-0194",
+ "berkas": "c/capoe.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "capoe",
+ "headword_verified": "capoe",
+ "search_form": "capoe",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: capoe v mencapai, memegang suatu benda yg terletak di atas: gunong takeumeung -, h'an trbk jaroe-teuh bandua J1 PDF layout verification (layout_exact_or_normalized); source page 142.",
+ "jawi": "چاڤوي",
+ "halaman": {
+  "mulai": 142.0,
+  "selesai": 142.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "mencapai, memegang suatu benda yg terletak di atas",
+   "confidence": "low"
+  }
+ ]
+}

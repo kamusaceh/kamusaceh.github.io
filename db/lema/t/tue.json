@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B221-0024",
+ "berkas": "t/tue.json",
+ "volume_id": "J2",
+ "section_id": "B221",
+ "headword_original": "tue",
+ "headword_verified": "tue",
+ "search_form": "tue",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 450, baris 6; unit 441-450; kutipan mentah: tue n sj pohon utk tiang rumah                untungan; - linto, menjemput pe- Visual check PDF halaman 450: lema \"tue\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "توي",
+ "halaman": {
+  "mulai": 450.0,
+  "selesai": 450.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tue n sj pohon utk tiang rumah                untungan; - linto, menjemput pe-",
+   "confidence": "low"
+  }
+ ]
+}

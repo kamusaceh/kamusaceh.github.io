@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B202-0010",
+ "berkas": "r/rika.json",
+ "volume_id": "J2",
+ "section_id": "B202",
+ "headword_original": "rika",
+ "headword_verified": "rika",
+ "search_form": "rika",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 252, baris 10; unit 251-260; kutipan mentah: rika v mereka, membuat sketsa, Visual check PDF halaman 252: lema \"rika\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ريکا",
+ "halaman": {
+  "mulai": 252.0,
+  "selesai": 252.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "rika v mereka, membuat sketsa,",
+   "confidence": "low"
+  }
+ ]
+}

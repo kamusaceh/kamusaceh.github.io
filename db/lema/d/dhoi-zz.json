@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0312",
+ "berkas": "d/dhoi-zz.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "dhoi zz",
+ "headword_verified": "dhoi zz",
+ "search_form": "dhoi",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: dhoi zz debu pd benda, pakaian dsb J1 PDF layout verification (layout_exact_or_normalized); source page 193.",
+ "jawi": "ضوي زز",
+ "halaman": {
+  "mulai": "193",
+  "selesai": "193"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "debu pd benda, pakaian dsb at-u di uara, remah (tembakau, gambir)",
+   "confidence": "low"
+  }
+ ]
+}

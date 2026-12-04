@@ -1,0 +1,27 @@
+{
+ "id": "J2-E-B178-0018",
+ "berkas": "m/makam.json",
+ "volume_id": "J2",
+ "section_id": "B178",
+ "headword_original": "makam",
+ "headword_verified": "makam",
+ "search_form": "makam",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 13, baris 8; kutipan mentah: makam n makam, tempat tinggal, nama laki-laki: bak geutanyoe hana. Visual check PDF halaman 13: lema makam, kelas kata n, definisi, contoh, dan batas entri terbaca jelas; batas entri tepat sebelum makan.",
+ "jawi": "ماکام",
+ "halaman": {
+  "mulai": 13.0,
+  "selesai": 13.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "makam n makam, tempat tinggal,             ini semakin membesar juga",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

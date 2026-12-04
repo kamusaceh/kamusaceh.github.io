@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B183-0021",
+ "berkas": "m/mundam.json",
+ "volume_id": "J2",
+ "section_id": "B183",
+ "headword_original": "mundam",
+ "headword_verified": "mundam",
+ "search_form": "mundam",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 64, baris 18; unit 61-70; kutipan mentah: mundam n mundam, sebangsa bokor           mencari nafkah dng menumbuk Visual check PDF halaman 64: lema \"mundam\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "موندام",
+ "halaman": {
+  "mulai": 64.0,
+  "selesai": 64.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "mundam n mundam, sebangsa bokor           mencari nafkah dng menumbuk",
+   "confidence": "low"
+  }
+ ]
+}

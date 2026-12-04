@@ -1,0 +1,66 @@
+{
+ "id": "J1-E-B-0047",
+ "berkas": "b/bahie.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bahie",
+ "headword_verified": "bahie",
+ "search_form": "bahie",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Body noun with one source example and four arrow references; references remain unresolved. Staging. J1 PDF layout verification (layout_exact_or_normalized); source page 72.",
+ "jawi": "باهيي",
+ "halaman": {
+  "mulai": "72",
+  "selesai": "72"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pesolek",
+   "confidence": "high",
+   "contoh": [
+    {
+     "example_id": "J1-EX-B-0109",
+     "example_raw": "calok-calok meuie, tuha-tuha —",
+     "translation_raw": "lekuk-lekuk berair, tua-tua pesolek (dikatakan thd seseorang yg walaupun sudah tua, tetapi tetap bersikap pesolek)",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    }
+   ]
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P072-002",
+   "target_text": "dhiet",
+   "relation": "see_also",
+   "resolution_status": "unresolved_target",
+   "notes": "Arrow/see-also reference preserved from the scan; target not yet matched to a verified entry."
+  },
+  {
+   "reference_id": "J1-REF-P072-003",
+   "target_text": "gie",
+   "relation": "see_also",
+   "resolution_status": "unresolved_target",
+   "notes": "Arrow/see-also reference preserved from the scan; target not yet matched to a verified entry."
+  },
+  {
+   "reference_id": "J1-REF-P072-004",
+   "target_text": "plinte",
+   "relation": "see_also",
+   "resolution_status": "unresolved_target",
+   "notes": "Arrow/see-also reference preserved from the scan; target not yet matched to a verified entry."
+  },
+  {
+   "reference_id": "J1-REF-P072-005",
+   "target_text": "tari",
+   "relation": "see_also",
+   "resolution_status": "unresolved_target",
+   "notes": "Arrow/see-also reference preserved from the scan; target not yet matched to a verified entry."
+  }
+ ]
+}

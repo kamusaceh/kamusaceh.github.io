@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B172-0130",
+ "berkas": "k/kar3t.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "kar3t",
+ "headword_verified": "kar3t",
+ "search_form": "kar3t",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 405, baris 38; kutipan mentah: kar3t a salah, kesalahan, kekeliman,          dan halus; - bbh gong, benag yg J1 PDF layout verification (layout_exact_or_normalized); source page 405.",
+ "jawi": "کار3ت",
+ "halaman": {
+  "mulai": 405.0,
+  "selesai": 405.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kar3t a salah, kesalahan, kekeliman,          dan halus; - bbh gong, benag yg",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

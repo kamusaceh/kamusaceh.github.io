@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B212-0038",
+ "berkas": "s/suron.json",
+ "volume_id": "J2",
+ "section_id": "B212",
+ "headword_original": "surôn",
+ "headword_verified": "surôn",
+ "search_form": "surôn",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 358, baris 4; unit 351-360; kutipan mentah: surôn v mengirimkan, memerintah-           menghimpun ketiga-tiganya, (di Visual check PDF halaman 358: lema \"surôn\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سورون",
+ "halaman": {
+  "mulai": 358.0,
+  "selesai": 358.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "surôn v mengirimkan, memerintah-           menghimpun ketiga-tiganya, (di",
+   "confidence": "low"
+  }
+ ]
+}

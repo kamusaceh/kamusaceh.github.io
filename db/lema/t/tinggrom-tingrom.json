@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B220-0011",
+ "berkas": "t/tinggrom-tingrom.json",
+ "volume_id": "J2",
+ "section_id": "B220",
+ "headword_original": "tinggrom, tingrom",
+ "headword_verified": "tinggrom, tingrom",
+ "search_form": "tinggrom, tingrom",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 433, baris 33; unit 431-440; kutipan mentah: tinggrom, tingrom v mengentak atau         kerinjing, (Lt Bischofia javanica, Visual check PDF halaman 433: lema \"tinggrom, tingrom\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تيڠگروم, تيڠروم",
+ "halaman": {
+  "mulai": 433.0,
+  "selesai": 433.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tinggrom, tingrom v mengentak atau         kerinjing, (Lt Bischofia javanica,",
+   "confidence": "low"
+  }
+ ]
+}

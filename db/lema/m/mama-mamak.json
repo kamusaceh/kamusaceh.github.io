@@ -1,0 +1,27 @@
+{
+ "id": "J2-E-B178-0051",
+ "berkas": "m/mama-mamak.json",
+ "volume_id": "J2",
+ "section_id": "B178",
+ "headword_original": "mama, mamak",
+ "headword_verified": "mama, mamak",
+ "search_form": "mama, mamak",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 17, baris 39; batch evaluasi 10 halaman; kutipan mentah: mama, mamak a paman, makcok: so-           gertakan gigi shg berbunzi (biasa- Visual check PDF halaman 17: lema \"mama, mamak\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ماما, ماماک",
+ "halaman": {
+  "mulai": 17.0,
+  "selesai": 17.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "mama, mamak a paman, makcok: so-           gertakan gigi shg berbunzi (biasa-",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

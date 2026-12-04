@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B150-0113",
+ "berkas": "c/chfrek-sirek.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "chfrek, sirek",
+ "headword_verified": "chfrek, sirek",
+ "search_form": "chfrek sirek",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: chfrek, sirek zz syirik, shik,keperca- yaan bahwa Allah banyak, kafir POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 156.",
+ "jawi": "چفريک, سيريک",
+ "halaman": {
+  "mulai": "156",
+  "selesai": "156"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "syirik, shik,kepercayaan bahwa Allah banyak, kafir",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B169-0159",
+ "berkas": "g/geutang.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "geutang",
+ "headword_verified": "geutang",
+ "search_form": "geutang",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 260, baris 37; kutipan mentah: geutang zz getang, penutup atau pe-      perempuan, apa perlunya berada J1 PDF layout verification (layout_exact_or_normalized); source page 260.",
+ "jawi": "گيوتاڠ",
+ "halaman": {
+  "mulai": 260.0,
+  "selesai": 260.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "geutang zz getang, penutup atau pe-      perempuan, apa perlunya berada",
+   "confidence": "low"
+  }
+ ]
+}

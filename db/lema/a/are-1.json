@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-A-0327",
+ "berkas": "a/are-1.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "are",
+ "headword_verified": "are",
+ "search_form": "are",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Tanda diakritik awal pada headword tampak seperti apostrof; OCR menampilkan are. J1 PDF layout verification (layout_exact_or_normalized); source page 57.",
+ "jawi": "اري",
+ "halaman": {
+  "mulai": "57",
+  "selesai": "57"
+ },
+ "makna": [
+  {
+   "definition_raw": "tiruan bunyi bahasa Keling: ana, ucapan utk mengejek orang Keling",
+   "confidence": "medium"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B203-0019",
+ "berkas": "r/ruh-ong-ruh-ot.json",
+ "volume_id": "J2",
+ "section_id": "B203",
+ "headword_original": "ruh'ong, ruh'ot",
+ "headword_verified": "ruh'ong, ruh'ot",
+ "search_form": "ruh'ong, ruh'ot",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 266, baris 3; unit 261-270; kutipan mentah: ruh'ong, ruh'ot a rompong atau tidak           Darah si Polan meleleh di pahanya Visual check PDF halaman 266: lema \"ruh'ong, ruh'ot\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "روهعوڠ, روهعوت",
+ "halaman": {
+  "mulai": 266.0,
+  "selesai": 266.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ruh'ong, ruh'ot a rompong atau tidak           Darah si Polan meleleh di pahanya",
+   "confidence": "low"
+  }
+ ]
+}

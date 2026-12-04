@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B180-0022",
+ "berkas": "m/meuhai-meuh-ai.json",
+ "volume_id": "J2",
+ "section_id": "B180",
+ "headword_original": "meuhai, meuh'ai",
+ "headword_verified": "meuhai, meuh'ai",
+ "search_form": "meuhai, meuh'ai",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 36, baris 32; unit 31-40; kutipan mentah: meuhai, meuh'ai a mahal, tinggi har-   rian emas selanjutnya; - pirak, Visual check PDF halaman 36: lema \"meuhai, meuh'ai\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ميوهاي, ميوهعاي",
+ "halaman": {
+  "mulai": 36.0,
+  "selesai": 36.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "meuhai, meuh'ai a mahal, tinggi har-   rian emas selanjutnya; - pirak,",
+   "confidence": "low"
+  }
+ ]
+}

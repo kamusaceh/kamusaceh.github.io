@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B118-0182",
+ "berkas": "b/bula-1.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "*bula",
+ "headword_verified": "*bula",
+ "search_form": "bula",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; Evidence: *bula zz sj ikan laut yg panjangnya\n   1 meter POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 128.",
+ "jawi": "*بولا",
+ "halaman": {
+  "mulai": "128",
+  "selesai": "128"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "sj ikan laut yg panjangnya 1 meter",
+   "confidence": "low"
+  }
+ ]
+}

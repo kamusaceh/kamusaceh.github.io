@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B-0113",
+ "berkas": "b/banggi.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "1banggi",
+ "headword_verified": "1banggi",
+ "search_form": "1banggi",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Candidate otomatis dari raw OCR; belum dipisahkan sempurna dari kolom; perlu visual check; tidak final. J1 PDF layout verification (layout_exact_or_normalized); source page 80.",
+ "jawi": "1باڠگي",
+ "halaman": {
+  "mulai": "80",
+  "selesai": "80"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "1banggi n pecandu; ureueng -,",
+   "definition_verified": "1banggi n pecandu; ureueng -,",
+   "confidence": "low"
+  }
+ ]
+}

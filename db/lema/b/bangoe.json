@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B-0117",
+ "berkas": "b/bangoe.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bangoe",
+ "headword_verified": "bangoe",
+ "search_form": "bangoe",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Candidate otomatis dari raw OCR; belum dipisahkan sempurna dari kolom; perlu visual check; tidak final. J1 PDF layout verification (layout_exact_or_normalized); source page 81.",
+ "jawi": "باڠوي",
+ "halaman": {
+  "mulai": "81",
+  "selesai": "81"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "bangoe a wangi, berbau harum;                da sbg seorang bangsat, sedangkan",
+   "definition_verified": "bangoe a wangi, berbau harum;                da sbg seorang bangsat, sedangkan",
+   "confidence": "low"
+  }
+ ]
+}

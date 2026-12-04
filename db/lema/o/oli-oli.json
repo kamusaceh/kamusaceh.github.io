@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B186-0013",
+ "berkas": "o/oli-oli.json",
+ "volume_id": "J2",
+ "section_id": "B186",
+ "headword_original": "oli-ôli",
+ "headword_verified": "oli-ôli",
+ "search_form": "oli-ôli",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 96, baris 29; unit 91-100; kutipan mentah: oli-ôli n uli-uli, suling batang padi Visual check PDF halaman 96: lema \"oli-ôli\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ولي-ولي",
+ "halaman": {
+  "mulai": 96.0,
+  "selesai": 96.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "oli-ôli n uli-uli, suling batang padi",
+   "confidence": "low"
+  }
+ ]
+}

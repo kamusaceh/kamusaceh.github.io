@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B185-0026",
+ "berkas": "n/niroh-liroh-niro-liro.json",
+ "volume_id": "J2",
+ "section_id": "B185",
+ "headword_original": "nirôh, lirôh, nirô, lirô",
+ "headword_verified": "nirôh, lirôh, nirô, lirô",
+ "search_form": "nirôh, lirôh, nirô, lirô",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 86, baris 30; unit 81-90; kutipan mentah: nirôh, lirôh, nirô, lirô n nasic, perun-      ninggal km melahirkan (syarat Visual check PDF halaman 86: lema \"nirôh, lirôh, nirô, lirô\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "نيروه, ليروه, نيرو, ليرو",
+ "halaman": {
+  "mulai": 86.0,
+  "selesai": 86.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "nirôh, lirôh, nirô, lirô n nasic, perun-      ninggal km melahirkan (syarat",
+   "confidence": "low"
+  }
+ ]
+}

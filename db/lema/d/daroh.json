@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0199",
+ "berkas": "d/daroh.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "daroh",
+ "headword_verified": "daroh",
+ "search_form": "daroh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: daroh zz sj kumpai yg lebih kecil dr ngonm POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 183.",
+ "jawi": "داروه",
+ "halaman": {
+  "mulai": "183",
+  "selesai": "183"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sj kumpai yg lebih kecil dr ngonm",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-A-0186",
+ "berkas": "a/ama-3.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "ama",
+ "headword_verified": "ama",
+ "search_form": "ama",
+ "homonym_no": "3",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 43.",
+ "jawi": "اما",
+ "halaman": {
+  "mulai": "43",
+  "selesai": "43"
+ },
+ "makna": [
+  {
+   "definition_raw": "'amma, nama juz terakhir di Alquran",
+   "confidence": "high"
+  }
+ ]
+}

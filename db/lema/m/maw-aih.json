@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B179-0035",
+ "berkas": "m/maw-aih.json",
+ "volume_id": "J2",
+ "section_id": "B179",
+ "headword_original": "maw'aih",
+ "headword_verified": "maw'aih",
+ "search_form": "maw'aih",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 28, baris 28; unit 21-30; kutipan mentah: maw'aih n sj cara bagi hasil yg me-        ngan membiarkan kambing me- Visual check PDF halaman 28: lema \"maw'aih\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ماوعايه",
+ "halaman": {
+  "mulai": 28.0,
+  "selesai": 28.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "maw'aih n sj cara bagi hasil yg me-        ngan membiarkan kambing me-",
+   "confidence": "low"
+  }
+ ]
+}

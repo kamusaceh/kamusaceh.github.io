@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B-0228",
+ "berkas": "b/bba-ar.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bba Ar",
+ "headword_verified": "bba Ar",
+ "search_form": "bba ar",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Candidate otomatis dari raw OCR; belum dipisahkan sempurna dari kolom; perlu visual check; tidak final. J1 PDF layout verification (layout_exact_or_normalized); source page 102.",
+ "jawi": "ببا ار",
+ "halaman": {
+  "mulai": "102",
+  "selesai": "102"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "bba Ar n laut, banyak, sangat ba-         bhan, ban zz lingkaran yg dibuat",
+   "definition_verified": "bba Ar n laut, banyak, sangat ba-         bhan, ban zz lingkaran yg dibuat",
+   "confidence": "low"
+  }
+ ]
+}

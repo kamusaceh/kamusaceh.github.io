@@ -1,0 +1,44 @@
+{
+ "id": "J1-E-A-0151",
+ "berkas": "a/alat.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "alat",
+ "headword_verified": "alat",
+ "search_form": "alat",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "boundary_uncertain J1 PDF layout verification (layout_exact_or_normalized); source page 39.",
+ "jawi": "الات",
+ "halaman": {
+  "mulai": "39",
+  "selesai": "39"
+ },
+ "makna": [
+  {
+   "definition_raw": "alat, perkakas, sarana, keperluan, perlengkapan",
+   "confidence": "high",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0076",
+     "example_raw": "- teupeuen; - dape; - prang; - rumoh; - sigeupoh; - beungkong; meu -; peu -",
+     "translation_raw": "alat tenun; perkakas dapur; perlengkapan peperangan; perabot rumah; perlengkapan utk menjalankan hukuman mati; mempunyai alat; Ia telah mempersiapkan seluruh perlengkapan; mempersiapkan seluruh perlengkapan",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    }
+   ]
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P039-002",
+   "target_text": "beungkong",
+   "relation": "see",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 39; target belum dicocokkan."
+  }
+ ]
+}

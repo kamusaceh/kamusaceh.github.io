@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B175-0088",
+ "berkas": "l/leukang.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "leukang",
+ "headword_verified": "leukang",
+ "search_form": "leukang",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 544, baris 15; kutipan mentah: leukang a lekang, belah, terlepas, pu-         agak panjang; - wzzoe, biasanya di J1 PDF layout verification (layout_exact_or_normalized); source page 544.",
+ "jawi": "ليوکاڠ",
+ "halaman": {
+  "mulai": 544.0,
+  "selesai": 544.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "leukang a lekang, belah, terlepas, pu-         agak panjang; - wzzoe, biasanya di",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

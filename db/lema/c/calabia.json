@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B130-0127",
+ "berkas": "c/calabia.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "calabia",
+ "headword_verified": "calabia",
+ "search_form": "calabia",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; Evidence: calabia n sj penganan terbuat dr gadung J1 PDF layout verification (layout_exact_or_normalized); source page 138.",
+ "jawi": "چالابيا",
+ "halaman": {
+  "mulai": 138.0,
+  "selesai": 138.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "sj penganan terbuat dr gadung",
+   "confidence": "medium"
+  }
+ ]
+}

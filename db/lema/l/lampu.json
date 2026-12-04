@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B174-0160",
+ "berkas": "l/lampu.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "lampu",
+ "headword_verified": "lampu",
+ "search_form": "lampu",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 518, baris 16; kutipan mentah: lampu v: peu -, mengepung (tem- J1 PDF layout verification (layout_exact_or_normalized); source page 518.",
+ "jawi": "لامڤو",
+ "halaman": {
+  "mulai": 518.0,
+  "selesai": 518.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lampu v: peu -, mengepung (tem-",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

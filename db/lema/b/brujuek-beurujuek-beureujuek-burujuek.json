@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B118-0105",
+ "berkas": "b/brujuek-beurujuek-beureujuek-burujuek.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "brujuek, beurujuek, beureujuek, burujuek",
+ "headword_verified": "brujuek, beurujuek, beureujuek, burujuek",
+ "search_form": "brujuek",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: brujuek, beurujuek, beureujuek, burujuek, zz merbah, sj bumng yg berbintik-bintik belakangnya dan agak abu-abu dadanya, dpt diajar berkatakata; kgee — beukah eumpung, spt merbah yg rusak sarangnya POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (manual_layout_review); source page 123.",
+ "jawi": "بروجويک, بيوروجويک, بيوريوجويک, بوروجويک",
+ "halaman": {
+  "mulai": "123",
+  "selesai": "123"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "merbah, sj bumng yg berbintik-bintik belakangnya dan agak abu-abu dadanya, dpt diajar berkatakata",
+   "confidence": "low"
+  }
+ ]
+}

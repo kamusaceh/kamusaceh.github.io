@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B203-0021",
+ "berkas": "r/ruja.json",
+ "volume_id": "J2",
+ "section_id": "B203",
+ "headword_original": "ruja",
+ "headword_verified": "ruja",
+ "search_form": "ruja",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 266, baris 24; unit 261-270; kutipan mentah: ruja n kain yg tidak berguna lagi,         rukham n pualam, marmar: batee -, Visual check PDF halaman 266: lema \"ruja\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "روجا",
+ "halaman": {
+  "mulai": 266.0,
+  "selesai": 266.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ruja n kain yg tidak berguna lagi,         rukham n pualam, marmar: batee -,",
+   "confidence": "low"
+  }
+ ]
+}

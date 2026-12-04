@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B169-0167",
+ "berkas": "t/tut.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "tut",
+ "headword_verified": "tut",
+ "search_form": "tut",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 262, baris 6; kutipan mentah: tut v menggetu,mencubit, mengu- J1 PDF layout verification (layout_exact_or_normalized); source page 262.",
+ "jawi": "توت",
+ "halaman": {
+  "mulai": 262.0,
+  "selesai": 262.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tut v menggetu,mencubit, mengu-",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

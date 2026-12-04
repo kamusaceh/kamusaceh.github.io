@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B206-0060",
+ "berkas": "s/seekaya.json",
+ "volume_id": "J2",
+ "section_id": "B206",
+ "headword_original": "sèekaya",
+ "headword_verified": "sèekaya",
+ "search_form": "sèekaya",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 298, baris 30; unit 291-300; kutipan mentah: sèekaya —> srèkaya Visual check PDF halaman 298: lema \"sèekaya\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سييکايا",
+ "halaman": {
+  "mulai": 298.0,
+  "selesai": 298.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sèekaya —> srèkaya",
+   "confidence": "low"
+  }
+ ]
+}

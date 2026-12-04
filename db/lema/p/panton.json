@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B188-0036",
+ "berkas": "p/panton.json",
+ "volume_id": "J2",
+ "section_id": "B188",
+ "headword_original": "panton",
+ "headword_verified": "panton",
+ "search_form": "panton",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 120, baris 36; unit 111-120; kutipan mentah: panton n pantun, sajak: kheun-, me-     tanaman lada yg ditanam di da- Visual check PDF halaman 120: lema \"panton\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤانتون",
+ "halaman": {
+  "mulai": 120.0,
+  "selesai": 120.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "panton n pantun, sajak: kheun-, me-     tanaman lada yg ditanam di da-",
+   "confidence": "low"
+  }
+ ]
+}

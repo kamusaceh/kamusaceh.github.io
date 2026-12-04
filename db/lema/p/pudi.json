@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B196-0004",
+ "berkas": "p/pudi.json",
+ "volume_id": "J2",
+ "section_id": "B196",
+ "headword_original": "pudi",
+ "headword_verified": "pudi",
+ "search_form": "pudi",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 191, baris 16; unit 191-200; kutipan mentah: pudi n pudi, campuran kersik logam        hati, buet nyoe — that. Pekerjaan Visual check PDF halaman 191: lema \"pudi\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤودي",
+ "halaman": {
+  "mulai": 191.0,
+  "selesai": 191.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pudi n pudi, campuran kersik logam        hati, buet nyoe — that. Pekerjaan",
+   "confidence": "low"
+  }
+ ]
+}

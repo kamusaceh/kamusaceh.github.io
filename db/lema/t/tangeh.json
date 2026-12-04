@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B215-0001",
+ "berkas": "t/tangeh.json",
+ "volume_id": "J2",
+ "section_id": "B215",
+ "headword_original": "tangeh",
+ "headword_verified": "tangeh",
+ "search_form": "tangeh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 381, baris 3; unit 381-390; kutipan mentah: tangeh a tangis, menangis, (dl hik)        ketika ia menakik (kayu), teu- Visual check PDF halaman 381: lema \"tangeh\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تاڠيه",
+ "halaman": {
+  "mulai": 381.0,
+  "selesai": 381.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tangeh a tangis, menangis, (dl hik)        ketika ia menakik (kayu), teu-",
+   "confidence": "low"
+  }
+ ]
+}

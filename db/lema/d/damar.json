@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0159",
+ "berkas": "d/damar.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "damar",
+ "headword_verified": "damar",
+ "search_form": "damar",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: da ma zz d-mar: uteuen bak —, hutan pohon damar POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 180.",
+ "jawi": "دامار",
+ "halaman": {
+  "mulai": "180",
+  "selesai": "180"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "d-mar: uteuen bak —, hutan pohon damar; asap-, asap damar utk membuat tinta; boh —, melumuri damar, memakai; mew —, mengumpulkan damar dl hutan",
+   "confidence": "low"
+  }
+ ]
+}

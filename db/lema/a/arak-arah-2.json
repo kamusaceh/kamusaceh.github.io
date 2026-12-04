@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-A-0321",
+ "berkas": "a/arak-arah-2.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "arak, arah",
+ "headword_verified": "arak, arah",
+ "search_form": "arak arah",
+ "homonym_no": "4",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Homonim dinomori 2–4 setelah memasukkan lema 1 (v) yang dimulai pada PDF 56. J1 PDF layout verification (layout_exact_or_normalized); source page 57.",
+ "jawi": "اراک, اراه",
+ "halaman": {
+  "mulai": "57",
+  "selesai": "57"
+ },
+ "makna": [
+  {
+   "definition_raw": "arasy, singgasana Tuhan",
+   "confidence": "high"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B189-0002",
+ "berkas": "p/panyot.json",
+ "volume_id": "J2",
+ "section_id": "B189",
+ "headword_original": "panyot",
+ "headword_verified": "panyot",
+ "search_form": "panyot",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 121, baris 28; unit 121-130; kutipan mentah: panyot n pelita, lampu bentuk kuno,           mah Ion meureundang, Terangi- Visual check PDF halaman 121: lema \"panyot\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤاڽوت",
+ "halaman": {
+  "mulai": 121.0,
+  "selesai": 121.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "panyot n pelita, lampu bentuk kuno,           mah Ion meureundang, Terangi-",
+   "confidence": "low"
+  }
+ ]
+}

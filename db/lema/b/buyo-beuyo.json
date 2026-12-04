@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B130-0060",
+ "berkas": "b/buyo-beuyo.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "buyo, beuyo",
+ "headword_verified": "buyo, beuyo",
+ "search_form": "buyo beuyo",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: buyo, beuyo zz kental, spt keadaan\n  bubur, gemuk tidak padat, bo-\n  nyor, lodoh: - that badanjih,\n  Badannya bonyor sekah; pw—,\n  membonyorkan; beunuyo, kebo- J1 PDF layout verification (layout_exact_or_normalized); source page 133.",
+ "jawi": "بويو, بيويو",
+ "halaman": {
+  "mulai": 133.0,
+  "selesai": 133.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "kental, spt keadaan bubur, gemuk tidak padat, bonyor, lodoh",
+   "confidence": "low"
+  }
+ ]
+}

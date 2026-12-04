@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B205-0065",
+ "berkas": "s/sangkai.json",
+ "volume_id": "J2",
+ "section_id": "B205",
+ "headword_original": "sangkai",
+ "headword_verified": "sangkai",
+ "search_form": "sangkai",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 290, baris 3; unit 281-290; kutipan mentah: sangkai n singkôi, sakai, berlawanan,          bilang yg matanya bergulung (bia- Visual check PDF halaman 290: lema \"sangkai\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ساڠکاي",
+ "halaman": {
+  "mulai": 290.0,
+  "selesai": 290.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sangkai n singkôi, sakai, berlawanan,          bilang yg matanya bergulung (bia-",
+   "confidence": "low"
+  }
+ ]
+}

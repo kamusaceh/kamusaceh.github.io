@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B206-0042",
+ "berkas": "s/saweue.json",
+ "volume_id": "J2",
+ "section_id": "B206",
+ "headword_original": "saweue",
+ "headword_verified": "saweue",
+ "search_form": "saweue",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 296, baris 2; unit 291-300; kutipan mentah: saweue v menjenguk, mengunjungi,              haba, kpd semua undangan di- Visual check PDF halaman 296: lema \"saweue\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ساويوي",
+ "halaman": {
+  "mulai": 296.0,
+  "selesai": 296.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "saweue v menjenguk, mengunjungi,              haba, kpd semua undangan di-",
+   "confidence": "low"
+  }
+ ]
+}

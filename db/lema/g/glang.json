@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B169-0189",
+ "berkas": "g/glang.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "glang",
+ "headword_verified": "glang",
+ "search_form": "glang",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 268, baris 7; kutipan mentah: glang zz cacing tanah, cacing perut:        lilintar; hgee - pumeuhh, spt J1 PDF layout verification (layout_exact_or_normalized); source page 268.",
+ "jawi": "گلاڠ",
+ "halaman": {
+  "mulai": 268.0,
+  "selesai": 268.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "glang zz cacing tanah, cacing perut:        lilintar; hgee - pumeuhh, spt",
+   "confidence": "low"
+  }
+ ]
+}

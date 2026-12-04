@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-A-0267",
+ "berkas": "a/antakeusuma.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "antakeusuma",
+ "headword_verified": "antakeusuma",
+ "search_form": "antakeusuma",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 52.",
+ "jawi": "انتاکيوسوما",
+ "halaman": {
+  "mulai": "52",
+  "selesai": "52"
+ },
+ "makna": [
+  {
+   "definition_raw": "nama baju terbang (dl hik); jisok bajee -, teureubang hnja hm awan jiek, ia memakai baju terbang, lalu segera terbang ke dl awan",
+   "confidence": "medium"
+  }
+ ]
+}

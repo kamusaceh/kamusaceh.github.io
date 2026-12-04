@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0314",
+ "berkas": "d/duok-dhok-dok-dok.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "duok-dhok, dok-dok",
+ "headword_verified": "duok-dhok, dok-dok",
+ "search_form": "duok-dhok, dok-dok",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: duok-dhok, dok-dok n bunyi cahan yg mendidik: mew - - , menge-luarkan bunyi demikian J1 PDF layout verification (layout_exact_or_normalized); source page 193.",
+ "jawi": "دووک-ضوک, دوک-دوک",
+ "halaman": {
+  "mulai": "193",
+  "selesai": "193"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "bunyi cahan yg mendidik",
+   "confidence": "low"
+  }
+ ]
+}

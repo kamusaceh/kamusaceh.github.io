@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B176-0043",
+ "berkas": "l/lompoe.json",
+ "volume_id": "J1",
+ "section_id": "B176",
+ "headword_original": "lompoe",
+ "headword_verified": "lompoe",
+ "search_form": "lompoe",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 582, baris 39; kutipan mentah: lompoe zz mimpi, bermimpi: Zzew- J1 PDF layout verification (layout_exact_or_normalized); source page 582.",
+ "jawi": "لومڤوي",
+ "halaman": {
+  "mulai": 582.0,
+  "selesai": 582.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lompoe zz mimpi, bermimpi: Zzew-",
+   "confidence": "low"
+  }
+ ]
+}

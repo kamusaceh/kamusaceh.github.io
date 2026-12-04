@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B222-0024",
+ "berkas": "t/tumpe.json",
+ "volume_id": "J2",
+ "section_id": "B222",
+ "headword_original": "tumpe",
+ "headword_verified": "tumpe",
+ "search_form": "tumpe",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 458, baris 16; unit 451-460; kutipan mentah: tumpe v mendorong atau memgge-                yg dipergunakan jika hendak Visual check PDF halaman 458: lema \"tumpe\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تومڤي",
+ "halaman": {
+  "mulai": 458.0,
+  "selesai": 458.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tumpe v mendorong atau memgge-                yg dipergunakan jika hendak",
+   "confidence": "low"
+  }
+ ]
+}

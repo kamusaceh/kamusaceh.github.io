@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B200-0038",
+ "berkas": "r/reumieb.json",
+ "volume_id": "J2",
+ "section_id": "B200",
+ "headword_original": "reumieb",
+ "headword_verified": "reumieb",
+ "search_form": "reumieb",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 240, baris 17; unit 231-240; kutipan mentah: reumieb a penyet, penyek, pipih krn           baris: taduek bak meu-, bek Visual check PDF halaman 240: lema \"reumieb\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ريومييب",
+ "halaman": {
+  "mulai": 240.0,
+  "selesai": 240.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "reumieb a penyet, penyek, pipih krn           baris: taduek bak meu-, bek",
+   "confidence": "low"
+  }
+ ]
+}

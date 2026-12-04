@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B170-0076",
+ "berkas": "g/gusuek.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "gusuek",
+ "headword_verified": "gusuek",
+ "search_form": "gusuek",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 291, baris 23; kutipan mentah: gusuek v menggosok lembut-lembut          bak    ate gata kamoe nyoe - ta- J1 PDF layout verification (layout_exact_or_normalized); source page 291.",
+ "jawi": "گوسويک",
+ "halaman": {
+  "mulai": 291.0,
+  "selesai": 291.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "gusuek v menggosok lembut-lembut          bak    ate gata kamoe nyoe - ta-",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

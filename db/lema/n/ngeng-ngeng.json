@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B185-0001",
+ "berkas": "n/ngeng-ngeng.json",
+ "volume_id": "J2",
+ "section_id": "B185",
+ "headword_original": "ngèng-ngèng",
+ "headword_verified": "ngèng-ngèng",
+ "search_form": "ngèng-ngèng",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 81, baris 11; unit 81-90; kutipan mentah: ngèng-ngèng a berdengung, (utk suara    ngeurang v mengerang, mendayu, me- Visual check PDF halaman 81: lema \"ngèng-ngèng\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڠيڠ-ڠيڠ",
+ "halaman": {
+  "mulai": 81.0,
+  "selesai": 81.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ngèng-ngèng a berdengung, (utk suara    ngeurang v mengerang, mendayu, me-",
+   "confidence": "low"
+  }
+ ]
+}

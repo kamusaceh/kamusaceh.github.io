@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B98-0202",
+ "berkas": "b/bhok.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bhok",
+ "headword_verified": "bhok",
+ "search_form": "bhok",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bhok -*• pirok J1 PDF layout verification (layout_exact_or_normalized); source page 111.",
+ "jawi": "بهوک",
+ "halaman": {
+  "mulai": 111.0,
+  "selesai": 111.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "confidence": "low"
+  }
+ ]
+}

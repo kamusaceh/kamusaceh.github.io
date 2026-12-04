@@ -1,0 +1,33 @@
+{
+ "id": "J1-E-A-0072",
+ "berkas": "a/a-e.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "a-e",
+ "headword_verified": "a-e",
+ "search_form": "a-e",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Sambungan definisi halaman PDF 32 digabung; teks asli tetap kandidat staging. J1 PDF layout verification (layout_exact_or_normalized); source page 31.",
+ "jawi": "ا-ي",
+ "halaman": {
+  "mulai": "31",
+  "selesai": "31"
+ },
+ "makna": [
+  {
+   "definition_raw": "(kata seru utk menyatakan) panggilan: meu —, berkali-kali menyebut a-e; peu — (droe), serupa yang disengaja atau lebih keras",
+   "confidence": "medium"
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P031-035",
+   "target_text": "e",
+   "relation": "see",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 31; target belum dicocokkan."
+  }
+ ]
+}

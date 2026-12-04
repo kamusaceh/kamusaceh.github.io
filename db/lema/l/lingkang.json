@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B175-0189",
+ "berkas": "l/lingkang.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "lingkang",
+ "headword_verified": "lingkang",
+ "search_form": "lingkang",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 570, baris 24; kutipan mentah: lingkang v gelung, gulung, lingkar,         lok;pew-, =-;Bd kilok, lingkong J1 PDF layout verification (layout_exact_or_normalized); source page 570.",
+ "jawi": "ليڠکاڠ",
+ "halaman": {
+  "mulai": 570.0,
+  "selesai": 570.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lingkang v gelung, gulung, lingkar,         lok;pew-, =-;Bd kilok, lingkong",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0035",
+ "berkas": "s/suci-2.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "suci",
+ "headword_verified": "suci",
+ "search_form": "suci",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: suci v mengorek sesuatu dng benda tajam, mengeluarkan duri dr daging: ta — droe sht bak gaki lon, cungkillah duri di kaki saya sebentar J1 PDF layout verification (layout_exact_or_normalized); source page 170.",
+ "jawi": "سوچي",
+ "halaman": {
+  "mulai": "170",
+  "selesai": "170"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "mengorek sesuatu dng benda tajam, mengeluarkan duri dr daging",
+   "confidence": "low"
+  }
+ ]
+}

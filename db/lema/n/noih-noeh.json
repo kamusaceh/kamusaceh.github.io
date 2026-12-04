@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B185-0031",
+ "berkas": "n/noih-noeh.json",
+ "volume_id": "J2",
+ "section_id": "B185",
+ "headword_original": "noih, noeh",
+ "headword_verified": "noih, noeh",
+ "search_form": "noih, noeh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 87, baris 5; unit 81-90; kutipan mentah: noih, noeh n sj cumi-cumi berta-           Muhammad SAW Visual check PDF halaman 87: lema \"noih, noeh\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "نويه, نويه",
+ "halaman": {
+  "mulai": 87.0,
+  "selesai": 87.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "noih, noeh n sj cumi-cumi berta-           Muhammad SAW",
+   "confidence": "low"
+  }
+ ]
+}

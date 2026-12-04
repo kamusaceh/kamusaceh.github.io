@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B174-0153",
+ "berkas": "l/lambaga-leumbaga.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "lambaga, leumbaga",
+ "headword_verified": "lambaga, leumbaga",
+ "search_form": "lambaga, leumbaga",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 516, baris 23; kutipan mentah: lambaga, leumbaga zz lembaga, ben-              pakon tapeu - areuta gob, h'an J1 PDF layout verification (layout_exact_or_normalized); source page 516.",
+ "jawi": "لامباگا, ليومباگا",
+ "halaman": {
+  "mulai": 516.0,
+  "selesai": 516.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lambaga, leumbaga zz lembaga, ben-              pakon tapeu - areuta gob, h'an",
+   "confidence": "low"
+  }
+ ]
+}

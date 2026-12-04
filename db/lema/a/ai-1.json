@@ -1,0 +1,35 @@
+{
+ "id": "J1-E-A-0092",
+ "berkas": "a/ai-1.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "ai",
+ "headword_verified": "ai",
+ "search_form": "ai",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 33.",
+ "jawi": "اي",
+ "halaman": {
+  "mulai": "33",
+  "selesai": "33"
+ },
+ "makna": [
+  {
+   "definition_raw": "keluarga, hubungan keluarga",
+   "confidence": "medium",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0037",
+     "example_raw": "nabi geutanyoe nyang leubeh that mulia",
+     "translation_raw": "keluarga Nabi kita yang mulia sekali adalah Saidina Ali, Siti Fatimah, Hasan, dan Husin",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "true"
+    }
+   ]
+  }
+ ]
+}

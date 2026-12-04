@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B172-0117",
+ "berkas": "k/karah.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "karah",
+ "headword_verified": "karah",
+ "search_form": "karah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 401, baris 29; kutipan mentah: karah zz kara, (batang karah), seba- J1 PDF layout verification (layout_exact_or_normalized); source page 401.",
+ "jawi": "کاراه",
+ "halaman": {
+  "mulai": 401.0,
+  "selesai": 401.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "karah zz kara, (batang karah), seba-",
+   "confidence": "low"
+  }
+ ]
+}

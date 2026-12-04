@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B173-0182",
+ "berkas": "k/ksreusan-khoreusan.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "kSreusan, khoreusan",
+ "headword_verified": "kSreusan, khoreusan",
+ "search_form": "ksreusan, khoreusan",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 470, baris 20; kutipan mentah: kSreusan, khoreusan zz Khorasan,           setelah sembahyang; - sumayang J1 PDF layout verification (layout_exact_or_normalized); source page 470.",
+ "jawi": "کسريوسان, خوريوسان",
+ "halaman": {
+  "mulai": 470.0,
+  "selesai": 470.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kSreusan, khoreusan zz Khorasan,           setelah sembahyang; - sumayang",
+   "confidence": "low"
+  }
+ ]
+}

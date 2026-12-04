@@ -1,0 +1,34 @@
+{
+ "id": "J1-E-A-0239",
+ "berkas": "a/ang-ong.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "ang-ong",
+ "headword_verified": "ang-ong",
+ "search_form": "ang-ong",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 50.",
+ "jawi": "اڠ-وڠ",
+ "halaman": {
+  "mulai": "50",
+  "selesai": "50"
+ },
+ "makna": [
+  {
+   "definition_raw": "berkalikali bunyi ong, tiruan bunyi teriakan binatang yg bercampur-baur —• reupun ong",
+   "confidence": "high"
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P050-002",
+   "target_text": "reupun ong",
+   "relation": "see_also",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 50; target belum dicocokkan."
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B210-0015",
+ "berkas": "s/sipeusan.json",
+ "volume_id": "J2",
+ "section_id": "B210",
+ "headword_original": "sipeusan",
+ "headword_verified": "sipeusan",
+ "search_form": "sipeusan",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 334, baris 5; unit 331-340; kutipan mentah: sipeusan —>- pupeusan Visual check PDF halaman 334: lema \"sipeusan\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيڤيوسان",
+ "halaman": {
+  "mulai": 334.0,
+  "selesai": 334.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sipeusan —>- pupeusan",
+   "confidence": "low"
+  }
+ ]
+}

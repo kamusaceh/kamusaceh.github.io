@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B211-0026",
+ "berkas": "s/srue.json",
+ "volume_id": "J2",
+ "section_id": "B211",
+ "headword_original": "srue",
+ "headword_verified": "srue",
+ "search_form": "srue",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 345, baris 24; unit 341-350; kutipan mentah: srue a utuh sekali, tidak patah atau          raya that - gobnyan, besar sekali Visual check PDF halaman 345: lema \"srue\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سروي",
+ "halaman": {
+  "mulai": 345.0,
+  "selesai": 345.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "srue a utuh sekali, tidak patah atau          raya that - gobnyan, besar sekali",
+   "confidence": "low"
+  }
+ ]
+}

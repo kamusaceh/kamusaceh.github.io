@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B174-0023",
+ "berkas": "k/kreh-kroh-krch-kroih.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "kreh-kroh, krch-kroih",
+ "headword_verified": "kreh-kroh, krch-kroih",
+ "search_form": "kreh-kroh, krch-kroih",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 475, baris 29; kutipan mentah: kreh-kroh, krch-kroih zz suara sempa      memotong, mengerat: ta - pine- J1 PDF layout verification (layout_exact_or_normalized); source page 475.",
+ "jawi": "کريه-کروه, کرچ-کرويه",
+ "halaman": {
+  "mulai": 475.0,
+  "selesai": 475.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kreh-kroh, krch-kroih zz suara sempa      memotong, mengerat: ta - pine-",
+   "confidence": "low"
+  }
+ ]
+}

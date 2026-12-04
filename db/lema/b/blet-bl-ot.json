@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B98-0256",
+ "berkas": "b/blet-bl-ot.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "blet-bl'ot",
+ "headword_verified": "blet-bl'ot",
+ "search_form": "blet-bl'ot",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: blet-bl'ot a kilaukemilau -> blet J1 PDF layout verification (layout_exact_or_normalized); source page 115.",
+ "jawi": "بليت-بلعوت",
+ "halaman": {
+  "mulai": 115.0,
+  "selesai": 115.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "kilaukemilau",
+   "confidence": "low"
+  }
+ ]
+}

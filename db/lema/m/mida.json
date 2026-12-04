@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B181-0047",
+ "berkas": "m/mida.json",
+ "volume_id": "J2",
+ "section_id": "B181",
+ "headword_original": "mida",
+ "headword_verified": "mida",
+ "search_form": "mida",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 49, baris 14; unit 41-50; kutipan mentah: mida ->mumida. Visual check PDF halaman 49: lema \"mida\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ميدا",
+ "halaman": {
+  "mulai": 49.0,
+  "selesai": 49.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "mida ->mumida.",
+   "confidence": "low"
+  }
+ ]
+}

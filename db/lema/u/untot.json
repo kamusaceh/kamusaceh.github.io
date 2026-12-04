@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B226-0001",
+ "berkas": "u/untot.json",
+ "volume_id": "J2",
+ "section_id": "B226",
+ "headword_original": "untot",
+ "headword_verified": "untot",
+ "search_form": "untot",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 491, baris 13; unit 491-500; kutipan mentah: untot n untut, bengkak besar pd            sbg perengek Visual check PDF halaman 491: lema \"untot\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ونتوت",
+ "halaman": {
+  "mulai": 491.0,
+  "selesai": 491.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "untot n untut, bengkak besar pd            sbg perengek",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B172-0107",
+ "berkas": "k/kanet-kanot.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "kanet, kanot",
+ "headword_verified": "kanet, kanot",
+ "search_form": "kanet, kanot",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 397, baris 7; kutipan mentah: kanet, kanot zz periuk (terutama           sbg pb utk periuk nasi yang J1 PDF layout verification (layout_exact_or_normalized); source page 397.",
+ "jawi": "کانيت, کانوت",
+ "halaman": {
+  "mulai": 397.0,
+  "selesai": 397.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kanet, kanot zz periuk (terutama           sbg pb utk periuk nasi yang",
+   "confidence": "low"
+  }
+ ]
+}

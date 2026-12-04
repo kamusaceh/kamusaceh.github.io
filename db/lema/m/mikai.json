@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B182-0003",
+ "berkas": "m/mikai.json",
+ "volume_id": "J2",
+ "section_id": "B182",
+ "headword_original": "mikai",
+ "headword_verified": "mikai",
+ "search_form": "mikai",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 51, baris 14; unit 51-60; kutipan mentah: mikai n Mikail: malaikat -, malae-            sini! mu-, melakukan . minah, Visual check PDF halaman 51: lema \"mikai\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ميکاي",
+ "halaman": {
+  "mulai": 51.0,
+  "selesai": 51.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "mikai n Mikail: malaikat -, malae-            sini! mu-, melakukan . minah,",
+   "confidence": "low"
+  }
+ ]
+}

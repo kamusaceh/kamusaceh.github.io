@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B196-0010",
+ "berkas": "p/pukaha-pokaha.json",
+ "volume_id": "J2",
+ "section_id": "B196",
+ "headword_original": "pukaha, pokaha",
+ "headword_verified": "pukaha, pokaha",
+ "search_form": "pukaha, pokaha",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 192, baris 22; unit 191-200; kutipan mentah: pukaha, pokaha n fukaha, pukaha, Visual check PDF halaman 192: lema \"pukaha, pokaha\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤوکاها, ڤوکاها",
+ "halaman": {
+  "mulai": 192.0,
+  "selesai": 192.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pukaha, pokaha n fukaha, pukaha,",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B173-0163",
+ "berkas": "k/klat.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "klat",
+ "headword_verified": "klat",
+ "search_form": "klat",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 461, baris 46; kutipan mentah: klat a kelat, sepat rasanya:' uet ie -      si - siklab ka habeh, Dl sekejap J1 PDF layout verification (layout_exact_or_normalized); source page 461.",
+ "jawi": "کلات",
+ "halaman": {
+  "mulai": 461.0,
+  "selesai": 461.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "klat a kelat, sepat rasanya:' uet ie -      si - siklab ka habeh, Dl sekejap",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

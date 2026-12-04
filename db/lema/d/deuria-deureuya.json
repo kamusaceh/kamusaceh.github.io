@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0300",
+ "berkas": "d/deuria-deureuya.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "deuria, deureuya",
+ "headword_verified": "deuria, deureuya",
+ "search_form": "deuria, deureuya",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: deuria, deureuya a (dl hik) ria, gem-bira -*- ria 1 J1 PDF layout verification (layout_exact_or_normalized); source page 192.",
+ "jawi": "ديوريا, ديوريويا",
+ "halaman": {
+  "mulai": "192",
+  "selesai": "192"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "(dl hik) ria, gembira -*- ria 1",
+   "confidence": "low"
+  }
+ ]
+}

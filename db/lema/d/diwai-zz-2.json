@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0349",
+ "berkas": "d/diwai-zz-2.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "diwai zz",
+ "headword_verified": "diwai zz",
+ "search_form": "diwai",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: 2\ndi wai zz tembok kota, kubu pertahanan: 'oh sare trok u -, teuma jitanyong le ureueng keumawai POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 196.",
+ "jawi": "ديواي زز",
+ "halaman": {
+  "mulai": "196",
+  "selesai": "196"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tembok kota, kubu pertahanan",
+   "confidence": "low"
+  }
+ ]
+}

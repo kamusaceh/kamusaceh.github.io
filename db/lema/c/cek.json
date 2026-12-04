@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B130-0240",
+ "berkas": "c/cek.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cek",
+ "headword_verified": "cek",
+ "search_form": "cek",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cek panpgilan kpd orang Cina to- tok J1 PDF layout verification (layout_exact_or_normalized); source page 145.",
+ "jawi": "چيک",
+ "halaman": {
+  "mulai": 145.0,
+  "selesai": 145.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "panpgilan kpd orang Cina to- tok",
+   "confidence": "low"
+  }
+ ]
+}

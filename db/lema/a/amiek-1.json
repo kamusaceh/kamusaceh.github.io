@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-A-0207",
+ "berkas": "a/amiek-1.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "amiek",
+ "headword_verified": "amiek",
+ "search_form": "amiek",
+ "homonym_no": "1",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 46.",
+ "jawi": "امييک",
+ "halaman": {
+  "mulai": "46",
+  "selesai": "46"
+ },
+ "makna": [
+  {
+   "definition_raw": "membuntuti terus-menerus, bersandar rapat: ho nyang jijak ta — sabé, meung goh lorn jibayeue utangji! buntuti terus ke mana perginya sebelum ia membayar utangnya; bek ta — lôn, hugôb that, jangan Anda bersandar rapat dng saya, keadaannya panas sekali. meu —, melakukan amiek; gata taduek meu — that bak gob, hugôh gob-gob, Anda duduk terlalu bersandar rapat pd saya, saya merasa panas krnnya. peu —, = amiek; keu peue tapeu — lôn sabé, atra gata lôn bayeue, utk apa Anda membuntuti saya terus menerus, saya akan membayar utang saya",
+   "confidence": "medium"
+  }
+ ]
+}

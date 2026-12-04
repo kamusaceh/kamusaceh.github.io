@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B175-0082",
+ "berkas": "l/leuho-1.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "1leuho",
+ "headword_verified": "1leuho",
+ "search_form": "1leuho",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 543, baris 8; kutipan mentah: 1leuho a sangat gatal, menimbul- J1 PDF layout verification (layout_exact_or_normalized); source page 543.",
+ "jawi": "1ليوهو",
+ "halaman": {
+  "mulai": 543.0,
+  "selesai": 543.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "1leuho a sangat gatal, menimbul-",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

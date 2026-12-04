@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B170-0073",
+ "berkas": "g/gureng.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "gureng",
+ "headword_verified": "gureng",
+ "search_form": "gureng",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 290, baris 35; kutipan mentah: gureng v menggoreng: kacang -, *             ulee fin, Kopiah ini longgar di ke- J1 PDF layout verification (layout_exact_or_normalized); source page 290.",
+ "jawi": "گوريڠ",
+ "halaman": {
+  "mulai": 290.0,
+  "selesai": 290.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "gureng v menggoreng: kacang -, *             ulee fin, Kopiah ini longgar di ke-",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

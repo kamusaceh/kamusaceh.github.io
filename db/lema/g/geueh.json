@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B169-0112",
+ "berkas": "g/geueh.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "geueh",
+ "headword_verified": "geueh",
+ "search_form": "geueh",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 249, baris 33; kutipan mentah: geueh a kur-ng sopan, lebih berani J1 PDF layout verification (layout_exact_or_normalized); source page 249.",
+ "jawi": "گيويه",
+ "halaman": {
+  "mulai": 249.0,
+  "selesai": 249.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "geueh a kur-ng sopan, lebih berani",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

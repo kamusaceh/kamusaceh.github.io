@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-A-0002",
+ "berkas": "a/a-a.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "’a-’a",
+ "headword_verified": "’a-’a",
+ "search_form": "a-a",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "tanda apostrof dipertahankan",
+ "jawi": "عا-عا",
+ "halaman": {
+  "mulai": "24",
+  "selesai": "24"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "bunyi nafiri atau pontianak",
+   "definition_verified": "bunyi nafiri atau pontianak",
+   "confidence": "high"
+  }
+ ]
+}

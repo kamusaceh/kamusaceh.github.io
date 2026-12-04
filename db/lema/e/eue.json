@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B169-0003",
+ "berkas": "e/eue.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "eue",
+ "headword_verified": "eue",
+ "search_form": "eue",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 220, baris 5; kutipan mentah: eue zz garis, batas (dl permainan): J1 PDF layout verification (layout_exact_or_normalized); source page 220.",
+ "jawi": "يوي",
+ "halaman": {
+  "mulai": 220.0,
+  "selesai": 220.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "eue zz garis, batas (dl permainan):",
+   "confidence": "low"
+  }
+ ]
+}

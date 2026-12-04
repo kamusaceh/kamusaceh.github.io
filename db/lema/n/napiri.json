@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B184-0025",
+ "berkas": "n/napiri.json",
+ "volume_id": "J2",
+ "section_id": "B184",
+ "headword_original": "napiri",
+ "headword_verified": "napiri",
+ "search_form": "napiri",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 75, baris 34; unit 71-80; kutipan mentah: napiri n nafiri, sangkakala (dl hik):      naseukah -> neuseukhah Visual check PDF halaman 75: lema \"napiri\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ناڤيري",
+ "halaman": {
+  "mulai": 75.0,
+  "selesai": 75.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "napiri n nafiri, sangkakala (dl hik):      naseukah -> neuseukhah",
+   "confidence": "low"
+  }
+ ]
+}

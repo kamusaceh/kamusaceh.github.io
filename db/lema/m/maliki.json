@@ -1,0 +1,27 @@
+{
+ "id": "J2-E-B178-0044",
+ "berkas": "m/maliki.json",
+ "volume_id": "J2",
+ "section_id": "B178",
+ "headword_original": "maliki",
+ "headword_verified": "maliki",
+ "search_form": "maliki",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 16, baris 23; batch evaluasi 10 halaman; kutipan mentah: maliki n pengikut ajaran Malik ibn Visual check PDF halaman 16: lema \"maliki\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ماليکي",
+ "halaman": {
+  "mulai": 16.0,
+  "selesai": 16.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "maliki n pengikut ajaran Malik ibn",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

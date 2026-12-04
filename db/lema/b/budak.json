@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B118-0136",
+ "berkas": "b/budak.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "budak",
+ "headword_verified": "budak",
+ "search_form": "budak",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: budak n budak, anak kecil, anak perempuan (dl hik) J1 PDF layout verification (layout_exact_or_normalized); source page 125.",
+ "jawi": "بوداک",
+ "halaman": {
+  "mulai": 125.0,
+  "selesai": 125.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "budak, anak kecil, anak perempuan (dl hik)",
+   "confidence": "low"
+  }
+ ]
+}

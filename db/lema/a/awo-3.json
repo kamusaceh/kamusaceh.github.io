@@ -1,0 +1,35 @@
+{
+ "id": "J1-E-A-0396",
+ "berkas": "a/awo-3.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "awo",
+ "headword_verified": "awo",
+ "search_form": "awo",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 65.",
+ "jawi": "اوو",
+ "halaman": {
+  "mulai": "65",
+  "selesai": "65"
+ },
+ "makna": [
+  {
+   "definition_raw": "air pusingan atau pusaran di belakang kapal atau hempangan: meu —, pemutaran air; bak le meu —, pd pusaran air",
+   "confidence": "high",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0155",
+     "example_raw": "bak le meu —",
+     "translation_raw": "pd pusaran air",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    }
+   ]
+  }
+ ]
+}

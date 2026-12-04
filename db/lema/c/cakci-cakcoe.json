@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B130-0110",
+ "berkas": "c/cakci-cakcoe.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cakci-cakcoe",
+ "headword_verified": "cakci-cakcoe",
+ "search_form": "cakci-cakcoe",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; Evidence: cakci-cakcoe -*• cakcoe J1 PDF layout verification (layout_exact_or_normalized); source page 137.",
+ "jawi": "چاکچي-چاکچوي",
+ "halaman": {
+  "mulai": 137.0,
+  "selesai": 137.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "confidence": "medium"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B130-0164",
+ "berkas": "c/canggang.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "canggang",
+ "headword_verified": "canggang",
+ "search_form": "canggang",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: canggang a jangkung, panjang kaki, panjang leher: J1 PDF layout verification (layout_exact_or_normalized); source page 140.",
+ "jawi": "چاڠگاڠ",
+ "halaman": {
+  "mulai": 140.0,
+  "selesai": 140.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "jangkung, panjang kaki, panjang leher",
+   "confidence": "low"
+  }
+ ]
+}

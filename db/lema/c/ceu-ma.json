@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B150-0019",
+ "berkas": "c/ceu-ma.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "ceu ma",
+ "headword_verified": "ceu ma",
+ "search_form": "ceuma",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: ceu ma a cemar, kotor, jijik, tidak suci, najis J1 PDF layout verification (layout_exact_or_normalized); source page 151.",
+ "jawi": "چيو ما",
+ "halaman": {
+  "mulai": 151.0,
+  "selesai": 151.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "cemar, kotor, jijik, tidak suci, najis",
+   "confidence": "low"
+  }
+ ]
+}

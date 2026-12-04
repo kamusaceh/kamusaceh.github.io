@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B192-0006",
+ "berkas": "p/peunyungket.json",
+ "volume_id": "J2",
+ "section_id": "B192",
+ "headword_original": "peunyungkét",
+ "headword_verified": "peunyungkét",
+ "search_form": "peunyungkét",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 151, baris 25; unit 151-160; kutipan mentah: peunyungkét n penyungkit, sesuatu         bahwa akan dipinang orang selagi Visual check PDF halaman 151: lema \"peunyungkét\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤيوڽوڠکيت",
+ "halaman": {
+  "mulai": 151.0,
+  "selesai": 151.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "peunyungkét n penyungkit, sesuatu         bahwa akan dipinang orang selagi",
+   "confidence": "low"
+  }
+ ]
+}

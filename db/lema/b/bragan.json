@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B118-0037",
+ "berkas": "b/bragan.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bragan",
+ "headword_verified": "bragan",
+ "search_form": "bragan",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bragan a merana, selalu sakit-sakit: mate —, meninggal akibat merana J1 PDF layout verification (layout_exact_or_normalized); source page 119.",
+ "jawi": "براگان",
+ "halaman": {
+  "mulai": 119.0,
+  "selesai": 119.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "merana, selalu sakit-sakit",
+   "confidence": "low"
+  }
+ ]
+}

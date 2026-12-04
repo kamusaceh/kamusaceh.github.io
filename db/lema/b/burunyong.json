@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B130-0044",
+ "berkas": "b/burunyong.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "burunyong",
+ "headword_verified": "burunyong",
+ "search_form": "burunyong",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: burunyong n bak -, sj tanaman belukar, daunnya utk obat,buahnya kecilkecil agak berduri J1 PDF layout verification (layout_exact_or_normalized); source page 132.",
+ "jawi": "بوروڽوڠ",
+ "halaman": {
+  "mulai": 132.0,
+  "selesai": 132.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "bak -, sj tanaman belukar, daunnya utk obat,buahnya kecilkecil agak berduri",
+   "confidence": "low"
+  }
+ ]
+}

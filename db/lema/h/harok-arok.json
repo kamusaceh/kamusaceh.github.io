@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B170-0121",
+ "berkas": "h/harok-arok.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "harok, arok",
+ "headword_verified": "harok, arok",
+ "search_form": "harok, arok",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 307, baris 42; kutipan mentah: harok, arok a tertarik kpd, menyu-          terasa spt dicucuk-cucuk sekah J1 PDF layout verification (layout_exact_or_normalized); source page 307.",
+ "jawi": "هاروک, اروک",
+ "halaman": {
+  "mulai": 307.0,
+  "selesai": 307.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "harok, arok a tertarik kpd, menyu-          terasa spt dicucuk-cucuk sekah",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

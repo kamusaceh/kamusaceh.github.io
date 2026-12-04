@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B185-0045",
+ "berkas": "n/nyampang-jampang-yampang.json",
+ "volume_id": "J2",
+ "section_id": "B185",
+ "headword_original": "nyampang, jampang, yampang",
+ "headword_verified": "nyampang, jampang, yampang",
+ "search_form": "nyampang, jampang, yampang",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 89, baris 39; unit 81-90; kutipan mentah: nyampang, jampang, yampang adv             - ban, bé, (b)ubé, 'et, ho, ubit, Visual check PDF halaman 89: lema \"nyampang, jampang, yampang\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڽامڤاڠ, جامڤاڠ, يامڤاڠ",
+ "halaman": {
+  "mulai": 89.0,
+  "selesai": 89.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "nyampang, jampang, yampang adv             - ban, bé, (b)ubé, 'et, ho, ubit,",
+   "confidence": "low"
+  }
+ ]
+}

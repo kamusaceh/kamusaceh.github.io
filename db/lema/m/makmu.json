@@ -1,0 +1,27 @@
+{
+ "id": "J2-E-B178-0027",
+ "berkas": "m/makmu.json",
+ "volume_id": "J2",
+ "section_id": "B178",
+ "headword_original": "makmu",
+ "headword_verified": "makmu",
+ "search_form": "makmu",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 14, baris 11; batch evaluasi 10 halaman; kutipan mentah: makmu a makmur, beruntung, sejah-      mengetahui, layak, baik, pantas: Visual check PDF halaman 14: lema \"makmu\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ماکمو",
+ "halaman": {
+  "mulai": 14.0,
+  "selesai": 14.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "makmu a makmur, beruntung, sejah-      mengetahui, layak, baik, pantas:",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "id": "J1-E-A-0325",
+ "berkas": "a/arang.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "arang",
+ "headword_verified": "arang",
+ "search_form": "arang",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Cetakan memuat rujukan ‘adang, keu mureuengeu’. J1 PDF layout verification (layout_exact_or_normalized); source page 57.",
+ "jawi": "اراڠ",
+ "halaman": {
+  "mulai": "57",
+  "selesai": "57"
+ },
+ "makna": [
+  {
+   "definition_raw": "arang kayu: ureueng gampong nyan geuteumaguen ngon arang kayu, orang kampung itu memasak dengan arang kayu.",
+   "confidence": "medium",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0127",
+     "example_raw": "ureueng gampong nyan geuteumaguen ngon arang kayu",
+     "translation_raw": "orang kampung itu memasak dengan arang kayu",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "true"
+    }
+   ]
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P057-004",
+   "target_text": "adang",
+   "relation": "see_also",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 57; target belum dicocokkan."
+  }
+ ]
+}

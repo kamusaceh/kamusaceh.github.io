@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B201-0004",
+ "berkas": "r/reungat.json",
+ "volume_id": "J2",
+ "section_id": "B201",
+ "headword_original": "reungat",
+ "headword_verified": "reungat",
+ "search_form": "reungat",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 242, baris 4; unit 241-250; kutipan mentah: reungat a rengat, retak, ki sedih: si-          Karel IV; - Blanda, mata uang Visual check PDF halaman 242: lema \"reungat\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ريوڠات",
+ "halaman": {
+  "mulai": 242.0,
+  "selesai": 242.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "reungat a rengat, retak, ki sedih: si-          Karel IV; - Blanda, mata uang",
+   "confidence": "low"
+  }
+ ]
+}

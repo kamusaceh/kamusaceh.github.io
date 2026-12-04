@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B118-0144",
+ "berkas": "b/budo.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "budo",
+ "headword_verified": "budo",
+ "search_form": "budo",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: budo a bodoh, lamban, tidak cekatan dungu -*- budueng, dungee, ngeut J1 PDF layout verification (layout_exact_or_normalized); source page 125.",
+ "jawi": "بودو",
+ "halaman": {
+  "mulai": 125.0,
+  "selesai": 125.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "bodoh, lamban, tidak cekatan dungu",
+   "confidence": "low"
+  }
+ ]
+}

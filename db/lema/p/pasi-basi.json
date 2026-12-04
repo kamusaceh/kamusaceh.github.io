@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B189-0020",
+ "berkas": "p/pasi-basi.json",
+ "volume_id": "J2",
+ "section_id": "B189",
+ "headword_original": "pasi, basi",
+ "headword_verified": "pasi, basi",
+ "search_form": "pasi, basi",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 126, baris 37; unit 121-130; kutipan mentah: pasi, basi n nanah kental pd bisul           tuk kerucut terpancung dng lu- Visual check PDF halaman 126: lema \"pasi, basi\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤاسي, باسي",
+ "halaman": {
+  "mulai": 126.0,
+  "selesai": 126.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pasi, basi n nanah kental pd bisul           tuk kerucut terpancung dng lu-",
+   "confidence": "low"
+  }
+ ]
+}

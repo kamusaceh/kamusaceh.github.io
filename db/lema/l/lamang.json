@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B174-0148",
+ "berkas": "l/lamang.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "lamang",
+ "headword_verified": "lamang",
+ "search_form": "lamang",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 516, baris 6; kutipan mentah: lamang a lapang, terbuka, sangat luas           numpukkan (kotoran) di atas ti- J1 PDF layout verification (layout_exact_or_normalized); source page 516.",
+ "jawi": "لاماڠ",
+ "halaman": {
+  "mulai": 516.0,
+  "selesai": 516.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lamang a lapang, terbuka, sangat luas           numpukkan (kotoran) di atas ti-",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

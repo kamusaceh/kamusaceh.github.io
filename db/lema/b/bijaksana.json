@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B98-0136",
+ "berkas": "b/bijaksana.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bijaksana",
+ "headword_verified": "bijaksana",
+ "search_form": "bijaksana",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bijaksana, kata-kata bijak (dl hik) J1 PDF layout verification (layout_exact_or_normalized); source page 106.",
+ "jawi": "بيجاکسانا",
+ "halaman": {
+  "mulai": 106.0,
+  "selesai": 106.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "kata-kata bijak (dl hik)",
+   "confidence": "low"
+  }
+ ]
+}

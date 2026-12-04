@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B182-0051",
+ "berkas": "m/moteulak-meuteulak.json",
+ "volume_id": "J2",
+ "section_id": "B182",
+ "headword_original": "moteulak, meuteulak",
+ "headword_verified": "moteulak, meuteulak",
+ "search_form": "moteulak, meuteulak",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 58, baris 36; unit 51-60; kutipan mentah: moteulak, meuteulak a mutlak,           mu'a, mu'ah a berbahagia, bertuah, Visual check PDF halaman 58: lema \"moteulak, meuteulak\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "موتيولاک, ميوتيولاک",
+ "halaman": {
+  "mulai": 58.0,
+  "selesai": 58.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "moteulak, meuteulak a mutlak,           mu'a, mu'ah a berbahagia, bertuah,",
+   "confidence": "low"
+  }
+ ]
+}

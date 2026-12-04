@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B186-0004",
+ "berkas": "n/nyhue.json",
+ "volume_id": "J2",
+ "section_id": "B186",
+ "headword_original": "nyhue",
+ "headword_verified": "nyhue",
+ "search_form": "nyhue",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 92, baris 22; unit 91-100; kutipan mentah: nyhue -> nyue, Visual check PDF halaman 92: lema \"nyhue\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڽهوي",
+ "halaman": {
+  "mulai": 92.0,
+  "selesai": 92.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "nyhue -> nyue,",
+   "confidence": "low"
+  }
+ ]
+}

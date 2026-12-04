@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B186-0014",
+ "berkas": "o/ok-ok.json",
+ "volume_id": "J2",
+ "section_id": "B186",
+ "headword_original": "ok-ok",
+ "headword_verified": "ok-ok",
+ "search_form": "ok-ok",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 96, baris 30; unit 91-100; kutipan mentah: ok-ok n timan suara orang gagap,             -* wa; meu - -, meniup suling Visual check PDF halaman 96: lema \"ok-ok\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "وک-وک",
+ "halaman": {
+  "mulai": 96.0,
+  "selesai": 96.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ok-ok n timan suara orang gagap,             -* wa; meu - -, meniup suling",
+   "confidence": "low"
+  }
+ ]
+}

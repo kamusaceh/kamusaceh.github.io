@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B185-0025",
+ "berkas": "n/nireh.json",
+ "volume_id": "J2",
+ "section_id": "B185",
+ "headword_original": "niréh",
+ "headword_verified": "niréh",
+ "search_form": "niréh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 86, baris 24; unit 81-90; kutipan mentah: niréh n nirih, sj kayu yg banyak tum-         empat dng sayap di kiri kanan pd Visual check PDF halaman 86: lema \"niréh\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "نيريه",
+ "halaman": {
+  "mulai": 86.0,
+  "selesai": 86.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "niréh n nirih, sj kayu yg banyak tum-         empat dng sayap di kiri kanan pd",
+   "confidence": "low"
+  }
+ ]
+}

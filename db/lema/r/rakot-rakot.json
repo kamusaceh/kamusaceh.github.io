@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B198-0017",
+ "berkas": "r/rakot-rakot.json",
+ "volume_id": "J2",
+ "section_id": "B198",
+ "headword_original": "rakot-rakot",
+ "headword_verified": "rakot-rakot",
+ "search_form": "rakot-rakot",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 214, baris 35; unit 211-220; kutipan mentah: rakot-rakot v menuduh tanpa alasan,    raleb —» galeb Visual check PDF halaman 214: lema \"rakot-rakot\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "راکوت-راکوت",
+ "halaman": {
+  "mulai": 214.0,
+  "selesai": 214.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "rakot-rakot v menuduh tanpa alasan,    raleb —» galeb",
+   "confidence": "low"
+  }
+ ]
+}

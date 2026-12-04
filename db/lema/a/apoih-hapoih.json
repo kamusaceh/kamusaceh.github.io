@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-A-0294",
+ "berkas": "a/apoih-hapoih.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "apoih, hapoih",
+ "headword_verified": "apoih, hapoih",
+ "search_form": "apoih",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "boundary_uncertain J1 PDF layout verification (layout_exact_or_normalized); source page 54.",
+ "jawi": "اڤويه, هاڤويه",
+ "halaman": {
+  "mulai": "54",
+  "selesai": "54"
+ },
+ "makna": [
+  {
+   "definition_raw": "berada di bawah, tenggelam, hilang ke bawah, amat sangat: padum na Ihik ie nyoe, - gahih, berapa dl air ini, terbenam galah ke dlnya; lon teuhih-ulee, saya merasa amat menye- [continues p56]",
+   "confidence": "medium"
+  }
+ ]
+}

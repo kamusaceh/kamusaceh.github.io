@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-A-0019",
+ "berkas": "a/abu-naw-aili.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "abu naw'aili",
+ "headword_verified": "abu naw'aili",
+ "search_form": "abu naw'aili",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "nama diri Abu Nawas sebagaimana ejaan sumber",
+ "jawi": "ابو ناوعايلي",
+ "halaman": {
+  "mulai": "26",
+  "selesai": "26"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "Abu Nawas, nama seorang penyair yang hidup pada masa khalifah Harun ar-Rasid (810 M)",
+   "definition_verified": "Abu Nawas, nama seorang penyair yang hidup pada masa khalifah Harun ar-Rasid (810 M)",
+   "confidence": "high"
+  }
+ ]
+}

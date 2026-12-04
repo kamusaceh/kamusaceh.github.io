@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B228-0015",
+ "berkas": "y/ya.json",
+ "volume_id": "J2",
+ "section_id": "B228",
+ "headword_original": "ya",
+ "headword_verified": "ya",
+ "search_form": "ya",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 515, baris 2; unit 511-520; kutipan mentah: ya n orang laki-laki y g sudah lan-        annya, ia tidak melihat ke mana- Visual check PDF halaman 515: lema \"ya\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "يا",
+ "halaman": {
+  "mulai": 515.0,
+  "selesai": 515.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ya n orang laki-laki y g sudah lan-        annya, ia tidak melihat ke mana-",
+   "confidence": "low"
+  }
+ ]
+}

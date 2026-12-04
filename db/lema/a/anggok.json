@@ -1,0 +1,34 @@
+{
+ "id": "J1-E-A-0250",
+ "berkas": "a/anggok.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "anggok",
+ "headword_verified": "anggok",
+ "search_form": "anggok",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 52.",
+ "jawi": "اڠگوک",
+ "halaman": {
+  "mulai": "52",
+  "selesai": "52"
+ },
+ "makna": [
+  {
+   "definition_raw": "mengangguk; pakon kaiem droekeuh hana kana —? mengapa engkau berdiam diri dan tidak mengangguk? meu —, berkali-kali mengangguk; pakon kueu kahsabe meu —, peue na kameujanga beukhm? kulihat engkau selalu mengangguk-angguk; apakah engkau berjaga-jaga semalam? teu —, terangguk-angguk; peu —, mengangguk-angguk; peu —, mengangguk-anggukkan; peu — ulee, mengangguk-anggukkan kepala → asek",
+   "confidence": "medium"
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P052-004",
+   "target_text": "asek",
+   "relation": "see_also",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 52; target belum dicocokkan."
+  }
+ ]
+}

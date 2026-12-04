@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B191-0034",
+ "berkas": "p/peungadeuen-peunadeuen.json",
+ "volume_id": "J2",
+ "section_id": "B191",
+ "headword_original": "peungadeuen, peunadeuen",
+ "headword_verified": "peungadeuen, peunadeuen",
+ "search_form": "peungadeuen, peunadeuen",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 146, baris 24; unit 141-150; kutipan mentah: peungadeuen, peunadeuen n bagian      kawin (sebenarnya: pengiring). Visual check PDF halaman 146: lema \"peungadeuen, peunadeuen\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤيوڠاديوين, ڤيوناديوين",
+ "halaman": {
+  "mulai": 146.0,
+  "selesai": 146.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "peungadeuen, peunadeuen n bagian      kawin (sebenarnya: pengiring).",
+   "confidence": "low"
+  }
+ ]
+}

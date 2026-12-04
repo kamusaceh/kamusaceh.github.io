@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B207-0080",
+ "berkas": "s/seunampang.json",
+ "volume_id": "J2",
+ "section_id": "B207",
+ "headword_original": "seunampang",
+ "headword_verified": "seunampang",
+ "search_form": "seunampang",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 310, baris 33; unit 301-310; kutipan mentah: seunampang, n sinampang, senapan,             menyilaukan dan sebagainya Visual check PDF halaman 310: lema \"seunampang\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيونامڤاڠ",
+ "halaman": {
+  "mulai": 310.0,
+  "selesai": 310.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "seunampang, n sinampang, senapan,             menyilaukan dan sebagainya",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B211-0047",
+ "berkas": "s/suek.json",
+ "volume_id": "J2",
+ "section_id": "B211",
+ "headword_original": "suèk",
+ "headword_verified": "suèk",
+ "search_form": "suèk",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 348, baris 31; unit 341-350; kutipan mentah: suèk a sial, malang, tidak beruntung: Visual check PDF halaman 348: lema \"suèk\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سويک",
+ "halaman": {
+  "mulai": 348.0,
+  "selesai": 348.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "suèk a sial, malang, tidak beruntung:",
+   "confidence": "low"
+  }
+ ]
+}

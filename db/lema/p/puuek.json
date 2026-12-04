@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B197-0015",
+ "berkas": "p/puuek.json",
+ "volume_id": "J2",
+ "section_id": "B197",
+ "headword_original": "puuek",
+ "headword_verified": "puuek",
+ "search_form": "puuek",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 205, baris 30; unit 201-210; kutipan mentah: puuek n sj embacang liar; -# kan- Visual check PDF halaman 205: lema \"puuek\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤوويک",
+ "halaman": {
+  "mulai": 205.0,
+  "selesai": 205.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "puuek n sj embacang liar; -# kan-",
+   "confidence": "low"
+  }
+ ]
+}

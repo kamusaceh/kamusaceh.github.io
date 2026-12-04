@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B209-0019",
+ "berkas": "s/sidang-ade.json",
+ "volume_id": "J2",
+ "section_id": "B209",
+ "headword_original": "sidang-ade",
+ "headword_verified": "sidang-ade",
+ "search_form": "sidang-ade",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 323, baris 25; unit 321-330; kutipan mentah: sidang-ade -> silam-adè Visual check PDF halaman 323: lema \"sidang-ade\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيداڠ-ادي",
+ "halaman": {
+  "mulai": 323.0,
+  "selesai": 323.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sidang-ade -> silam-adè",
+   "confidence": "low"
+  }
+ ]
+}

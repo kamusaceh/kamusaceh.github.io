@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B188-0021",
+ "berkas": "p/pangeran.json",
+ "volume_id": "J2",
+ "section_id": "B188",
+ "headword_original": "pangeran",
+ "headword_verified": "pangeran",
+ "search_form": "pangeran",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 115, baris 43; unit 111-120; kutipan mentah: pangeran n pangeran, gelar yg pada       pin, mengepalai; - ngon laba, po- Visual check PDF halaman 115: lema \"pangeran\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤاڠيران",
+ "halaman": {
+  "mulai": 115.0,
+  "selesai": 115.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pangeran n pangeran, gelar yg pada       pin, mengepalai; - ngon laba, po-",
+   "confidence": "low"
+  }
+ ]
+}

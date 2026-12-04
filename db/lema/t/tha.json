@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B219-0001",
+ "berkas": "t/tha.json",
+ "volume_id": "J2",
+ "section_id": "B219",
+ "headword_original": "tha",
+ "headword_verified": "tha",
+ "search_form": "tha",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 421, baris 11; unit 421-430; kutipan mentah: tha n mertua laki-laki atau wanita, Visual check PDF halaman 421: lema \"tha\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تا",
+ "halaman": {
+  "mulai": 421.0,
+  "selesai": 421.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tha n mertua laki-laki atau wanita,",
+   "confidence": "low"
+  }
+ ]
+}

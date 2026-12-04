@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B-0263",
+ "berkas": "b/beureuta.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "beureuta",
+ "headword_verified": "beureuta",
+ "search_form": "beureuta",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Visual PDF100 300dpi dikonfirmasi; operator Manus-lonaliakbar; tetap staging. J1 PDF layout verification (layout_exact_or_normalized); source page 100.",
+ "jawi": "بيوريوتا",
+ "halaman": {
+  "mulai": "100",
+  "selesai": "100"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sj tanaman berkayu keras utk pagar",
+   "definition_verified": "sj tanaman berkayu keras utk pagar",
+   "confidence": "high"
+  }
+ ]
+}

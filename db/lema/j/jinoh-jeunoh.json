@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B171-0173",
+ "berkas": "j/jinoh-jeunoh.json",
+ "volume_id": "J1",
+ "section_id": "B171",
+ "headword_original": "1jinoh, jeunoh",
+ "headword_verified": "1jinoh, jeunoh",
+ "search_form": "1jinoh, jeunoh",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 369, baris 36; kutipan mentah: 1jinoh, jeunoh v sembuh (utk luka):       jlue-)»- glue J1 PDF layout verification (layout_exact_or_normalized); source page 369.",
+ "jawi": "1جينوه, جيونوه",
+ "halaman": {
+  "mulai": 369.0,
+  "selesai": 369.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "1jinoh, jeunoh v sembuh (utk luka):       jlue-)»- glue",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

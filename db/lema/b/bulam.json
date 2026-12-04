@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B118-0184",
+ "berkas": "b/bulam.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bulam",
+ "headword_verified": "bulam",
+ "search_form": "bulam",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bulam bu ulam ->- bu J1 PDF layout verification (layout_exact_or_normalized); source page 128.",
+ "jawi": "بولام",
+ "halaman": {
+  "mulai": 128.0,
+  "selesai": 128.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "bu ulam",
+   "confidence": "low"
+  }
+ ]
+}

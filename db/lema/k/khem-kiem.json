@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B173-0103",
+ "berkas": "k/khem-kiem.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "khem, kiem",
+ "headword_verified": "khem, kiem",
+ "search_form": "khem, kiem",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 447, baris 14; kutipan mentah: khem, kiem v tertawa: ji — 'oh               Utk apa Anda mengambil harta J1 PDF layout verification (layout_exact_or_normalized); source page 447.",
+ "jawi": "خيم, کييم",
+ "halaman": {
+  "mulai": 447.0,
+  "selesai": 447.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "khem, kiem v tertawa: ji — 'oh               Utk apa Anda mengambil harta",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

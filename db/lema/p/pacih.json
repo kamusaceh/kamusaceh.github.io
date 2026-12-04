@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B186-0031",
+ "berkas": "p/pacih.json",
+ "volume_id": "J2",
+ "section_id": "B186",
+ "headword_original": "pacih",
+ "headword_verified": "pacih",
+ "search_form": "pacih",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 99, baris 35; unit 91-100; kutipan mentah: pacih n pacis, sj permainan catur Visual check PDF halaman 99: lema \"pacih\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤاچيه",
+ "halaman": {
+  "mulai": 99.0,
+  "selesai": 99.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pacih n pacis, sj permainan catur",
+   "confidence": "low"
+  }
+ ]
+}

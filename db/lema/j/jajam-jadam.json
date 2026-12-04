@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B171-0066",
+ "berkas": "j/jajam-jadam.json",
+ "volume_id": "J1",
+ "section_id": "B171",
+ "headword_original": "jajam, jadam",
+ "headword_verified": "jajam, jadam",
+ "search_form": "jajam, jadam",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 343, baris 6; kutipan mentah: jajam, jadam zz keputusan; - tajak u            kawai, geo, keujot J1 PDF layout verification (layout_exact_or_normalized); source page 343.",
+ "jawi": "جاجام, جادام",
+ "halaman": {
+  "mulai": 343.0,
+  "selesai": 343.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "jajam, jadam zz keputusan; - tajak u            kawai, geo, keujot",
+   "confidence": "low"
+  }
+ ]
+}

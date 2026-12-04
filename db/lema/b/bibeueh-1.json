@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B-0238",
+ "berkas": "b/bibeueh-1.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bibeueh",
+ "headword_verified": "bibeueh",
+ "search_form": "bibeueh",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Candidate otomatis dari raw OCR; belum dipisahkan sempurna dari kolom; perlu visual check; tidak final. J1 PDF layout verification (layout_exact_or_normalized); source page 104.",
+ "jawi": "بيبيويه",
+ "halaman": {
+  "mulai": "104",
+  "selesai": "104"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "bibeueh a merdeka, bebas: pu-,              sekarang? gadoh - , hilang akai;",
+   "definition_verified": "bibeueh a merdeka, bebas: pu-,              sekarang? gadoh - , hilang akai;",
+   "confidence": "low"
+  }
+ ]
+}

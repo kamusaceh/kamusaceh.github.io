@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B209-0048",
+ "berkas": "s/sikandawaliet.json",
+ "volume_id": "J2",
+ "section_id": "B209",
+ "headword_original": "sikandawaliét",
+ "headword_verified": "sikandawaliét",
+ "search_form": "sikandawaliét",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 326, baris 19; unit 321-330; kutipan mentah: sikandawaliét -> gandawahét Visual check PDF halaman 326: lema \"sikandawaliét\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيکانداوالييت",
+ "halaman": {
+  "mulai": 326.0,
+  "selesai": 326.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sikandawaliét -> gandawahét",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B173-0106",
+ "berkas": "k/kheundak.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "kheundak",
+ "headword_verified": "kheundak",
+ "search_form": "kheundak",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 448, baris 27; kutipan mentah: kheundak zz kehendak, kemauan,            nyeuk-, minyak tengik; pewzza- J1 PDF layout verification (layout_exact_or_normalized); source page 448.",
+ "jawi": "خيونداک",
+ "halaman": {
+  "mulai": 448.0,
+  "selesai": 448.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kheundak zz kehendak, kemauan,            nyeuk-, minyak tengik; pewzza-",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B222-0031",
+ "berkas": "f/fuang-fung.json",
+ "volume_id": "J2",
+ "section_id": "B222",
+ "headword_original": "fuang-fung",
+ "headword_verified": "fuang-fung",
+ "search_form": "fuang-fung",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 460, baris 30; unit 451-460; kutipan mentah: fuang-fung -> fu-t*u Visual check PDF halaman 460: lema \"fuang-fung\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "فواڠ-فوڠ",
+ "halaman": {
+  "mulai": 460.0,
+  "selesai": 460.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "fuang-fung -> fu-t*u",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "id": "J1-E-A-0107",
+ "berkas": "a/ak-ak2.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "ak-ak²",
+ "headword_verified": "ak-ak²",
+ "search_form": "ak-ak",
+ "homonym_no": "2",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (manual_layout_review); source page 35.",
+ "jawi": "اک-اک2",
+ "halaman": {
+  "mulai": "35",
+  "selesai": "35"
+ },
+ "makna": [
+  {
+   "definition_raw": "sesuatu yang kotor atau menjijikkan",
+   "confidence": "high",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0045",
+     "example_raw": "hai aneuk, bek kamat -! meu -, mengandung kotoran; peu -, mengotorkan",
+     "translation_raw": "hai anak, jangan engkau pegang yang kotor itu",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    }
+   ]
+  }
+ ]
+}

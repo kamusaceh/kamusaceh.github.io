@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B220-0030",
+ "berkas": "t/tokid.json",
+ "volume_id": "J2",
+ "section_id": "B220",
+ "headword_original": "tokid",
+ "headword_verified": "tokid",
+ "search_form": "tokid",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 440, baris 14; unit 431-440; kutipan mentah: tokid -> takkid Visual check PDF halaman 440: lema \"tokid\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "توکيد",
+ "halaman": {
+  "mulai": 440.0,
+  "selesai": 440.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tokid -> takkid",
+   "confidence": "low"
+  }
+ ]
+}

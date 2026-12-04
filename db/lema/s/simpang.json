@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B209-0078",
+ "berkas": "s/simpang.json",
+ "volume_id": "J2",
+ "section_id": "B209",
+ "headword_original": "simpang",
+ "headword_verified": "simpang",
+ "search_form": "simpang",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 330, baris 6; unit 321-330; kutipan mentah: simpang n simpang jalan atau sungai,        ujeuen meu - sabab angen pch. Visual check PDF halaman 330: lema \"simpang\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيمڤاڠ",
+ "halaman": {
+  "mulai": 330.0,
+  "selesai": 330.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "simpang n simpang jalan atau sungai,        ujeuen meu - sabab angen pch.",
+   "confidence": "low"
+  }
+ ]
+}

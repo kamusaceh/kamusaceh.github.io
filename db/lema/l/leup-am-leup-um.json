@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B175-0131",
+ "berkas": "l/leup-am-leup-um.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "leup'am-leup'um",
+ "headword_verified": "leup'am-leup'um",
+ "search_form": "leup'am-leup'um",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 553, baris 37; kutipan mentah: leup'am-leup'um a berkah-kah leup'           mew - tadong bak pintd, Anda J1 PDF layout verification (layout_exact_or_normalized); source page 553.",
+ "jawi": "ليوڤعام-ليوڤعوم",
+ "halaman": {
+  "mulai": 553.0,
+  "selesai": 553.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "leup'am-leup'um a berkah-kah leup'           mew - tadong bak pintd, Anda",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

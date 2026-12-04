@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B-0115",
+ "berkas": "b/bangket.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bangket",
+ "headword_verified": "bangket",
+ "search_form": "bangket",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Candidate otomatis dari raw OCR; belum dipisahkan sempurna dari kolom; perlu visual check; tidak final. J1 PDF layout verification (layout_exact_or_normalized); source page 81.",
+ "jawi": "باڠکيت",
+ "halaman": {
+  "mulai": "81",
+  "selesai": "81"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "bangket v bangkit, berdhi: Buet              kemuka, jangan Anda mengang-",
+   "definition_verified": "bangket v bangkit, berdhi: Buet              kemuka, jangan Anda mengang-",
+   "confidence": "low"
+  }
+ ]
+}

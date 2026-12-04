@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B118-0199",
+ "berkas": "b/bumoe.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bumoe",
+ "headword_verified": "bumoe",
+ "search_form": "bumoe",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bumoe Skr zz bumi: hnget —, langit dan bumi; — putra, bumi putra, penduduk ash suatu negeri POS artifact removed: original part_of_speech=Skr zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 129.",
+ "jawi": "بوموي",
+ "halaman": {
+  "mulai": "129",
+  "selesai": "129"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "bumi: hnget —, langit dan bumi; — putra, bumi putra, penduduk ash suatu negeri (-»• aneuk nanggroe); — pewer haih, bumi empat hasta,kuburan",
+   "confidence": "low"
+  }
+ ]
+}

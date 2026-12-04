@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B208-0055",
+ "berkas": "s/seurukan.json",
+ "volume_id": "J2",
+ "section_id": "B208",
+ "headword_original": "2Seurukan",
+ "headword_verified": "2Seurukan",
+ "search_form": "2seurukan",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 319, baris 22; unit 311-320; kutipan mentah: 2Seurukan n surukan, srukan serok- Visual check PDF halaman 319: lema \"2Seurukan\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "2سيوروکان",
+ "halaman": {
+  "mulai": 319.0,
+  "selesai": 319.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "2Seurukan n surukan, srukan serok-",
+   "confidence": "low"
+  }
+ ]
+}

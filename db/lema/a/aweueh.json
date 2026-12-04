@@ -1,0 +1,35 @@
+{
+ "id": "J1-E-A-0393",
+ "berkas": "a/aweueh.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "aweueh",
+ "headword_verified": "aweueh",
+ "search_form": "aweueh",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 65.",
+ "jawi": "اويويه",
+ "halaman": {
+  "mulai": "65",
+  "selesai": "65"
+ },
+ "makna": [
+  {
+   "definition_raw": "ketumbar: - eungkot, ketumbar utk memasak ikan; — sie, ketumbar utk memasak daging; - peuet ploh peuet, rempah-rempah yg digunakan utk obat-obatan yg seluruhnya berjumlah 44 macam; meu —, dibubuhi ketumbar; eungkot nyoe hana meu —, ikan ini tidak dibubuhi rempah-rempah (ketumbar); peu —, membubuhi ketumbar; engkbt nyoe bek le tapeu —, ikan ini jangan banyak Anda bubuhi ketumbar",
+   "confidence": "medium",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0152",
+     "example_raw": "eungkot nyoe hana meu —, ikan ini tidak dibubuhi rempah-rempah (ketumbar); engkbt nyoe bek le tapeu —, ikan ini jangan banyak Anda bubuhi ketumbar",
+     "translation_raw": "ikan ini tidak dibubuhi rempah-rempah (ketumbar); ikan ini jangan banyak Anda bubuhi ketumbar",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "true"
+    }
+   ]
+  }
+ ]
+}

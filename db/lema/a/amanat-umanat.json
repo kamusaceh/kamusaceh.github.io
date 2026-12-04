@@ -1,0 +1,49 @@
+{
+ "id": "J1-E-A-0191",
+ "berkas": "a/amanat-umanat.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "amanat, umanat",
+ "headword_verified": "amanat, umanat",
+ "search_form": "amanat",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 44.",
+ "jawi": "امانات, ومانات",
+ "halaman": {
+  "mulai": "44",
+  "selesai": "44"
+ },
+ "makna": [
+  {
+   "definition_raw": "amanat, pesan, anjuran, nasihat, sesuatu yg dipercayakan ~ si Pulan, h'an jibri woe droeneu. pesan si Polan, Anda jangan pulang. bek ubah ban ~ guree! janganlah Anda ubah spt yg dinasihatkan oleh guru; ban nyang ka geu(peu) ~ lé teungku bek tapeulaku! jangan Anda kerjakan apa yg dipesankan oleh teungku. meu ~, saling mengamanatkan; peu ~,",
+   "confidence": "medium"
+  }
+ ],
+ "varian": [
+  {
+   "variant_id": "J1-VAR-A-0024",
+   "variant_original": "umanat",
+   "variant_type": "orthographic_variant",
+   "confidence": "medium"
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P044-001",
+   "target_text": "amanah",
+   "relation": "see",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 44; target belum dicocokkan."
+  },
+  {
+   "reference_id": "J1-REF-P044-002",
+   "target_text": "wasiet",
+   "relation": "see",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 44; target belum dicocokkan."
+  }
+ ]
+}

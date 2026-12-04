@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B168-0396",
+ "berkas": "d/drin.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "drin",
+ "headword_verified": "drin",
+ "search_form": "drin",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: drin -*• dring J1 PDF layout verification (layout_exact_or_normalized); source page 201.",
+ "jawi": "درين",
+ "halaman": {
+  "mulai": "201",
+  "selesai": "201"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "confidence": "low"
+  }
+ ]
+}

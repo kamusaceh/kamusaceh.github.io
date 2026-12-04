@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B150-0076",
+ "berkas": "c/ceuraceuek-craceuek.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "ceuraceuek, craceuek",
+ "headword_verified": "ceuraceuek, craceuek",
+ "search_form": "ceuraceuek craceuek",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: ceuraceuek, craceuek zz ombak kech, POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 154.",
+ "jawi": "چيوراچيويک, چراچيويک",
+ "halaman": {
+  "mulai": "154",
+  "selesai": "154"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "ombak kech, gerakan mengombak di permukaan ah: sideh sinoe 'oh meujupheuek, ngon — h'ancb dum na, di sana sini ah bertepuk sehingga menghilangkan semua ombak kech. mew - , membentuk ombak-ombak kecil",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B169-0056",
+ "berkas": "g/ganai.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "ganai",
+ "headword_verified": "ganai",
+ "search_form": "ganai",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 237, baris 13; kutipan mentah: ganai zz pohon bakung J1 PDF layout verification (layout_exact_or_normalized); source page 237.",
+ "jawi": "گاناي",
+ "halaman": {
+  "mulai": 237.0,
+  "selesai": 237.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ganai zz pohon bakung",
+   "confidence": "low"
+  }
+ ]
+}

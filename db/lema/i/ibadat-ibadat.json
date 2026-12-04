@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B171-0008",
+ "berkas": "i/ibadat-ibadat.json",
+ "volume_id": "J1",
+ "section_id": "B171",
+ "headword_original": "ibadat, 'ibadat",
+ "headword_verified": "ibadat, 'ibadat",
+ "search_form": "ibadat, 'ibadat",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 325, baris 19; kutipan mentah: ibadat, 'ibadat n tata cara menyem-                 dut sekali), ia tidak dapat dibawa J1 PDF layout verification (layout_exact_or_normalized); source page 325.",
+ "jawi": "يبادات, عيبادات",
+ "halaman": {
+  "mulai": 325.0,
+  "selesai": 325.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ibadat, 'ibadat n tata cara menyem-                 dut sekali), ia tidak dapat dibawa",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

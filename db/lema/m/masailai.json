@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B179-0022",
+ "berkas": "m/masailai.json",
+ "volume_id": "J2",
+ "section_id": "B179",
+ "headword_original": "masailai",
+ "headword_verified": "masailai",
+ "search_form": "masailai",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 24, baris 25; unit 21-30; kutipan mentah: masailai -> masaila. Visual check PDF halaman 24: lema \"masailai\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ماسايلاي",
+ "halaman": {
+  "mulai": 24.0,
+  "selesai": 24.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "masailai -> masaila.",
+   "confidence": "low"
+  }
+ ]
+}

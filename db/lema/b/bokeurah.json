@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B118-0014",
+ "berkas": "b/bokeurah.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bokeurah",
+ "headword_verified": "bokeurah",
+ "search_form": "bokeurah",
+ "part_of_speech": "Ar n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; Evidence: bokeurah Ar n waktu hari mulai pagi J1 PDF layout verification (layout_exact_or_normalized); source page 118.",
+ "jawi": "بوکيوراه",
+ "halaman": {
+  "mulai": 118.0,
+  "selesai": 118.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "waktu hari mulai pagi: watee — jadeh tabungka, kita berangkat ketika pagi-pagi sekali",
+   "confidence": "medium"
+  }
+ ]
+}

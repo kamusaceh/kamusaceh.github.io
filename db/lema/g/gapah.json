@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B169-0076",
+ "berkas": "g/gapah.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "gapah",
+ "headword_verified": "gapah",
+ "search_form": "gapah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 240, baris 22; kutipan mentah: gapah    zz  ikan    gapah,       sj ikan ah tawar J1 PDF layout verification (layout_exact_or_normalized); source page 240.",
+ "jawi": "گاڤاه",
+ "halaman": {
+  "mulai": 240.0,
+  "selesai": 240.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "gapah    zz  ikan    gapah,       sj ikan ah tawar",
+   "confidence": "low"
+  }
+ ]
+}

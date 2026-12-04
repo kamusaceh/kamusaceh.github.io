@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B205-0017",
+ "berkas": "s/sale-ala.json",
+ "volume_id": "J2",
+ "section_id": "B205",
+ "headword_original": "sale'-ala",
+ "headword_verified": "sale'-ala",
+ "search_form": "sale'-ala",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 282, baris 44; unit 281-290; kutipan mentah: sale'-ala, n salewala, sale'-aloe, ucapan        Allah peu -, keu raja laen nyang Visual check PDF halaman 282: lema \"sale'-ala\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ساليع-الا",
+ "halaman": {
+  "mulai": 282.0,
+  "selesai": 282.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sale'-ala, n salewala, sale'-aloe, ucapan        Allah peu -, keu raja laen nyang",
+   "confidence": "low"
+  }
+ ]
+}

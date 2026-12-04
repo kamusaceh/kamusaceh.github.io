@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B221-0006",
+ "berkas": "t/treukoi.json",
+ "volume_id": "J2",
+ "section_id": "B221",
+ "headword_original": "treukoi",
+ "headword_verified": "treukoi",
+ "search_form": "treukoi",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 443, baris 25; unit 441-450; kutipan mentah: treukoi -> teureukoi Visual check PDF halaman 443: lema \"treukoi\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تريوکوي",
+ "halaman": {
+  "mulai": 443.0,
+  "selesai": 443.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "treukoi -> teureukoi",
+   "confidence": "low"
+  }
+ ]
+}

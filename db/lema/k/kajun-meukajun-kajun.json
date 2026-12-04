@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B172-0069",
+ "berkas": "k/kajun-meukajun-kajun.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "kajun, meukajun-kajun",
+ "headword_verified": "kajun, meukajun-kajun",
+ "search_form": "kajun, meukajun-kajun",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 389, baris 18; kutipan mentah: kajun, meukajun-kajun a berbon-                la, selalu, senantiasa, (juga) dahulu J1 PDF layout verification (layout_exact_or_normalized); source page 389.",
+ "jawi": "کاجون, ميوکاجون-کاجون",
+ "halaman": {
+  "mulai": 389.0,
+  "selesai": 389.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kajun, meukajun-kajun a berbon-                la, selalu, senantiasa, (juga) dahulu",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

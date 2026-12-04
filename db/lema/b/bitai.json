@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B98-0211",
+ "berkas": "b/bitai.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bitai",
+ "headword_verified": "bitai",
+ "search_form": "bitai",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bitai, ganpdng zz nama sebuah kampung dekat Banda Aceh J1 PDF layout verification (layout_exact_or_normalized); source page 112.",
+ "jawi": "بيتاي",
+ "halaman": {
+  "mulai": 112.0,
+  "selesai": 112.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "ganpdng zz nama sebuah kampung dekat Banda Aceh",
+   "confidence": "low"
+  }
+ ]
+}

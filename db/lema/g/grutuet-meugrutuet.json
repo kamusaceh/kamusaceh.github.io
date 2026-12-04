@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B170-0034",
+ "berkas": "g/grutuet-meugrutuet.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "grutuet, meugrutuet",
+ "headword_verified": "grutuet, meugrutuet",
+ "search_form": "grutuet, meugrutuet",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 282, baris 20; kutipan mentah: grutuet, meugrutuet a berkerutke-             sik bertah, -y     biula, hareubab, J1 PDF layout verification (layout_exact_or_normalized); source page 282.",
+ "jawi": "گروتويت, ميوگروتويت",
+ "halaman": {
+  "mulai": 282.0,
+  "selesai": 282.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "grutuet, meugrutuet a berkerutke-             sik bertah, -y     biula, hareubab,",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

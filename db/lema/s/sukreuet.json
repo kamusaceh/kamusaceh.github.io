@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B212-0003",
+ "berkas": "s/sukreuet.json",
+ "volume_id": "J2",
+ "section_id": "B212",
+ "headword_original": "sukreuet",
+ "headword_verified": "sukreuet",
+ "search_form": "sukreuet",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 351, baris 11; unit 351-360; kutipan mentah: sukreuet a sekarat, saat hampir me-      suleng     n suling: yub - , meniup Visual check PDF halaman 351: lema \"sukreuet\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سوکريويت",
+ "halaman": {
+  "mulai": 351.0,
+  "selesai": 351.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sukreuet a sekarat, saat hampir me-      suleng     n suling: yub - , meniup",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0244",
+ "berkas": "d/deesa.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "deesa",
+ "headword_verified": "deesa",
+ "search_form": "deesa",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: deesa zz dosa, kesalahan: — raya — cut, dosa besar dan dosa kecil; pubuet -, melakukan dosa; zzew- pumeu 'aih - fin, maafkanlah dosa atau kekurangankekurangan saya ... POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 187.",
+ "jawi": "دييسا",
+ "halaman": {
+  "mulai": "187",
+  "selesai": "187"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "dosa, kesalahan: — raya — cut, dosa besar dan dosa kecil; pubuet -, melakukan dosa; zzew- pumeu 'aih - fin, maafkanlah dosa atau kekurangankekurangan saya (ucapan pd hari raya bulan puasa); di fin pi meunan cit, di pihak saya pun demikian juga.",
+   "confidence": "low"
+  }
+ ]
+}

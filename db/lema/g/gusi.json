@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B170-0075",
+ "berkas": "g/gusi.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "gusi",
+ "headword_verified": "gusi",
+ "search_form": "gusi",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 291, baris 21; kutipan mentah: gusi zz gusi: keumong —, bengkak gusi     spt  kutu tanah, manalah mungkin J1 PDF layout verification (layout_exact_or_normalized); source page 291.",
+ "jawi": "گوسي",
+ "halaman": {
+  "mulai": 291.0,
+  "selesai": 291.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "gusi zz gusi: keumong —, bengkak gusi     spt  kutu tanah, manalah mungkin",
+   "confidence": "low"
+  }
+ ]
+}

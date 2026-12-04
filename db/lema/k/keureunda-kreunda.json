@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B173-0067",
+ "berkas": "k/keureunda-kreunda.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "keureunda, kreunda",
+ "headword_verified": "keureunda, kreunda",
+ "search_form": "keureunda, kreunda",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 437, baris 19; kutipan mentah: keureunda, kreunda n keranda, peti     keureusek zz kersik, kerikil, pash J1 PDF layout verification (layout_exact_or_normalized); source page 437.",
+ "jawi": "کيوريوندا, کريوندا",
+ "halaman": {
+  "mulai": 437.0,
+  "selesai": 437.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "keureunda, kreunda n keranda, peti     keureusek zz kersik, kerikil, pash",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B199-0001",
+ "berkas": "r/rando.json",
+ "volume_id": "J2",
+ "section_id": "B199",
+ "headword_original": "rando",
+ "headword_verified": "rando",
+ "search_form": "rando",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 221, baris 3; unit 221-230; kutipan mentah: rando v membuat malu seseorang                nunan, orang ramai, (dl hik) luruh, Visual check PDF halaman 221: lema \"rando\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "راندو",
+ "halaman": {
+  "mulai": 221.0,
+  "selesai": 221.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "rando v membuat malu seseorang                nunan, orang ramai, (dl hik) luruh,",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B170-0090",
+ "berkas": "h/hakim.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "hakim",
+ "headword_verified": "hakim",
+ "search_form": "hakim",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 299, baris 11; kutipan mentah: hakim zz hakim, kadi: soe — jinoe?           ingatan Anda, Tuhan akan melihat J1 PDF layout verification (layout_exact_or_normalized); source page 299.",
+ "jawi": "هاکيم",
+ "halaman": {
+  "mulai": 299.0,
+  "selesai": 299.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "hakim zz hakim, kadi: soe — jinoe?           ingatan Anda, Tuhan akan melihat",
+   "confidence": "low"
+  }
+ ]
+}

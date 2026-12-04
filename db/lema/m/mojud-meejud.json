@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B182-0022",
+ "berkas": "m/mojud-meejud.json",
+ "volume_id": "J2",
+ "section_id": "B182",
+ "headword_original": "mojud, meejud",
+ "headword_verified": "mojud, meejud",
+ "search_form": "mojud, meejud",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 55, baris 10; unit 51-60; kutipan mentah: mojud, meejud a maujud, benar-be-          rahim, ate bak - keu ureueng du- Visual check PDF halaman 55: lema \"mojud, meejud\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "موجود, مييجود",
+ "halaman": {
+  "mulai": 55.0,
+  "selesai": 55.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "mojud, meejud a maujud, benar-be-          rahim, ate bak - keu ureueng du-",
+   "confidence": "low"
+  }
+ ]
+}

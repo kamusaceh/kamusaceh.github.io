@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0213",
+ "berkas": "d/data-a.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "data a",
+ "headword_verified": "data a",
+ "search_form": "data",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: data a datar: tanoh —, tanah yg datar keadaannya, ->• rata; datar-an, padang luas yg tidak ditum-buhi pohon-pohonan ->- padang J1 PDF layout verification (layout_exact_or_normalized); source page 185.",
+ "jawi": "داتا ا",
+ "halaman": {
+  "mulai": "185",
+  "selesai": "185"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "datar: tanoh —, tanah yg datar keadaannya",
+   "confidence": "low"
+  }
+ ]
+}

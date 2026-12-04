@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B217-0016",
+ "berkas": "t/teukok.json",
+ "volume_id": "J2",
+ "section_id": "B217",
+ "headword_original": "teukok",
+ "headword_verified": "teukok",
+ "search_form": "teukok",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 406, baris 19; unit 401-410; kutipan mentah: teukok -> ceukok Visual check PDF halaman 406: lema \"teukok\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تيوکوک",
+ "halaman": {
+  "mulai": 406.0,
+  "selesai": 406.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "teukok -> ceukok",
+   "confidence": "low"
+  }
+ ]
+}

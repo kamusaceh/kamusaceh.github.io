@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B174-0057",
+ "berkas": "k/kueuet.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "kueuet",
+ "headword_verified": "kueuet",
+ "search_form": "kueuet",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 486, baris 16; kutipan mentah: kueuet a kaku, pegal, (ump anggota-            kujreuet zz kembang?pukul empat, J1 PDF layout verification (layout_exact_or_normalized); source page 486.",
+ "jawi": "کويويت",
+ "halaman": {
+  "mulai": 486.0,
+  "selesai": 486.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kueuet a kaku, pegal, (ump anggota-            kujreuet zz kembang?pukul empat,",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

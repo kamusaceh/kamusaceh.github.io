@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B170-0151",
+ "berkas": "h/hob.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "hob",
+ "headword_verified": "hob",
+ "search_form": "hob",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 318, baris 9; kutipan mentah: hob zz kancing kaitan utk mengan-       manggil, mengundang utk meng- J1 PDF layout verification (layout_exact_or_normalized); source page 318.",
+ "jawi": "هوب",
+ "halaman": {
+  "mulai": 318.0,
+  "selesai": 318.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "hob zz kancing kaitan utk mengan-       manggil, mengundang utk meng-",
+   "confidence": "low"
+  }
+ ]
+}

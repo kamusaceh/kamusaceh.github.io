@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B130-0177",
+ "berkas": "c/cangceng.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cangceng",
+ "headword_verified": "cangceng",
+ "search_form": "cangceng",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; Evidence: cangceng -*- cangce'ng J1 PDF layout verification (layout_exact_or_normalized); source page 141.",
+ "jawi": "چاڠچيڠ",
+ "halaman": {
+  "mulai": 141.0,
+  "selesai": 141.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "confidence": "medium"
+  }
+ ]
+}

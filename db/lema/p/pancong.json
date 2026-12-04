@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B188-0009",
+ "berkas": "p/pancong.json",
+ "volume_id": "J2",
+ "section_id": "B188",
+ "headword_original": "pancong",
+ "headword_verified": "pancong",
+ "search_form": "pancong",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 113, baris 17; unit 111-120; kutipan mentah: pancong v pancung, runcing: mu -,        kura, sj atap penyerang' Visual check PDF halaman 113: lema \"pancong\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤانچوڠ",
+ "halaman": {
+  "mulai": 113.0,
+  "selesai": 113.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pancong v pancung, runcing: mu -,        kura, sj atap penyerang'",
+   "confidence": "low"
+  }
+ ]
+}

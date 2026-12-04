@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B181-0033",
+ "berkas": "m/meurumani.json",
+ "volume_id": "J2",
+ "section_id": "B181",
+ "headword_original": "meurumani",
+ "headword_verified": "meurumani",
+ "search_form": "meurumani",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 47, baris 42; unit 41-50; kutipan mentah: meurumani n sj bahan kain (dl hik).       n mashat, buku, kitab, terutama Visual check PDF halaman 47: lema \"meurumani\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ميوروماني",
+ "halaman": {
+  "mulai": 47.0,
+  "selesai": 47.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "meurumani n sj bahan kain (dl hik).       n mashat, buku, kitab, terutama",
+   "confidence": "low"
+  }
+ ]
+}

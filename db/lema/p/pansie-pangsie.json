@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B188-0028",
+ "berkas": "p/pansie-pangsie.json",
+ "volume_id": "J2",
+ "section_id": "B188",
+ "headword_original": "pansie, pangsie",
+ "headword_verified": "pansie, pangsie",
+ "search_form": "pansie, pangsie",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 118, baris 24; unit 111-120; kutipan mentah: pansie, pangsie v menyindir, menya- Visual check PDF halaman 118: lema \"pansie, pangsie\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤانسيي, ڤاڠسيي",
+ "halaman": {
+  "mulai": 118.0,
+  "selesai": 118.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pansie, pangsie v menyindir, menya-",
+   "confidence": "low"
+  }
+ ]
+}

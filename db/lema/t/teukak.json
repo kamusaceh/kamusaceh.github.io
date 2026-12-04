@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B217-0013",
+ "berkas": "t/teukak.json",
+ "volume_id": "J2",
+ "section_id": "B217",
+ "headword_original": "teukak",
+ "headword_verified": "teukak",
+ "search_form": "teukak",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 405, baris 37; unit 401-410; kutipan mentah: teukak -> ceukak Visual check PDF halaman 405: lema \"teukak\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تيوکاک",
+ "halaman": {
+  "mulai": 405.0,
+  "selesai": 405.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "teukak -> ceukak",
+   "confidence": "low"
+  }
+ ]
+}

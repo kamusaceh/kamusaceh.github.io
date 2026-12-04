@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B174-0138",
+ "berkas": "l/lakom.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "lakom",
+ "headword_verified": "lakom",
+ "search_form": "lakom",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 512, baris 18; kutipan mentah: lakom zz sj tanaman anggur bar, bu-        pat nyan meu - that, Keadaan J1 PDF layout verification (layout_exact_or_normalized); source page 512.",
+ "jawi": "لاکوم",
+ "halaman": {
+  "mulai": 512.0,
+  "selesai": 512.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lakom zz sj tanaman anggur bar, bu-        pat nyan meu - that, Keadaan",
+   "confidence": "low"
+  }
+ ]
+}

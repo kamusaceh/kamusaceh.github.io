@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B228-0007",
+ "berkas": "w/wen-wen.json",
+ "volume_id": "J2",
+ "section_id": "B228",
+ "headword_original": "wen-wen",
+ "headword_verified": "wen-wen",
+ "search_form": "wen-wen",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 512, baris 20; unit 511-520; kutipan mentah: wen-wen -> won-won Visual check PDF halaman 512: lema \"wen-wen\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "وين-وين",
+ "halaman": {
+  "mulai": 512.0,
+  "selesai": 512.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "wen-wen -> won-won",
+   "confidence": "low"
+  }
+ ]
+}

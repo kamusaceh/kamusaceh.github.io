@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B222-0018",
+ "berkas": "t/tumbi-tumi.json",
+ "volume_id": "J2",
+ "section_id": "B222",
+ "headword_original": "tumbi, tumi",
+ "headword_verified": "tumbi, tumi",
+ "search_form": "tumbi, tumi",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 456, baris 18; unit 451-460; kutipan mentah: tumbi, tumi v menyambung atau me-        tob   teupông);  meu -, ditumbuk, Visual check PDF halaman 456: lema \"tumbi, tumi\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تومبي, تومي",
+ "halaman": {
+  "mulai": 456.0,
+  "selesai": 456.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tumbi, tumi v menyambung atau me-        tob   teupông);  meu -, ditumbuk,",
+   "confidence": "low"
+  }
+ ]
+}

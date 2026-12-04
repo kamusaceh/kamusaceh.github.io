@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B219-0005",
+ "berkas": "t/thee.json",
+ "volume_id": "J2",
+ "section_id": "B219",
+ "headword_original": "thee",
+ "headword_verified": "thee",
+ "search_form": "thee",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 422, baris 27; unit 421-430; kutipan mentah: thee v tahu, kenal; pengetahuan, akal         buruk, peu        — (-), membuat Visual check PDF halaman 422: lema \"thee\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تيي",
+ "halaman": {
+  "mulai": 422.0,
+  "selesai": 422.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "thee v tahu, kenal; pengetahuan, akal         buruk, peu        — (-), membuat",
+   "confidence": "low"
+  }
+ ]
+}

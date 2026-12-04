@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B98-0146",
+ "berkas": "b/bilaih.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bilaih",
+ "headword_verified": "bilaih",
+ "search_form": "bilaih",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bilaih v mengeluarkan air mata, berair mata: teuploh ngon ok teuhah ngon babah, mata - J1 PDF layout verification (layout_exact_or_normalized); source page 107.",
+ "jawi": "بيلايه",
+ "halaman": {
+  "mulai": 107.0,
+  "selesai": 107.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "mengeluarkan air mata, berair mata",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B205-0059",
+ "berkas": "s/sangek-2.json",
+ "volume_id": "J2",
+ "section_id": "B205",
+ "headword_original": "sangek",
+ "headword_verified": "sangek",
+ "search_form": "sangek",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 289, baris 13; unit 281-290; kutipan mentah: sangek n sangek (Min sangik) sj sari      an spt pelir kuda, (bergantung ke Visual check PDF halaman 289: lema \"sangek\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ساڠيک",
+ "halaman": {
+  "mulai": 289.0,
+  "selesai": 289.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sangek n sangek (Min sangik) sj sari      an spt pelir kuda, (bergantung ke",
+   "confidence": "low"
+  }
+ ]
+}

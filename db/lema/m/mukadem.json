@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B183-0011",
+ "berkas": "m/mukadem.json",
+ "volume_id": "J2",
+ "section_id": "B183",
+ "headword_original": "mukadem",
+ "headword_verified": "mukadem",
+ "search_form": "mukadem",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 62, baris 30; unit 61-70; kutipan mentah: mukadem n mukadim, sj masakan             dua hal atau tindakan), bersatu, Visual check PDF halaman 62: lema \"mukadem\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "موکاديم",
+ "halaman": {
+  "mulai": 62.0,
+  "selesai": 62.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "mukadem n mukadim, sj masakan             dua hal atau tindakan), bersatu,",
+   "confidence": "low"
+  }
+ ]
+}

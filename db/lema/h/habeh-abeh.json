@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B170-0080",
+ "berkas": "h/habeh-abeh.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "habeh, abeh",
+ "headword_verified": "habeh, abeh",
+ "search_form": "habeh, abeh",
+ "part_of_speech": "adv",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 294, baris 7; kutipan mentah: habeh, abeh adv habis, selesai, se-           ayahnya telah mengeluarkan biaya J1 PDF layout verification (layout_exact_or_normalized); source page 294.",
+ "jawi": "هابيه, ابيه",
+ "halaman": {
+  "mulai": 294.0,
+  "selesai": 294.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "habeh, abeh adv habis, selesai, se-           ayahnya telah mengeluarkan biaya",
+   "label": "adv",
+   "confidence": "low"
+  }
+ ]
+}

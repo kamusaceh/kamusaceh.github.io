@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B174-0133",
+ "berkas": "l/lajueng.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "lajueng",
+ "headword_verified": "lajueng",
+ "search_form": "lajueng",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 510, baris 25; kutipan mentah: lajueng zz sj kepah yg hidup di laur             - , membuat sama rata; bak ta- J1 PDF layout verification (layout_exact_or_normalized); source page 510.",
+ "jawi": "لاجويڠ",
+ "halaman": {
+  "mulai": 510.0,
+  "selesai": 510.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lajueng zz sj kepah yg hidup di laur             - , membuat sama rata; bak ta-",
+   "confidence": "low"
+  }
+ ]
+}

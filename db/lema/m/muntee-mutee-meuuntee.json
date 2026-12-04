@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B183-0019",
+ "berkas": "m/muntee-mutee-meuuntee.json",
+ "volume_id": "J2",
+ "section_id": "B183",
+ "headword_original": "muntèe, mutée, meuuntèe",
+ "headword_verified": "muntèe, mutée, meuuntèe",
+ "search_form": "muntèe, mutée, meuuntèe",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 64, baris 16; unit 61-70; kutipan mentah: muntèe, mutée, meuuntèe v menum- Visual check PDF halaman 64: lema \"muntèe, mutée, meuuntèe\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "مونتيي, موتيي, ميوونتيي",
+ "halaman": {
+  "mulai": 64.0,
+  "selesai": 64.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "muntèe, mutée, meuuntèe v menum-",
+   "confidence": "low"
+  }
+ ]
+}

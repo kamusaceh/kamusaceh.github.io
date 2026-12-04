@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B210-0054",
+ "berkas": "s/som.json",
+ "volume_id": "J2",
+ "section_id": "B210",
+ "headword_original": "som",
+ "headword_verified": "som",
+ "search_form": "som",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 339, baris 19; unit 331-340; kutipan mentah: som a celaka, nasib buruk, sial,         mengacau-balaukan;     Bd siseue Visual check PDF halaman 339: lema \"som\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سوم",
+ "halaman": {
+  "mulai": 339.0,
+  "selesai": 339.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "som a celaka, nasib buruk, sial,         mengacau-balaukan;     Bd siseue",
+   "confidence": "low"
+  }
+ ]
+}

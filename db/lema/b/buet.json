@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B118-0156",
+ "berkas": "b/buet.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "buet",
+ "headword_verified": "buet",
+ "search_form": "buet",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: buet n pekerjaan, kerja, usaha, perka- / ra, kelakuan, hai: na -,na bu, ada J1 PDF layout verification (layout_exact_or_normalized); source page 126.",
+ "jawi": "بويت",
+ "halaman": {
+  "mulai": 126.0,
+  "selesai": 126.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "pekerjaan, kerja, usaha, perka- ra, kelakuan, hai",
+   "confidence": "low"
+  }
+ ]
+}

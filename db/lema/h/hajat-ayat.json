@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B170-0085",
+ "berkas": "h/hajat-ayat.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "hajat, ayat",
+ "headword_verified": "hajat, ayat",
+ "search_form": "hajat, ayat",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 297, baris 16; kutipan mentah: hajat, ayat n hajat, keperluan,.mak- J1 PDF layout verification (layout_exact_or_normalized); source page 297.",
+ "jawi": "هاجات, ايات",
+ "halaman": {
+  "mulai": 297.0,
+  "selesai": 297.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "hajat, ayat n hajat, keperluan,.mak-",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B-0017",
+ "berkas": "b/bada-3.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "3bada",
+ "headword_verified": "3bada",
+ "search_form": "bada",
+ "homonym_no": "3",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Printed punctuation after the headword is not treated as part of the lemma. OCR “ten besar” was visually corrected to “teri besar”. J1 PDF layout verification (layout_exact_or_normalized); source page 69.",
+ "jawi": "3بادا",
+ "halaman": {
+  "mulai": "69",
+  "selesai": "69"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sj ikan laut atau ikan rawa yg digolongkan ke dl jenis ikan teri besar",
+   "confidence": "high"
+  }
+ ]
+}

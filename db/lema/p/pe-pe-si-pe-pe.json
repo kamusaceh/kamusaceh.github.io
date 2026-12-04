@@ -1,0 +1,19 @@
+{
+ "id": "J2-RECON-P-0006",
+ "berkas": "p/pe-pe-si-pe-pe.json",
+ "volume_id": "J2",
+ "section_id": "P",
+ "headword_original": "pe-pe, si pe-pe",
+ "headword_verified": "pe-pe, si pe-pe",
+ "search_form": "pe-pe, si pe-pe",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Rekonsiliasi independen PDF J2, halaman 134; lema terbaca eksplisit pada layout PDF dan tidak ditemukan pada DB sebelum penambahan. Jawi transliterasi heuristik otomatis, bukan validasi ahli.",
+ "jawi": "ڤه-ڤه, سي ڤه-ڤه",
+ "halaman": {
+  "mulai": "134",
+  "selesai": "134"
+ }
+}

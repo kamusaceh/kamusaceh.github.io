@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B174-0131",
+ "berkas": "l/lahee.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "lahee",
+ "headword_verified": "lahee",
+ "search_form": "lahee",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 509, baris 37; kutipan mentah: lahee a liar, tidak tahu malu, lepas        ki, dipukul, melakukan —; galak J1 PDF layout verification (layout_exact_or_normalized); source page 509.",
+ "jawi": "لاهيي",
+ "halaman": {
+  "mulai": 509.0,
+  "selesai": 509.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lahee a liar, tidak tahu malu, lepas        ki, dipukul, melakukan —; galak",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

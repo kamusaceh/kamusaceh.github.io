@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B211-0045",
+ "berkas": "s/sue-2.json",
+ "volume_id": "J2",
+ "section_id": "B211",
+ "headword_original": "sué",
+ "headword_verified": "sué",
+ "search_form": "sué",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 348, baris 16; unit 341-350; kutipan mentah: sué v berputar: glayang ji - sabe,            da seganda, sj tanaman pokok Visual check PDF halaman 348: lema \"sué\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سوي",
+ "halaman": {
+  "mulai": 348.0,
+  "selesai": 348.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sué v berputar: glayang ji - sabe,            da seganda, sj tanaman pokok",
+   "confidence": "low"
+  }
+ ]
+}

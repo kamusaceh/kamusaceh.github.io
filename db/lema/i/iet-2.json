@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B171-0023",
+ "berkas": "i/iet-2.json",
+ "volume_id": "J1",
+ "section_id": "B171",
+ "headword_original": "'iet",
+ "headword_verified": "'iet",
+ "search_form": "'iet",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 329, baris 20; kutipan mentah: 'iet n bunyi mencicit pd waktu mem-           jee, Kain bajunya sudah datang; J1 PDF layout verification (layout_exact_or_normalized); source page 329.",
+ "jawi": "عييت",
+ "halaman": {
+  "mulai": 329.0,
+  "selesai": 329.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "'iet n bunyi mencicit pd waktu mem-           jee, Kain bajunya sudah datang;",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

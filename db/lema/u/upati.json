@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B226-0008",
+ "berkas": "u/upati.json",
+ "volume_id": "J2",
+ "section_id": "B226",
+ "headword_original": "upati",
+ "headword_verified": "upati",
+ "search_form": "upati",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 493, baris 10; unit 491-500; kutipan mentah: upati -> upeuti Visual check PDF halaman 493: lema \"upati\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "وڤاتي",
+ "halaman": {
+  "mulai": 493.0,
+  "selesai": 493.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "upati -> upeuti",
+   "confidence": "low"
+  }
+ ]
+}

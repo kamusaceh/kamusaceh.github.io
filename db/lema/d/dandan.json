@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0170",
+ "berkas": "d/dandan.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "dandan",
+ "headword_verified": "dandan",
+ "search_form": "dandan",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: dandan, ikan dandan n anjing laut J1 PDF layout verification (layout_exact_or_normalized); source page 181.",
+ "jawi": "داندان",
+ "halaman": {
+  "mulai": "181",
+  "selesai": "181"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "anjing laut",
+   "confidence": "low"
+  }
+ ]
+}

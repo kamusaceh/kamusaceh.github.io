@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0104",
+ "berkas": "d/dabee-meu.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "dabee, meu —",
+ "headword_verified": "dabee, meu —",
+ "search_form": "dabee, meu —",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: dabee, meu —, mendung, redup: hnget, hot meu - that, langit, laut redup sekali; plueng meu -, lari lintang-pukang ->• abee, klabee J1 PDF layout verification (layout_exact_or_normalized); source page 175.",
+ "jawi": "دابيي, ميو —",
+ "halaman": {
+  "mulai": "175",
+  "selesai": "175"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "mendung, redup: hnget, hot meu - that, langit, laut redup sekali; plueng meu -, lari lintang-pukang",
+   "confidence": "low"
+  }
+ ]
+}

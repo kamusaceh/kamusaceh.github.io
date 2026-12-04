@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0389",
+ "berkas": "d/dr-am-dr-am-dr-um-dr-um.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "dr'am-dr'am, dr'um-dr'um",
+ "headword_verified": "dr'am-dr'am, dr'um-dr'um",
+ "search_form": "dr'am-dr'am, dr'um-dr'um",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: dr'am-dr'am, dr'um-dr'um,bunyi ge-mumh tembakan meriam, sena-pang, aum harimau, api yg sedang menyala besar J1 PDF layout verification (layout_exact_or_normalized); source page 200.",
+ "jawi": "درعام-درعام, درعوم-درعوم",
+ "halaman": {
+  "mulai": "200",
+  "selesai": "200"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "bunyi gemumh tembakan meriam, senapan, aum harimau, api yg sedang menyala besar",
+   "confidence": "low"
+  }
+ ]
+}

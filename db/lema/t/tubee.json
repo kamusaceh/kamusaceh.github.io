@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B221-0022",
+ "berkas": "t/tubee.json",
+ "volume_id": "J2",
+ "section_id": "B221",
+ "headword_original": "tubee",
+ "headword_verified": "tubee",
+ "search_form": "tubee",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 449, baris 24; unit 441-450; kutipan mentah: tubee -> bee, tu Visual check PDF halaman 449: lema \"tubee\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "توبيي",
+ "halaman": {
+  "mulai": 449.0,
+  "selesai": 449.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tubee -> bee, tu",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "id": "J1-E-B-0034",
+ "berkas": "b/baet-2.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "2baet",
+ "headword_verified": "2baet",
+ "search_form": "baet",
+ "homonym_no": "2",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Homonim 2; empat konstruksi dipisahkan sebagai contoh. J1 PDF layout verification (layout_exact_or_normalized); source page 70.",
+ "jawi": "2بايت",
+ "halaman": {
+  "mulai": "70",
+  "selesai": "70"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sj pohon, nama tempat atau orang",
+   "confidence": "high",
+   "contoh": [
+    {
+     "example_id": "J1-EX-B-0060",
+     "example_raw": "bak —",
+     "translation_raw": "sj pohon, nama tempat atau orang",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0061",
+     "example_raw": "mukim —",
+     "translation_raw": "mukim baet",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0062",
+     "example_raw": "teungku —",
+     "translation_raw": "teungku baet",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0063",
+     "example_raw": "si —",
+     "translation_raw": "nama laki-laki",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    }
+   ]
+  }
+ ]
+}

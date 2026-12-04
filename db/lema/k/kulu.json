@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B174-0069",
+ "berkas": "k/kulu.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "kulu",
+ "headword_verified": "kulu",
+ "search_form": "kulu",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 490, baris 3; kutipan mentah: kulu zz kulur, timbul atau kluih, sj po   kumang, meukumang a (arti dasar- J1 PDF layout verification (layout_exact_or_normalized); source page 490.",
+ "jawi": "کولو",
+ "halaman": {
+  "mulai": 490.0,
+  "selesai": 490.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kulu zz kulur, timbul atau kluih, sj po   kumang, meukumang a (arti dasar-",
+   "confidence": "low"
+  }
+ ]
+}

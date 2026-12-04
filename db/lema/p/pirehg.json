@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B194-0010",
+ "berkas": "p/pirehg.json",
+ "volume_id": "J2",
+ "section_id": "B194",
+ "headword_original": "piréhg",
+ "headword_verified": "piréhg",
+ "search_form": "piréhg",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 172, baris 37; unit 171-180; kutipan mentah: piréhg n piring. - kaca, piring             rum; - gadông, - kapai, - tong, Visual check PDF halaman 172: lema \"piréhg\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤيريهگ",
+ "halaman": {
+  "mulai": 172.0,
+  "selesai": 172.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "piréhg n piring. - kaca, piring             rum; - gadông, - kapai, - tong,",
+   "confidence": "low"
+  }
+ ]
+}

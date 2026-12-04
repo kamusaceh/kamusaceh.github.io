@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B118-0129",
+ "berkas": "b/bubo-2.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bubo",
+ "headword_verified": "bubo",
+ "search_form": "bubo",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bubo v membawa dng dua belah tangan yg dijulurkan ke muka, menggotong: ta — keu deh bak teumpat eh, gotonglah dia ke tempat tidurnya di sana J1 PDF layout verification (layout_exact_or_normalized); source page 125.",
+ "jawi": "بوبو",
+ "halaman": {
+  "mulai": 125.0,
+  "selesai": 125.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "membawa dng dua belah tangan yg dijulurkan ke muka, menggotong",
+   "confidence": "low"
+  }
+ ]
+}

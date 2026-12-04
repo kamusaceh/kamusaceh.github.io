@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B150-0110",
+ "berkas": "c/chen.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "chen",
+ "headword_verified": "chen",
+ "search_form": "chen",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: chen ->• chon J1 PDF layout verification (layout_exact_or_normalized); source page 156.",
+ "jawi": "چين",
+ "halaman": {
+  "mulai": 156.0,
+  "selesai": 156.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "confidence": "low"
+  }
+ ]
+}

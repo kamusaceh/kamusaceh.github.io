@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B175-0105",
+ "berkas": "l/leumbam.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "leumbam",
+ "headword_verified": "leumbam",
+ "search_form": "leumbam",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 547, baris 7; kutipan mentah: leumbam a gemuk, besar (utk badan)         rab brdk, IRan ini sudah lembek, J1 PDF layout verification (layout_exact_or_normalized); source page 547.",
+ "jawi": "ليومبام",
+ "halaman": {
+  "mulai": 547.0,
+  "selesai": 547.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "leumbam a gemuk, besar (utk badan)         rab brdk, IRan ini sudah lembek,",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

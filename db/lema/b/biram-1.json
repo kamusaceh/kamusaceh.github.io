@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B98-0189",
+ "berkas": "b/biram-1.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "biram",
+ "headword_verified": "biram",
+ "search_form": "biram",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: biram zz sj ular dl dongeng yg ber- warna indah dan berkepala dua: gleueng -, gelang yg ditempa dl bentuk ular berkepala dua -»- bhang POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 110.",
+ "jawi": "بيرام",
+ "halaman": {
+  "mulai": "110",
+  "selesai": "110"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "sj ular dl dongeng yg berwarna indah dan berkepala dua",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-A-0058",
+ "berkas": "a/adeueb.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "'adeueb",
+ "headword_verified": "'adeueb",
+ "search_form": "adeueb",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 30.",
+ "jawi": "عاديويب",
+ "halaman": {
+  "mulai": "30",
+  "selesai": "30"
+ },
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P030-006",
+   "target_text": "adeueb",
+   "relation": "redirect",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 30; target belum dicocokkan."
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B179-0043",
+ "berkas": "m/meh-moh.json",
+ "volume_id": "J2",
+ "section_id": "B179",
+ "headword_original": "meh-moh",
+ "headword_verified": "meh-moh",
+ "search_form": "meh-moh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 30, baris 40; unit 21-30; kutipan mentah: meh-moh a sibuk; jih sabe -             men n masa, waktu, masa dulu: Visual check PDF halaman 30: lema \"meh-moh\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ميه-موه",
+ "halaman": {
+  "mulai": 30.0,
+  "selesai": 30.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "meh-moh a sibuk; jih sabe -             men n masa, waktu, masa dulu:",
+   "confidence": "low"
+  }
+ ]
+}

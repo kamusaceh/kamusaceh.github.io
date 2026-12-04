@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B211-0018",
+ "berkas": "s/sr-ob.json",
+ "volume_id": "J2",
+ "section_id": "B211",
+ "headword_original": "sr'ob",
+ "headword_verified": "sr'ob",
+ "search_form": "sr'ob",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 343, baris 36; unit 341-350; kutipan mentah: sr'ob, a tenggelam (ke di lumpur Visual check PDF halaman 343: lema \"sr'ob\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سرعوب",
+ "halaman": {
+  "mulai": 343.0,
+  "selesai": 343.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sr'ob, a tenggelam (ke di lumpur",
+   "confidence": "low"
+  }
+ ]
+}

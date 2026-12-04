@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B-0114",
+ "berkas": "b/bangkeh.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "'bangkeh",
+ "headword_verified": "'bangkeh",
+ "search_form": "'bangkeh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Candidate otomatis dari raw OCR; belum dipisahkan sempurna dari kolom; perlu visual check; tidak final. Pos `zz` dipindahkan dari jenis kata: hanya OCR mentah, bukan label POS; perlu verifikasi visual. Pos `zz` dipindahkan dari jenis kata: hanya OCR mentah, bukan label POS; perlu verifikasi visual. J1 PDF layout verification (layout_exact_or_normalized); source page 81.",
+ "jawi": "عباڠکيه",
+ "halaman": {
+  "mulai": "81",
+  "selesai": "81"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "'bangkeh zz warna coklat muda             bangsa zz bangsa, kaum, suku, jenis,",
+   "definition_verified": "'bangkeh zz warna coklat muda             bangsa zz bangsa, kaum, suku, jenis,",
+   "confidence": "low"
+  }
+ ]
+}

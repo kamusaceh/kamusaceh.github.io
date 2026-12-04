@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B173-0113",
+ "berkas": "k/khodeumat-khedeumat.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "khodeumat, khedeumat",
+ "headword_verified": "khodeumat, khedeumat",
+ "search_form": "khodeumat, khedeumat",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 450, baris 8; kutipan mentah: khodeumat, khedeumat v berk bid-             satu saja; bu -, hanya nasi, nasi J1 PDF layout verification (layout_exact_or_normalized); source page 450.",
+ "jawi": "خوديومات, خيديومات",
+ "halaman": {
+  "mulai": 450.0,
+  "selesai": 450.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "khodeumat, khedeumat v berk bid-             satu saja; bu -, hanya nasi, nasi",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

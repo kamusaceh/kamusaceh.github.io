@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B173-0033",
+ "berkas": "k/keumeh.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "keumeh",
+ "headword_verified": "keumeh",
+ "search_form": "keumeh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 426, baris 41; kutipan mentah: keumeh zz kemih, kencing (dl hik): J1 PDF layout verification (layout_exact_or_normalized); source page 426.",
+ "jawi": "کيوميه",
+ "halaman": {
+  "mulai": 426.0,
+  "selesai": 426.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "keumeh zz kemih, kencing (dl hik):",
+   "confidence": "low"
+  }
+ ]
+}

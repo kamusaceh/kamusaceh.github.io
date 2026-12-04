@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0200",
+ "berkas": "d/darohaka.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "darohaka",
+ "headword_verified": "darohaka",
+ "search_form": "darohaka",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: darohaka a durhaka, berdosa krn melawan ketentuan Allah, Nabi, orang tua, gum, raja dan suami: J1 PDF layout verification (layout_exact_or_normalized); source page 183.",
+ "jawi": "داروهاکا",
+ "halaman": {
+  "mulai": "183",
+  "selesai": "183"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "durhaka, berdosa krn melawan ketentuan Allah, Nabi, orang tua, gum, raja dan suami",
+   "confidence": "low"
+  }
+ ]
+}

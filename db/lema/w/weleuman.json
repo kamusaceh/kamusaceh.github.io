@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B228-0006",
+ "berkas": "w/weleuman.json",
+ "volume_id": "J2",
+ "section_id": "B228",
+ "headword_original": "weleuman",
+ "headword_verified": "weleuman",
+ "search_form": "weleuman",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 512, baris 17; unit 511-520; kutipan mentah: weleuman n (dl hik) wilmana, ke-        - gaki, Ia menggerak-gerakkan Visual check PDF halaman 512: lema \"weleuman\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ويليومان",
+ "halaman": {
+  "mulai": 512.0,
+  "selesai": 512.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "weleuman n (dl hik) wilmana, ke-        - gaki, Ia menggerak-gerakkan",
+   "confidence": "low"
+  }
+ ]
+}

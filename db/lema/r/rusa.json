@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B204-0008",
+ "berkas": "r/rusa.json",
+ "volume_id": "J2",
+ "section_id": "B204",
+ "headword_original": "rusa",
+ "headword_verified": "rusa",
+ "search_form": "rusa",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 273, baris 11; unit 271-280; kutipan mentah: rusa n rusa; jak areng, toron atau         buat diri sembrono Visual check PDF halaman 273: lema \"rusa\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "روسا",
+ "halaman": {
+  "mulai": 273.0,
+  "selesai": 273.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "rusa n rusa; jak areng, toron atau         buat diri sembrono",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B195-0048",
+ "berkas": "p/puan.json",
+ "volume_id": "J2",
+ "section_id": "B195",
+ "headword_original": "puan",
+ "headword_verified": "puan",
+ "search_form": "puan",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 190, baris 19; unit 181-190; kutipan mentah: puan n puan, baki, piring berkaki Visual check PDF halaman 190: lema \"puan\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤوان",
+ "halaman": {
+  "mulai": 190.0,
+  "selesai": 190.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "puan n puan, baki, piring berkaki",
+   "confidence": "low"
+  }
+ ]
+}

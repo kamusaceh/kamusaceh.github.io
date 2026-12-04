@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B150-0197",
+ "berkas": "c/citaria.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "citaria",
+ "headword_verified": "citaria",
+ "search_form": "citaria",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; Evidence: citaria ->- catadeuria J1 PDF layout verification (layout_exact_or_normalized); source page 161.",
+ "jawi": "چيتاريا",
+ "halaman": {
+  "mulai": 161.0,
+  "selesai": 161.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "confidence": "medium"
+  }
+ ]
+}

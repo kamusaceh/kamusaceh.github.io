@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B220-0009",
+ "berkas": "t/tinggoi.json",
+ "volume_id": "J2",
+ "section_id": "B220",
+ "headword_original": "tinggoi",
+ "headword_verified": "tinggoi",
+ "search_form": "tinggoi",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 433, baris 12; unit 431-440; kutipan mentah: tinggoi v duduk berlutut di atas kaki       ubah-ubah; suji meu - - that Visual check PDF halaman 433: lema \"tinggoi\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تيڠگوي",
+ "halaman": {
+  "mulai": 433.0,
+  "selesai": 433.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tinggoi v duduk berlutut di atas kaki       ubah-ubah; suji meu - - that",
+   "confidence": "low"
+  }
+ ]
+}

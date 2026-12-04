@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B209-0074",
+ "berkas": "s/simbat.json",
+ "volume_id": "J2",
+ "section_id": "B209",
+ "headword_original": "simbat",
+ "headword_verified": "simbat",
+ "search_form": "simbat",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 329, baris 21; unit 321-330; kutipan mentah: simbat v mengangkat, membuka,            sim im p an -* simpan Visual check PDF halaman 329: lema \"simbat\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيمبات",
+ "halaman": {
+  "mulai": 329.0,
+  "selesai": 329.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "simbat v mengangkat, membuka,            sim im p an -* simpan",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B98-0166",
+ "berkas": "b/binga.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "binga",
+ "headword_verified": "binga",
+ "search_form": "binga",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: binga, a rew- - , memang, bingung; pakon gata teu- - that? me- ngapa Anda kebingungan sekah? J1 PDF layout verification (layout_exact_or_normalized); source page 108.",
+ "jawi": "بيڠا",
+ "halaman": {
+  "mulai": 108.0,
+  "selesai": 108.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "rew- - , memang, bingung",
+   "confidence": "low"
+  }
+ ]
+}

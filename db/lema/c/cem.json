@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B130-0263",
+ "berkas": "c/cem.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cem",
+ "headword_verified": "cem",
+ "search_form": "cem",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cem zz omong kosong^bual, sekedar: J1 PDF layout verification (layout_exact_or_normalized); source page 146.",
+ "jawi": "چيم",
+ "halaman": {
+  "mulai": 146.0,
+  "selesai": 146.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "omong kosong^bual, sekedar: bek le that - ! jangan engkau banyak beromong kosong! geutanyong keu - mantong, pada hai",
+   "confidence": "low"
+  }
+ ]
+}

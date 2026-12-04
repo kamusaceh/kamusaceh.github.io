@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B172-0136",
+ "berkas": "k/kateh-katoh.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "kateh-katoh",
+ "headword_verified": "kateh-katoh",
+ "search_form": "kateh-katoh",
+ "part_of_speech": "adv",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 407, baris 17; kutipan mentah: kateh-katoh adv membuat ribut ke-           ringgit Spanyol yi + 0,6 kg; cuba J1 PDF layout verification (layout_exact_or_normalized); source page 407.",
+ "jawi": "کاتيه-کاتوه",
+ "halaman": {
+  "mulai": 407.0,
+  "selesai": 407.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kateh-katoh adv membuat ribut ke-           ringgit Spanyol yi + 0,6 kg; cuba",
+   "label": "adv",
+   "confidence": "low"
+  }
+ ]
+}

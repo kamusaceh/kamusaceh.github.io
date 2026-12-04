@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B209-0084",
+ "berkas": "s/sineuleueh.json",
+ "volume_id": "J2",
+ "section_id": "B209",
+ "headword_original": "sineuleueh",
+ "headword_verified": "sineuleueh",
+ "search_form": "sineuleueh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 330, baris 31; unit 321-330; kutipan mentah: sineuleueh —> lheueh Visual check PDF halaman 330: lema \"sineuleueh\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سينيوليويه",
+ "halaman": {
+  "mulai": 330.0,
+  "selesai": 330.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sineuleueh —> lheueh",
+   "confidence": "low"
+  }
+ ]
+}

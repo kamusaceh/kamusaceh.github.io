@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B188-0020",
+ "berkas": "p/panga.json",
+ "volume_id": "J2",
+ "section_id": "B188",
+ "headword_original": "panga",
+ "headword_verified": "panga",
+ "search_form": "panga",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 115, baris 34; unit 111-120; kutipan mentah: panga n papan atau kayu yg di-           keu, u rahmatullah, terpanggil Visual check PDF halaman 115: lema \"panga\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤاڠا",
+ "halaman": {
+  "mulai": 115.0,
+  "selesai": 115.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "panga n papan atau kayu yg di-           keu, u rahmatullah, terpanggil",
+   "confidence": "low"
+  }
+ ]
+}

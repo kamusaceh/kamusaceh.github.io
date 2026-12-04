@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B173-0173",
+ "berkas": "k/koh.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "koh",
+ "headword_verified": "koh",
+ "search_form": "koh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 467, baris 3; kutipan mentah: koh zz mengenai perkataan, sehu-          bibitnya tidak berkecambah. Bas- J1 PDF layout verification (layout_exact_or_normalized); source page 467.",
+ "jawi": "کوه",
+ "halaman": {
+  "mulai": 467.0,
+  "selesai": 467.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "koh zz mengenai perkataan, sehu-          bibitnya tidak berkecambah. Bas-",
+   "confidence": "low"
+  }
+ ]
+}

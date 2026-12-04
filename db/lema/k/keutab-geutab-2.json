@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B173-0081",
+ "berkas": "k/keutab-geutab-2.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "keutab, geutab",
+ "headword_verified": "keutab, geutab",
+ "search_form": "keutab, geutab",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 440, baris 18; kutipan mentah: keutab, geutab zz bunyi ump letusan       memperdengarkan bunyi keutak- J1 PDF layout verification (layout_exact_or_normalized); source page 440.",
+ "jawi": "کيوتاب, گيوتاب",
+ "halaman": {
+  "mulai": 440.0,
+  "selesai": 440.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "keutab, geutab zz bunyi ump letusan       memperdengarkan bunyi keutak-",
+   "confidence": "low"
+  }
+ ]
+}

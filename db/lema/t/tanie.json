@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B215-0017",
+ "berkas": "t/tanie.json",
+ "volume_id": "J2",
+ "section_id": "B215",
+ "headword_original": "tanie",
+ "headword_verified": "tanie",
+ "search_form": "tanie",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 385, baris 27; unit 381-390; kutipan mentah: tanie n sj burung bayan Visual check PDF halaman 385: lema \"tanie\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تانيي",
+ "halaman": {
+  "mulai": 385.0,
+  "selesai": 385.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tanie n sj burung bayan",
+   "confidence": "low"
+  }
+ ]
+}

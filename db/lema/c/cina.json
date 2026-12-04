@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B150-0158",
+ "berkas": "c/cina.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cina",
+ "headword_verified": "cina",
+ "search_form": "cina",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; Evidence: cina zz Cina: nanggroe -, negeri Cina; ureueng -, orang Cina; beude -, mercon dr ngeri Cina; mew - , menyerupai cina J1 PDF layout verification (layout_exact_or_normalized); source page 160.",
+ "jawi": "چينا",
+ "halaman": {
+  "mulai": 160.0,
+  "selesai": 160.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "Cina: nanggroe -, negeri Cina; ureueng -, orang Cina; beude -, mercon dr ngeri Cina; mew - , menyerupai cina",
+   "confidence": "medium"
+  }
+ ]
+}

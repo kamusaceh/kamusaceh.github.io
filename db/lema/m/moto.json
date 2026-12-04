@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B182-0042",
+ "berkas": "m/moto.json",
+ "volume_id": "J2",
+ "section_id": "B182",
+ "headword_original": "moto",
+ "headword_verified": "moto",
+ "search_form": "moto",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 58, baris 12; unit 51-60; kutipan mentah: moto n auto: le that - bak jalan Visual check PDF halaman 58: lema \"moto\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "موتو",
+ "halaman": {
+  "mulai": 58.0,
+  "selesai": 58.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "moto n auto: le that - bak jalan",
+   "confidence": "low"
+  }
+ ]
+}

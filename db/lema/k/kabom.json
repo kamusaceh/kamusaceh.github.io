@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B172-0051",
+ "berkas": "k/kabom.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "kabom",
+ "headword_verified": "kabom",
+ "search_form": "kabom",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 384, baris 40; kutipan mentah: kabom v kemam, gemam, mengulum,              terimakah? zzyazzg lon lakee hana J1 PDF layout verification (layout_exact_or_normalized); source page 384.",
+ "jawi": "کابوم",
+ "halaman": {
+  "mulai": 384.0,
+  "selesai": 384.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kabom v kemam, gemam, mengulum,              terimakah? zzyazzg lon lakee hana",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

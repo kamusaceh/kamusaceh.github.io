@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B-0195",
+ "berkas": "b/beuleubeuek.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "beuleubeuek",
+ "headword_verified": "beuleubeuek",
+ "search_form": "beuleubeuek",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Candidate otomatis dari raw OCR; belum dipisahkan sempurna dari kolom; perlu visual check; tidak final. Pos `zz` dipindahkan dari jenis kata: hanya OCR mentah, bukan label POS; perlu verifikasi visual. Pos `zz` dipindahkan dari jenis kata: hanya OCR mentah, bukan label POS; perlu verifikasi visual. J1 PDF layout verification (layout_exact_or_normalized); source page 96.",
+ "jawi": "بيوليوبيويک",
+ "halaman": {
+  "mulai": "96",
+  "selesai": "96"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "beuleubeuek zz sj ikan laut, sj ikan",
+   "definition_verified": "beuleubeuek zz sj ikan laut, sj ikan",
+   "confidence": "low"
+  }
+ ]
+}

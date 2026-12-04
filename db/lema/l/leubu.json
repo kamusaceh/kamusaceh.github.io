@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B175-0069",
+ "berkas": "l/leubu.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "leubu",
+ "headword_verified": "leubu",
+ "search_form": "leubu",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 541, baris 12; kutipan mentah: leubu zz debu (dl hik). -> deubu. J1 PDF layout verification (layout_exact_or_normalized); source page 541.",
+ "jawi": "ليوبو",
+ "halaman": {
+  "mulai": 541.0,
+  "selesai": 541.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "leubu zz debu (dl hik). -> deubu.",
+   "confidence": "low"
+  }
+ ]
+}

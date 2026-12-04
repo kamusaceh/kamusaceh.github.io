@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B190-0028",
+ "berkas": "p/peudeundang.json",
+ "volume_id": "J2",
+ "section_id": "B190",
+ "headword_original": "peudeundang",
+ "headword_verified": "peudeundang",
+ "search_form": "peudeundang",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 140, baris 2; unit 131-140; kutipan mentah: peudeundang n sj tanaman jalar,           susun-susun; di dalam lhok le that Visual check PDF halaman 140: lema \"peudeundang\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤيوديونداڠ",
+ "halaman": {
+  "mulai": 140.0,
+  "selesai": 140.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "peudeundang n sj tanaman jalar,           susun-susun; di dalam lhok le that",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B189-0026",
+ "berkas": "p/pathieb.json",
+ "volume_id": "J2",
+ "section_id": "B189",
+ "headword_original": "pathieb",
+ "headword_verified": "pathieb",
+ "search_form": "pathieb",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 129, baris 26; unit 121-130; kutipan mentah: pathieb v menyembunyikan, menyu- Visual check PDF halaman 129: lema \"pathieb\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤاتييب",
+ "halaman": {
+  "mulai": 129.0,
+  "selesai": 129.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pathieb v menyembunyikan, menyu-",
+   "confidence": "low"
+  }
+ ]
+}

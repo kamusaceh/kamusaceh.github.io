@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B182-0056",
+ "berkas": "m/mucahadah.json",
+ "volume_id": "J2",
+ "section_id": "B182",
+ "headword_original": "mucahadah",
+ "headword_verified": "mucahadah",
+ "search_form": "mucahadah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 59, baris 15; unit 51-60; kutipan mentah: mucahadah -> meucahadah Visual check PDF halaman 59: lema \"mucahadah\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "موچاهاداه",
+ "halaman": {
+  "mulai": 59.0,
+  "selesai": 59.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "mucahadah -> meucahadah",
+   "confidence": "low"
+  }
+ ]
+}

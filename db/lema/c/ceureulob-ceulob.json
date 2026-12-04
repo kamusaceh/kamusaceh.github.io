@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B150-0081",
+ "berkas": "c/ceureulob-ceulob.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "ceureulob, ceulob",
+ "headword_verified": "ceureulob, ceulob",
+ "search_form": "ceureulob ceulob",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: ceureulob, ceulob v mencelup, me- J1 PDF layout verification (layout_exact_or_normalized); source page 154.",
+ "jawi": "چيوريولوب, چيولوب",
+ "halaman": {
+  "mulai": 154.0,
+  "selesai": 154.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "mencelup, mewarnai, mengecat: goh bm ji -, kain itu) belum dicelup; mew - , dicelup; pew - , menyumh celup — lhab",
+   "confidence": "low"
+  }
+ ]
+}

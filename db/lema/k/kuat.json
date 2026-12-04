@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B174-0040",
+ "berkas": "k/kuat.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "kuat",
+ "headword_verified": "kuat",
+ "search_form": "kuat",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 481, baris 12; kutipan mentah: kuat zz kuat, gaya, tenaga, kekuatan     anjing, tempat berbaring-baring, J1 PDF layout verification (layout_exact_or_normalized); source page 481.",
+ "jawi": "کوات",
+ "halaman": {
+  "mulai": 481.0,
+  "selesai": 481.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kuat zz kuat, gaya, tenaga, kekuatan     anjing, tempat berbaring-baring,",
+   "confidence": "low"
+  }
+ ]
+}

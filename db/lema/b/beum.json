@@ -1,0 +1,37 @@
+{
+ "id": "J1-E-B-0241",
+ "berkas": "b/beum.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "2beum",
+ "headword_verified": "2beum",
+ "search_form": "2beum",
+ "homonym_no": "1",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Visual PDF97 dikonfirmasi; contoh belum dipisah; tetap staging. J1 PDF layout verification (layout_exact_or_normalized); source page 97.",
+ "jawi": "2بيوم",
+ "halaman": {
+  "mulai": "97",
+  "selesai": "97"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tembolok (ayam, merpati dsb)",
+   "definition_verified": "tembolok (ayam, merpati dsb)",
+   "confidence": "high"
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-B36-001",
+   "target_text": "beum",
+   "relation": "see",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan tercetak; target belum dicocokkan."
+  }
+ ]
+}

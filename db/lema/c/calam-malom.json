@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B130-0128",
+ "berkas": "c/calam-malom.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "calam-malom",
+ "headword_verified": "calam-malom",
+ "search_form": "calam-malom",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: calam-malom a campur-baur, tidak sama, tidak teratur, tidak tersu- sun, kacau, porak-poranda: jima- rit - h 'an jitupeue kheun, la ber- kata4cata dng kacau, tak tahu apa yg hendak dikatakannya; pew - , membuat tak keruan; bek tapeu — 2 areuta lon ngon areuta gata, jangan Anda campur baurkan harta Anda dng harta saya -*• cal8m J1 PDF layout verification (layout_exact_or_normalized); source page 138.",
+ "jawi": "چالام-مالوم",
+ "halaman": {
+  "mulai": 138.0,
+  "selesai": 138.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "campur-baur, tidak sama, tidak teratur, tidak tersusun, kacau, porak-poranda",
+   "confidence": "low"
+  }
+ ]
+}

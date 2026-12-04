@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B184-0014",
+ "berkas": "n/naknak.json",
+ "volume_id": "J2",
+ "section_id": "B184",
+ "headword_original": "naknak",
+ "headword_verified": "naknak",
+ "search_form": "naknak",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 72, baris 32; unit 71-80; kutipan mentah: naknak n sj tumbuhan (daunnya                 jimeuuaneuk. Ia sudah beranak Visual check PDF halaman 72: lema \"naknak\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ناکناک",
+ "halaman": {
+  "mulai": 72.0,
+  "selesai": 72.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "naknak n sj tumbuhan (daunnya                 jimeuuaneuk. Ia sudah beranak",
+   "confidence": "low"
+  }
+ ]
+}

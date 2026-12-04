@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-A-0135",
+ "berkas": "a/akob.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "akob",
+ "headword_verified": "akob",
+ "search_form": "akob",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 37.",
+ "jawi": "اکوب",
+ "halaman": {
+  "mulai": "37",
+  "selesai": "37"
+ },
+ "makna": [
+  {
+   "definition_raw": "nama laki-laki, yakub",
+   "confidence": "high"
+  }
+ ]
+}

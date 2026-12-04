@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B171-0065",
+ "berkas": "j/jajahan.json",
+ "volume_id": "J1",
+ "section_id": "B171",
+ "headword_original": "jajahan",
+ "headword_verified": "jajahan",
+ "search_form": "jajahan",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 343, baris 4; kutipan mentah: jajahan zz suatu daerah yg diperintah-          ngeut, Janganlah menjagakan adik J1 PDF layout verification (layout_exact_or_normalized); source page 343.",
+ "jawi": "جاجاهان",
+ "halaman": {
+  "mulai": 343.0,
+  "selesai": 343.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "jajahan zz suatu daerah yg diperintah-          ngeut, Janganlah menjagakan adik",
+   "confidence": "low"
+  }
+ ]
+}

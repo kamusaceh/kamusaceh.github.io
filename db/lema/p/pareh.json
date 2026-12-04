@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B189-0006",
+ "berkas": "p/pareh.json",
+ "volume_id": "J2",
+ "section_id": "B189",
+ "headword_original": "pareh",
+ "headword_verified": "pareh",
+ "search_form": "pareh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 123, baris 11; unit 121-130; kutipan mentah: pareh n paras, rupa, wajah (dl hik): Visual check PDF halaman 123: lema \"pareh\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤاريه",
+ "halaman": {
+  "mulai": 123.0,
+  "selesai": 123.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pareh n paras, rupa, wajah (dl hik):",
+   "confidence": "low"
+  }
+ ]
+}

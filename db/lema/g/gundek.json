@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B170-0059",
+ "berkas": "g/gundek.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "gundek",
+ "headword_verified": "gundek",
+ "search_form": "gundek",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 287, baris 24; kutipan mentah: gundek zz gundik: aneuk bak-, anak J1 PDF layout verification (layout_exact_or_normalized); source page 287.",
+ "jawi": "گونديک",
+ "halaman": {
+  "mulai": 287.0,
+  "selesai": 287.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "gundek zz gundik: aneuk bak-, anak",
+   "confidence": "low"
+  }
+ ]
+}

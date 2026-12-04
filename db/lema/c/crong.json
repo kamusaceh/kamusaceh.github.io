@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B150-0284",
+ "berkas": "c/crong.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "crong",
+ "headword_verified": "crong",
+ "search_form": "crong",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: crong v menimba, mengambil sesuatu dr dl air: ta - ie km mon ngon tima, ambillah air dr sumur dng timba; ta - manok ka rot km mon, angkatlah ayam yg jatuh ke dl sumru; mew - (teu-), ditimba; ceumeucrbng, melakukan pekerjaan menimba J1 PDF layout verification (layout_exact_or_normalized); source page 166.",
+ "jawi": "چروڠ",
+ "halaman": {
+  "mulai": 166.0,
+  "selesai": 166.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "menimba, mengambil sesuatu dr dl air: ta - ie km mon ngon tima, ambillah air dr sumur dng timba; ta - manok ka rot km mon, angkatlah ayam yg jatuh ke dl sumru; mew - (teu-), ditimba; ceumeucrbng, melakukan pekerjaan menimba",
+   "confidence": "low"
+  }
+ ]
+}

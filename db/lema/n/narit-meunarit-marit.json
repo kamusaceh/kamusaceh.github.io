@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B184-0021",
+ "berkas": "n/narit-meunarit-marit.json",
+ "volume_id": "J2",
+ "section_id": "B184",
+ "headword_original": "narit, meunarit, marit",
+ "headword_verified": "narit, meunarit, marit",
+ "search_form": "narit, meunarit, marit",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 75, baris 14; unit 71-80; kutipan mentah: narit, meunarit, marit v yg dikatakan, Visual check PDF halaman 75: lema \"narit, meunarit, marit\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ناريت, ميوناريت, ماريت",
+ "halaman": {
+  "mulai": 75.0,
+  "selesai": 75.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "narit, meunarit, marit v yg dikatakan,",
+   "confidence": "low"
+  }
+ ]
+}

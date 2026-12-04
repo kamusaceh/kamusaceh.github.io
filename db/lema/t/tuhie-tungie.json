@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B222-0003",
+ "berkas": "t/tuhie-tungie.json",
+ "volume_id": "J2",
+ "section_id": "B222",
+ "headword_original": "tuhie, tungie",
+ "headword_verified": "tuhie, tungie",
+ "search_form": "tuhie, tungie",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 452, baris 9; unit 451-460; kutipan mentah: tuhie, tungie a keras kepala;- that si        peng, penukar uang; bek tapeu - Visual check PDF halaman 452: lema \"tuhie, tungie\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "توهيي, توڠيي",
+ "halaman": {
+  "mulai": 452.0,
+  "selesai": 452.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tuhie, tungie a keras kepala;- that si        peng, penukar uang; bek tapeu -",
+   "confidence": "low"
+  }
+ ]
+}

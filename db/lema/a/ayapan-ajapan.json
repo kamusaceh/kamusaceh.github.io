@@ -1,0 +1,43 @@
+{
+ "id": "J1-E-A-0404",
+ "berkas": "a/ayapan-ajapan.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "ayapan, ajapan",
+ "headword_verified": "ayapan, ajapan",
+ "search_form": "ayapan",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 66.",
+ "jawi": "اياڤان, اجاڤان",
+ "halaman": {
+  "mulai": "66",
+  "selesai": "66"
+ },
+ "makna": [
+  {
+   "definition_raw": "sisa makan (orang terkemuka atau saleh): meu -, bersisa, berlebih: makanan ibunoe hana meu -, ka habeh bandum, makanan tadi tidak bersisa, telah habis semua",
+   "confidence": "medium",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0160",
+     "example_raw": "makanan ibunoe hana meu -, ka habeh bandum",
+     "translation_raw": "makanan tadi tidak bersisa, telah habis semua",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "true"
+    }
+   ]
+  }
+ ],
+ "varian": [
+  {
+   "variant_id": "J1-VAR-A-0044",
+   "variant_original": "ajapan",
+   "variant_type": "orthographic_variant",
+   "confidence": "medium"
+  }
+ ]
+}

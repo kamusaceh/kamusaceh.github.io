@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B214-0010",
+ "berkas": "t/tambang.json",
+ "volume_id": "J2",
+ "section_id": "B214",
+ "headword_original": "tambang",
+ "headword_verified": "tambang",
+ "search_form": "tambang",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 374, baris 12; unit 371-380; kutipan mentah: tambang v meregangkan, mengen-             tambeh n teguran, nasihat, peringat- Visual check PDF halaman 374: lema \"tambang\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تامباڠ",
+ "halaman": {
+  "mulai": 374.0,
+  "selesai": 374.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tambang v meregangkan, mengen-             tambeh n teguran, nasihat, peringat-",
+   "confidence": "low"
+  }
+ ]
+}

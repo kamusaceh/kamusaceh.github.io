@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B130-0274",
+ "berkas": "c/cendawa-ceundawan-ceunawam-dendawan.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cendawa, ceundawan, ceunawam, dendawan",
+ "headword_verified": "cendawa, ceundawan, ceunawam, dendawan",
+ "search_form": "cendawa ceundawan ceunawam dendawan",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cendawa, ceundawan, ceunawam, dendawan n sj pisau besar yg da- pat dihpat. J1 PDF layout verification (manual_layout_review); source page 147.",
+ "jawi": "چينداوا, چيونداوان, چيوناوام, دينداوان",
+ "halaman": {
+  "mulai": 147.0,
+  "selesai": 147.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "sj pisau besar yg dapat dihpat.",
+   "confidence": "low"
+  }
+ ]
+}

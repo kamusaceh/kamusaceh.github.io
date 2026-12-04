@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0450",
+ "berkas": "d/dusi.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "dusi",
+ "headword_verified": "dusi",
+ "search_form": "dusi",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: dusi a nakal J1 PDF layout verification (layout_exact_or_normalized); source page 209.",
+ "jawi": "دوسي",
+ "halaman": {
+  "mulai": "209",
+  "selesai": "209"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "nakal",
+   "confidence": "low"
+  }
+ ]
+}

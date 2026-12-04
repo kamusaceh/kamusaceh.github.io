@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B171-0165",
+ "berkas": "j/jijieb.json",
+ "volume_id": "J1",
+ "section_id": "B171",
+ "headword_original": "jijieb",
+ "headword_verified": "jijieb",
+ "search_form": "jijieb",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 368, baris 31; kutipan mentah: jijieb n sj fkan laut panjang yg dapat    jiue v jihar, membaca bacaan dl sem- J1 PDF layout verification (layout_exact_or_normalized); source page 368.",
+ "jawi": "جيجييب",
+ "halaman": {
+  "mulai": 368.0,
+  "selesai": 368.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "jijieb n sj fkan laut panjang yg dapat    jiue v jihar, membaca bacaan dl sem-",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

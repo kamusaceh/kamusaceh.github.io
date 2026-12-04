@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B228-0024",
+ "berkas": "y/yok-yok-yek-yek.json",
+ "volume_id": "J2",
+ "section_id": "B228",
+ "headword_original": "yok-yok, yek-yek",
+ "headword_verified": "yok-yok, yek-yek",
+ "search_form": "yok-yok, yek-yek",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 517, baris 39; unit 511-520; kutipan mentah: yok-yok, yek-yek v menggoyang-go-        lyub a ruang bawah, di bawah; - Visual check PDF halaman 517: lema \"yok-yok, yek-yek\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "يوک-يوک, ييک-ييک",
+ "halaman": {
+  "mulai": 517.0,
+  "selesai": 517.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "yok-yok, yek-yek v menggoyang-go-        lyub a ruang bawah, di bawah; -",
+   "confidence": "low"
+  }
+ ]
+}

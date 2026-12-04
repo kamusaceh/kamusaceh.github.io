@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B130-0188",
+ "berkas": "c/capang-capeueng.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "capang, capeueng",
+ "headword_verified": "capang, capeueng",
+ "search_form": "capang capeueng",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: capang, capeueng a capang, panjang dan leher serta agak meleng- kung (tt tanduk, telinga, kumis): lungke -, kerbau yg bertanduk caoang; pew -, membuat menjadi capang J1 PDF layout verification (layout_exact_or_normalized); source page 141.",
+ "jawi": "چاڤاڠ, چاڤيويڠ",
+ "halaman": {
+  "mulai": 141.0,
+  "selesai": 141.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "capang, panjang dan leher serta agak meleng-kung (tt tanduk, telinga, kumis)",
+   "confidence": "low"
+  }
+ ]
+}

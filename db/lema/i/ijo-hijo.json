@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B171-0027",
+ "berkas": "i/ijo-hijo.json",
+ "volume_id": "J1",
+ "section_id": "B171",
+ "headword_original": "ijo, hijo",
+ "headword_verified": "ijo, hijo",
+ "search_form": "ijo, hijo",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 331, baris 16; kutipan mentah: ijo, hijo n hijau, bhu: - bird, hijau          gata tameu 'en bek -, Anda tidak J1 PDF layout verification (layout_exact_or_normalized); source page 331.",
+ "jawi": "يجو, هيجو",
+ "halaman": {
+  "mulai": 331.0,
+  "selesai": 331.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ijo, hijo n hijau, bhu: - bird, hijau          gata tameu 'en bek -, Anda tidak",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

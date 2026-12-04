@@ -1,0 +1,27 @@
+{
+ "id": "J2-E-B178-0004",
+ "berkas": "m/madinah.json",
+ "volume_id": "J2",
+ "section_id": "B178",
+ "headword_original": "madinah",
+ "headword_verified": "madinah",
+ "search_form": "madinah",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 11, baris 18; kutipan mentah: madinah n kota (hik), Madinah, nama orang. Visual check PDF halaman 11: lema madinah, kelas kata n, dan makna kota/nama terbaca jelas; batas entri tepat sebelum madon.",
+ "jawi": "ماديناه",
+ "halaman": {
+  "mulai": 11.0,
+  "selesai": 11.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "madinah n kota (hik), Madinah, na-      mahkom n pihak-pihak yg sedang",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

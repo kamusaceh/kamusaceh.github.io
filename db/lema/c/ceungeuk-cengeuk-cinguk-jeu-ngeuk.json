@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B150-0046",
+ "berkas": "c/ceungeuk-cengeuk-cinguk-jeu-ngeuk.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "ceungeuk, cengeuk, cinguk, jeu-ngeuk",
+ "headword_verified": "ceungeuk, cengeuk, cinguk, jeu-ngeuk",
+ "search_form": "ceungeuk",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: ceungeuk, cengeuk, cinguk, jeu-ngeuk, menjenguk, melihat atau mengamati dng mengulurkan kepala ke depan, ke luar atau ke ba- J1 PDF layout verification (manual_layout_review); source page 152.",
+ "jawi": "چيوڠيوک, چيڠيوک, چيڠوک, جيو-ڠيوک",
+ "halaman": {
+  "mulai": 152.0,
+  "selesai": 152.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "menjenguk, melihat atau mengamati dng mengulurkan kepala ke depan, ke luar atau ke ba-",
+   "confidence": "low"
+  }
+ ]
+}

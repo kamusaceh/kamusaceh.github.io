@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B203-0030",
+ "berkas": "r/raminya-rumia.json",
+ "volume_id": "J2",
+ "section_id": "B203",
+ "headword_original": "raminya, rumia",
+ "headword_verified": "raminya, rumia",
+ "search_form": "raminya, rumia",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 268, baris 36; unit 261-270; kutipan mentah: raminya, rumia n sj gala-gala tanah        kapal lain, kapal pemburu; tapeu- Visual check PDF halaman 268: lema \"raminya, rumia\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "راميڽا, روميا",
+ "halaman": {
+  "mulai": 268.0,
+  "selesai": 268.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "raminya, rumia n sj gala-gala tanah        kapal lain, kapal pemburu; tapeu-",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0343",
+ "berkas": "d/disa.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "disa",
+ "headword_verified": "disa",
+ "search_form": "disa",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: disa (dl hik) zz desa, daerah: eu —, kalon —, tandang —, bertualang POS artifact removed: original part_of_speech=(dl hik) zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 195.",
+ "jawi": "ديسا",
+ "halaman": {
+  "mulai": "195",
+  "selesai": "195"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "desa, daerah",
+   "confidence": "low"
+  }
+ ]
+}

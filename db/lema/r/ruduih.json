@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B203-0013",
+ "berkas": "r/ruduih.json",
+ "volume_id": "J2",
+ "section_id": "B203",
+ "headword_original": "ruduih",
+ "headword_verified": "ruduih",
+ "search_form": "ruduih",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 263, baris 22; unit 261-270; kutipan mentah: ruduih n rudus, sj kelewang: - teu- Visual check PDF halaman 263: lema \"ruduih\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "رودويه",
+ "halaman": {
+  "mulai": 263.0,
+  "selesai": 263.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ruduih n rudus, sj kelewang: - teu-",
+   "confidence": "low"
+  }
+ ]
+}

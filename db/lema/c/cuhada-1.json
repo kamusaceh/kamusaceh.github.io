@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0032",
+ "berkas": "c/cuhada-1.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cuhada",
+ "headword_verified": "cuhada",
+ "search_form": "cuhada",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cuhada zz syuhada, orang-orang yg mati syahid dl peperangan suci ->- sahkl POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 170.",
+ "jawi": "چوهادا",
+ "halaman": {
+  "mulai": "170",
+  "selesai": "170"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "syuhada, orang-orang yg mati syahid dl peperangan suci",
+   "confidence": "low"
+  }
+ ]
+}

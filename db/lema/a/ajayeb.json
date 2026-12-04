@@ -1,0 +1,34 @@
+{
+ "id": "J1-E-A-0098",
+ "berkas": "a/ajayeb.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "'ajayeb",
+ "headword_verified": "'ajayeb",
+ "search_form": "ajayeb",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 34.",
+ "jawi": "عاجاييب",
+ "halaman": {
+  "mulai": "34",
+  "selesai": "34"
+ },
+ "makna": [
+  {
+   "definition_raw": "ajaib, mengherankan",
+   "confidence": "high"
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P034-019",
+   "target_text": "'ajab",
+   "relation": "see",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 34; target belum dicocokkan."
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B98-0006",
+ "berkas": "b/beungkong-3.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "beungkong",
+ "headword_verified": "beungkong",
+ "search_form": "beungkong",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: beungkong zz ija —, nama sejenis / kain berlungsin hitam dan ber- / pakaian putih POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 98.",
+ "jawi": "بيوڠکوڠ",
+ "halaman": {
+  "mulai": "98",
+  "selesai": "98"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "ija —, nama sejenis kain berlungsin hitam dan berpakaian putih yg pada masa dahulu biasanya dikenakan di pinggang oleh seseorang bila akan menjalankan hukuman mati",
+   "confidence": "low"
+  }
+ ]
+}

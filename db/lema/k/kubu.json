@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B174-0043",
+ "berkas": "k/kubu.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "kubu",
+ "headword_verified": "kubu",
+ "search_form": "kubu",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 482, baris 18; kutipan mentah: kubu n (kata halus utk) kuburan J1 PDF layout verification (layout_exact_or_normalized); source page 482.",
+ "jawi": "کوبو",
+ "halaman": {
+  "mulai": 482.0,
+  "selesai": 482.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kubu n (kata halus utk) kuburan",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

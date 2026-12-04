@@ -1,0 +1,35 @@
+{
+ "id": "J1-E-A-0351",
+ "berkas": "a/asa-3.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "asa",
+ "headword_verified": "asa",
+ "search_form": "asa",
+ "homonym_no": "3",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 59.",
+ "jawi": "اسا",
+ "halaman": {
+  "mulai": "59",
+  "selesai": "59"
+ },
+ "makna": [
+  {
+   "definition_raw": "esa, satu: Tuhan nyang asa, Tuhan Yang Esa",
+   "confidence": "high"
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P059-003",
+   "target_text": "ahad",
+   "relation": "see_also",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 59; target belum dicocokkan."
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0296",
+ "berkas": "d/deupa.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "deupa",
+ "headword_verified": "deupa",
+ "search_form": "deupa",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: deupa zz depa: tabri sihaih jimeucok si —, kita berikan sehasta dimintanya sedepa J1 PDF layout verification (layout_exact_or_normalized); source page 192.",
+ "jawi": "ديوڤا",
+ "halaman": {
+  "mulai": "192",
+  "selesai": "192"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "zz depa: tabri sihaih jimeucok si —, kita berikan sehasta dimintanya sedepa = diberikan sedikit dimintany-banyak -*- atot; — meunara, ukuran depa antara ujung-ujung jari tangan dng ujung-ujung jari kaki pd sikap diagonal lengan dan kaki;",
+   "confidence": "low"
+  }
+ ]
+}

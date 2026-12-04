@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B196-0008",
+ "berkas": "p/puga.json",
+ "volume_id": "J2",
+ "section_id": "B196",
+ "headword_original": "puga",
+ "headword_verified": "puga",
+ "search_form": "puga",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 192, baris 8; unit 191-200; kutipan mentah: puga v menanam, membuka (kebun               spt Anda juga. Yg harus dipuji Visual check PDF halaman 192: lema \"puga\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤوگا",
+ "halaman": {
+  "mulai": 192.0,
+  "selesai": 192.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "puga v menanam, membuka (kebun               spt Anda juga. Yg harus dipuji",
+   "confidence": "low"
+  }
+ ]
+}

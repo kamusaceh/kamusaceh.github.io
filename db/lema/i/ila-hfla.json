@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B171-0029",
+ "berkas": "i/ila-hfla.json",
+ "volume_id": "J1",
+ "section_id": "B171",
+ "headword_original": "ila, hfla",
+ "headword_verified": "ila, hfla",
+ "search_form": "ila, hfla",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 332, baris 29; kutipan mentah: ila, hfla v ela, jarak dr tengah dada       meu -, melakukan pekerjaan J1 PDF layout verification (layout_exact_or_normalized); source page 332.",
+ "jawi": "يلا, هفلا",
+ "halaman": {
+  "mulai": 332.0,
+  "selesai": 332.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ila, hfla v ela, jarak dr tengah dada       meu -, melakukan pekerjaan",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

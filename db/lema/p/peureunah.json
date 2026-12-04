@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B192-0030",
+ "berkas": "p/peureunah.json",
+ "volume_id": "J2",
+ "section_id": "B192",
+ "headword_original": "peureunah",
+ "headword_verified": "peureunah",
+ "search_form": "peureunah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 155, baris 7; unit 151-160; kutipan mentah: peureunah adv pernah, sudah lalu, bi-       ukuran   jarak   = pareusah Visual check PDF halaman 155: lema \"peureunah\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤيوريوناه",
+ "halaman": {
+  "mulai": 155.0,
+  "selesai": 155.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "peureunah adv pernah, sudah lalu, bi-       ukuran   jarak   = pareusah",
+   "confidence": "low"
+  }
+ ]
+}

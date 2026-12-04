@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B174-0164",
+ "berkas": "l/lampuseng.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "lampuseng",
+ "headword_verified": "lampuseng",
+ "search_form": "lampuseng",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 518, baris 36; kutipan mentah: lampuseng n sj lintah kech yg masuk J1 PDF layout verification (layout_exact_or_normalized); source page 518.",
+ "jawi": "لامڤوسيڠ",
+ "halaman": {
+  "mulai": 518.0,
+  "selesai": 518.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lampuseng n sj lintah kech yg masuk",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

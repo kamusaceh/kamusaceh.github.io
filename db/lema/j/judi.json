@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B172-0017",
+ "berkas": "j/judi.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "judi",
+ "headword_verified": "judi",
+ "search_form": "judi",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 374, baris 29; kutipan mentah: judi zz judi, setiap permainan yg me-       mah. pew - , membiarkan ber- J1 PDF layout verification (layout_exact_or_normalized); source page 374.",
+ "jawi": "جودي",
+ "halaman": {
+  "mulai": 374.0,
+  "selesai": 374.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "judi zz judi, setiap permainan yg me-       mah. pew - , membiarkan ber-",
+   "confidence": "low"
+  }
+ ]
+}

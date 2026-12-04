@@ -1,0 +1,34 @@
+{
+ "id": "J1-E-A-0379",
+ "berkas": "a/ateueng.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "ateueng",
+ "headword_verified": "ateueng",
+ "search_form": "ateueng",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 63.",
+ "jawi": "اتيويڠ",
+ "halaman": {
+  "mulai": "63",
+  "selesai": "63"
+ },
+ "makna": [
+  {
+   "definition_raw": "tanggul, pematang, bendungan jalan, batas petak sawah: — geuritan apui, jalan kereta api; — ret, tanggul jalan; meu —, bertanggul, berpematang, umong atra, meu —, hmpoih mupageue, nanggroe meucar'ak, sawah berpematang, kebon berpagar, negeri bersyarak, (pb) mengerjakan sesuatu hendaklah menurut kebiasaan, hukum, dan adat; peu —, membuat tanggul",
+   "confidence": "medium",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0140",
+     "example_raw": "— geuritan apui, jalan kereta api",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "true"
+    }
+   ]
+  }
+ ]
+}

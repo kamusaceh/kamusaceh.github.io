@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B98-0162",
+ "berkas": "b/binasah.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "binasah",
+ "headword_verified": "binasah",
+ "search_form": "binasah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: binasah —• meunasah J1 PDF layout verification (layout_exact_or_normalized); source page 108.",
+ "jawi": "بيناساه",
+ "halaman": {
+  "mulai": 108.0,
+  "selesai": 108.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "confidence": "low"
+  }
+ ]
+}

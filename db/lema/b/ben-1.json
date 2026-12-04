@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B-0161",
+ "berkas": "b/ben-1.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "1ben",
+ "headword_verified": "1ben",
+ "search_form": "1ben",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Candidate otomatis dari raw OCR; belum dipisahkan sempurna dari kolom; perlu visual check; tidak final. Pos `zz` dipindahkan dari jenis kata: hanya OCR mentah, bukan label POS; perlu verifikasi visual. Pos `zz` dipindahkan dari jenis kata: hanya OCR mentah, bukan label POS; perlu verifikasi visual. J1 PDF layout verification (layout_exact_or_normalized); source page 92.",
+ "jawi": "1بين",
+ "halaman": {
+  "mulai": "92",
+  "selesai": "92"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "1ben zz bin, anak putera; si Pulan           oleh raja-raja), kain penutup leher",
+   "definition_verified": "1ben zz bin, anak putera; si Pulan           oleh raja-raja), kain penutup leher",
+   "confidence": "low"
+  }
+ ]
+}

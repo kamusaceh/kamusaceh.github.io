@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B174-0172",
+ "berkas": "l/landa.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "landa",
+ "headword_verified": "landa",
+ "search_form": "landa",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 520, baris 20; kutipan mentah: landa v melanda, melanggar, menye-           nya utk obat); bulee-, bulu lan- J1 PDF layout verification (layout_exact_or_normalized); source page 520.",
+ "jawi": "لاندا",
+ "halaman": {
+  "mulai": 520.0,
+  "selesai": 520.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "landa v melanda, melanggar, menye-           nya utk obat); bulee-, bulu lan-",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

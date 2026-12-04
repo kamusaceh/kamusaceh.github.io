@@ -1,0 +1,35 @@
+{
+ "id": "J1-E-A-0120",
+ "berkas": "a/akeurab.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "akeurab",
+ "headword_verified": "akeurab",
+ "search_form": "akeurab",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "boundary_uncertain J1 PDF layout verification (layout_exact_or_normalized); source page 36.",
+ "jawi": "اکيوراب",
+ "halaman": {
+  "mulai": "36",
+  "selesai": "36"
+ },
+ "makna": [
+  {
+   "definition_raw": "akrab, dekat, bersahabat",
+   "confidence": "medium",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0055",
+     "example_raw": "wali nyang -, wali terdekat; sahbat nyang -, sahabat yang akrab; meu -, bergaul rapat dengan orang itu; peu -, mengakrabkan",
+     "translation_raw": "janganlah Anda mendekatkan anak saya dengan orang itu; mendekatkan diri dengan",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "true"
+    }
+   ]
+  }
+ ]
+}

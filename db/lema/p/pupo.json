@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B196-0041",
+ "berkas": "p/pupo.json",
+ "volume_id": "J2",
+ "section_id": "B196",
+ "headword_original": "pupo",
+ "headword_verified": "pupo",
+ "search_form": "pupo",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 200, baris 5; unit 191-200; kutipan mentah: pupo n pupur, param, urap wangi-     pupr'ot n sj cacing yg hidup di ta- Visual check PDF halaman 200: lema \"pupo\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤوڤو",
+ "halaman": {
+  "mulai": 200.0,
+  "selesai": 200.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pupo n pupur, param, urap wangi-     pupr'ot n sj cacing yg hidup di ta-",
+   "confidence": "low"
+  }
+ ]
+}

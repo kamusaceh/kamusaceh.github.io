@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B199-0013",
+ "berkas": "r/ranteng.json",
+ "volume_id": "J2",
+ "section_id": "B199",
+ "headword_original": "ranteng",
+ "headword_verified": "ranteng",
+ "search_form": "ranteng",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 225, baris 21; unit 221-230; kutipan mentah: ranteng n ranting, cabang-cabang ka-          ueng peh - bak meunasah. Tiap- Visual check PDF halaman 225: lema \"ranteng\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "رانتيڠ",
+ "halaman": {
+  "mulai": 225.0,
+  "selesai": 225.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ranteng n ranting, cabang-cabang ka-          ueng peh - bak meunasah. Tiap-",
+   "confidence": "low"
+  }
+ ]
+}

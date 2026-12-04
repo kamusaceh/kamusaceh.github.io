@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B222-0011",
+ "berkas": "t/tulah-tulaih.json",
+ "volume_id": "J2",
+ "section_id": "B222",
+ "headword_original": "tulah, tulaih",
+ "headword_verified": "tulah, tulaih",
+ "search_form": "tulah, tulaih",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 453, baris 33; unit 451-460; kutipan mentah: tulah, tulaih n tulah, kemalangan,           mong ploh nibak sireutoih, padum Visual check PDF halaman 453: lema \"tulah, tulaih\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تولاه, تولايه",
+ "halaman": {
+  "mulai": 453.0,
+  "selesai": 453.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tulah, tulaih n tulah, kemalangan,           mong ploh nibak sireutoih, padum",
+   "confidence": "low"
+  }
+ ]
+}

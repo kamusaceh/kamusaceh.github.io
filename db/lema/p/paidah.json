@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B187-0017",
+ "berkas": "p/paidah.json",
+ "volume_id": "J2",
+ "section_id": "B187",
+ "headword_original": "paidah",
+ "headword_verified": "paidah",
+ "search_form": "paidah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 105, baris 35; unit 101-110; kutipan mentah: paidah n paedah, kegunaan, keun-         pajoh v makan, makan nasi, menik- Visual check PDF halaman 105: lema \"paidah\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤايداه",
+ "halaman": {
+  "mulai": 105.0,
+  "selesai": 105.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "paidah n paedah, kegunaan, keun-         pajoh v makan, makan nasi, menik-",
+   "confidence": "low"
+  }
+ ]
+}

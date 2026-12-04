@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B206-0057",
+ "berkas": "s/seedaga.json",
+ "volume_id": "J2",
+ "section_id": "B206",
+ "headword_original": "seedaga",
+ "headword_verified": "seedaga",
+ "search_form": "seedaga",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 298, baris 27; unit 291-300; kutipan mentah: seedaga —> cèedaga Visual check PDF halaman 298: lema \"seedaga\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سييداگا",
+ "halaman": {
+  "mulai": 298.0,
+  "selesai": 298.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "seedaga —> cèedaga",
+   "confidence": "low"
+  }
+ ]
+}

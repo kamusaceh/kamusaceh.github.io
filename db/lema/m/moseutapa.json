@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B182-0048",
+ "berkas": "m/moseutapa.json",
+ "volume_id": "J2",
+ "section_id": "B182",
+ "headword_original": "moseutapa",
+ "headword_verified": "moseutapa",
+ "search_form": "moseutapa",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 58, baris 26; unit 51-60; kutipan mentah: moseutapa n mustafa, pilihan, (di-         mu -> meu Visual check PDF halaman 58: lema \"moseutapa\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "موسيوتاڤا",
+ "halaman": {
+  "mulai": 58.0,
+  "selesai": 58.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "moseutapa n mustafa, pilihan, (di-         mu -> meu",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B211-0016",
+ "berkas": "s/srigala.json",
+ "volume_id": "J2",
+ "section_id": "B211",
+ "headword_original": "srigala",
+ "headword_verified": "srigala",
+ "search_form": "srigala",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 343, baris 20; unit 341-350; kutipan mentah: srigala n serigala, anjing liar    sri. Visual check PDF halaman 343: lema \"srigala\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سريگالا",
+ "halaman": {
+  "mulai": 343.0,
+  "selesai": 343.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "srigala n serigala, anjing liar    sri.",
+   "confidence": "low"
+  }
+ ]
+}

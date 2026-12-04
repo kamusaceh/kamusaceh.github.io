@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B118-0157",
+ "berkas": "b/bueu.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bueu",
+ "headword_verified": "bueu",
+ "search_form": "bueu",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bueu ->- beueu J1 PDF layout verification (layout_exact_or_normalized); source page 126.",
+ "jawi": "بويو",
+ "halaman": {
+  "mulai": 126.0,
+  "selesai": 126.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-A-0048",
+ "berkas": "a/adat-3.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "4adat",
+ "headword_verified": "4adat",
+ "search_form": "adat",
+ "homonym_no": "4",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 29.",
+ "jawi": "4ادات",
+ "halaman": {
+  "mulai": "29",
+  "selesai": "29"
+ },
+ "makna": [
+  {
+   "definition_raw": "tata cara penghormatan, kesopanan, sopan santun, adat sopan santun: bri H melakukan sesuatu menurut tata cara sopan santun; hana -, tidak beradat, tidak mengenal sopan santun",
+   "confidence": "medium"
+  }
+ ]
+}

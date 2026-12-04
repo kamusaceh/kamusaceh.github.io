@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B203-0016",
+ "berkas": "r/rugoe.json",
+ "volume_id": "J2",
+ "section_id": "B203",
+ "headword_original": "rugoe",
+ "headword_verified": "rugoe",
+ "search_form": "rugoe",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 265, baris 9; unit 261-270; kutipan mentah: rugoe a rugi, kerugian, ki tidak ruhe v berkata-kata tt hal yg tidak Visual check PDF halaman 265: lema \"rugoe\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "روگوي",
+ "halaman": {
+  "mulai": 265.0,
+  "selesai": 265.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "rugoe a rugi, kerugian, ki tidak ruhe v berkata-kata tt hal yg tidak",
+   "confidence": "low"
+  }
+ ]
+}

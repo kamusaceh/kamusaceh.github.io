@@ -1,0 +1,27 @@
+{
+ "id": "J2-E-B178-0022",
+ "berkas": "m/makbud.json",
+ "volume_id": "J2",
+ "section_id": "B178",
+ "headword_original": "makbud",
+ "headword_verified": "makbud",
+ "search_form": "makbud",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 13, baris 28; batch evaluasi 10 halaman; kutipan mentah: makbud v makbud, disembah, di- Visual check PDF halaman 13: lema \"makbud\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ماکبود",
+ "halaman": {
+  "mulai": 13.0,
+  "selesai": 13.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "makbud v makbud, disembah, di-",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B213-0013",
+ "berkas": "i/itago.json",
+ "volume_id": "J2",
+ "section_id": "B213",
+ "headword_original": "Itago",
+ "headword_verified": "Itago",
+ "search_form": "itago",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 363, baris 22; unit 361-370; kutipan mentah: Itago v memukul dr atas ke bawah         jalan tercengang-cengang laksana Visual check PDF halaman 363: lema \"Itago\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "يتاگو",
+ "halaman": {
+  "mulai": 363.0,
+  "selesai": 363.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "Itago v memukul dr atas ke bawah         jalan tercengang-cengang laksana",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B209-0077",
+ "berkas": "s/simeugalang.json",
+ "volume_id": "J2",
+ "section_id": "B209",
+ "headword_original": "simeugalang",
+ "headword_verified": "simeugalang",
+ "search_form": "simeugalang",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 329, baris 36; unit 321-330; kutipan mentah: simeugalang n orang laki-laki (pada         pujian pun selesai dan selawat Visual check PDF halaman 329: lema \"simeugalang\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيميوگالاڠ",
+ "halaman": {
+  "mulai": 329.0,
+  "selesai": 329.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "simeugalang n orang laki-laki (pada         pujian pun selesai dan selawat",
+   "confidence": "low"
+  }
+ ]
+}

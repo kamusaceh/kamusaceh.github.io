@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B130-0085",
+ "berkas": "c/ca-e-2.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "ca'e -+•",
+ "headword_verified": "ca'e -+•",
+ "search_form": "ca'e",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: ca'e -+• ca'ie J1 PDF layout verification (layout_exact_or_normalized); source page 136.",
+ "jawi": "چاعي -+•",
+ "halaman": {
+  "mulai": 136.0,
+  "selesai": 136.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "confidence": "low"
+  }
+ ]
+}

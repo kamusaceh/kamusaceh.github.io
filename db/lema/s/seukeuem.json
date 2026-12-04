@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B207-0018",
+ "berkas": "s/seukeuem.json",
+ "volume_id": "J2",
+ "section_id": "B207",
+ "headword_original": "seukeuem",
+ "headword_verified": "seukeuem",
+ "search_form": "seukeuem",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 303, baris 4; unit 301-310; kutipan mentah: seukeuem n sekam: meu - , bersekam; Visual check PDF halaman 303: lema \"seukeuem\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيوکيويم",
+ "halaman": {
+  "mulai": 303.0,
+  "selesai": 303.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "seukeuem n sekam: meu - , bersekam;",
+   "confidence": "low"
+  }
+ ]
+}

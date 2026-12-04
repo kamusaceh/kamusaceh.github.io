@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B198-0022",
+ "berkas": "r/rambang.json",
+ "volume_id": "J2",
+ "section_id": "B198",
+ "headword_original": "rambang",
+ "headword_verified": "rambang",
+ "search_form": "rambang",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 215, baris 20; unit 211-220; kutipan mentah: rambang v menuju ke suatu arah, Visual check PDF halaman 215: lema \"rambang\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "رامباڠ",
+ "halaman": {
+  "mulai": 215.0,
+  "selesai": 215.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "rambang v menuju ke suatu arah,",
+   "confidence": "low"
+  }
+ ]
+}

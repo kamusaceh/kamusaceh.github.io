@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B214-0014",
+ "berkas": "t/tamon.json",
+ "volume_id": "J2",
+ "section_id": "B214",
+ "headword_original": "tamon",
+ "headword_verified": "tamon",
+ "search_form": "tamon",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 375, baris 22; unit 371-380; kutipan mentah: tamon n timbunan, tumpukan, kum- Visual check PDF halaman 375: lema \"tamon\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تامون",
+ "halaman": {
+  "mulai": 375.0,
+  "selesai": 375.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tamon n timbunan, tumpukan, kum-",
+   "confidence": "low"
+  }
+ ]
+}

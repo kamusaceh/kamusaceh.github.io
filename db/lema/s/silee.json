@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B209-0068",
+ "berkas": "s/silee.json",
+ "volume_id": "J2",
+ "section_id": "B209",
+ "headword_original": "silèe",
+ "headword_verified": "silèe",
+ "search_form": "silèe",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 328, baris 2; unit 321-330; kutipan mentah: silèe, v peu — memperlindungi:              menahannya, ikatkan pada seba- Visual check PDF halaman 328: lema \"silèe\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيليي",
+ "halaman": {
+  "mulai": 328.0,
+  "selesai": 328.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "silèe, v peu — memperlindungi:              menahannya, ikatkan pada seba-",
+   "confidence": "low"
+  }
+ ]
+}

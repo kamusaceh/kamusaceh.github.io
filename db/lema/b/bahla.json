@@ -1,0 +1,34 @@
+{
+ "id": "J1-E-B-0048",
+ "berkas": "b/bahla.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bahla",
+ "headword_verified": "bahla",
+ "search_form": "bahla",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Printed redirect-only headword bahla → bala; target retained unresolved pending matching. Staging. J1 PDF layout verification (layout_exact_or_normalized); source page 72.",
+ "jawi": "باهلا",
+ "halaman": {
+  "mulai": "72",
+  "selesai": "72"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "→ bala",
+   "confidence": "high"
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P072-006",
+   "target_text": "bala",
+   "relation": "redirect",
+   "resolution_status": "unresolved_target",
+   "notes": "Arrow/see-also reference preserved from the scan; target not yet matched to a verified entry."
+  }
+ ]
+}

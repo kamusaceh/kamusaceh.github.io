@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B173-0178",
+ "berkas": "k/kong.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "kong",
+ "headword_verified": "kong",
+ "search_form": "kong",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 469, baris 30; kutipan mentah: kong a kuat, kokoh: taikat bak -,          perkumpulan dagang; gobnyan - J1 PDF layout verification (layout_exact_or_normalized); source page 469.",
+ "jawi": "کوڠ",
+ "halaman": {
+  "mulai": 469.0,
+  "selesai": 469.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kong a kuat, kokoh: taikat bak -,          perkumpulan dagang; gobnyan -",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

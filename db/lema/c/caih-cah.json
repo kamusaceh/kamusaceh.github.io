@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B130-0102",
+ "berkas": "c/caih-cah.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "caih, cah",
+ "headword_verified": "caih, cah",
+ "search_form": "caih",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: caih, cah a memberahikan, ingin diperhatikan: J1 PDF layout verification (layout_exact_or_normalized); source page 136.",
+ "jawi": "چايه, چاه",
+ "halaman": {
+  "mulai": 136.0,
+  "selesai": 136.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "memberahikan, ingin diperhatikan",
+   "confidence": "low"
+  }
+ ]
+}

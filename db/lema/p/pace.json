@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B186-0030",
+ "berkas": "p/pace.json",
+ "volume_id": "J2",
+ "section_id": "B186",
+ "headword_original": "pace",
+ "headword_verified": "pace",
+ "search_form": "pace",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 99, baris 31; unit 91-100; kutipan mentah: pace n serbuk rempah-rempah yg            dengan memasukkan air lada Visual check PDF halaman 99: lema \"pace\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤاچي",
+ "halaman": {
+  "mulai": 99.0,
+  "selesai": 99.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pace n serbuk rempah-rempah yg            dengan memasukkan air lada",
+   "confidence": "low"
+  }
+ ]
+}

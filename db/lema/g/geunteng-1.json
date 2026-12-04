@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B169-0131",
+ "berkas": "g/geunteng-1.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "geunteng",
+ "headword_verified": "geunteng",
+ "search_form": "geunteng",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 254, baris 35; kutipan mentah: geunteng a genting, ramping: euncien            sikentut; mew-, mengeluarkan J1 PDF layout verification (layout_exact_or_normalized); source page 254.",
+ "jawi": "گيونتيڠ",
+ "halaman": {
+  "mulai": 254.0,
+  "selesai": 254.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "geunteng a genting, ramping: euncien            sikentut; mew-, mengeluarkan",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

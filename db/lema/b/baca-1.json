@@ -1,0 +1,62 @@
+{
+ "id": "J1-E-B-0008",
+ "berkas": "b/baca-1.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "1baca",
+ "headword_verified": "1baca",
+ "search_form": "baca",
+ "homonym_no": "1",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Entry is complete on PDF 69. The final printed form “leup’eung” follows the arrow reference to bagaib; its relation is preserved without interpretation. J1 PDF layout verification (manual_layout_review); source page 69.",
+ "jawi": "1باچا",
+ "halaman": {
+  "mulai": "69",
+  "selesai": "69"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "besar, cepat, lekas, lancar;",
+   "confidence": "medium",
+   "contoh": [
+    {
+     "example_id": "J1-EX-B-0021",
+     "example_raw": "bak — bacuttajak",
+     "translation_raw": "berjalanlah cepat sedikit",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0022",
+     "example_raw": "jijak jimu — —",
+     "translation_raw": "mereka berjalan bergegas-gegas.",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0023",
+     "example_raw": "pu —",
+     "translation_raw": "mempercepat",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "true"
+    }
+   ]
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P069-001",
+   "target_text": "bagaib",
+   "relation": "see_also",
+   "resolution_status": "unresolved_target",
+   "notes": "Source arrow/list preserved from the visually checked scan; target has not yet been matched to a verified entry."
+  }
+ ]
+}

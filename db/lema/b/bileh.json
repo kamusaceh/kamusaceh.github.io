@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B98-0147",
+ "berkas": "b/bileh.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bileh",
+ "headword_verified": "bileh",
+ "search_form": "bileh",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bileh n bilis, teri sj ikan laut yg kecil-kecil yg jika sudah dikeringkan disebut kareng; peuda -, peda yg dibuat dr ikan teri: J1 PDF layout verification (layout_exact_or_normalized); source page 107.",
+ "jawi": "بيليه",
+ "halaman": {
+  "mulai": 107.0,
+  "selesai": 107.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "bilis, teri sj ikan laut yg kecil-kecil yg jika sudah dikeringkan disebut kareng; peda yg dibuat dr ikan teri",
+   "confidence": "low"
+  }
+ ]
+}

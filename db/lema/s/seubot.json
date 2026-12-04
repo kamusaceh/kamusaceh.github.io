@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B206-0072",
+ "berkas": "s/seubot.json",
+ "volume_id": "J2",
+ "section_id": "B206",
+ "headword_original": "seubôt",
+ "headword_verified": "seubôt",
+ "search_form": "seubôt",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 300, baris 13; unit 291-300; kutipan mentah: seubôt v seubet; meuseubet teringat           mengganggu orang gila itu! peu -, Visual check PDF halaman 300: lema \"seubôt\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيوبوت",
+ "halaman": {
+  "mulai": 300.0,
+  "selesai": 300.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "seubôt v seubet; meuseubet teringat           mengganggu orang gila itu! peu -,",
+   "confidence": "low"
+  }
+ ]
+}

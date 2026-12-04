@@ -1,0 +1,27 @@
+{
+ "id": "J2-E-B178-0058",
+ "berkas": "m/manaih.json",
+ "volume_id": "J2",
+ "section_id": "B178",
+ "headword_original": "manaih",
+ "headword_verified": "manaih",
+ "search_form": "manaih",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 18, baris 30; batch evaluasi 10 halaman; kutipan mentah: manaih a nama laki-laki, kep di Abdo    inong nyan ceudaih that rupa, Se- Visual check PDF halaman 18: lema \"manaih\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "مانايه",
+ "halaman": {
+  "mulai": 18.0,
+  "selesai": 18.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "manaih a nama laki-laki, kep di Abdo    inong nyan ceudaih that rupa, Se-",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

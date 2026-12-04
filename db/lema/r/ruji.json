@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B203-0022",
+ "berkas": "r/ruji.json",
+ "volume_id": "J2",
+ "section_id": "B203",
+ "headword_original": "ruji",
+ "headword_verified": "ruji",
+ "search_form": "ruji",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 266, baris 30; unit 261-270; kutipan mentah: ruji n makanan sehari-hari: siancuk            boros dng harta, bek - narit, Visual check PDF halaman 266: lema \"ruji\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "روجي",
+ "halaman": {
+  "mulai": 266.0,
+  "selesai": 266.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ruji n makanan sehari-hari: siancuk            boros dng harta, bek - narit,",
+   "confidence": "low"
+  }
+ ]
+}

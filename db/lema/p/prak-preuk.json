@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B195-0008",
+ "berkas": "p/prak-preuk.json",
+ "volume_id": "J2",
+ "section_id": "B195",
+ "headword_original": "prak-preuk",
+ "headword_verified": "prak-preuk",
+ "search_form": "prak-preuk",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 182, baris 37; unit 181-190; kutipan mentah: prak-preuk -> prok-preuek. Visual check PDF halaman 182: lema \"prak-preuk\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤراک-ڤريوک",
+ "halaman": {
+  "mulai": 182.0,
+  "selesai": 182.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "prak-preuk -> prok-preuek.",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B201-0018",
+ "berkas": "r/reunyeun-2.json",
+ "volume_id": "J2",
+ "section_id": "B201",
+ "headword_original": "reunyeun",
+ "headword_verified": "reunyeun",
+ "search_form": "reunyeun",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 245, baris 5; unit 241-250; kutipan mentah: reunyeun n tangga rumah: aneuk -,          kan keringat; cok -, mengeluar- Visual check PDF halaman 245: lema \"reunyeun\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ريوڽيون",
+ "halaman": {
+  "mulai": 245.0,
+  "selesai": 245.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "reunyeun n tangga rumah: aneuk -,          kan keringat; cok -, mengeluar-",
+   "confidence": "low"
+  }
+ ]
+}

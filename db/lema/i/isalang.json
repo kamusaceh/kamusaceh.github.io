@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B205-0008",
+ "berkas": "i/isalang.json",
+ "volume_id": "J2",
+ "section_id": "B205",
+ "headword_original": "Isalang",
+ "headword_verified": "Isalang",
+ "search_form": "isalang",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 282, baris 21; unit 281-290; kutipan mentah: Isalang n tali-temali tempat meng-               saleh sekali, tetapi 'ia tidak ter- Visual check PDF halaman 282: lema \"Isalang\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "يسالاڠ",
+ "halaman": {
+  "mulai": 282.0,
+  "selesai": 282.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "Isalang n tali-temali tempat meng-               saleh sekali, tetapi 'ia tidak ter-",
+   "confidence": "low"
+  }
+ ]
+}

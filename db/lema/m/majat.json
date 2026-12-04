@@ -1,0 +1,27 @@
+{
+ "id": "J2-E-B178-0015",
+ "berkas": "m/majat.json",
+ "volume_id": "J2",
+ "section_id": "B178",
+ "headword_original": "majat",
+ "headword_verified": "majat",
+ "search_form": "majat",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 12, baris 31; kutipan mentah: majat n istilah perumpamaan, sesuatu yg tidak nyata. Visual check PDF halaman 12: lema majat, kelas kata n, definisi terbaca jelas; batas entri tepat sebelum majed.",
+ "jawi": "ماجات",
+ "halaman": {
+  "mulai": 12.0,
+  "selesai": 12.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "majat n istilah perumpamaan, sesuatu        bersemangat). Mereka semua sa-",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

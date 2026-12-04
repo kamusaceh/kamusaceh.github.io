@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B175-0143",
+ "berkas": "l/leuta.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "leuta",
+ "headword_verified": "leuta",
+ "search_form": "leuta",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 556, baris 4; kutipan mentah: leuta a kotor, tidak suci, bemajis:       buleuen, I a diserang penyakit (gi- J1 PDF layout verification (layout_exact_or_normalized); source page 556.",
+ "jawi": "ليوتا",
+ "halaman": {
+  "mulai": 556.0,
+  "selesai": 556.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "leuta a kotor, tidak suci, bemajis:       buleuen, I a diserang penyakit (gi-",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

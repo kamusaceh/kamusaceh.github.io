@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B175-0126",
+ "berkas": "l/leunyuek.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "leunyuek",
+ "headword_verified": "leunyuek",
+ "search_form": "leunyuek",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 552, baris 18; kutipan mentah: leunyuek a basah kuyup: Zozz Zcew-      kah, sangat indah, terlalu indah; J1 PDF layout verification (layout_exact_or_normalized); source page 552.",
+ "jawi": "ليوڽويک",
+ "halaman": {
+  "mulai": 552.0,
+  "selesai": 552.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "leunyuek a basah kuyup: Zozz Zcew-      kah, sangat indah, terlalu indah;",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

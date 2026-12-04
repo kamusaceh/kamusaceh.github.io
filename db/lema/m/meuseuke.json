@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B181-0038",
+ "berkas": "m/meuseuke.json",
+ "volume_id": "J2",
+ "section_id": "B181",
+ "headword_original": "meuseuke",
+ "headword_verified": "meuseuke",
+ "search_form": "meuseuke",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 48, baris 11; unit 41-50; kutipan mentah: meuseuke a musykil, kesukaran, ke-          an (eumpèt, gukèe rimueng) yg di Visual check PDF halaman 48: lema \"meuseuke\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ميوسيوکي",
+ "halaman": {
+  "mulai": 48.0,
+  "selesai": 48.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "meuseuke a musykil, kesukaran, ke-          an (eumpèt, gukèe rimueng) yg di",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B183-0045",
+ "berkas": "m/mutaleb.json",
+ "volume_id": "J2",
+ "section_id": "B183",
+ "headword_original": "mutaléb",
+ "headword_verified": "mutaléb",
+ "search_form": "mutaléb",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 68, baris 31; unit 61-70; kutipan mentah: mutaléb n nama laki-laki, AbdoMu-       menurunkan       kita: cah ngon - ji- Visual check PDF halaman 68: lema \"mutaléb\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "موتاليب",
+ "halaman": {
+  "mulai": 68.0,
+  "selesai": 68.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "mutaléb n nama laki-laki, AbdoMu-       menurunkan       kita: cah ngon - ji-",
+   "confidence": "low"
+  }
+ ]
+}

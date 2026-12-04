@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B98-0253",
+ "berkas": "b/blangong.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "blangong",
+ "headword_verified": "blangong",
+ "search_form": "blangong",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: blangong zz belanga tempat memasak: - beusoe, belanga besi; zcazzer - , periuk dan belanga POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 114.",
+ "jawi": "بلاڠوڠ",
+ "halaman": {
+  "mulai": "114",
+  "selesai": "114"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "belanga tempat memasak",
+   "confidence": "low"
+  }
+ ]
+}

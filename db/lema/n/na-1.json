@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B183-0048",
+ "berkas": "n/na-1.json",
+ "volume_id": "J2",
+ "section_id": "B183",
+ "headword_original": "na",
+ "headword_verified": "na",
+ "search_form": "na",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 69, baris 2; unit 61-70; kutipan mentah: na adv ada, lahir, hadir, ya: - sidroe    waktu Teuku Uma meulabôh be- Visual check PDF halaman 69: lema \"na\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "نا",
+ "halaman": {
+  "mulai": 69.0,
+  "selesai": 69.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "na adv ada, lahir, hadir, ya: - sidroe    waktu Teuku Uma meulabôh be-",
+   "confidence": "low"
+  }
+ ]
+}

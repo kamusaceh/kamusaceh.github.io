@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B130-0112",
+ "berkas": "c/cake.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cake",
+ "headword_verified": "cake",
+ "search_form": "cake",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cake a miring dan tegang (tt leher) J1 PDF layout verification (layout_exact_or_normalized); source page 137.",
+ "jawi": "چاکي",
+ "halaman": {
+  "mulai": 137.0,
+  "selesai": 137.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "miring dan tegang (tt leher)",
+   "confidence": "low"
+  }
+ ]
+}

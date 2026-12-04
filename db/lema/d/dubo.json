@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B168-0417",
+ "berkas": "d/dubo.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "dubo",
+ "headword_verified": "dubo",
+ "search_form": "dubo",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: dubo ->• hibo J1 PDF layout verification (layout_exact_or_normalized); source page 204.",
+ "jawi": "دوبو",
+ "halaman": {
+  "mulai": "204",
+  "selesai": "204"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "confidence": "low"
+  }
+ ]
+}

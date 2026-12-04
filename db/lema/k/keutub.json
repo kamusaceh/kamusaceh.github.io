@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B173-0090",
+ "berkas": "k/keutub.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "keutub",
+ "headword_verified": "keutub",
+ "search_form": "keutub",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 443, baris 16; kutipan mentah: keutub zz bunyi letupan orang ump J1 PDF layout verification (layout_exact_or_normalized); source page 443.",
+ "jawi": "کيوتوب",
+ "halaman": {
+  "mulai": 443.0,
+  "selesai": 443.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "keutub zz bunyi letupan orang ump",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B191-0044",
+ "berkas": "p/peungeurat.json",
+ "volume_id": "J2",
+ "section_id": "B191",
+ "headword_original": "peungeurat",
+ "headword_verified": "peungeurat",
+ "search_form": "peungeurat",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 148, baris 9; unit 141-150; kutipan mentah: peungeurat -> peungarat. Visual check PDF halaman 148: lema \"peungeurat\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤيوڠيورات",
+ "halaman": {
+  "mulai": 148.0,
+  "selesai": 148.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "peungeurat -> peungarat.",
+   "confidence": "low"
+  }
+ ]
+}

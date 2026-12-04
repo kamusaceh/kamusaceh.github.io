@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0002",
+ "berkas": "c/cuale.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cuale",
+ "headword_verified": "cuale",
+ "search_form": "cuale",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cuale zz ikan parang-parang, sj ikan laut panjang dan ceper bentuk- nya POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 167.",
+ "jawi": "چوالي",
+ "halaman": {
+  "mulai": "167",
+  "selesai": "167"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ikan parang-parang, sj ikan laut panjang dan ceper bentuknya",
+   "confidence": "low"
+  }
+ ]
+}

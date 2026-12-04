@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B220-0018",
+ "berkas": "t/tirom.json",
+ "volume_id": "J2",
+ "section_id": "B220",
+ "headword_original": "tirom",
+ "headword_verified": "tirom",
+ "search_form": "tirom",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 436, baris 19; unit 431-440; kutipan mentah: tirom n tiram: meu -, bertiram,           menetes, bertitik-titik; ka - ie Visual check PDF halaman 436: lema \"tirom\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تيروم",
+ "halaman": {
+  "mulai": 436.0,
+  "selesai": 436.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tirom n tiram: meu -, bertiram,           menetes, bertitik-titik; ka - ie",
+   "confidence": "low"
+  }
+ ]
+}

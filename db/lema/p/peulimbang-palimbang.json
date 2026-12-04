@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B191-0014",
+ "berkas": "p/peulimbang-palimbang.json",
+ "volume_id": "J2",
+ "section_id": "B191",
+ "headword_original": "peulimbang, Palimbang",
+ "headword_verified": "peulimbang, Palimbang",
+ "search_form": "peulimbang, palimbang",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 144, baris 26; unit 141-150; kutipan mentah: peulimbang, Palimbang n kota Palem- Visual check PDF halaman 144: lema \"peulimbang, Palimbang\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤيوليمباڠ, ڤاليمباڠ",
+ "halaman": {
+  "mulai": 144.0,
+  "selesai": 144.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "peulimbang, Palimbang n kota Palem-",
+   "confidence": "low"
+  }
+ ]
+}

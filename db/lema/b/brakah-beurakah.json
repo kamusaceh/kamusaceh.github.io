@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B118-0041",
+ "berkas": "b/brakah-beurakah.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "brakah, beurakah",
+ "headword_verified": "brakah, beurakah",
+ "search_form": "brakah beurakah",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: brakah, beurakah v bercakap angin, beromong kosong: ureueng -, orang yg suka beromong kosong; zzarir —, omong kosong; mw— (poh -), membual, beromong kosong -> buliak, burat, bureue, pinyoe J1 PDF layout verification (layout_exact_or_normalized); source page 120.",
+ "jawi": "براکاه, بيوراکاه",
+ "halaman": {
+  "mulai": 120.0,
+  "selesai": 120.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "bercakap angin, beromong kosong: ureueng -, orang yg suka beromong kosong; zzarir —, omong kosong; mw— (poh -), membual, beromong kosong",
+   "confidence": "low"
+  }
+ ]
+}

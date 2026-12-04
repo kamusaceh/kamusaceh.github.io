@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B174-0042",
+ "berkas": "k/kubo-meukubo.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "kubo, meukubo",
+ "headword_verified": "kubo, meukubo",
+ "search_form": "kubo, meukubo",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 482, baris 7; kutipan mentah: kubo, meukubo a berkemmun, ber-           bau: ureueng meu - - that di J1 PDF layout verification (layout_exact_or_normalized); source page 482.",
+ "jawi": "کوبو, ميوکوبو",
+ "halaman": {
+  "mulai": 482.0,
+  "selesai": 482.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kubo, meukubo a berkemmun, ber-           bau: ureueng meu - - that di",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

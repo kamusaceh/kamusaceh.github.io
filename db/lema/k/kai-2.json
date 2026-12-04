@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B207-0035",
+ "berkas": "k/kai-2.json",
+ "volume_id": "J2",
+ "section_id": "B207",
+ "headword_original": "kai",
+ "headword_verified": "kai",
+ "search_form": "kai",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 304, baris 36; unit 301-310; kutipan mentah: kai —> seuleungui Visual check PDF halaman 304: lema \"kai\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "کاي",
+ "halaman": {
+  "mulai": 304.0,
+  "selesai": 304.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kai —> seuleungui",
+   "confidence": "low"
+  }
+ ]
+}

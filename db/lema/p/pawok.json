@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B190-0006",
+ "berkas": "p/pawok.json",
+ "volume_id": "J2",
+ "section_id": "B190",
+ "headword_original": "pawok",
+ "headword_verified": "pawok",
+ "search_form": "pawok",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 132, baris 10; unit 131-140; kutipan mentah: pawok n sekitar, daerah, wilayah,              get tho lom, Perahu saya bingkai- Visual check PDF halaman 132: lema \"pawok\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤاووک",
+ "halaman": {
+  "mulai": 132.0,
+  "selesai": 132.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pawok n sekitar, daerah, wilayah,              get tho lom, Perahu saya bingkai-",
+   "confidence": "low"
+  }
+ ]
+}

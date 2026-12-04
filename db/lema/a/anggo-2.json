@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-A-0248",
+ "berkas": "a/anggo-2.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "anggo",
+ "headword_verified": "anggo",
+ "search_form": "anggo",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 52.",
+ "jawi": "اڠگو",
+ "halaman": {
+  "mulai": "52",
+  "selesai": "52"
+ },
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P052-001",
+   "target_text": "hanggo",
+   "relation": "redirect",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 52; target belum dicocokkan."
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B217-0024",
+ "berkas": "t/teulungkeue.json",
+ "volume_id": "J2",
+ "section_id": "B217",
+ "headword_original": "teulungkeue",
+ "headword_verified": "teulungkeue",
+ "search_form": "teulungkeue",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 407, baris 27; unit 401-410; kutipan mentah: teulungkeue ->             teunungkeue        keindahan      alam;  beristirahat di Visual check PDF halaman 407: lema \"teulungkeue\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تيولوڠکيوي",
+ "halaman": {
+  "mulai": 407.0,
+  "selesai": 407.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "teulungkeue ->             teunungkeue        keindahan      alam;  beristirahat di",
+   "confidence": "low"
+  }
+ ]
+}

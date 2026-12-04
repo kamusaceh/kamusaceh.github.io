@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B169-0157",
+ "berkas": "g/geutah.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "geutah",
+ "headword_verified": "geutah",
+ "search_form": "geutah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 260, baris 10; kutipan mentah: geutah zz getah: — hakm getah po-        nita) jangan terbuka, apakah sya- J1 PDF layout verification (layout_exact_or_normalized); source page 260.",
+ "jawi": "گيوتاه",
+ "halaman": {
+  "mulai": 260.0,
+  "selesai": 260.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "geutah zz getah: — hakm getah po-        nita) jangan terbuka, apakah sya-",
+   "confidence": "low"
+  }
+ ]
+}

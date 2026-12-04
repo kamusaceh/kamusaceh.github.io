@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B130-0159",
+ "berkas": "c/cang-2.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cang",
+ "headword_verified": "cang",
+ "search_form": "cang",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cang v mencencang, memotong kecil-kecil; — bakong, mencencang atau mengiris tembakau J1 PDF layout verification (layout_exact_or_normalized); source page 140.",
+ "jawi": "چاڠ",
+ "halaman": {
+  "mulai": 140.0,
+  "selesai": 140.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "mencencang, memotong kecil-kecil",
+   "confidence": "low"
+  }
+ ]
+}

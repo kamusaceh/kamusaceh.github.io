@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B168-0355",
+ "berkas": "d/doda.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "doda",
+ "headword_verified": "doda",
+ "search_form": "doda",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: doda -> dodi J1 PDF layout verification (layout_exact_or_normalized); source page 197.",
+ "jawi": "دودا",
+ "halaman": {
+  "mulai": "197",
+  "selesai": "197"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B173-0137",
+ "berkas": "k/kinayat.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "kinayat",
+ "headword_verified": "kinayat",
+ "search_form": "kinayat",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 454, baris 35; kutipan mentah: kinayat ->yat J1 PDF layout verification (layout_exact_or_normalized); source page 454.",
+ "jawi": "کينايات",
+ "halaman": {
+  "mulai": 454.0,
+  "selesai": 454.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kinayat ->yat",
+   "confidence": "low"
+  }
+ ]
+}

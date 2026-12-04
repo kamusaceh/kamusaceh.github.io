@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B118-0185",
+ "berkas": "b/bulan.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bulan",
+ "headword_verified": "bulan",
+ "search_form": "bulan",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bulan n ikan -, ikan bulan, sj ikan\n   ah payau yg terdapat juga dl\n   sungai J1 PDF layout verification (layout_exact_or_normalized); source page 128.",
+ "jawi": "بولان",
+ "halaman": {
+  "mulai": 128.0,
+  "selesai": 128.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "ikan -, ikan bulan, sj ikan ah payau yg terdapat juga dl sungai",
+   "confidence": "low"
+  }
+ ]
+}

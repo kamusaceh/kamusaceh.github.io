@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B203-0035",
+ "berkas": "r/rumpong.json",
+ "volume_id": "J2",
+ "section_id": "B203",
+ "headword_original": "rumpong",
+ "headword_verified": "rumpong",
+ "search_form": "rumpong",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 269, baris 33; unit 261-270; kutipan mentah: rumpong a rampung atau rompong,            rundo -^ runda Visual check PDF halaman 269: lema \"rumpong\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "رومڤوڠ",
+ "halaman": {
+  "mulai": 269.0,
+  "selesai": 269.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "rumpong a rampung atau rompong,            rundo -^ runda",
+   "confidence": "low"
+  }
+ ]
+}

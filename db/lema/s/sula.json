@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B212-0005",
+ "berkas": "s/sula.json",
+ "volume_id": "J2",
+ "section_id": "B212",
+ "headword_original": "sula",
+ "headword_verified": "sula",
+ "search_form": "sula",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 351, baris 23; unit 351-360; kutipan mentah: sula v sula, pancang yg diruncingkan         memperdustakan ucapan saya.scw- Visual check PDF halaman 351: lema \"sula\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سولا",
+ "halaman": {
+  "mulai": 351.0,
+  "selesai": 351.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sula v sula, pancang yg diruncingkan         memperdustakan ucapan saya.scw-",
+   "confidence": "low"
+  }
+ ]
+}

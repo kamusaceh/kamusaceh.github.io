@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B191-0051",
+ "berkas": "p/peungila.json",
+ "volume_id": "J2",
+ "section_id": "B191",
+ "headword_original": "peungila",
+ "headword_verified": "peungila",
+ "search_form": "peungila",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 148, baris 32; unit 141-150; kutipan mentah: peungila n penghela, alat utk meng-     peungklèh -^ meungklèh. Visual check PDF halaman 148: lema \"peungila\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤيوڠيلا",
+ "halaman": {
+  "mulai": 148.0,
+  "selesai": 148.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "peungila n penghela, alat utk meng-     peungklèh -^ meungklèh.",
+   "confidence": "low"
+  }
+ ]
+}

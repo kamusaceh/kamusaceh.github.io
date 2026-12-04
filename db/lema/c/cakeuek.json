@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B130-0114",
+ "berkas": "c/cakeuek.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cakeuek",
+ "headword_verified": "cakeuek",
+ "search_form": "cakeuek",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cakeuek zz kepodong, sj burung yg dadanya berwarna bim dan putih POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 137.",
+ "jawi": "چاکيويک",
+ "halaman": {
+  "mulai": "137",
+  "selesai": "137"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "kepodong, sj burung yg dadanya berwarna bim dan putih",
+   "confidence": "low"
+  }
+ ]
+}

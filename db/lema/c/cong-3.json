@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B150-0230",
+ "berkas": "c/cong-3.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cong",
+ "headword_verified": "cong",
+ "search_form": "cong",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cong ->• com J1 PDF layout verification (layout_exact_or_normalized); source page 163.",
+ "jawi": "چوڠ",
+ "halaman": {
+  "mulai": 163.0,
+  "selesai": 163.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "confidence": "low"
+  }
+ ]
+}

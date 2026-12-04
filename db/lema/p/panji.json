@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B188-0029",
+ "berkas": "p/panji.json",
+ "volume_id": "J2",
+ "section_id": "B188",
+ "headword_original": "panji",
+ "headword_verified": "panji",
+ "search_form": "panji",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 118, baris 25; unit 111-120; kutipan mentah: panji n panji, bendera, tunggul (di         takan maksud secara tidak terus Visual check PDF halaman 118: lema \"panji\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤانجي",
+ "halaman": {
+  "mulai": 118.0,
+  "selesai": 118.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "panji n panji, bendera, tunggul (di         takan maksud secara tidak terus",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-A-0079",
+ "berkas": "a/agie-agie-boh.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "agie, agie boh",
+ "headword_verified": "agie, agie boh",
+ "search_form": "agie",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 33.",
+ "jawi": "اگيي, اگيي بوه",
+ "halaman": {
+  "mulai": "33",
+  "selesai": "33"
+ },
+ "makna": [
+  {
+   "definition_raw": "pinggir kepala kemaluan laki-laki",
+   "confidence": "medium"
+  }
+ ]
+}

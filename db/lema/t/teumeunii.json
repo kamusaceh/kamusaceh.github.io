@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B217-0031",
+ "berkas": "t/teumeunii.json",
+ "volume_id": "J2",
+ "section_id": "B217",
+ "headword_original": "teumeunii",
+ "headword_verified": "teumeunii",
+ "search_form": "teumeunii",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 409, baris 5; unit 401-410; kutipan mentah: teumeunii, n sj pohon besar, berdaun       ini berhubungan dng itu, atau Visual check PDF halaman 409: lema \"teumeunii\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تيوميونيي",
+ "halaman": {
+  "mulai": 409.0,
+  "selesai": 409.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "teumeunii, n sj pohon besar, berdaun       ini berhubungan dng itu, atau",
+   "confidence": "low"
+  }
+ ]
+}

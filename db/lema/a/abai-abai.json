@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-A-0005",
+ "berkas": "a/abai-abai.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "abai-abai",
+ "headword_verified": "abai-abai",
+ "search_form": "abai-abai",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "jawi": "اباي-اباي",
+ "halaman": {
+  "mulai": "24",
+  "selesai": "24"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "berperai-perai",
+   "definition_verified": "berperai-perai",
+   "confidence": "high"
+  }
+ ]
+}

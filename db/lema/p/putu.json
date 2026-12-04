@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B197-0014",
+ "berkas": "p/putu.json",
+ "volume_id": "J2",
+ "section_id": "B197",
+ "headword_original": "putu",
+ "headword_verified": "putu",
+ "search_form": "putu",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 205, baris 22; unit 201-210; kutipan mentah: putu n jari manis, ejekan kpd se- Visual check PDF halaman 205: lema \"putu\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤوتو",
+ "halaman": {
+  "mulai": 205.0,
+  "selesai": 205.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "putu n jari manis, ejekan kpd se-",
+   "confidence": "low"
+  }
+ ]
+}

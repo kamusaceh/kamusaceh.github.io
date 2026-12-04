@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B228-0017",
+ "berkas": "y/yahudi.json",
+ "volume_id": "J2",
+ "section_id": "B228",
+ "headword_original": "yahudi",
+ "headword_verified": "yahudi",
+ "search_form": "yahudi",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 515, baris 9; unit 511-520; kutipan mentah: yahudi n Yahudi: ureueng -, orang          sudnya - hukom; meu -, ber- Visual check PDF halaman 515: lema \"yahudi\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ياهودي",
+ "halaman": {
+  "mulai": 515.0,
+  "selesai": 515.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "yahudi n Yahudi: ureueng -, orang          sudnya - hukom; meu -, ber-",
+   "confidence": "low"
+  }
+ ]
+}

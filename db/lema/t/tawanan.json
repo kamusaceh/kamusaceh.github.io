@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B216-0008",
+ "berkas": "t/tawanan.json",
+ "volume_id": "J2",
+ "section_id": "B216",
+ "headword_original": "tawanan",
+ "headword_verified": "tawanan",
+ "search_form": "tawanan",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 394, baris 15; unit 391-400; kutipan mentah: tawanan -> tawan Visual check PDF halaman 394: lema \"tawanan\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تاوانان",
+ "halaman": {
+  "mulai": 394.0,
+  "selesai": 394.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tawanan -> tawan",
+   "confidence": "low"
+  }
+ ]
+}

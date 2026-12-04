@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B196-0027",
+ "berkas": "p/punca.json",
+ "volume_id": "J2",
+ "section_id": "B196",
+ "headword_original": "punca",
+ "headword_verified": "punca",
+ "search_form": "punca",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 196, baris 32; unit 191-200; kutipan mentah: punca n punca, permulaan, asal,          sangat baik mutunya; - lungke, Visual check PDF halaman 196: lema \"punca\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤونچا",
+ "halaman": {
+  "mulai": 196.0,
+  "selesai": 196.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "punca n punca, permulaan, asal,          sangat baik mutunya; - lungke,",
+   "confidence": "low"
+  }
+ ]
+}

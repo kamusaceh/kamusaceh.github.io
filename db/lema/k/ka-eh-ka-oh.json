@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B172-0059",
+ "berkas": "k/ka-eh-ka-oh.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "ka'eh-ka'oh",
+ "headword_verified": "ka'eh-ka'oh",
+ "search_form": "ka'eh-ka'oh",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 387, baris 5; kutipan mentah: ka'eh-ka'oh a tidak tenteram, sibuk J1 PDF layout verification (layout_exact_or_normalized); source page 387.",
+ "jawi": "کاعيه-کاعوه",
+ "halaman": {
+  "mulai": 387.0,
+  "selesai": 387.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ka'eh-ka'oh a tidak tenteram, sibuk",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

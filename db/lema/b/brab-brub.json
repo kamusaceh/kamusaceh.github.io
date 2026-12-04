@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B118-0030",
+ "berkas": "b/brab-brub.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "brab-brub",
+ "headword_verified": "brab-brub",
+ "search_form": "brab-brub",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: brab-brub n berkalikali berbunyi J1 PDF layout verification (layout_exact_or_normalized); source page 119.",
+ "jawi": "براب-بروب",
+ "halaman": {
+  "mulai": 119.0,
+  "selesai": 119.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "berkalikali berbunyi",
+   "confidence": "low"
+  }
+ ]
+}

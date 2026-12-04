@@ -1,0 +1,27 @@
+{
+ "id": "J2-E-B177-0003",
+ "berkas": "m/maba.json",
+ "volume_id": "J2",
+ "section_id": "B177",
+ "headword_original": "maba",
+ "headword_verified": "maba",
+ "search_form": "maba",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat hasil evaluasi OCR dua kolom halaman 10, baris 4; kutipan mentah: maba v mengajak, menyarankan:            -, Tambahkanlah nasi. Ya, sudah Visual check halaman PDF 10: lema maba, kelas kata v, dan batas entry terbaca jelas; tidak ada koreksi ejaan.",
+ "jawi": "مابا",
+ "halaman": {
+  "mulai": "10",
+  "selesai": "10"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "maba v mengajak, menyarankan:            -, Tambahkanlah nasi. Ya, sudah",
+   "label": "v",
+   "confidence": "medium"
+  }
+ ]
+}

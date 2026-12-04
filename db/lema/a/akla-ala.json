@@ -1,0 +1,18 @@
+{
+ "id": "J1-E-A-0130",
+ "berkas": "a/akla-ala.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "'akla - 'ala",
+ "headword_verified": "'akla - 'ala",
+ "search_form": "akla ala",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "headword line visible; no independent definition shown Headword line is visible but no independent meaning or cross-reference; candidate only, not verified as a lemma. J1 PDF layout verification (layout_exact_or_normalized); source page 37.",
+ "jawi": "عاکلا - عالا",
+ "halaman": {
+  "mulai": "37",
+  "selesai": "37"
+ }
+}

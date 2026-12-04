@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B212-0013",
+ "berkas": "s/symbeng.json",
+ "volume_id": "J2",
+ "section_id": "B212",
+ "headword_original": "symbeng",
+ "headword_verified": "symbeng",
+ "search_form": "symbeng",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 353, baris 4; unit 351-360; kutipan mentah: symbeng a symbing, tidak berada di          disumpal; meu -, berdiri, berjejal- Visual check PDF halaman 353: lema \"symbeng\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "شمبيڠ",
+ "halaman": {
+  "mulai": 353.0,
+  "selesai": 353.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "symbeng a symbing, tidak berada di          disumpal; meu -, berdiri, berjejal-",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B182-0057",
+ "berkas": "m/mualaih-mualah.json",
+ "volume_id": "J2",
+ "section_id": "B182",
+ "headword_original": "mualaih, mualah",
+ "headword_verified": "mualaih, mualah",
+ "search_form": "mualaih, mualah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 59, baris 16; unit 51-60; kutipan mentah: mualaih, mualah n mualaf atau mua-     m ucap -> ucap Visual check PDF halaman 59: lema \"mualaih, mualah\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "موالايه, موالاه",
+ "halaman": {
+  "mulai": 59.0,
+  "selesai": 59.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "mualaih, mualah n mualaf atau mua-     m ucap -> ucap",
+   "confidence": "low"
+  }
+ ]
+}

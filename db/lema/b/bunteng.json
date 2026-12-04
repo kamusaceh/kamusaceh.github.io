@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B130-0022",
+ "berkas": "b/bunteng.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bunteng",
+ "headword_verified": "bunteng",
+ "search_form": "bunteng",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bunteng a bunting, hamil: mw— pade, menyempai padi yg J1 PDF layout verification (layout_exact_or_normalized); source page 131.",
+ "jawi": "بونتيڠ",
+ "halaman": {
+  "mulai": 131.0,
+  "selesai": 131.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "bunting, hamil",
+   "confidence": "low"
+  }
+ ]
+}

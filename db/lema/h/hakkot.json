@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B170-0091",
+ "berkas": "h/hakkot.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "hakkot",
+ "headword_verified": "hakkot",
+ "search_form": "hakkot",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 299, baris 18; kutipan mentah: hakkot n bajee —, baju kemeja y              rempah-rempah, -y jeura: kamoe J1 PDF layout verification (layout_exact_or_normalized); source page 299.",
+ "jawi": "هاککوت",
+ "halaman": {
+  "mulai": 299.0,
+  "selesai": 299.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "hakkot n bajee —, baju kemeja y              rempah-rempah, -y jeura: kamoe",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B214-0004",
+ "berkas": "n/n-2.json",
+ "volume_id": "J2",
+ "section_id": "B214",
+ "headword_original": "n",
+ "headword_verified": "n",
+ "search_form": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 372, baris 33; unit 371-380; kutipan mentah: n v menambahkan: - bu, Visual check PDF halaman 372: lema \"n\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ن",
+ "halaman": {
+  "mulai": 372.0,
+  "selesai": 372.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "n v menambahkan: - bu,",
+   "confidence": "low"
+  }
+ ]
+}

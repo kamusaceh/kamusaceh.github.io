@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B172-0150",
+ "berkas": "m/menggamk.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "menggamk",
+ "headword_verified": "menggamk",
+ "search_form": "menggamk",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 413, baris 17; kutipan mentah: menggamk ->-       cukueh, garo       surat, tapeuduek bak get! Anda J1 PDF layout verification (layout_exact_or_normalized); source page 413.",
+ "jawi": "ميڠگامک",
+ "halaman": {
+  "mulai": 413.0,
+  "selesai": 413.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "menggamk ->-       cukueh, garo       surat, tapeuduek bak get! Anda",
+   "confidence": "low"
+  }
+ ]
+}

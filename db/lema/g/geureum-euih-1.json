@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B169-0144",
+ "berkas": "g/geureum-euih-1.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "geureum'euih",
+ "headword_verified": "geureum'euih",
+ "search_form": "geureum'euih",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 258, baris 4; kutipan mentah: geureum'euih zz gerimis: mew - , J1 PDF layout verification (layout_exact_or_normalized); source page 258.",
+ "jawi": "گيوريومعيويه",
+ "halaman": {
+  "mulai": 258.0,
+  "selesai": 258.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "geureum'euih zz gerimis: mew - ,",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "id": "J1-E-A-0209",
+ "berkas": "a/amilan-1.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "amilan",
+ "headword_verified": "amilan",
+ "search_form": "amilan",
+ "homonym_no": "1",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 46.",
+ "jawi": "اميلان",
+ "halaman": {
+  "mulai": "46",
+  "selesai": "46"
+ },
+ "makna": [
+  {
+   "definition_raw": "ambilan, utang: padum ka — gata bak keude nyan? sudah berapa utang Anda di kedai itu?",
+   "confidence": "medium",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0098",
+     "example_raw": "padum ka — gata bak keude nyan?",
+     "translation_raw": "sudah berapa utang Anda di kedai itu?",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "true"
+    }
+   ]
+  }
+ ]
+}

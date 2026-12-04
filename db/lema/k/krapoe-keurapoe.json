@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B174-0015",
+ "berkas": "k/krapoe-keurapoe.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "krapoe, keurapoe",
+ "headword_verified": "krapoe, keurapoe",
+ "search_form": "krapoe, keurapoe",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 474, baris 4; kutipan mentah: krapoe, keurapoe zz tas pelum.                atau hhuk-pikuk (temtama orang J1 PDF layout verification (layout_exact_or_normalized); source page 474.",
+ "jawi": "کراڤوي, کيوراڤوي",
+ "halaman": {
+  "mulai": 474.0,
+  "selesai": 474.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "krapoe, keurapoe zz tas pelum.                atau hhuk-pikuk (temtama orang",
+   "confidence": "low"
+  }
+ ]
+}

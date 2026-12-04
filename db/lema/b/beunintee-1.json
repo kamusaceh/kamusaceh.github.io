@@ -1,0 +1,35 @@
+{
+ "id": "J1-E-B-0253",
+ "berkas": "b/beunintee-1.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "beunintée",
+ "headword_verified": "beunintée",
+ "search_form": "beunintée",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Visual PDF98 300dpi dikonfirmasi; belum final; tetap staging. J1 PDF layout verification (layout_exact_or_normalized); source page 98.",
+ "jawi": "بيونينتيي",
+ "halaman": {
+  "mulai": "98",
+  "selesai": "98"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "→ meulintée",
+   "definition_verified": "→ meulintée",
+   "confidence": "high"
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-B37-003",
+   "target_text": "meulintée",
+   "relation": "see",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan silang tercetak; target belum dicocokkan."
+  }
+ ]
+}

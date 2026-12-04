@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B171-0036",
+ "berkas": "i/inga-inga.json",
+ "volume_id": "J1",
+ "section_id": "B171",
+ "headword_original": "inga-inga",
+ "headword_verified": "inga-inga",
+ "search_form": "inga-inga",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 335, baris 13; kutipan mentah: inga-inga a tercenga-cengang (dl hik):        memang demikian. gadoh inga- J1 PDF layout verification (layout_exact_or_normalized); source page 335.",
+ "jawi": "يڠا-يڠا",
+ "halaman": {
+  "mulai": 335.0,
+  "selesai": 335.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "inga-inga a tercenga-cengang (dl hik):        memang demikian. gadoh inga-",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

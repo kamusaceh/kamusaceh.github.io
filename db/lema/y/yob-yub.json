@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B228-0022",
+ "berkas": "y/yob-yub.json",
+ "volume_id": "J2",
+ "section_id": "B228",
+ "headword_original": "yob, yub",
+ "headword_verified": "yob, yub",
+ "search_form": "yob, yub",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 517, baris 25; unit 511-520; kutipan mentah: yob, yub v tiup, hembus (api).               kpdua pasak kayu pd pasangan Visual check PDF halaman 517: lema \"yob, yub\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "يوب, يوب",
+ "halaman": {
+  "mulai": 517.0,
+  "selesai": 517.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "yob, yub v tiup, hembus (api).               kpdua pasak kayu pd pasangan",
+   "confidence": "low"
+  }
+ ]
+}

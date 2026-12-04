@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B171-0085",
+ "berkas": "j/jambee.json",
+ "volume_id": "J1",
+ "section_id": "B171",
+ "headword_original": "jambee",
+ "headword_verified": "jambee",
+ "search_form": "jambee",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 348, baris 5; kutipan mentah: jambee n buah jambu: — beureuteh,          judi; - keubeue, lengkok tempat J1 PDF layout verification (layout_exact_or_normalized); source page 348.",
+ "jawi": "جامبيي",
+ "halaman": {
+  "mulai": 348.0,
+  "selesai": 348.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "jambee n buah jambu: — beureuteh,          judi; - keubeue, lengkok tempat",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

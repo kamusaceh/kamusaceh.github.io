@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B179-0036",
+ "berkas": "m/mboh-eumbon.json",
+ "volume_id": "J2",
+ "section_id": "B179",
+ "headword_original": "mbôh, eumbon",
+ "headword_verified": "mbôh, eumbon",
+ "search_form": "mbôh, eumbon",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 29, baris 20; unit 21-30; kutipan mentah: mbôh, eumbon n embun: ie -, air         penderitaan: ho ta - lom? Kema- Visual check PDF halaman 29: lema \"mbôh, eumbon\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "مبوه, يومبون",
+ "halaman": {
+  "mulai": 29.0,
+  "selesai": 29.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "mbôh, eumbon n embun: ie -, air         penderitaan: ho ta - lom? Kema-",
+   "confidence": "low"
+  }
+ ]
+}

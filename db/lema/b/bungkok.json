@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B130-0012",
+ "berkas": "b/bungkok.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bungkok",
+ "headword_verified": "bungkok",
+ "search_form": "bungkok",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bungkok a bungkuk, bengkok: - J1 PDF layout verification (layout_exact_or_normalized); source page 130.",
+ "jawi": "بوڠکوک",
+ "halaman": {
+  "mulai": 130.0,
+  "selesai": 130.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "bungkuk, bengkok",
+   "confidence": "low"
+  }
+ ]
+}

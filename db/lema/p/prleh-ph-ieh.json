@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B195-0027",
+ "berkas": "p/prleh-ph-ieh.json",
+ "volume_id": "J2",
+ "section_id": "B195",
+ "headword_original": "prleh, ph'ieh",
+ "headword_verified": "prleh, ph'ieh",
+ "search_form": "prleh, ph'ieh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 186, baris 14; unit 181-190; kutipan mentah: prleh, ph'ieh v menghembus, men-              rincék. Visual check PDF halaman 186: lema \"prleh, ph'ieh\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤرليه, فعييه",
+ "halaman": {
+  "mulai": 186.0,
+  "selesai": 186.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "prleh, ph'ieh v menghembus, men-              rincék.",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B219-0017",
+ "berkas": "t/tfli.json",
+ "volume_id": "J2",
+ "section_id": "B219",
+ "headword_original": "tfli",
+ "headword_verified": "tfli",
+ "search_form": "tfli",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 427, baris 42; unit 421-430; kutipan mentah: tfli n istilah di permainan pacih.            menitik, teeas; si' - , setetes, peu Visual check PDF halaman 427: lema \"tfli\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تفلي",
+ "halaman": {
+  "mulai": 427.0,
+  "selesai": 427.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tfli n istilah di permainan pacih.            menitik, teeas; si' - , setetes, peu",
+   "confidence": "low"
+  }
+ ]
+}

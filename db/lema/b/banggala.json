@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B-0112",
+ "berkas": "b/banggala.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "banggala",
+ "headword_verified": "banggala",
+ "search_form": "banggala",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Candidate otomatis dari raw OCR; belum dipisahkan sempurna dari kolom; perlu visual check; tidak final. Pos `zz` dipindahkan dari jenis kata: hanya OCR mentah, bukan label POS; perlu verifikasi visual. Pos `zz` dipindahkan dari jenis kata: hanya OCR mentah, bukan label POS; perlu verifikasi visual. J1 PDF layout verification (layout_exact_or_normalized); source page 80.",
+ "jawi": "باڠگالا",
+ "halaman": {
+  "mulai": "80",
+  "selesai": "80"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "banggala zz benggala; ph —, bawang             taansaya",
+   "definition_verified": "banggala zz benggala; ph —, bawang             taansaya",
+   "confidence": "low"
+  }
+ ]
+}

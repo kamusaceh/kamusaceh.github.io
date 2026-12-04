@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B213-0004",
+ "berkas": "t/tabak.json",
+ "volume_id": "J2",
+ "section_id": "B213",
+ "headword_original": "tabak",
+ "headword_verified": "tabak",
+ "search_form": "tabak",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 361, baris 31; unit 361-370; kutipan mentah: tabak n tabak, baki, talam, dulang            orang yg perkataannya tidak da- Visual check PDF halaman 361: lema \"tabak\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تاباک",
+ "halaman": {
+  "mulai": 361.0,
+  "selesai": 361.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tabak n tabak, baki, talam, dulang            orang yg perkataannya tidak da-",
+   "confidence": "low"
+  }
+ ]
+}

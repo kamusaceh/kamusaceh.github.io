@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B224-0029",
+ "berkas": "u/ukoh.json",
+ "volume_id": "J2",
+ "section_id": "B224",
+ "headword_original": "ukoh",
+ "headword_verified": "ukoh",
+ "search_form": "ukoh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 478, baris 37; unit 471-480; kutipan mentah: ukoh v wukuf, menyinggahi padang           angin yg menghembus ke arah lain Visual check PDF halaman 478: lema \"ukoh\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "وکوه",
+ "halaman": {
+  "mulai": 478.0,
+  "selesai": 478.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ukoh v wukuf, menyinggahi padang           angin yg menghembus ke arah lain",
+   "confidence": "low"
+  }
+ ]
+}

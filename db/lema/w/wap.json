@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B227-0026",
+ "berkas": "w/wap.json",
+ "volume_id": "J2",
+ "section_id": "B227",
+ "headword_original": "wap",
+ "headword_verified": "wap",
+ "search_form": "wap",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 509, baris 32; unit 501-510; kutipan mentah: wap n uap, (dl hik) sebab, krn atau        berwarna biru tua) Visual check PDF halaman 509: lema \"wap\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "واڤ",
+ "halaman": {
+  "mulai": 509.0,
+  "selesai": 509.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "wap n uap, (dl hik) sebab, krn atau        berwarna biru tua)",
+   "confidence": "low"
+  }
+ ]
+}

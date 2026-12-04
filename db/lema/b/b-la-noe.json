@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B98-0234",
+ "berkas": "b/b-la-noe.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "b la noe",
+ "headword_verified": "b la noe",
+ "search_form": "b la noe",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: b la noe -*- blah J1 PDF layout verification (layout_exact_or_normalized); source page 113.",
+ "jawi": "ب لا نوي",
+ "halaman": {
+  "mulai": 113.0,
+  "selesai": 113.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "blah",
+   "confidence": "low"
+  }
+ ]
+}

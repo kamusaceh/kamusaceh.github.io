@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B175-0070",
+ "berkas": "l/leubub.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "leubub",
+ "headword_verified": "leubub",
+ "search_form": "leubub",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 541, baris 13; kutipan mentah: leubub zz bunyi debup (ump buah                 menimbulkan kebutaan; zZ  ' cw - , J1 PDF layout verification (layout_exact_or_normalized); source page 541.",
+ "jawi": "ليوبوب",
+ "halaman": {
+  "mulai": 541.0,
+  "selesai": 541.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "leubub zz bunyi debup (ump buah                 menimbulkan kebutaan; zZ  ' cw - ,",
+   "confidence": "low"
+  }
+ ]
+}

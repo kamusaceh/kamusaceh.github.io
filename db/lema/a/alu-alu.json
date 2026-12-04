@@ -1,0 +1,34 @@
+{
+ "id": "J1-E-A-0179",
+ "berkas": "a/alu-alu.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "alu-alu",
+ "headword_verified": "alu-alu",
+ "search_form": "alu-alu",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 42.",
+ "jawi": "الو-الو",
+ "halaman": {
+  "mulai": "42",
+  "selesai": "42"
+ },
+ "makna": [
+  {
+   "definition_raw": "engkôt alu-alu ikan alu-alu, sj ikan laut, berbentuk bulat dan panjang, tidak enak rasanya",
+   "confidence": "high"
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P042-008",
+   "target_text": "jijieh",
+   "relation": "see",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 42; target belum dicocokkan."
+  }
+ ]
+}

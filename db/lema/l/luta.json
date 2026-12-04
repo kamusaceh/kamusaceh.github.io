@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B176-0060",
+ "berkas": "l/luta.json",
+ "volume_id": "J1",
+ "section_id": "B176",
+ "headword_original": "luta",
+ "headword_verified": "luta",
+ "search_form": "luta",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 585, baris 37; kutipan mentah: luta v melontarkan (hik), menembak          lutung. - meukasab, nama contoh J1 PDF layout verification (layout_exact_or_normalized); source page 585.",
+ "jawi": "لوتا",
+ "halaman": {
+  "mulai": 585.0,
+  "selesai": 585.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "luta v melontarkan (hik), menembak          lutung. - meukasab, nama contoh",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B198-0036",
+ "berkas": "r/rampaih-rampah.json",
+ "volume_id": "J2",
+ "section_id": "B198",
+ "headword_original": "rampaih, rampah",
+ "headword_verified": "rampaih, rampah",
+ "search_form": "rampaih, rampah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 218, baris 11; unit 211-220; kutipan mentah: rampaih, rampah v rampas, memiliki rampeh v memangkas, meranting (tt Visual check PDF halaman 218: lema \"rampaih, rampah\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "رامڤايه, رامڤاه",
+ "halaman": {
+  "mulai": 218.0,
+  "selesai": 218.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "rampaih, rampah v rampas, memiliki rampeh v memangkas, meranting (tt",
+   "confidence": "low"
+  }
+ ]
+}

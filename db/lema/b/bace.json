@@ -1,0 +1,44 @@
+{
+ "id": "J1-E-B-0010",
+ "berkas": "b/bace.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bace'",
+ "headword_verified": "bace'",
+ "search_form": "bace'",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Begins in lower-left column and continues at top of right column: “geusuen lagèe —, pengecut spt ikan gabus.” A draft that joined this entry to the top-left “an air; kreueh —” was corrected before spreadsheet write; see corrections/audit. J1 PDF layout verification (layout_exact_or_normalized); source page 69.",
+ "jawi": "باچيع",
+ "halaman": {
+  "mulai": "69",
+  "selesai": "69"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ikan gabus;",
+   "confidence": "medium",
+   "contoh": [
+    {
+     "example_id": "J1-EX-B-0025",
+     "example_raw": "lagee — pajôh aneuk",
+     "translation_raw": "spt ikan gabus memakan anaknya (dikatakan thd seseorang yg berbuat mesum dgn anak kandungnya sendiri)",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "true"
+    },
+    {
+     "example_id": "J1-EX-B-0026",
+     "example_raw": "geusuen lagèe —",
+     "translation_raw": "pengecut spt ikan gabus.",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "true"
+    }
+   ]
+  }
+ ]
+}

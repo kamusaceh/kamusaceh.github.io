@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B228-0027",
+ "berkas": "y/yujana-yujaan.json",
+ "volume_id": "J2",
+ "section_id": "B228",
+ "headword_original": "yujana, yujaan",
+ "headword_verified": "yujana, yujaan",
+ "search_form": "yujana, yujaan",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 519, baris 15; unit 511-520; kutipan mentah: yujana, yujaan n (dl hik) sejenis         reuga Visual check PDF halaman 519: lema \"yujana, yujaan\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "يوجانا, يوجاان",
+ "halaman": {
+  "mulai": 519.0,
+  "selesai": 519.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "yujana, yujaan n (dl hik) sejenis         reuga",
+   "confidence": "low"
+  }
+ ]
+}

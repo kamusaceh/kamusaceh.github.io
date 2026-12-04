@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B170-0053",
+ "berkas": "g/gumilang-lang-gumulang.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "gumilang, lang-gumulang",
+ "headword_verified": "gumilang, lang-gumulang",
+ "search_form": "gumilang, lang-gumulang",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 285, baris 35; kutipan mentah: gumilang, lang-gumulang a gemilang, J1 PDF layout verification (layout_exact_or_normalized); source page 285.",
+ "jawi": "گوميلاڠ, لاڠ-گومولاڠ",
+ "halaman": {
+  "mulai": 285.0,
+  "selesai": 285.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "gumilang, lang-gumulang a gemilang,",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

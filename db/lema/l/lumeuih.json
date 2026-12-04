@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B176-0042",
+ "berkas": "l/lumeuih.json",
+ "volume_id": "J1",
+ "section_id": "B176",
+ "headword_original": "lumeuih",
+ "headword_verified": "lumeuih",
+ "search_form": "lumeuih",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 582, baris 36; kutipan mentah: lumeuih v melumas: meulumeuih J1 PDF layout verification (layout_exact_or_normalized); source page 582.",
+ "jawi": "لوميويه",
+ "halaman": {
+  "mulai": 582.0,
+  "selesai": 582.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lumeuih v melumas: meulumeuih",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

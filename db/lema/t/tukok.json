@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B222-0009",
+ "berkas": "t/tukok.json",
+ "volume_id": "J2",
+ "section_id": "B222",
+ "headword_original": "tukok",
+ "headword_verified": "tukok",
+ "search_form": "tukok",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 453, baris 6; unit 451-460; kutipan mentah: tukok v menambahkan, mencukupi                 nyebut nama salah seorang orang Visual check PDF halaman 453: lema \"tukok\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "توکوک",
+ "halaman": {
+  "mulai": 453.0,
+  "selesai": 453.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tukok v menambahkan, mencukupi                 nyebut nama salah seorang orang",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B226-0023",
+ "berkas": "u/ut.json",
+ "volume_id": "J2",
+ "section_id": "B226",
+ "headword_original": "'ut",
+ "headword_verified": "'ut",
+ "search_form": "'ut",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 500, baris 16; unit 491-500; kutipan mentah: 'ut n putera Unok, raksasa besar,           (di bahasa kesopanan tinggi dan Visual check PDF halaman 500: lema \"'ut\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "عوت",
+ "halaman": {
+  "mulai": 500.0,
+  "selesai": 500.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "'ut n putera Unok, raksasa besar,           (di bahasa kesopanan tinggi dan",
+   "confidence": "low"
+  }
+ ]
+}

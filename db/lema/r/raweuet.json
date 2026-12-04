@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B199-0033",
+ "berkas": "r/raweuet.json",
+ "volume_id": "J2",
+ "section_id": "B199",
+ "headword_original": "2raweuet",
+ "headword_verified": "2raweuet",
+ "search_form": "2raweuet",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 230, baris 33; unit 221-230; kutipan mentah: 2raweuet a tidak tenang, risau, (tt         tualang, berkelana, ki mengisah- Visual check PDF halaman 230: lema \"2raweuet\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "2راويويت",
+ "halaman": {
+  "mulai": 230.0,
+  "selesai": 230.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "2raweuet a tidak tenang, risau, (tt         tualang, berkelana, ki mengisah-",
+   "confidence": "low"
+  }
+ ]
+}

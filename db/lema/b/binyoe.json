@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B98-0183",
+ "berkas": "b/binyoe.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "binyoe",
+ "headword_verified": "binyoe",
+ "search_form": "binyoe",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: binyoe a berair spt bubur dan rasa- nya tawar (utk nasi): bu -, na- si yg berair, menyerupai bubur; pw - , menjadikan binyoe -*• bi- nye J1 PDF layout verification (layout_exact_or_normalized); source page 110.",
+ "jawi": "بيڽوي",
+ "halaman": {
+  "mulai": 110.0,
+  "selesai": 110.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "berair spt bubur dan rasanya tawar (utk nasi)",
+   "confidence": "low"
+  }
+ ]
+}

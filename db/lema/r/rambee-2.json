@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B198-0027",
+ "berkas": "r/rambee-2.json",
+ "volume_id": "J2",
+ "section_id": "B198",
+ "headword_original": "rambee",
+ "headword_verified": "rambee",
+ "search_form": "rambee",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 216, baris 29; unit 211-220; kutipan mentah: rambee n rambai, (Lt Baccaures           kan pekerjaan rambu Visual check PDF halaman 216: lema \"rambee\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "رامبيي",
+ "halaman": {
+  "mulai": 216.0,
+  "selesai": 216.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "rambee n rambai, (Lt Baccaures           kan pekerjaan rambu",
+   "confidence": "low"
+  }
+ ]
+}

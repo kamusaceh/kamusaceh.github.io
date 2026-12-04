@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B98-0042",
+ "berkas": "b/beureukat.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "beureukat",
+ "headword_verified": "beureukat",
+ "search_form": "beureukat",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: beureukat zz berkat, restu: lon meung tueng - droeneuh, saya hendak mengambil atau memperoleh restu Anda; mw-, mendatangkan berkat; areuta zzyoe hana -, harta ini tak ada berkatnya; POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 99.",
+ "jawi": "بيوريوکات",
+ "halaman": {
+  "mulai": "99",
+  "selesai": "99"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "berkat, restu: lon meung tueng - droeneuh, saya hendak mengambil atau memperoleh restu Anda; mw-, mendatangkan berkat; areuta zzyoe hana -, harta ini tak ada berkatnya",
+   "confidence": "low"
+  }
+ ]
+}

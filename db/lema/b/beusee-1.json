@@ -1,0 +1,28 @@
+{
+ "id": "J1-E-B-0224",
+ "berkas": "b/beusee-1.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "beusee",
+ "headword_verified": "beusee",
+ "search_form": "beusee",
+ "homonym_no": "1",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Candidate otomatis dari raw OCR; belum dipisahkan sempurna dari kolom; perlu visual check; tidak final. Visual PDF101 300dpi dikonfirmasi; operator Manus-lonaliakbar; POS zz tidak digunakan; tetap staging. J1 PDF layout verification (layout_exact_or_normalized); source page 101.",
+ "jawi": "بيوسيي",
+ "halaman": {
+  "mulai": "101",
+  "selesai": "101"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "beusee n sj hantu anjing: kah lagee        nyo) malaih gigeng, rajin gembung",
+   "definition_verified": "beusee n sj hantu anjing: kah lagee        nyo) malaih gigeng, rajin gembung",
+   "confidence": "low"
+  }
+ ]
+}

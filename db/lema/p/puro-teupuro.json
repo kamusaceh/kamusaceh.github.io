@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B197-0004",
+ "berkas": "p/puro-teupuro.json",
+ "volume_id": "J2",
+ "section_id": "B197",
+ "headword_original": "puro, teupurô",
+ "headword_verified": "puro, teupurô",
+ "search_form": "puro, teupurô",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 201, baris 36; unit 201-210; kutipan mentah: puro, teupurô a ambruk, terbong-             toran kering), ditebang, bertim- Visual check PDF halaman 201: lema \"puro, teupurô\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤورو, تيوڤورو",
+ "halaman": {
+  "mulai": 201.0,
+  "selesai": 201.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "puro, teupurô a ambruk, terbong-             toran kering), ditebang, bertim-",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B221-0009",
+ "berkas": "t/troe.json",
+ "volume_id": "J2",
+ "section_id": "B221",
+ "headword_original": "troe",
+ "headword_verified": "troe",
+ "search_form": "troe",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 444, baris 19; unit 441-450; kutipan mentah: troe a kenyang, sudah merasa cukup,          ruh oranz Visual check PDF halaman 444: lema \"troe\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تروي",
+ "halaman": {
+  "mulai": 444.0,
+  "selesai": 444.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "troe a kenyang, sudah merasa cukup,          ruh oranz",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B223-0002",
+ "berkas": "t/tungget.json",
+ "volume_id": "J2",
+ "section_id": "B223",
+ "headword_original": "tungget",
+ "headword_verified": "tungget",
+ "search_form": "tungget",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 461, baris 27; unit 461-470; kutipan mentah: tungget v menunggit, menunggik, me-          mempercayai; pakon h 'an tameu- Visual check PDF halaman 461: lema \"tungget\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "توڠگيت",
+ "halaman": {
+  "mulai": 461.0,
+  "selesai": 461.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tungget v menunggit, menunggik, me-          mempercayai; pakon h 'an tameu-",
+   "confidence": "low"
+  }
+ ]
+}

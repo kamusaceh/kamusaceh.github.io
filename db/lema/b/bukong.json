@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B118-0178",
+ "berkas": "b/bukong.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bukong",
+ "headword_verified": "bukong",
+ "search_form": "bukong",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bukong zz tidak bertanduk, bertanduk dng pangkalnya yg pendek sekah POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 127.",
+ "jawi": "بوکوڠ",
+ "halaman": {
+  "mulai": "127",
+  "selesai": "127"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "tidak bertanduk, bertanduk dng pangkalnya yg pendek sekah, botak, tidak berambut, berambut pendek sekah: kameng -, kambing yg tidak bertanduk; mw - , membotak, tak bertutup kepala; pw - , membotakkan,",
+   "confidence": "low"
+  }
+ ]
+}

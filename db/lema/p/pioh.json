@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B194-0001",
+ "berkas": "p/pioh.json",
+ "volume_id": "J2",
+ "section_id": "B194",
+ "headword_original": "piôh",
+ "headword_verified": "piôh",
+ "search_form": "piôh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 171, baris 3; unit 171-180; kutipan mentah: piôh v beristirahat, neu-, beristi-          kapal, pipa, saluran: - rukok, Visual check PDF halaman 171: lema \"piôh\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤيوه",
+ "halaman": {
+  "mulai": 171.0,
+  "selesai": 171.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "piôh v beristirahat, neu-, beristi-          kapal, pipa, saluran: - rukok,",
+   "confidence": "low"
+  }
+ ]
+}

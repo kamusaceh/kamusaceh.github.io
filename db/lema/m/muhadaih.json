@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B183-0001",
+ "berkas": "m/muhadaih.json",
+ "volume_id": "J2",
+ "section_id": "B183",
+ "headword_original": "muhadaih",
+ "headword_verified": "muhadaih",
+ "search_form": "muhadaih",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 61, baris 16; unit 61-70; kutipan mentah: muhadaih v dijadikan, diciptakan, Visual check PDF halaman 61: lema \"muhadaih\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "موهادايه",
+ "halaman": {
+  "mulai": 61.0,
+  "selesai": 61.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "muhadaih v dijadikan, diciptakan,",
+   "confidence": "low"
+  }
+ ]
+}

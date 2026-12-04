@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B130-0285",
+ "berkas": "c/ceubeueh.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "ceubeueh",
+ "headword_verified": "ceubeueh",
+ "search_form": "ceubeueh",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: ceubeueh a berani: tuah leub'eh pangkat manyang J1 PDF layout verification (layout_exact_or_normalized); source page 147.",
+ "jawi": "چيوبيويه",
+ "halaman": {
+  "mulai": 147.0,
+  "selesai": 147.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "berani: tuah leub'eh pangkat manyang, hgi tungang - teuga, tuan dan pangkatnya tinggi, lagi pula ia seorang yg berani. pew droe, memberani-berani diri",
+   "confidence": "low"
+  }
+ ]
+}

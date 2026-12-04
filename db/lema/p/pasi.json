@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B189-0018",
+ "berkas": "p/pasi.json",
+ "volume_id": "J2",
+ "section_id": "B189",
+ "headword_original": "pasi",
+ "headword_verified": "pasi",
+ "search_form": "pasi",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 126, baris 25; unit 121-130; kutipan mentah: pasi n pantai laut, pantai, laut,      2 Visual check PDF halaman 126: lema \"pasi\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤاسي",
+ "halaman": {
+  "mulai": 126.0,
+  "selesai": 126.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pasi n pantai laut, pantai, laut,      2",
+   "confidence": "low"
+  }
+ ]
+}

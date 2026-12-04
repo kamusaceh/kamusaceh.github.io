@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B190-0019",
+ "berkas": "p/pese.json",
+ "volume_id": "J2",
+ "section_id": "B190",
+ "headword_original": "pese",
+ "headword_verified": "pese",
+ "search_form": "pese",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 136, baris 19; unit 131-140; kutipan mentah: pese n mata uang peser, setengah               batang kelapa tidak akan ber- Visual check PDF halaman 136: lema \"pese\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤيسي",
+ "halaman": {
+  "mulai": 136.0,
+  "selesai": 136.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pese n mata uang peser, setengah               batang kelapa tidak akan ber-",
+   "confidence": "low"
+  }
+ ]
+}

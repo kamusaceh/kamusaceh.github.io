@@ -1,0 +1,68 @@
+{
+ "id": "J1-E-B-0049",
+ "berkas": "b/baho.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bahô",
+ "headword_verified": "bahô",
+ "search_form": "baho",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Body noun; five examples transcribed from the scan. Staging. J1 PDF layout verification (layout_exact_or_normalized); source page 72.",
+ "jawi": "باهو",
+ "halaman": {
+  "mulai": "72",
+  "selesai": "72"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "bahu",
+   "confidence": "high",
+   "contoh": [
+    {
+     "example_id": "J1-EX-B-0110",
+     "example_raw": "gulam bak —",
+     "translation_raw": "memikul di bahu",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0111",
+     "example_raw": "— singêt",
+     "translation_raw": "bahu miring",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0112",
+     "example_raw": "— suyok",
+     "translation_raw": "bahu turun (pd wanita dianggap tidak bagus)",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0113",
+     "example_raw": "— leuntek",
+     "translation_raw": "bahu lentik",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0114",
+     "example_raw": "sapai —",
+     "translation_raw": "(hrf) lengan dan bahu, orang kepercayaan (dl hik)",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    }
+   ]
+  }
+ ]
+}

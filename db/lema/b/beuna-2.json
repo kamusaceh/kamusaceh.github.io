@@ -1,0 +1,37 @@
+{
+ "id": "J1-E-B-0244",
+ "berkas": "b/beuna-2.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "2beuna",
+ "headword_verified": "2beuna",
+ "search_form": "2beuna",
+ "homonym_no": "1",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Visual PDF97 dikonfirmasi; contoh belum dipisah; tetap staging. J1 PDF layout verification (manual_layout_review); source page 97.",
+ "jawi": "2بيونا",
+ "halaman": {
+  "mulai": "97",
+  "selesai": "97"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "banjir yg amat besar → ie raya",
+   "definition_verified": "banjir yg amat besar → ie raya",
+   "confidence": "high"
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-B36-002",
+   "target_text": "ie raya",
+   "relation": "see",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan tercetak; target belum dicocokkan."
+  }
+ ]
+}

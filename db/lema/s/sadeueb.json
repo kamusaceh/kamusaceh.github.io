@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B204-0035",
+ "berkas": "s/sadeueb.json",
+ "volume_id": "J2",
+ "section_id": "B204",
+ "headword_original": "sadeueb",
+ "headword_verified": "sadeueb",
+ "search_form": "sadeueb",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 278, baris 16; unit 271-280; kutipan mentah: sadeueb n sabit, sj pisau bergigi yg Visual check PDF halaman 278: lema \"sadeueb\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ساديويب",
+ "halaman": {
+  "mulai": 278.0,
+  "selesai": 278.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sadeueb n sabit, sj pisau bergigi yg",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "id": "J1-E-B-0062",
+ "berkas": "b/bajek.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bajék",
+ "headword_verified": "bajék",
+ "search_form": "bajek",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "600-dpi scan clearly shows acute accent on e in the printed headword bajék; unaccented OCR “bajek” is corrected in J1-COR-B-0016. Search form bajek retained. Staging. J1 PDF layout verification (layout_exact_or_normalized); source page 72.",
+ "jawi": "باجيک",
+ "halaman": {
+  "mulai": "72",
+  "selesai": "72"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kebakal (putih nangka muda)",
+   "confidence": "high",
+   "contoh": [
+    {
+     "example_id": "J1-EX-B-0122",
+     "example_raw": "— panaih",
+     "translation_raw": "kebakal nangka",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    }
+   ]
+  }
+ ]
+}

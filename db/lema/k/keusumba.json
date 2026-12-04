@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B173-0080",
+ "berkas": "k/keusumba.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "keusumba",
+ "headword_verified": "keusumba",
+ "search_form": "keusumba",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 439, baris 53; kutipan mentah: keusumba zz tanaman kesumba, (bu-            berbentuk lebar dan berukiran J1 PDF layout verification (layout_exact_or_normalized); source page 439.",
+ "jawi": "کيوسومبا",
+ "halaman": {
+  "mulai": 439.0,
+  "selesai": 439.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "keusumba zz tanaman kesumba, (bu-            berbentuk lebar dan berukiran",
+   "confidence": "low"
+  }
+ ]
+}

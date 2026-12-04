@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B181-0007",
+ "berkas": "m/meungkhe.json",
+ "volume_id": "J2",
+ "section_id": "B181",
+ "headword_original": "meungkhé",
+ "headword_verified": "meungkhé",
+ "search_form": "meungkhé",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 42, baris 23; unit 41-50; kutipan mentah: meungkhé -> eungkhe. Visual check PDF halaman 42: lema \"meungkhé\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ميوڠخي",
+ "halaman": {
+  "mulai": 42.0,
+  "selesai": 42.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "meungkhé -> eungkhe.",
+   "confidence": "low"
+  }
+ ]
+}

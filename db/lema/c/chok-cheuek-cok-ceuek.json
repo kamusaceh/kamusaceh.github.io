@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B150-0120",
+ "berkas": "c/chok-cheuek-cok-ceuek.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "chok-cheuek, cok-ceuek",
+ "headword_verified": "chok-cheuek, cok-ceuek",
+ "search_form": "chok-cheuek cok-ceuek",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: chok-cheuek, cok-ceuek a tidak keruan, tidak tersusun, tidak beraturan, cabul, bertentangan dng hukum dan adat, serangan: di gampong nyan jinoe ~ that, ji-meureubot, jiceumeucue jimumu-kah, di kampung itu sekarang orang-orang hidup bertentangan dng agama dan adat; mereka merampok, mencuri, dan berzina. ~ that buet gata, perbuatan Anda cabul sekah; pew , melakukan chok-cheuek; Bd srak-srok J1 PDF layout verification (layout_exact_or_normalized); source page 157.",
+ "jawi": "چوک-چيويک, چوک-چيويک",
+ "halaman": {
+  "mulai": 157.0,
+  "selesai": 157.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "tidak keruan, tidak tersusun, tidak beraturan, cabul, bertentangan dng hukum dan adat, serangan",
+   "confidence": "low"
+  }
+ ]
+}

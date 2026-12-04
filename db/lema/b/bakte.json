@@ -1,0 +1,35 @@
+{
+ "id": "J1-E-B-0077",
+ "berkas": "b/bakte.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bakté",
+ "headword_verified": "bakté",
+ "search_form": "bakté",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Printed definition “bakhil, kikir, kedekut, pelit”. Ends with printed arrow reference “→ kriet”; next headword is baki. Staging. J1 PDF layout verification (layout_exact_or_normalized); source page 74.",
+ "jawi": "باکتي",
+ "halaman": {
+  "mulai": "74",
+  "selesai": "74"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "bakhil, kikir, kedekut, pelit",
+   "confidence": "high"
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P074-003",
+   "target_text": "kriet",
+   "relation": "see_also",
+   "resolution_status": "unresolved_target",
+   "notes": "Printed arrow “→ kriet” follows bakté. Target not found/confirmed among currently staged entries; preserve unresolved until verified."
+  }
+ ]
+}

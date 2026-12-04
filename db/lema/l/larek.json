@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B175-0029",
+ "berkas": "l/larek.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "larek",
+ "headword_verified": "larek",
+ "search_form": "larek",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 529, baris 21; kutipan mentah: larek zz bangku pelarik atau bubut:           gantang) J1 PDF layout verification (layout_exact_or_normalized); source page 529.",
+ "jawi": "لاريک",
+ "halaman": {
+  "mulai": 529.0,
+  "selesai": 529.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "larek zz bangku pelarik atau bubut:           gantang)",
+   "confidence": "low"
+  }
+ ]
+}

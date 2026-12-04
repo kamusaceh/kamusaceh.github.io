@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B211-0059",
+ "berkas": "s/sukaran.json",
+ "volume_id": "J2",
+ "section_id": "B211",
+ "headword_original": "sukaran",
+ "headword_verified": "sukaran",
+ "search_form": "sukaran",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 350, baris 29; unit 341-350; kutipan mentah: sukaran —> suka Visual check PDF halaman 350: lema \"sukaran\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سوکاران",
+ "halaman": {
+  "mulai": 350.0,
+  "selesai": 350.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sukaran —> suka",
+   "confidence": "low"
+  }
+ ]
+}

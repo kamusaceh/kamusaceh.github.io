@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B193-0029",
+ "berkas": "p/pineung-2.json",
+ "volume_id": "J2",
+ "section_id": "B193",
+ "headword_original": "pineung",
+ "headword_verified": "pineung",
+ "search_form": "pineung",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 168, baris 60; unit 161-170; kutipan mentah: pineung n pinang: boh -, buah pi- Visual check PDF halaman 168: lema \"pineung\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤينيوڠ",
+ "halaman": {
+  "mulai": 168.0,
+  "selesai": 168.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pineung n pinang: boh -, buah pi-",
+   "confidence": "low"
+  }
+ ]
+}

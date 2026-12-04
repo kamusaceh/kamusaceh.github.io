@@ -1,0 +1,27 @@
+{
+ "id": "J2-E-B177-0001",
+ "berkas": "m/ma-mak.json",
+ "volume_id": "J2",
+ "section_id": "B177",
+ "headword_original": "ma, mak",
+ "headword_verified": "ma, mak",
+ "search_form": "ma, mak",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat hasil evaluasi OCR dua kolom halaman 9, baris 2; kutipan mentah: ma, mak n ibu, mak, mamak, wani-        (bukan mäk ja), -ja, -ja; - ubat Visual check halaman PDF 9: lema dan kelas kata terbaca jelas; tidak ada koreksi ejaan.",
+ "jawi": "ما, ماک",
+ "halaman": {
+  "mulai": "9",
+  "selesai": "9"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ma, mak n ibu, mak, mamak, wani-        (bukan mäk ja), -ja, -ja; - ubat",
+   "label": "n",
+   "confidence": "medium"
+  }
+ ]
+}

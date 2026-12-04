@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B198-0046",
+ "berkas": "r/rancap.json",
+ "volume_id": "J2",
+ "section_id": "B198",
+ "headword_original": "rancap",
+ "headword_verified": "rancap",
+ "search_form": "rancap",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 220, baris 37; unit 211-220; kutipan mentah: rancap a tajam, mengasah sampai             - Cina, sutera Siam, Cina; bung- Visual check PDF halaman 220: lema \"rancap\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "رانچاڤ",
+ "halaman": {
+  "mulai": 220.0,
+  "selesai": 220.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "rancap a tajam, mengasah sampai             - Cina, sutera Siam, Cina; bung-",
+   "confidence": "low"
+  }
+ ]
+}

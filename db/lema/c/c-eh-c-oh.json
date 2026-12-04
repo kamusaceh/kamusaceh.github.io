@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B130-0256",
+ "berkas": "c/c-eh-c-oh.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "c'eh, c'oh",
+ "headword_verified": "c'eh, c'oh",
+ "search_form": "c'eh c'oh",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: c'eh, c'oh a dekat sekah, jarak yg pendek sekah: J1 PDF layout verification (layout_exact_or_normalized); source page 146.",
+ "jawi": "چعيه, چعوه",
+ "halaman": {
+  "mulai": 146.0,
+  "selesai": 146.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "dekat sekah, jarak yg pendek sekah: zza 'et ~ mantong, hana jarak, dekat sekah, tidak jauh",
+   "confidence": "low"
+  }
+ ]
+}

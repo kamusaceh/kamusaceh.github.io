@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B169-0014",
+ "berkas": "e/eumpoih-lampoih.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "eumpoih, lampoih",
+ "headword_verified": "eumpoih, lampoih",
+ "search_form": "eumpoih, lampoih",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 222, baris 39; kutipan mentah: eumpoih, lampoih zz kebun: - hda, J1 PDF layout verification (layout_exact_or_normalized); source page 222.",
+ "jawi": "يومڤويه, لامڤويه",
+ "halaman": {
+  "mulai": 222.0,
+  "selesai": 222.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "eumpoih, lampoih zz kebun: - hda,",
+   "confidence": "low"
+  }
+ ]
+}

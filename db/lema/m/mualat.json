@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B182-0059",
+ "berkas": "m/mualat.json",
+ "volume_id": "J2",
+ "section_id": "B182",
+ "headword_original": "mualat",
+ "headword_verified": "mualat",
+ "search_form": "mualat",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 59, baris 23; unit 51-60; kutipan mentah: mualat n mualat, urutan yg tak ter-       kaphé — dan Neupeuampon dee- Visual check PDF halaman 59: lema \"mualat\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "موالات",
+ "halaman": {
+  "mulai": 59.0,
+  "selesai": 59.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "mualat n mualat, urutan yg tak ter-       kaphé — dan Neupeuampon dee-",
+   "confidence": "low"
+  }
+ ]
+}

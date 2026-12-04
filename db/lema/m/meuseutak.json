@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B181-0039",
+ "berkas": "m/meuseutak.json",
+ "volume_id": "J2",
+ "section_id": "B181",
+ "headword_original": "meuseutak",
+ "headword_verified": "meuseutak",
+ "search_form": "meuseutak",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 48, baris 23; unit 41-50; kutipan mentah: meuseutak n kain-kain kecil yg men- Visual check PDF halaman 48: lema \"meuseutak\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ميوسيوتاک",
+ "halaman": {
+  "mulai": 48.0,
+  "selesai": 48.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "meuseutak n kain-kain kecil yg men-",
+   "confidence": "low"
+  }
+ ]
+}

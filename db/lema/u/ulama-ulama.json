@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B224-0032",
+ "berkas": "u/ulama-ulama.json",
+ "volume_id": "J2",
+ "section_id": "B224",
+ "headword_original": "ulama, 'ulama",
+ "headword_verified": "ulama, 'ulama",
+ "search_form": "ulama, 'ulama",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 479, baris 40; unit 471-480; kutipan mentah: ulama, 'ulama n ulama, ahli hukum             daan        pulang Visual check PDF halaman 479: lema \"ulama, 'ulama\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ولاما, عولاما",
+ "halaman": {
+  "mulai": 479.0,
+  "selesai": 479.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ulama, 'ulama n ulama, ahli hukum             daan        pulang",
+   "confidence": "low"
+  }
+ ]
+}

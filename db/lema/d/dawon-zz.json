@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0224",
+ "berkas": "d/dawon-zz.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "dawon zz",
+ "headword_verified": "dawon zz",
+ "search_form": "dawon",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: dawon zz dl kata pacat -, -*- pacat POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 185.",
+ "jawi": "داوون زز",
+ "halaman": {
+  "mulai": "185",
+  "selesai": "185"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "dl kata pacat -",
+   "confidence": "low"
+  }
+ ]
+}

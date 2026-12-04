@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B170-0133",
+ "berkas": "h/hendi.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "hendi",
+ "headword_verified": "hendi",
+ "search_form": "hendi",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 311, baris 19; kutipan mentah: hendi zz orang India yg menganut aga-       ketakutan; pew - , mengejar terus- J1 PDF layout verification (layout_exact_or_normalized); source page 311.",
+ "jawi": "هيندي",
+ "halaman": {
+  "mulai": 311.0,
+  "selesai": 311.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "hendi zz orang India yg menganut aga-       ketakutan; pew - , mengejar terus-",
+   "confidence": "low"
+  }
+ ]
+}

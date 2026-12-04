@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B217-0011",
+ "berkas": "t/teugoh.json",
+ "volume_id": "J2",
+ "section_id": "B217",
+ "headword_original": "teugoh",
+ "headword_verified": "teugoh",
+ "search_form": "teugoh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 404, baris 22; unit 401-410; kutipan mentah: teugoh v menekan, mengurut, memi- teuji -> tiji Visual check PDF halaman 404: lema \"teugoh\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تيوگوه",
+ "halaman": {
+  "mulai": 404.0,
+  "selesai": 404.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "teugoh v menekan, mengurut, memi- teuji -> tiji",
+   "confidence": "low"
+  }
+ ]
+}

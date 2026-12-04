@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B227-0008",
+ "berkas": "w/wajeb.json",
+ "volume_id": "J2",
+ "section_id": "B227",
+ "headword_original": "wajeb",
+ "headword_verified": "wajeb",
+ "search_form": "wajeb",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 506, baris 7; unit 501-510; kutipan mentah: wajeb n wajik, sejenis penganan, Visual check PDF halaman 506: lema \"wajeb\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "واجيب",
+ "halaman": {
+  "mulai": 506.0,
+  "selesai": 506.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "wajeb n wajik, sejenis penganan,",
+   "confidence": "low"
+  }
+ ]
+}

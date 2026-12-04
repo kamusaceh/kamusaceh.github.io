@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B188-0002",
+ "berkas": "p/panah.json",
+ "volume_id": "J2",
+ "section_id": "B188",
+ "headword_original": "panah",
+ "headword_verified": "panah",
+ "search_form": "panah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 112, baris 8; unit 111-120; kutipan mentah: panah n panah, busur, anak panah          -, berpanca-panca, berbentuk si- Visual check PDF halaman 112: lema \"panah\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤاناه",
+ "halaman": {
+  "mulai": 112.0,
+  "selesai": 112.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "panah n panah, busur, anak panah          -, berpanca-panca, berbentuk si-",
+   "confidence": "low"
+  }
+ ]
+}

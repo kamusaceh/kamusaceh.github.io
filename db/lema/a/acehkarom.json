@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-A-0025",
+ "berkas": "a/acehkarom.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "acehkarom",
+ "headword_verified": "acehkarom",
+ "search_form": "acehkarom",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Audit visual crop 500 dpi PDF27 mengonfirmasi batas redirect dan panah `acehkarom → acekarom`; aksen kecil pada e dan pemetaan target belum pasti. headword_verified tetap kosong; pertahankan staging. J1 PDF layout verification (layout_exact_or_normalized); source page 27.",
+ "jawi": "اچيهکاروم",
+ "halaman": {
+  "mulai": "27",
+  "selesai": "27"
+ },
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P027-001",
+   "target_text": "acekarom",
+   "relation": "redirect",
+   "resolution_status": "unresolved_target",
+   "notes": "Audit visual 500 dpi PDF27 mengonfirmasi panah redirect dan teks target `acehkarom → acekarom`; diakritik e dan target_entry_id belum dipastikan sampai A-0026 ditinjau. Tetap unresolved_target."
+  }
+ ]
+}

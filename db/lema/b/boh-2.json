@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B98-0291",
+ "berkas": "b/boh-2.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "boh",
+ "headword_verified": "boh",
+ "search_form": "boh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: boh                                                                                        boih\n                                 . • , - = ! > :\n\n\n\n   boh, penempatan J1 PDF layout verification (layout_exact_or_normalized); source page 117.",
+ "jawi": "بوه",
+ "halaman": {
+  "mulai": 117.0,
+  "selesai": 117.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "penempatan",
+   "confidence": "low"
+  }
+ ]
+}

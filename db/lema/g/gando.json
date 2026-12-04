@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B169-0067",
+ "berkas": "g/gando.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "gando",
+ "headword_verified": "gando",
+ "search_form": "gando",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 238, baris 32; kutipan mentah: gando zz busur, pelenting; boh -,         berharap kpd Allah Tuhan Yang J1 PDF layout verification (layout_exact_or_normalized); source page 238.",
+ "jawi": "گاندو",
+ "halaman": {
+  "mulai": 238.0,
+  "selesai": 238.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "gando zz busur, pelenting; boh -,         berharap kpd Allah Tuhan Yang",
+   "confidence": "low"
+  }
+ ]
+}

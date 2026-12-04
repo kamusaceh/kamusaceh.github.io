@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B206-0037",
+ "berkas": "s/sareuek.json",
+ "volume_id": "J2",
+ "section_id": "B206",
+ "headword_original": "sareuek",
+ "headword_verified": "sareuek",
+ "search_form": "sareuek",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 294, baris 41; unit 291-300; kutipan mentah: sareuek n sj burung yg tak dapat di-       nibak sidroe, that peungeuroe - Visual check PDF halaman 294: lema \"sareuek\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ساريويک",
+ "halaman": {
+  "mulai": 294.0,
+  "selesai": 294.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sareuek n sj burung yg tak dapat di-       nibak sidroe, that peungeuroe -",
+   "confidence": "low"
+  }
+ ]
+}

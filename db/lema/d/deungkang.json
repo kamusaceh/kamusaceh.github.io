@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B168-0289",
+ "berkas": "d/deungkang.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "deungkang",
+ "headword_verified": "deungkang",
+ "search_form": "deungkang",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: deungkang -*• deungkeng J1 PDF layout verification (layout_exact_or_normalized); source page 191.",
+ "jawi": "ديوڠکاڠ",
+ "halaman": {
+  "mulai": "191",
+  "selesai": "191"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "confidence": "low"
+  }
+ ]
+}

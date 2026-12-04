@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B202-0012",
+ "berkas": "r/rimba.json",
+ "volume_id": "J2",
+ "section_id": "B202",
+ "headword_original": "rimba",
+ "headword_verified": "rimba",
+ "search_form": "rimba",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 252, baris 27; unit 251-260; kutipan mentah: rimba n rimba, hutan besar, hutan Visual check PDF halaman 252: lema \"rimba\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ريمبا",
+ "halaman": {
+  "mulai": 252.0,
+  "selesai": 252.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "rimba n rimba, hutan besar, hutan",
+   "confidence": "low"
+  }
+ ]
+}

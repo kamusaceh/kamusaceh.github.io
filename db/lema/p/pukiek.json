@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B196-0015",
+ "berkas": "p/pukiek.json",
+ "volume_id": "J2",
+ "section_id": "B196",
+ "headword_original": "pukiek",
+ "headword_verified": "pukiek",
+ "search_form": "pukiek",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 193, baris 33; unit 191-200; kutipan mentah: pukiek v mengoyak, memperlebar              orang-orang gemblengan dan ter- Visual check PDF halaman 193: lema \"pukiek\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤوکييک",
+ "halaman": {
+  "mulai": 193.0,
+  "selesai": 193.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pukiek v mengoyak, memperlebar              orang-orang gemblengan dan ter-",
+   "confidence": "low"
+  }
+ ]
+}

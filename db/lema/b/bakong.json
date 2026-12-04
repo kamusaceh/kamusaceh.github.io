@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B-0083",
+ "berkas": "b/bakong.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bakong",
+ "headword_verified": "bakong",
+ "search_form": "bakong",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Contoh dan bentuk turunan belum dipisah menjadi baris examples. J1 PDF layout verification (layout_exact_or_normalized); source page 75.",
+ "jawi": "باکوڠ",
+ "halaman": {
+  "mulai": "75",
+  "selesai": "75"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tembakau; bentuk: meulila, on, ijo, puta; mempunyai tembakau, menggunakan tembakau",
+   "definition_verified": "tembakau; bentuk: meulila, on, ijo, puta; mempunyai tembakau, menggunakan tembakau",
+   "confidence": "high"
+  }
+ ]
+}

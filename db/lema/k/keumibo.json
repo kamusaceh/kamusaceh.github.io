@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B173-0035",
+ "berkas": "k/keumibo.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "keumibo",
+ "headword_verified": "keumibo",
+ "search_form": "keumibo",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 427, baris 4; kutipan mentah: keumibo -> mibo J1 PDF layout verification (layout_exact_or_normalized); source page 427.",
+ "jawi": "کيوميبو",
+ "halaman": {
+  "mulai": 427.0,
+  "selesai": 427.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "keumibo -> mibo",
+   "confidence": "low"
+  }
+ ]
+}

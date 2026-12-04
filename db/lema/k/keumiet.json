@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B173-0037",
+ "berkas": "k/keumiet.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "keumiet",
+ "headword_verified": "keumiet",
+ "search_form": "keumiet",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 427, baris 31; kutipan mentah: keumiet zz menjaga, mengawal: jak           spt orang merajuk; pakon tapeu J1 PDF layout verification (layout_exact_or_normalized); source page 427.",
+ "jawi": "کيومييت",
+ "halaman": {
+  "mulai": 427.0,
+  "selesai": 427.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "keumiet zz menjaga, mengawal: jak           spt orang merajuk; pakon tapeu",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "id": "J1-E-B-0264",
+ "berkas": "b/beureutoh.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "beureutoh",
+ "headword_verified": "beureutoh",
+ "search_form": "beureutoh",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Visual PDF100 300dpi dikonfirmasi; operator Manus-lonaliakbar; tetap staging. J1 PDF layout verification (layout_exact_or_normalized); source page 100.",
+ "jawi": "بيوريوتوه",
+ "halaman": {
+  "mulai": "100",
+  "selesai": "100"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "meletus, meletup, mengeluarkan bunyi letusan; mu-, meletus, meletup; pu-, meletuskan, meletupkan",
+   "definition_verified": "meletus, meletup, mengeluarkan bunyi letusan; mu-, meletus, meletup; pu-, meletuskan, meletupkan",
+   "confidence": "high"
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-B40-003",
+   "target_text": "beuleubak, bruek uka",
+   "relation": "see",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan silang tercetak; target belum dicocokkan."
+  }
+ ]
+}

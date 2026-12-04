@@ -1,0 +1,27 @@
+{
+ "id": "J2-E-B178-0010",
+ "berkas": "m/ma-in.json",
+ "volume_id": "J2",
+ "section_id": "B178",
+ "headword_original": "ma'in",
+ "headword_verified": "ma'in",
+ "search_form": "ma'in",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 12, baris 17; kutipan mentah: ma'in n nama laki-laki, dipendekkan dr Abdo Mu'in; pengikut agama Parsi, penyembah api. Visual check PDF halaman 12: lema ma'in, kelas kata n, dua makna, dan batas entri terbaca jelas; batas entri tepat sebelum maja.",
+ "jawi": "ماعين",
+ "halaman": {
+  "mulai": 12.0,
+  "selesai": 12.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ma'in n nama laki-laki, dipendek-           pengikut agama Parsi, penyembah",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

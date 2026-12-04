@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B169-0041",
+ "berkas": "g/gadoh.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "gadoh",
+ "headword_verified": "gadoh",
+ "search_form": "gadoh",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 230, baris 15; kutipan mentah: gadoh a gadug, ribut: km buet nyan      gadong zz gadung; boh - nyan raya J1 PDF layout verification (layout_exact_or_normalized); source page 230.",
+ "jawi": "گادوه",
+ "halaman": {
+  "mulai": 230.0,
+  "selesai": 230.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "gadoh a gadug, ribut: km buet nyan      gadong zz gadung; boh - nyan raya",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

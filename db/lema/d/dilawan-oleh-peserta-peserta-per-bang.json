@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B-0106",
+ "berkas": "d/dilawan-oleh-peserta-peserta-per-bang.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "dilawan oleh peserta-peserta per- 'bang",
+ "headword_verified": "dilawan oleh peserta-peserta per- 'bang",
+ "search_form": "dilawan oleh peserta-peserta per- 'bang",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Candidate otomatis dari raw OCR; belum dipisahkan sempurna dari kolom; perlu visual check; tidak final. J1 PDF layout verification (layout_exact_or_normalized); source page 79.",
+ "jawi": "ديلاوان وليه ڤيسيرتا-ڤيسيرتا ڤير- عباڠ",
+ "halaman": {
+  "mulai": "79",
+  "selesai": "79"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "dilawan oleh peserta-peserta per- 'bang n azan, seman utk bersalat;",
+   "definition_verified": "dilawan oleh peserta-peserta per- 'bang n azan, seman utk bersalat;",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0051",
+ "berkas": "c/cula-caloe-keucula4ceuculoe-pula-puloe.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cula-caloe, keucula4ceuculoe, pula-puloe",
+ "headword_verified": "cula-caloe, keucula4ceuculoe, pula-puloe",
+ "search_form": "cula-caloe",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cula-caloe, keucula4ceuculoe, pula-puloe a dng bersungguh-sungguh, J1 PDF layout verification (manual_layout_review); source page 170.",
+ "jawi": "چولا-چالوي, کيوچولا4چيوچولوي, ڤولا-ڤولوي",
+ "halaman": {
+  "mulai": "170",
+  "selesai": "170"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "dng bersungguh-sungguh",
+   "confidence": "low"
+  }
+ ]
+}

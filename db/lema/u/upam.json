@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B226-0007",
+ "berkas": "u/upam.json",
+ "volume_id": "J2",
+ "section_id": "B226",
+ "headword_original": "upam",
+ "headword_verified": "upam",
+ "search_form": "upam",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 492, baris 38; unit 491-500; kutipan mentah: upam v mengupam, menggosok, nie-       jumlah uang yg dimainkan, ganti Visual check PDF halaman 492: lema \"upam\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "وڤام",
+ "halaman": {
+  "mulai": 492.0,
+  "selesai": 492.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "upam v mengupam, menggosok, nie-       jumlah uang yg dimainkan, ganti",
+   "confidence": "low"
+  }
+ ]
+}

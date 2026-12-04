@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B189-0031",
+ "berkas": "p/patisah.json",
+ "volume_id": "J2",
+ "section_id": "B189",
+ "headword_original": "patisah",
+ "headword_verified": "patisah",
+ "search_form": "patisah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 130, baris 35; unit 121-130; kutipan mentah: patisah n sj kue di bentuk dadar yg         buet nyoe mu- that, perbuatan Visual check PDF halaman 130: lema \"patisah\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤاتيساه",
+ "halaman": {
+  "mulai": 130.0,
+  "selesai": 130.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "patisah n sj kue di bentuk dadar yg         buet nyoe mu- that, perbuatan",
+   "confidence": "low"
+  }
+ ]
+}

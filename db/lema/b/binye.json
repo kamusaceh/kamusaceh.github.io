@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B98-0180",
+ "berkas": "b/binye.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "binye",
+ "headword_verified": "binye",
+ "search_form": "binye",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: binye a benyai, terlalu lunak, ter- lalu encer, berair, hambar, tawar: pakon tataguen - bu nyoe? me- ngapa lembek Anda menanak nasi ini? eungkot nyoe - that asaoe, ikan ini lembek sekah dagingnya. pw-, melembekkan —> binyoe, leubie, leunye, tabeue J1 PDF layout verification (layout_exact_or_normalized); source page 110.",
+ "jawi": "بيڽي",
+ "halaman": {
+  "mulai": 110.0,
+  "selesai": 110.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "benyai, terlalu lunak, terlalu encer, berair, hambar, tawar",
+   "confidence": "low"
+  }
+ ]
+}

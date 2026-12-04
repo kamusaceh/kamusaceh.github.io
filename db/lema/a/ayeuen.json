@@ -1,0 +1,35 @@
+{
+ "id": "J1-E-A-0410",
+ "berkas": "a/ayeuen.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "ayeuen",
+ "headword_verified": "ayeuen",
+ "search_form": "ayeuen",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 67.",
+ "jawi": "اييوين",
+ "halaman": {
+  "mulai": "67",
+  "selesai": "67"
+ },
+ "makna": [
+  {
+   "definition_raw": "permainan, perhiasan, (pd umumnya) sesuatu yg mengasyikkan dan menghabiskan waktu: aneuk miet adak hana — h'an jiem, anak-anak, jika tidak diberikan mainan, tidak dapat diam, — jaroe, sesuatu yg menyenangkan mata; — ate, sesuatu yg menyenangkan hati, mew -, bermain-main, berlambat-lambat; jijak jimeu -, hana jijak kju, ia berjalan sambil bermain-main dp berjalan terus; bek kameu — kamubuet, jangan bermain-main selagi engkau bekerja. mew -, menghiaskan; rumoh nyan jroh that meu -. rumah itu dihiasi dng bagus",
+   "confidence": "medium",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0165",
+     "example_raw": "aneuk miet adak hana — h'an jiem; jijak jimeu -, hana jijak kju; bek kameu — kamubuet; rumoh nyan jroh that meu -",
+     "translation_raw": "anak-anak, jika tidak diberikan mainan, tidak dapat diam; ia berjalan sambil bermain-main dp berjalan terus; jangan bermain-main selagi engkau bekerja; rumah itu dihiasi dng bagus",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "true"
+    }
+   ]
+  }
+ ]
+}

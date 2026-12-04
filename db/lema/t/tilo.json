@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B219-0020",
+ "berkas": "t/tilo.json",
+ "volume_id": "J2",
+ "section_id": "B219",
+ "headword_original": "tilo",
+ "headword_verified": "tilo",
+ "search_form": "tilo",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 429, baris 11; unit 421-430; kutipan mentah: tilo a telor, pelat, tidak dpt menye-          mangan, timang-timangan, kesa- Visual check PDF halaman 429: lema \"tilo\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تيلو",
+ "halaman": {
+  "mulai": 429.0,
+  "selesai": 429.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tilo a telor, pelat, tidak dpt menye-          mangan, timang-timangan, kesa-",
+   "confidence": "low"
+  }
+ ]
+}

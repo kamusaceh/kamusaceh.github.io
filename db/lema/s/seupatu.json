@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B208-0025",
+ "berkas": "s/seupatu.json",
+ "volume_id": "J2",
+ "section_id": "B208",
+ "headword_original": "seupatu",
+ "headword_verified": "seupatu",
+ "search_form": "seupatu",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 314, baris 29; unit 311-320; kutipan mentah: seupatu, n sipatu, sepatu: meu -, Visual check PDF halaman 314: lema \"seupatu\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيوڤاتو",
+ "halaman": {
+  "mulai": 314.0,
+  "selesai": 314.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "seupatu, n sipatu, sepatu: meu -,",
+   "confidence": "low"
+  }
+ ]
+}

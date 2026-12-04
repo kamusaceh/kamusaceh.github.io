@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B208-0039",
+ "berkas": "s/seureudadu.json",
+ "volume_id": "J2",
+ "section_id": "B208",
+ "headword_original": "seureudadu",
+ "headword_verified": "seureudadu",
+ "search_form": "seureudadu",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 317, baris 11; unit 311-320; kutipan mentah: seureudadu -> seudadu Visual check PDF halaman 317: lema \"seureudadu\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيوريودادو",
+ "halaman": {
+  "mulai": 317.0,
+  "selesai": 317.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "seureudadu -> seudadu",
+   "confidence": "low"
+  }
+ ]
+}

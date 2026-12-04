@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-A-0258",
+ "berkas": "a/angkot.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "angkot",
+ "headword_verified": "angkot",
+ "search_form": "angkot",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 52.",
+ "jawi": "اڠکوت",
+ "halaman": {
+  "mulai": "52",
+  "selesai": "52"
+ },
+ "makna": [
+  {
+   "definition_raw": "angkut, memindahkan, membawa ke tempat lain; pade di blang ta—bandum ugampong, angkutlah semua padi di sawah ke kampung; meu-, mengakut, lon teungoh lon meu-, Saya sedang mengangkut",
+   "confidence": "medium"
+  }
+ ]
+}

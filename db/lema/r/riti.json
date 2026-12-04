@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B202-0036",
+ "berkas": "r/riti.json",
+ "volume_id": "J2",
+ "section_id": "B202",
+ "headword_original": "riti",
+ "headword_verified": "riti",
+ "search_form": "riti",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 258, baris 21; unit 251-260; kutipan mentah: riti n barisan, jalur, (biasanya di tu-        jarah, meriwayatkan, mencerita- Visual check PDF halaman 258: lema \"riti\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ريتي",
+ "halaman": {
+  "mulai": 258.0,
+  "selesai": 258.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "riti n barisan, jalur, (biasanya di tu-        jarah, meriwayatkan, mencerita-",
+   "confidence": "low"
+  }
+ ]
+}

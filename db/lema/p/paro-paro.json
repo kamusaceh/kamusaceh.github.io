@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B189-0010",
+ "berkas": "p/paro-paro.json",
+ "volume_id": "J2",
+ "section_id": "B189",
+ "headword_original": "paro-paro",
+ "headword_verified": "paro-paro",
+ "search_form": "paro-paro",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 124, baris 25; unit 121-130; kutipan mentah: paro-paro n garis-garis pemisah hori-      teu-, diopak Visual check PDF halaman 124: lema \"paro-paro\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤارو-ڤارو",
+ "halaman": {
+  "mulai": 124.0,
+  "selesai": 124.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "paro-paro n garis-garis pemisah hori-      teu-, diopak",
+   "confidence": "low"
+  }
+ ]
+}

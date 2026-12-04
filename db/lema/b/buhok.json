@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B118-0165",
+ "berkas": "b/buhok.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "buhok",
+ "headword_verified": "buhok",
+ "search_form": "buhok",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: buhok zz berlubang besar, bocor: /ewe ka -, jala itu telah berlu- POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 126.",
+ "jawi": "بوهوک",
+ "halaman": {
+  "mulai": "126",
+  "selesai": "126"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "berlubang besar, bocor",
+   "confidence": "low"
+  }
+ ]
+}

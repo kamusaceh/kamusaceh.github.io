@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B209-0075",
+ "berkas": "s/simbeng.json",
+ "volume_id": "J2",
+ "section_id": "B209",
+ "headword_original": "simbéng",
+ "headword_verified": "simbéng",
+ "search_form": "simbéng",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 329, baris 27; unit 321-330; kutipan mentah: simbéng n sindiran, ejekan, celaan          da, Pedagang-pedagang menjadi Visual check PDF halaman 329: lema \"simbéng\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيمبيڠ",
+ "halaman": {
+  "mulai": 329.0,
+  "selesai": 329.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "simbéng n sindiran, ejekan, celaan          da, Pedagang-pedagang menjadi",
+   "confidence": "low"
+  }
+ ]
+}

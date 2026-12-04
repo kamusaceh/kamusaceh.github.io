@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B172-0016",
+ "berkas": "j/judaih.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "judaih",
+ "headword_verified": "judaih",
+ "search_form": "judaih",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 374, baris 23; kutipan mentah: judaih a bengis: si Pulan - that,          keringat, mengeluarkan air (ump J1 PDF layout verification (layout_exact_or_normalized); source page 374.",
+ "jawi": "جودايه",
+ "halaman": {
+  "mulai": 374.0,
+  "selesai": 374.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "judaih a bengis: si Pulan - that,          keringat, mengeluarkan air (ump",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

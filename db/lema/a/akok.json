@@ -1,0 +1,35 @@
+{
+ "id": "J1-E-A-0136",
+ "berkas": "a/akok.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "akok",
+ "headword_verified": "akok",
+ "search_form": "akok",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "boundary_uncertain J1 PDF layout verification (layout_exact_or_normalized); source page 37.",
+ "jawi": "اکوک",
+ "halaman": {
+  "mulai": "37",
+  "selesai": "37"
+ },
+ "makna": [
+  {
+   "definition_raw": "sungguh-sungguh, benar, sebenarnya bagus sekali",
+   "confidence": "medium",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0063",
+     "example_raw": "nyang - buet; tapeugah nyang - buet mantong; nyang - buet ton peugah limong plbh, nyan hana lon tueng laba; tapeubuet bak -; - that jinwrit",
+     "translation_raw": "yg sebenarnya; katakan yg sebenarnya saja; Yg sesungguhnya saya katakan berharga lima puluh rupiah, saya tidak mengambil laba; Kerjakanlah dgn sungguh-sungguh; Ia berkata secara sungguh-sungguh",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "true"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B171-0164",
+ "berkas": "j/jihat.json",
+ "volume_id": "J1",
+ "section_id": "B171",
+ "headword_original": "jihat",
+ "headword_verified": "jihat",
+ "search_form": "jihat",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 368, baris 29; kutipan mentah: jihat zz sisi, segi, pihak (dl bik): jeueb J1 PDF layout verification (layout_exact_or_normalized); source page 368.",
+ "jawi": "جيهات",
+ "halaman": {
+  "mulai": 368.0,
+  "selesai": 368.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "jihat zz sisi, segi, pihak (dl bik): jeueb",
+   "confidence": "low"
+  }
+ ]
+}

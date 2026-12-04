@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B170-0082",
+ "berkas": "h/hadi.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "hadi",
+ "headword_verified": "hadi",
+ "search_form": "hadi",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 296, baris 13; kutipan mentah: hadi zz zikh bersama yg dhakukan           pinto, Pintu sudah terbuka. few - J1 PDF layout verification (layout_exact_or_normalized); source page 296.",
+ "jawi": "هادي",
+ "halaman": {
+  "mulai": 296.0,
+  "selesai": 296.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "hadi zz zikh bersama yg dhakukan           pinto, Pintu sudah terbuka. few -",
+   "confidence": "low"
+  }
+ ]
+}

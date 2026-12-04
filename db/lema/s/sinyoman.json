@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B210-0014",
+ "berkas": "s/sinyoman.json",
+ "volume_id": "J2",
+ "section_id": "B210",
+ "headword_original": "sinyoman",
+ "headword_verified": "sinyoman",
+ "search_form": "sinyoman",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 333, baris 37; unit 331-340; kutipan mentah: sinyoman n siuman, segar, sehat;           2$ipe n sipir, kepala penjara Visual check PDF halaman 333: lema \"sinyoman\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيڽومان",
+ "halaman": {
+  "mulai": 333.0,
+  "selesai": 333.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sinyoman n siuman, segar, sehat;           2$ipe n sipir, kepala penjara",
+   "confidence": "low"
+  }
+ ]
+}

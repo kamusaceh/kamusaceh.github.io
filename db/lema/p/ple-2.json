@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B194-0028",
+ "berkas": "p/ple-2.json",
+ "volume_id": "J2",
+ "section_id": "B194",
+ "headword_original": "plè",
+ "headword_verified": "plè",
+ "search_form": "plè",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 176, baris 18; unit 171-180; kutipan mentah: plè v menuang lambat-lambat: ta-         pleuheuen -* peuleuheuen. Visual check PDF halaman 176: lema \"plè\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤلي",
+ "halaman": {
+  "mulai": 176.0,
+  "selesai": 176.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "plè v menuang lambat-lambat: ta-         pleuheuen -* peuleuheuen.",
+   "confidence": "low"
+  }
+ ]
+}

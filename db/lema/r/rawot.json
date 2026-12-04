@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B200-0002",
+ "berkas": "r/rawot.json",
+ "volume_id": "J2",
+ "section_id": "B200",
+ "headword_original": "rawot",
+ "headword_verified": "rawot",
+ "search_form": "rawot",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 231, baris 28; unit 231-240; kutipan mentah: rawot v meraut, menghaluskan atau          sar; bek tameu —, geutanyoe ga- Visual check PDF halaman 231: lema \"rawot\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "راووت",
+ "halaman": {
+  "mulai": 231.0,
+  "selesai": 231.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "rawot v meraut, menghaluskan atau          sar; bek tameu —, geutanyoe ga-",
+   "confidence": "low"
+  }
+ ]
+}

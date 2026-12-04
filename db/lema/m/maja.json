@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B178-0012",
+ "berkas": "m/maja.json",
+ "volume_id": "J2",
+ "section_id": "B178",
+ "headword_original": "maja",
+ "headword_verified": "maja",
+ "search_form": "maja",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 12, baris 22; kutipan mentah: 2 maja -> rumaja. Visual check PDF halaman 12: redirect `2 maja -> rumaja` terbaca jelas; headword dipertahankan sebagai maja, tanpa kelas kata atau sense baru; batas entri tepat sebelum majadi.",
+ "jawi": "ماجا",
+ "halaman": {
+  "mulai": 12.0,
+  "selesai": 12.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "2 maja -> rumaja.",
+   "confidence": "low"
+  }
+ ]
+}

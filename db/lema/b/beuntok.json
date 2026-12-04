@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B-0254",
+ "berkas": "b/beuntok.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "beuntok",
+ "headword_verified": "beuntok",
+ "search_form": "beuntok",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Visual scan 300 dpi dikonfirmasi; tetap staging. J1 PDF layout verification (layout_exact_or_normalized); source page 98.",
+ "jawi": "بيونتوک",
+ "halaman": {
+  "mulai": "98",
+  "selesai": "98"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "membengkok, melentur, melengkung (tt dahi atau alis seseorang); mu-, berbentuk bengkok",
+   "definition_verified": "membengkok, melentur, melengkung (tt dahi atau alis seseorang); mu-, berbentuk bengkok",
+   "confidence": "high"
+  }
+ ]
+}

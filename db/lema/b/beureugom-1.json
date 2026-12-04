@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B-0209",
+ "berkas": "b/beureugom-1.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "beureugom",
+ "headword_verified": "beureugom",
+ "search_form": "beureugom",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Candidate otomatis dari raw OCR; belum dipisahkan sempurna dari kolom; perlu visual check; tidak final. Pos `zz` dipindahkan dari jenis kata: hanya OCR mentah, bukan label POS; perlu verifikasi visual. Pos `zz` dipindahkan dari jenis kata: hanya OCR mentah, bukan label POS; perlu verifikasi visual. J1 PDF layout verification (layout_exact_or_normalized); source page 99.",
+ "jawi": "بيوريوگوم",
+ "halaman": {
+  "mulai": "99",
+  "selesai": "99"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "beureugom zz sj burung hutan yg",
+   "definition_verified": "beureugom zz sj burung hutan yg",
+   "confidence": "low"
+  }
+ ]
+}

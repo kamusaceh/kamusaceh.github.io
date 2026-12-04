@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B219-0006",
+ "berkas": "t/tho.json",
+ "volume_id": "J2",
+ "section_id": "B219",
+ "headword_original": "tho",
+ "headword_verified": "tho",
+ "search_form": "tho",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 423, baris 22; unit 421-430; kutipan mentah: tho a kering, dangkal sekali (ump             (dikatakan kpd seorang gadis Visual check PDF halaman 423: lema \"tho\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تو",
+ "halaman": {
+  "mulai": 423.0,
+  "selesai": 423.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tho a kering, dangkal sekali (ump             (dikatakan kpd seorang gadis",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B208-0024",
+ "berkas": "s/seuob.json",
+ "volume_id": "J2",
+ "section_id": "B208",
+ "headword_original": "seuob",
+ "headword_verified": "seuob",
+ "search_form": "seuob",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 314, baris 26; unit 311-320; kutipan mentah: seuob v mengukus: meu -, teu -,         seupat, n ikan seupat, ikan sepat, sj Visual check PDF halaman 314: lema \"seuob\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيووب",
+ "halaman": {
+  "mulai": 314.0,
+  "selesai": 314.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "seuob v mengukus: meu -, teu -,         seupat, n ikan seupat, ikan sepat, sj",
+   "confidence": "low"
+  }
+ ]
+}

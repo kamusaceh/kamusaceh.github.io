@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B175-0165",
+ "berkas": "h/hdah.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "hdah",
+ "headword_verified": "hdah",
+ "search_form": "hdah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 564, baris 22; kutipan mentah: hdah zz lidah: - neuraca, ceng, lidah         mat atra nyan, ka asee -, Anda J1 PDF layout verification (layout_exact_or_normalized); source page 564.",
+ "jawi": "هداه",
+ "halaman": {
+  "mulai": 564.0,
+  "selesai": 564.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "hdah zz lidah: - neuraca, ceng, lidah         mat atra nyan, ka asee -, Anda",
+   "confidence": "low"
+  }
+ ]
+}

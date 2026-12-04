@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0207",
+ "berkas": "d/darui.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "darui",
+ "headword_verified": "darui",
+ "search_form": "darui",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: darui v mempedulikan sesuatu, meng-hiraukan sesuatu: J1 PDF layout verification (layout_exact_or_normalized); source page 184.",
+ "jawi": "داروي",
+ "halaman": {
+  "mulai": "184",
+  "selesai": "184"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "mempedulikan sesuatu, meng-hiraukan sesuatu",
+   "confidence": "low"
+  }
+ ]
+}

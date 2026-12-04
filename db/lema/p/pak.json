@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B187-0018",
+ "berkas": "p/pak.json",
+ "volume_id": "J2",
+ "section_id": "B187",
+ "headword_original": "pak",
+ "headword_verified": "pak",
+ "search_form": "pak",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 106, baris 36; unit 101-110; kutipan mentah: pak n jerat (utk menangkap burung      bermufakat, mengadakan pakat, Visual check PDF halaman 106: lema \"pak\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤاک",
+ "halaman": {
+  "mulai": 106.0,
+  "selesai": 106.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pak n jerat (utk menangkap burung      bermufakat, mengadakan pakat,",
+   "confidence": "low"
+  }
+ ]
+}

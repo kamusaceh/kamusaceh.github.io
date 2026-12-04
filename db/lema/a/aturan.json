@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-A-0385",
+ "berkas": "a/aturan.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "aturan",
+ "headword_verified": "aturan",
+ "search_form": "aturan",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 63.",
+ "jawi": "اتوران",
+ "halaman": {
+  "mulai": "63",
+  "selesai": "63"
+ },
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P063-003",
+   "target_text": "atoran",
+   "relation": "redirect",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 63; target belum dicocokkan."
+  }
+ ]
+}

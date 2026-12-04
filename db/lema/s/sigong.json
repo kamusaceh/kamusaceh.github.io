@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B209-0039",
+ "berkas": "s/sigong.json",
+ "volume_id": "J2",
+ "section_id": "B209",
+ "headword_original": "sigong",
+ "headword_verified": "sigong",
+ "search_form": "sigong",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 325, baris 7; unit 321-330; kutipan mentah: sigong, v singgong menyinggung,                 bagai   pohon langit tempat bergan- Visual check PDF halaman 325: lema \"sigong\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيگوڠ",
+ "halaman": {
+  "mulai": 325.0,
+  "selesai": 325.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sigong, v singgong menyinggung,                 bagai   pohon langit tempat bergan-",
+   "confidence": "low"
+  }
+ ]
+}

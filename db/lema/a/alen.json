@@ -1,0 +1,36 @@
+{
+ "id": "J1-E-A-0159",
+ "berkas": "a/alen.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "2alen",
+ "headword_verified": "2alen",
+ "search_form": "alen",
+ "homonym_no": "2",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 40.",
+ "jawi": "2الين",
+ "halaman": {
+  "mulai": "40",
+  "selesai": "40"
+ },
+ "makna": [
+  {
+   "definition_raw": "rakit kecil dr bambu atau upih pinang (seutuek) tempat membubuhi sesajen yg dilepaskan ke sungai",
+   "confidence": "medium",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0083",
+     "example_raw": "meu -",
+     "translation_raw": "dianyam spt rakit, melakukan, alen",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "true"
+    }
+   ]
+  }
+ ]
+}

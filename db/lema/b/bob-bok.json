@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B98-0283",
+ "berkas": "b/bob-bok.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bob, bok",
+ "headword_verified": "bob, bok",
+ "search_form": "bob bok",
+ "part_of_speech": "Ing n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bob, bok Ing n buku dagang, buku catatan: mw—, mempunyai buku, memegang buku J1 PDF layout verification (layout_exact_or_normalized); source page 116.",
+ "jawi": "بوب, بوک",
+ "halaman": {
+  "mulai": 116.0,
+  "selesai": 116.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "buku dagang, buku catatan",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-A-0344",
+ "berkas": "a/arok.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "arok",
+ "headword_verified": "arok",
+ "search_form": "arok",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 58.",
+ "jawi": "اروک",
+ "halaman": {
+  "mulai": "58",
+  "selesai": "58"
+ },
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P058-008",
+   "target_text": "harok",
+   "relation": "redirect",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 58; target belum dicocokkan."
+  }
+ ]
+}

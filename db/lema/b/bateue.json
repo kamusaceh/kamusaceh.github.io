@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B-0147",
+ "berkas": "b/bateue.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bateue",
+ "headword_verified": "bateue",
+ "search_form": "bateue",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Candidate otomatis dari raw OCR; belum dipisahkan sempurna dari kolom; perlu visual check; tidak final. J1 PDF layout verification (layout_exact_or_normalized); source page 88.",
+ "jawi": "باتيوي",
+ "halaman": {
+  "mulai": "88",
+  "selesai": "88"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "bateue a keras kepala, tegar, degil;             -pk, bawang pia atau bawang",
+   "definition_verified": "bateue a keras kepala, tegar, degil;             -pk, bawang pia atau bawang",
+   "confidence": "low"
+  }
+ ]
+}

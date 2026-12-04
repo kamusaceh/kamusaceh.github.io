@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B191-0026",
+ "berkas": "g/ganan.json",
+ "volume_id": "J2",
+ "section_id": "B191",
+ "headword_original": "ganan",
+ "headword_verified": "ganan",
+ "search_form": "ganan",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 145, baris 18; unit 141-150; kutipan mentah: ganan n tempat persinggahan,          dengan peundang. Visual check PDF halaman 145: lema \"ganan\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "گانان",
+ "halaman": {
+  "mulai": 145.0,
+  "selesai": 145.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ganan n tempat persinggahan,          dengan peundang.",
+   "confidence": "low"
+  }
+ ]
+}

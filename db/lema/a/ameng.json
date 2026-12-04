@@ -1,0 +1,34 @@
+{
+ "id": "J1-E-A-0205",
+ "berkas": "a/ameng.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "ameng",
+ "headword_verified": "ameng",
+ "search_form": "ameng",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 45.",
+ "jawi": "اميڠ",
+ "halaman": {
+  "mulai": "45",
+  "selesai": "45"
+ },
+ "makna": [
+  {
+   "definition_raw": "desas-desus, berita: na lôn deungo —, gobnyan h'an geujeung woe lé u gampông, Saya mendengar desas-desus bahwa ia tidak berani pulang ke kampungnya lagi; h'an tom jijak keu noe, meung — jih pih tan tatupat, ia tidak pernah datang kemari; beritanya pun tidak diketahui di mana ia berada.",
+   "confidence": "medium"
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P045-014",
+   "target_text": "angen",
+   "relation": "see",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 45; target belum dicocokkan."
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B194-0011",
+ "berkas": "p/piset.json",
+ "volume_id": "J2",
+ "section_id": "B194",
+ "headword_original": "pisèt",
+ "headword_verified": "pisèt",
+ "search_form": "pisèt",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 173, baris 34; unit 171-180; kutipan mentah: pisèt v menguliti, mengupas: -           pitam, pu- droe, berlaku seolah- Visual check PDF halaman 173: lema \"pisèt\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤيسيت",
+ "halaman": {
+  "mulai": 173.0,
+  "selesai": 173.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pisèt v menguliti, mengupas: -           pitam, pu- droe, berlaku seolah-",
+   "confidence": "low"
+  }
+ ]
+}

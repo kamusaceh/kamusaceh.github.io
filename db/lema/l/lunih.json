@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B176-0051",
+ "berkas": "l/lunih.json",
+ "volume_id": "J1",
+ "section_id": "B176",
+ "headword_original": "lunih",
+ "headword_verified": "lunih",
+ "search_form": "lunih",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 584, baris 19; kutipan mentah: lunih zz sj tanaman berbunga yg                sa, Barang siapa sembahyang lima J1 PDF layout verification (layout_exact_or_normalized); source page 584.",
+ "jawi": "لونيه",
+ "halaman": {
+  "mulai": 584.0,
+  "selesai": 584.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lunih zz sj tanaman berbunga yg                sa, Barang siapa sembahyang lima",
+   "confidence": "low"
+  }
+ ]
+}

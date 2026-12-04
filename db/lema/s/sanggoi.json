@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B205-0064",
+ "berkas": "s/sanggoi.json",
+ "volume_id": "J2",
+ "section_id": "B205",
+ "headword_original": "sanggôi",
+ "headword_verified": "sanggôi",
+ "search_form": "sanggôi",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 289, baris 41; unit 281-290; kutipan mentah: sanggôi n sanggul: - dhoe, sanggul          besar yg berbulu panjang, ber- Visual check PDF halaman 289: lema \"sanggôi\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ساڠگوي",
+ "halaman": {
+  "mulai": 289.0,
+  "selesai": 289.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sanggôi n sanggul: - dhoe, sanggul          besar yg berbulu panjang, ber-",
+   "confidence": "low"
+  }
+ ]
+}

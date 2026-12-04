@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B221-0019",
+ "berkas": "t/tudong.json",
+ "volume_id": "J2",
+ "section_id": "B221",
+ "headword_original": "tudong",
+ "headword_verified": "tudong",
+ "search_form": "tudong",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 449, baris 9; unit 441-450; kutipan mentah: tudong n tudung, sj penutup kepala Visual check PDF halaman 449: lema \"tudong\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تودوڠ",
+ "halaman": {
+  "mulai": 449.0,
+  "selesai": 449.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tudong n tudung, sj penutup kepala",
+   "confidence": "low"
+  }
+ ]
+}

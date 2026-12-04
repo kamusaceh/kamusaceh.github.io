@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B212-0046",
+ "berkas": "s/susu.json",
+ "volume_id": "J2",
+ "section_id": "B212",
+ "headword_original": "susu",
+ "headword_verified": "susu",
+ "search_form": "susu",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 359, baris 31; unit 351-360; kutipan mentah: susu n susu: j'eb -, minum susu,             ruh suyong; seunuyong, melaku- Visual check PDF halaman 359: lema \"susu\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سوسو",
+ "halaman": {
+  "mulai": 359.0,
+  "selesai": 359.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "susu n susu: j'eb -, minum susu,             ruh suyong; seunuyong, melaku-",
+   "confidence": "low"
+  }
+ ]
+}

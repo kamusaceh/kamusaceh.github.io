@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B-0145",
+ "berkas": "b/bawal.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bawal",
+ "headword_verified": "bawal",
+ "search_form": "bawal",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Candidate otomatis dari raw OCR; belum dipisahkan sempurna dari kolom; perlu visual check; tidak final. Pos `zz` dipindahkan dari jenis kata: hanya OCR mentah, bukan label POS; perlu verifikasi visual. Pos `zz` dipindahkan dari jenis kata: hanya OCR mentah, bukan label POS; perlu verifikasi visual. J1 PDF layout verification (layout_exact_or_normalized); source page 88.",
+ "jawi": "باوال",
+ "halaman": {
+  "mulai": "88",
+  "selesai": "88"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "bawal zz bawal, sj ikan laut: - itam,",
+   "definition_verified": "bawal zz bawal, sj ikan laut: - itam,",
+   "confidence": "low"
+  }
+ ]
+}

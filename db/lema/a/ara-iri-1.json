@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-A-0305",
+ "berkas": "a/ara-iri-1.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "ara-iri",
+ "headword_verified": "ara-iri",
+ "search_form": "ara-iri",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 55.",
+ "jawi": "ارا-يري",
+ "halaman": {
+  "mulai": "55",
+  "selesai": "55"
+ },
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P055-010",
+   "target_text": "reusam",
+   "relation": "redirect",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 55; target belum dicocokkan."
+  }
+ ]
+}

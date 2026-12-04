@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-A-0176",
+ "berkas": "a/aloih-2.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "alôih",
+ "headword_verified": "alôih",
+ "search_form": "alôih",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 42.",
+ "jawi": "الويه",
+ "halaman": {
+  "mulai": "42",
+  "selesai": "42"
+ },
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P042-003",
+   "target_text": "halôih",
+   "relation": "see",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 42; target belum dicocokkan."
+  }
+ ]
+}

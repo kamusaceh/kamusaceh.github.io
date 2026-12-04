@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B200-0003",
+ "berkas": "r/rayeh.json",
+ "volume_id": "J2",
+ "section_id": "B200",
+ "headword_original": "rayeh",
+ "headword_verified": "rayeh",
+ "search_form": "rayeh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 232, baris 15; unit 231-240; kutipan mentah: rayeh v menyerbu sesuatu secara ber-          membesar-besarkan,       bei megah- Visual check PDF halaman 232: lema \"rayeh\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "راييه",
+ "halaman": {
+  "mulai": 232.0,
+  "selesai": 232.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "rayeh v menyerbu sesuatu secara ber-          membesar-besarkan,       bei megah-",
+   "confidence": "low"
+  }
+ ]
+}

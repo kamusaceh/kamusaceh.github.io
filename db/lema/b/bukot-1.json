@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B118-0179",
+ "berkas": "b/bukot-1.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bukot",
+ "headword_verified": "bukot",
+ "search_form": "bukot",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bukot\n  menghilangkan tanduk; Bd Ioih J1 PDF layout verification (layout_exact_or_normalized); source page 128.",
+ "jawi": "بوکوت",
+ "halaman": {
+  "mulai": 128.0,
+  "selesai": 128.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "menghilangkan tanduk; Bd Ioih",
+   "confidence": "low"
+  }
+ ]
+}

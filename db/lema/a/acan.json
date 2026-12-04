@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-A-0023",
+ "berkas": "a/acan.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "acan",
+ "headword_verified": "acan",
+ "search_form": "acan",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "berdandan/menghiasi dengan dua contoh sumber",
+ "jawi": "اچان",
+ "halaman": {
+  "mulai": "26",
+  "selesai": "26"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "berdandan, menghiasi",
+   "definition_verified": "berdandan, menghiasi",
+   "confidence": "high"
+  }
+ ]
+}

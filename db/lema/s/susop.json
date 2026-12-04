@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B212-0043",
+ "berkas": "s/susop.json",
+ "volume_id": "J2",
+ "section_id": "B212",
+ "headword_original": "susop",
+ "headword_verified": "susop",
+ "search_form": "susop",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 359, baris 13; unit 351-360; kutipan mentah: susop v menyusupkan; menyisip, me-           saya koyak besar sekali sehingga Visual check PDF halaman 359: lema \"susop\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سوسوڤ",
+ "halaman": {
+  "mulai": 359.0,
+  "selesai": 359.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "susop v menyusupkan; menyisip, me-           saya koyak besar sekali sehingga",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "id": "J1-E-A-0129",
+ "berkas": "a/akit.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "akit",
+ "headword_verified": "akit",
+ "search_form": "akit",
+ "part_of_speech": "adv",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 37.",
+ "jawi": "اکيت",
+ "halaman": {
+  "mulai": "37",
+  "selesai": "37"
+ },
+ "makna": [
+  {
+   "definition_raw": "sekiranya, jikalau",
+   "confidence": "high",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0059",
+     "example_raw": "- na, te-untee lon bri keu gata",
+     "translation_raw": "sekiranya ada, tentulah saya berikan kpd Anda",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    }
+   ]
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P037-006",
+   "target_text": "adat",
+   "relation": "see",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 37; target belum dicocokkan."
+  }
+ ]
+}

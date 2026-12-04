@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B98-0007",
+ "berkas": "b/beungob-2.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "beungob",
+ "headword_verified": "beungob",
+ "search_form": "beungob",
+ "part_of_speech": "adv",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: beungob adv pagi hari, pagi-pagi, J1 PDF layout verification (layout_exact_or_normalized); source page 98.",
+ "jawi": "بيوڠوب",
+ "halaman": {
+  "mulai": 98.0,
+  "selesai": 98.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "pagi hari, pagi-pagi, - that, pagi sekali, ban - , ketika pagi hari; - - , pagi-pagi, si malam -, semalam suntuk,— Hameh, hari Kamis pagi",
+   "confidence": "low"
+  }
+ ]
+}

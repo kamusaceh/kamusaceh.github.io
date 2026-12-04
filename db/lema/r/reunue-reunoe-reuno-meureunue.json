@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B201-0017",
+ "berkas": "r/reunue-reunoe-reuno-meureunue.json",
+ "volume_id": "J2",
+ "section_id": "B201",
+ "headword_original": "reunue, reunoe, reuno, meureunue",
+ "headword_verified": "reunue, reunoe, reuno, meureunue",
+ "search_form": "reunue, reunoe, reuno, meureunue",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 244, baris 35; unit 241-250; kutipan mentah: reunue, reunoe, reuno, meureunue v         tempat itu! ka jimeu      , mereka Visual check PDF halaman 244: lema \"reunue, reunoe, reuno, meureunue\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ريونوي, ريونوي, ريونو, ميوريونوي",
+ "halaman": {
+  "mulai": 244.0,
+  "selesai": 244.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "reunue, reunoe, reuno, meureunue v         tempat itu! ka jimeu      , mereka",
+   "confidence": "low"
+  }
+ ]
+}

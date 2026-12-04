@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B191-0001",
+ "berkas": "p/peuek.json",
+ "volume_id": "J2",
+ "section_id": "B191",
+ "headword_original": "peuek",
+ "headword_verified": "peuek",
+ "search_form": "peuek",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 142, baris 24; unit 141-150; kutipan mentah: peuek v mencurahkan, menumpah-              (ki) sekuat tenaga; jiplueng rusa Visual check PDF halaman 142: lema \"peuek\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤيويک",
+ "halaman": {
+  "mulai": 142.0,
+  "selesai": 142.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "peuek v mencurahkan, menumpah-              (ki) sekuat tenaga; jiplueng rusa",
+   "confidence": "low"
+  }
+ ]
+}

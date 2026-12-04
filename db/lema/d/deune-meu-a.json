@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0286",
+ "berkas": "d/deune-meu-a.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "deune, meu - a",
+ "headword_verified": "deune, meu - a",
+ "search_form": "deune",
+ "part_of_speech": "a (dl hik)",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: deune, meu - a (dl hik), indah krn\nsebanding antara bentuk dan\nluasnya: bate nyan jroh that J1 PDF layout verification (layout_exact_or_normalized); source page 190.",
+ "jawi": "ديوني, ميو - ا",
+ "halaman": {
+  "mulai": "190",
+  "selesai": "190"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "indah krn sebanding antara bentuk dan luasnya",
+   "confidence": "low"
+  }
+ ]
+}

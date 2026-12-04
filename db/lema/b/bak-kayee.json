@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B150-0228",
+ "berkas": "b/bak-kayee.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bak kayee",
+ "headword_verified": "bak kayee",
+ "search_form": "bak kayee",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bak kayee, memanjat pohon; rot - bak kayee, jatuh dr pohon J1 PDF layout verification (layout_exact_or_normalized); source page 163.",
+ "jawi": "باک کاييي",
+ "halaman": {
+  "mulai": 163.0,
+  "selesai": 163.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "memanjat pohon",
+   "confidence": "low"
+  }
+ ]
+}

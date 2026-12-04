@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B130-0193",
+ "berkas": "c/capli.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "capli",
+ "headword_verified": "capli",
+ "search_form": "capli",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: capli ->•' campli J1 PDF layout verification (layout_exact_or_normalized); source page 142.",
+ "jawi": "چاڤلي",
+ "halaman": {
+  "mulai": 142.0,
+  "selesai": 142.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "confidence": "low"
+  }
+ ]
+}

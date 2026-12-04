@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B210-0043",
+ "berkas": "s/sobeuha.json",
+ "volume_id": "J2",
+ "section_id": "B210",
+ "headword_original": "sôbeuha",
+ "headword_verified": "sôbeuha",
+ "search_form": "sôbeuha",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 338, baris 7; unit 331-340; kutipan mentah: sôbeuha n sôbeuhan nama juz ke-I 5              gumoe Visual check PDF halaman 338: lema \"sôbeuha\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سوبيوها",
+ "halaman": {
+  "mulai": 338.0,
+  "selesai": 338.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sôbeuha n sôbeuhan nama juz ke-I 5              gumoe",
+   "confidence": "low"
+  }
+ ]
+}

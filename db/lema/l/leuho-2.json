@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B175-0086",
+ "berkas": "l/leuho-2.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "leuho",
+ "headword_verified": "leuho",
+ "search_form": "leuho",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 543, baris 41; kutipan mentah: leuho n waktu sembahyang lohor:                 subur spkali tumbuhnya J1 PDF layout verification (layout_exact_or_normalized); source page 543.",
+ "jawi": "ليوهو",
+ "halaman": {
+  "mulai": 543.0,
+  "selesai": 543.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "leuho n waktu sembahyang lohor:                 subur spkali tumbuhnya",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

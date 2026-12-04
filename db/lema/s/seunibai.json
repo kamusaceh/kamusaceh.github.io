@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B208-0016",
+ "berkas": "s/seunibai.json",
+ "volume_id": "J2",
+ "section_id": "B208",
+ "headword_original": "seunibai",
+ "headword_verified": "seunibai",
+ "search_form": "seunibai",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 313, baris 6; unit 311-320; kutipan mentah: seunibai n berkas tangkai padi yang            -, diselam, tenggelam, terbenam; Visual check PDF halaman 313: lema \"seunibai\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيونيباي",
+ "halaman": {
+  "mulai": 313.0,
+  "selesai": 313.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "seunibai n berkas tangkai padi yang            -, diselam, tenggelam, terbenam;",
+   "confidence": "low"
+  }
+ ]
+}

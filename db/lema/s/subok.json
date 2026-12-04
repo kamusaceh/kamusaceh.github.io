@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B211-0037",
+ "berkas": "s/subok.json",
+ "volume_id": "J2",
+ "section_id": "B211",
+ "headword_original": "subôk",
+ "headword_verified": "subôk",
+ "search_form": "subôk",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 347, baris 12; unit 341-350; kutipan mentah: subôk n satuan ukuran, (terutama        sudéh   b  menusuk,      mencucukkan,     me- Visual check PDF halaman 347: lema \"subôk\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سوبوک",
+ "halaman": {
+  "mulai": 347.0,
+  "selesai": 347.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "subôk n satuan ukuran, (terutama        sudéh   b  menusuk,      mencucukkan,     me-",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B130-0072",
+ "berkas": "c/cabueng.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cabueng",
+ "headword_verified": "cabueng",
+ "search_form": "cabueng",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; Evidence: cabueng                                                                    cae J1 PDF layout verification (layout_exact_or_normalized); source page 135.",
+ "jawi": "چابويڠ",
+ "halaman": {
+  "mulai": 135.0,
+  "selesai": 135.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "berbintik-bintik atau bergaris-garis",
+   "confidence": "medium"
+  }
+ ]
+}

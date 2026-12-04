@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B199-0016",
+ "berkas": "r/raphuek.json",
+ "volume_id": "J2",
+ "section_id": "B199",
+ "headword_original": "raphuek",
+ "headword_verified": "raphuek",
+ "search_form": "raphuek",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 226, baris 13; unit 221-230; kutipan mentah: raphuek n sj kudis yg tumbuh di         2rasa — > raksa Visual check PDF halaman 226: lema \"raphuek\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "رافويک",
+ "halaman": {
+  "mulai": 226.0,
+  "selesai": 226.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "raphuek n sj kudis yg tumbuh di         2rasa — > raksa",
+   "confidence": "low"
+  }
+ ]
+}

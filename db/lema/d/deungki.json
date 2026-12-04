@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0291",
+ "berkas": "d/deungki.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "deungki",
+ "headword_verified": "deungki",
+ "search_form": "deungki",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: deungki zz dengki: pakon gata - that keu fin? POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 191.",
+ "jawi": "ديوڠکي",
+ "halaman": {
+  "mulai": "191",
+  "selesai": "191"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "dengki: pakon gata - that keu fin? mengapa Anda sangat dengki kpd saya? meutukk -, berbantah-bantahan; meu-, meu — -, berdengk-dengkian; pew - menimbulkan dengki",
+   "confidence": "low"
+  }
+ ]
+}

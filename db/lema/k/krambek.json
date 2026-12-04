@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B174-0009",
+ "berkas": "k/krambek.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "krambek",
+ "headword_verified": "krambek",
+ "search_form": "krambek",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 473, baris 15; kutipan mentah: krambek zz kurambit, pisau kecil ber-        keras atau rapuh ump buah-buah- J1 PDF layout verification (layout_exact_or_normalized); source page 473.",
+ "jawi": "کرامبيک",
+ "halaman": {
+  "mulai": 473.0,
+  "selesai": 473.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "krambek zz kurambit, pisau kecil ber-        keras atau rapuh ump buah-buah-",
+   "confidence": "low"
+  }
+ ]
+}

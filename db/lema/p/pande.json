@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B188-0013",
+ "berkas": "p/pande.json",
+ "volume_id": "J2",
+ "section_id": "B188",
+ "headword_original": "pandé",
+ "headword_verified": "pandé",
+ "search_form": "pandé",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 114, baris 23; unit 111-120; kutipan mentah: pandé n pandai, tukang, pembuat             lu), tidak jelas, terbayang-bayang: Visual check PDF halaman 114: lema \"pandé\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤاندي",
+ "halaman": {
+  "mulai": 114.0,
+  "selesai": 114.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pandé n pandai, tukang, pembuat             lu), tidak jelas, terbayang-bayang:",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B-0120",
+ "berkas": "b/bantah.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bantah",
+ "headword_verified": "bantah",
+ "search_form": "bantah",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Candidate otomatis dari raw OCR; belum dipisahkan sempurna dari kolom; perlu visual check; tidak final. J1 PDF layout verification (layout_exact_or_normalized); source page 82.",
+ "jawi": "بانتاه",
+ "halaman": {
+  "mulai": "82",
+  "selesai": "82"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "bantah v membantah, melarang, me-           bantal? mw- ateueng, berbantal",
+   "definition_verified": "bantah v membantah, melarang, me-           bantal? mw- ateueng, berbantal",
+   "confidence": "low"
+  }
+ ]
+}

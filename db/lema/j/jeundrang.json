@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B171-0136",
+ "berkas": "j/jeundrang.json",
+ "volume_id": "J1",
+ "section_id": "B171",
+ "headword_original": "jeundrang",
+ "headword_verified": "jeundrang",
+ "search_form": "jeundrang",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 364, baris 4; kutipan mentah: jeundrang n batang4jatang padi di sa-         memasang cerocok jarangiarang J1 PDF layout verification (layout_exact_or_normalized); source page 364.",
+ "jawi": "جيوندراڠ",
+ "halaman": {
+  "mulai": 364.0,
+  "selesai": 364.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "jeundrang n batang4jatang padi di sa-         memasang cerocok jarangiarang",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

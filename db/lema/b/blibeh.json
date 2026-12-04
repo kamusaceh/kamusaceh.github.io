@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B98-0268",
+ "berkas": "b/blibeh.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "blibeh",
+ "headword_verified": "blibeh",
+ "search_form": "blibeh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: blibeh zz pisau bambu yg biasanya dipergunakan utk menyerat jala; watee hana sikin, task ngon -, jika tidak ada pisau dipergunakan pisau bambu, (pb) jika tidak ada rotan, akarpun jadi juga J1 PDF layout verification (layout_exact_or_normalized); source page 115.",
+ "jawi": "بليبيه",
+ "halaman": {
+  "mulai": 115.0,
+  "selesai": 115.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "pisau bambu yg biasanya dipergunakan utk menyerat jala",
+   "confidence": "low"
+  }
+ ]
+}

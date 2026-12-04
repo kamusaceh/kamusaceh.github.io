@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B175-0009",
+ "berkas": "l/langgam.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "langgam",
+ "headword_verified": "langgam",
+ "search_form": "langgam",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 522, baris 29; kutipan mentah: langgam zz bekas, peninggalan, keli-            Mengapa ia mengambil uang seca- J1 PDF layout verification (layout_exact_or_normalized); source page 522.",
+ "jawi": "لاڠگام",
+ "halaman": {
+  "mulai": 522.0,
+  "selesai": 522.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "langgam zz bekas, peninggalan, keli-            Mengapa ia mengambil uang seca-",
+   "confidence": "low"
+  }
+ ]
+}

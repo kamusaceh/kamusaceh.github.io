@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B211-0022",
+ "berkas": "i/isroh.json",
+ "volume_id": "J2",
+ "section_id": "B211",
+ "headword_original": "Isroh",
+ "headword_verified": "Isroh",
+ "search_form": "isroh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 344, baris 20; unit 341-350; kutipan mentah: Isroh v rhoh merecup, mengeluarkan          baue. Ia melempar \"buaya dng Visual check PDF halaman 344: lema \"Isroh\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "يسروه",
+ "halaman": {
+  "mulai": 344.0,
+  "selesai": 344.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "Isroh v rhoh merecup, mengeluarkan          baue. Ia melempar \"buaya dng",
+   "confidence": "low"
+  }
+ ]
+}

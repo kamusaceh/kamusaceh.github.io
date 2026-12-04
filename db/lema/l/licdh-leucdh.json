@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B175-0164",
+ "berkas": "l/licdh-leucdh.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "licdh, leucdh",
+ "headword_verified": "licdh, leucdh",
+ "search_form": "licdh, leucdh",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 564, baris 18; kutipan mentah: licdh, leucdh a bengkak km gigitan hdok a keruh, kotor, dan berlumpur J1 PDF layout verification (layout_exact_or_normalized); source page 564.",
+ "jawi": "ليچض, ليوچض",
+ "halaman": {
+  "mulai": 564.0,
+  "selesai": 564.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "licdh, leucdh a bengkak km gigitan hdok a keruh, kotor, dan berlumpur",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B207-0015",
+ "berkas": "s/seugeudeu.json",
+ "volume_id": "J2",
+ "section_id": "B207",
+ "headword_original": "seugeudeu",
+ "headword_verified": "seugeudeu",
+ "search_form": "seugeudeu",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 302, baris 36; unit 301-310; kutipan mentah: seugeudeu —> sigeudeu Visual check PDF halaman 302: lema \"seugeudeu\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيوگيوديو",
+ "halaman": {
+  "mulai": 302.0,
+  "selesai": 302.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "seugeudeu —> sigeudeu",
+   "confidence": "low"
+  }
+ ]
+}

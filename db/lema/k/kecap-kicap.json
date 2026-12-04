@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B172-0149",
+ "berkas": "k/kecap-kicap.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "kecap, kicap",
+ "headword_verified": "kecap, kicap",
+ "search_form": "kecap, kicap",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 412, baris 39; kutipan mentah: kecap, kicap zz kecap; eungkot pang-      mengorek (api-api): - apwz, korek J1 PDF layout verification (layout_exact_or_normalized); source page 412.",
+ "jawi": "کيچاڤ, کيچاڤ",
+ "halaman": {
+  "mulai": 412.0,
+  "selesai": 412.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kecap, kicap zz kecap; eungkot pang-      mengorek (api-api): - apwz, korek",
+   "confidence": "low"
+  }
+ ]
+}

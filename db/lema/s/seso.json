@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B206-0055",
+ "berkas": "s/seso.json",
+ "volume_id": "J2",
+ "section_id": "B206",
+ "headword_original": "seso",
+ "headword_verified": "seso",
+ "search_form": "seso",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 298, baris 10; unit 291-300; kutipan mentah: seso —> sè-so Visual check PDF halaman 298: lema \"seso\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيسو",
+ "halaman": {
+  "mulai": 298.0,
+  "selesai": 298.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "seso —> sè-so",
+   "confidence": "low"
+  }
+ ]
+}

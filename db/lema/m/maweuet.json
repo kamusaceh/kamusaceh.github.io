@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B175-0041",
+ "berkas": "m/maweuet.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "Maweuet",
+ "headword_verified": "Maweuet",
+ "search_form": "maweuet",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 532, baris 46; kutipan mentah: Maweuet zz9 jejak, bekas, pemt,            meu-, teu-, diaduk, berkelahi; J1 PDF layout verification (layout_exact_or_normalized); source page 532.",
+ "jawi": "ماويويت",
+ "halaman": {
+  "mulai": 532.0,
+  "selesai": 532.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "Maweuet zz9 jejak, bekas, pemt,            meu-, teu-, diaduk, berkelahi;",
+   "confidence": "low"
+  }
+ ]
+}

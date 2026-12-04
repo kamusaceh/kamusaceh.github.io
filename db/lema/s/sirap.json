@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B210-0017",
+ "berkas": "s/sirap.json",
+ "volume_id": "J2",
+ "section_id": "B210",
+ "headword_original": "sirap",
+ "headword_verified": "sirap",
+ "search_form": "sirap",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 334, baris 13; unit 331-340; kutipan mentah: sirap a sirap, atap yang dibuat dari Visual check PDF halaman 334: lema \"sirap\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيراڤ",
+ "halaman": {
+  "mulai": 334.0,
+  "selesai": 334.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sirap a sirap, atap yang dibuat dari",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0229",
+ "berkas": "d/daya-zz-barat.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "daya zz barat",
+ "headword_verified": "daya zz barat",
+ "search_form": "daya",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: daya zz barat —, barat daya: sela- tan (barat) —, Barat daya semata\n Selatan; barat barat —, barat\n barat daya J1 PDF layout verification (layout_exact_or_normalized); source page 186.",
+ "jawi": "دايا زز بارات",
+ "halaman": {
+  "mulai": "186",
+  "selesai": "186"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "barat —, barat daya: sela- tan (barat) —, Barat daya semata Selatan; barat barat —, barat barat daya",
+   "confidence": "low"
+  }
+ ]
+}

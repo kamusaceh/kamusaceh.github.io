@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B172-0040",
+ "berkas": "j/juruet-jeuruet.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "juruet, jeuruet",
+ "headword_verified": "juruet, jeuruet",
+ "search_form": "juruet, jeuruet",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 380, baris 17; kutipan mentah: juruet, jeuruet v melumt, memaras          jut, jut majut, jut wa makjut, jakjuja J1 PDF layout verification (layout_exact_or_normalized); source page 380.",
+ "jawi": "جورويت, جيورويت",
+ "halaman": {
+  "mulai": 380.0,
+  "selesai": 380.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "juruet, jeuruet v melumt, memaras          jut, jut majut, jut wa makjut, jakjuja",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

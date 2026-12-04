@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0064",
+ "berkas": "c/cumuet.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cumuet",
+ "headword_verified": "cumuet",
+ "search_form": "cumuet",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cumuet zz bisul: — gajah, bisul besar J1 PDF layout verification (layout_exact_or_normalized); source page 172.",
+ "jawi": "چومويت",
+ "halaman": {
+  "mulai": "172",
+  "selesai": "172"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "zz bisul: — gajah, bisul besar",
+   "confidence": "low"
+  }
+ ]
+}

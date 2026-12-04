@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B211-0051",
+ "berkas": "s/s-ueb-2.json",
+ "volume_id": "J2",
+ "section_id": "B211",
+ "headword_original": "s'ueb",
+ "headword_verified": "s'ueb",
+ "search_form": "s'ueb",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 348, baris 49; unit 341-350; kutipan mentah: s'ueb n istilah di permainan catur          junggreueh, atau canlk kelapa: Visual check PDF halaman 348: lema \"s'ueb\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سعويب",
+ "halaman": {
+  "mulai": 348.0,
+  "selesai": 348.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "s'ueb n istilah di permainan catur          junggreueh, atau canlk kelapa:",
+   "confidence": "low"
+  }
+ ]
+}

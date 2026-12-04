@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B200-0023",
+ "berkas": "r/reuek.json",
+ "volume_id": "J2",
+ "section_id": "B200",
+ "headword_original": "reuek",
+ "headword_verified": "reuek",
+ "search_form": "reuek",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 237, baris 13; unit 231-240; kutipan mentah: reuek v menjalin, mengepang, me-           jikheun ji- ngon ok, Sambil ber- Visual check PDF halaman 237: lema \"reuek\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ريويک",
+ "halaman": {
+  "mulai": 237.0,
+  "selesai": 237.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "reuek v menjalin, mengepang, me-           jikheun ji- ngon ok, Sambil ber-",
+   "confidence": "low"
+  }
+ ]
+}

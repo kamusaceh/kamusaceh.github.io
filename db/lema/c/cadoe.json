@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B130-0082",
+ "berkas": "c/cadoe.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cadoe",
+ "headword_verified": "cadoe",
+ "search_form": "cadoe",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cadoe a msak, (sesuatu yg baik tuju- annya), serampangan, tidak keru- an, tidak baik, karut J1 PDF layout verification (layout_exact_or_normalized); source page 135.",
+ "jawi": "چادوي",
+ "halaman": {
+  "mulai": 135.0,
+  "selesai": 135.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "msak, (sesuatu yg baik tuju- annya), serampangan, tidak keru- an, tidak baik, karut",
+   "confidence": "low"
+  }
+ ]
+}

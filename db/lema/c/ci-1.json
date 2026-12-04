@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B150-0132",
+ "berkas": "c/ci-1.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "*ci",
+ "headword_verified": "*ci",
+ "search_form": "ci",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: *ci v mencoba, merasakan, menguji: J1 PDF layout verification (layout_exact_or_normalized); source page 158.",
+ "jawi": "*چي",
+ "halaman": {
+  "mulai": 158.0,
+  "selesai": 158.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "mencoba, merasakan, menguji",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B118-0003",
+ "berkas": "b/boinah.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "boinah",
+ "headword_verified": "boinah",
+ "search_form": "boinah",
+ "part_of_speech": "Ar n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; Evidence: boinah Ar n bukti, tanda, warisan, pusaka J1 PDF layout verification (layout_exact_or_normalized); source page 118.",
+ "jawi": "بويناه",
+ "halaman": {
+  "mulai": 118.0,
+  "selesai": 118.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "bukti, tanda, warisan, pusaka: rumoh nyoe h'an jeuet tapubloe, - nibak ureueng chik geutanyoe; rumah ini tidak boleh kita jual krn merupakan harta pusaka orang tua kita",
+   "confidence": "medium"
+  }
+ ]
+}

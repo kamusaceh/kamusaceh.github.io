@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B176-0010",
+ "berkas": "i/id.json",
+ "volume_id": "J1",
+ "section_id": "B176",
+ "headword_original": "Id",
+ "headword_verified": "Id",
+ "search_form": "id",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 574, baris 27; kutipan mentah: Id a tidak mau tumbuh, layu (utk        Pakaian itu cocok sekah di badan J1 PDF layout verification (layout_exact_or_normalized); source page 574.",
+ "jawi": "يد",
+ "halaman": {
+  "mulai": 574.0,
+  "selesai": 574.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "Id a tidak mau tumbuh, layu (utk        Pakaian itu cocok sekah di badan",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

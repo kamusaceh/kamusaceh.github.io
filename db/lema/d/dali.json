@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0153",
+ "berkas": "d/dali.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "dali",
+ "headword_verified": "dali",
+ "search_form": "dali",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: dali zz dalil, tanda, bukti, nas dl Quran sbg bukti, perumpamaan, contoh: gata tapeugah-peugan mantong, toh - jih POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 179.",
+ "jawi": "دالي",
+ "halaman": {
+  "mulai": "179",
+  "selesai": "179"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "dalil, tanda, bukti, nas dl Quran sbg bukti, perumpamaan, contoh: gata tapeugah-peugan mantong, toh - jih, Anda hanya berkata4cata saja, sebutkanlah buklinya! asap - , apwz\" meudeului, -*- asap; ahm - , Tuhan meudeului, dalil adanya alam menunjukkan adanya Tuhan, adanya alam adalah tanda adanya Tuhan; mew - , berdalil; peneugah gata hana meu -, pembicaraan Anda tidak berdalil; pew — menjadikan dalil; zz^azz bandum Tuhan peu - , semua itu Tuhan perlihatkan sbg dalilnya Bd meudeului",
+   "confidence": "low"
+  }
+ ]
+}

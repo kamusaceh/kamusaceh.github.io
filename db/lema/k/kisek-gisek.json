@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B173-0151",
+ "berkas": "k/kisek-gisek.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "kisek, gisek",
+ "headword_verified": "kisek, gisek",
+ "search_form": "kisek, gisek",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 458, baris 8; kutipan mentah: kisek, gisek v mengarau dng tangan          Zozz Zca mew - gaki, h'an jeuet J1 PDF layout verification (layout_exact_or_normalized); source page 458.",
+ "jawi": "کيسيک, گيسيک",
+ "halaman": {
+  "mulai": 458.0,
+  "selesai": 458.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kisek, gisek v mengarau dng tangan          Zozz Zca mew - gaki, h'an jeuet",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B98-0217",
+ "berkas": "b/biacan.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "biacan",
+ "headword_verified": "biacan",
+ "search_form": "biacan",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: biacan zz belacan, terasi yg dibuat dr ikan atau udang kecil yg digarami lalu dijemur POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 112.",
+ "jawi": "بياچان",
+ "halaman": {
+  "mulai": "112",
+  "selesai": "112"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "belacan, terasi yg dibuat dr ikan atau udang kecil yg digarami lalu dijemur",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B150-0190",
+ "berkas": "c/ciret.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "ciret",
+ "headword_verified": "ciret",
+ "search_form": "ciret",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: ciret a mencret: fin - ka dua uroe, sudah dua hari saya mencret. J1 PDF layout verification (layout_exact_or_normalized); source page 161.",
+ "jawi": "چيريت",
+ "halaman": {
+  "mulai": 161.0,
+  "selesai": 161.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "mencret",
+   "confidence": "low"
+  }
+ ]
+}

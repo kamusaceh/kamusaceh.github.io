@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0101",
+ "berkas": "d/da-cutda.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "da. cutda",
+ "headword_verified": "da. cutda",
+ "search_form": "da, cutda",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: da. cutda n kakak, kemenakan pe- rempuan yg lebih tua, sebutan utk wanita yg umurnya lebih tua dr pembicaraan J1 PDF layout verification (layout_exact_or_normalized); source page 175.",
+ "jawi": "دا. چوتدا",
+ "halaman": {
+  "mulai": "175",
+  "selesai": "175"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kakak, kemenakan perempuan yg lebih tua, sebutan utk wanita yg umurnya lebih tua dr pembicaraan",
+   "confidence": "low"
+  }
+ ]
+}

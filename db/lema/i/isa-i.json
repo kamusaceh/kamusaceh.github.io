@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B204-0046",
+ "berkas": "i/isa-i.json",
+ "volume_id": "J2",
+ "section_id": "B204",
+ "headword_original": "Isa'i",
+ "headword_verified": "Isa'i",
+ "search_form": "isa'i",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 279, baris 32; unit 271-280; kutipan mentah: Isa'i v mengurung diri, selalu berada Visual check PDF halaman 279: lema \"Isa'i\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "يساعي",
+ "halaman": {
+  "mulai": 279.0,
+  "selesai": 279.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "Isa'i v mengurung diri, selalu berada",
+   "confidence": "low"
+  }
+ ]
+}

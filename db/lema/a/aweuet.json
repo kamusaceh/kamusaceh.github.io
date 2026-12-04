@@ -1,0 +1,35 @@
+{
+ "id": "J1-E-A-0394",
+ "berkas": "a/aweuet.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "aweuet",
+ "headword_verified": "aweuet",
+ "search_form": "aweuet",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 65.",
+ "jawi": "اويويت",
+ "halaman": {
+  "mulai": "65",
+  "selesai": "65"
+ },
+ "makna": [
+  {
+   "definition_raw": "bidang aluran membajak, petakan bajak; teungoh lon — tanoh, saya sedang membuat petakan bajak. meu -, dibubuhi aweuet; peu —, membubuhi aweuet",
+   "confidence": "high",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0153",
+     "example_raw": "teungoh lon — tanoh",
+     "translation_raw": "saya sedang membuat petakan bajak",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    }
+   ]
+  }
+ ]
+}

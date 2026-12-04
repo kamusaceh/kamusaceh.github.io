@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B174-0068",
+ "berkas": "k/kuli.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "kuli",
+ "headword_verified": "kuli",
+ "search_form": "kuli",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 489, baris 39; kutipan mentah: kuli zz kuli, buruh, penerima gaji ha-        disunat, berlaku spt tidak disunat. J1 PDF layout verification (layout_exact_or_normalized); source page 489.",
+ "jawi": "کولي",
+ "halaman": {
+  "mulai": 489.0,
+  "selesai": 489.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kuli zz kuli, buruh, penerima gaji ha-        disunat, berlaku spt tidak disunat.",
+   "confidence": "low"
+  }
+ ]
+}

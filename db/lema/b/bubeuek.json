@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B118-0125",
+ "berkas": "b/bubeuek.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bubeuek",
+ "headword_verified": "bubeuek",
+ "search_form": "bubeuek",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bubeuek zz serat yg menyempai bulu kuda, terdapat antara batang dan daun enau J1 PDF layout verification (layout_exact_or_normalized); source page 124.",
+ "jawi": "بوبيويک",
+ "halaman": {
+  "mulai": 124.0,
+  "selesai": 124.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "serat yg menyempai bulu kuda, terdapat antara batang dan daun enau, dipergunakan utk tali pancing dan kupiah riman",
+   "confidence": "low"
+  }
+ ]
+}

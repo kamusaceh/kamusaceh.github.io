@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B181-0026",
+ "berkas": "m/meureuyam-meuriam.json",
+ "volume_id": "J2",
+ "section_id": "B181",
+ "headword_original": "meureuyam, meuriam",
+ "headword_verified": "meureuyam, meuriam",
+ "search_form": "meureuyam, meuriam",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 47, baris 12; unit 41-50; kutipan mentah: meureuyam, meuriam n meriam:             nyan ka torn geu- u naggroe Yan, Visual check PDF halaman 47: lema \"meureuyam, meuriam\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ميوريويام, ميوريام",
+ "halaman": {
+  "mulai": 47.0,
+  "selesai": 47.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "meureuyam, meuriam n meriam:             nyan ka torn geu- u naggroe Yan,",
+   "confidence": "low"
+  }
+ ]
+}

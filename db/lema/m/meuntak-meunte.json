@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B181-0009",
+ "berkas": "m/meuntak-meunte.json",
+ "volume_id": "J2",
+ "section_id": "B181",
+ "headword_original": "meuntak-meunte",
+ "headword_verified": "meuntak-meunte",
+ "search_form": "meuntak-meunte",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 43, baris 17; unit 41-50; kutipan mentah: meuntak-meunte a teronyak-anyik,             tirahat bagi pembajak dari hewan- Visual check PDF halaman 43: lema \"meuntak-meunte\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ميونتاک-ميونتي",
+ "halaman": {
+  "mulai": 43.0,
+  "selesai": 43.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "meuntak-meunte a teronyak-anyik,             tirahat bagi pembajak dari hewan-",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B224-0033",
+ "berkas": "s/sebab.json",
+ "volume_id": "J2",
+ "section_id": "B224",
+ "headword_original": "sebab",
+ "headword_verified": "sebab",
+ "search_form": "sebab",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 480, baris 2; unit 471-480; kutipan mentah: sebab -> le' Visual check PDF halaman 480: lema \"sebab\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيباب",
+ "halaman": {
+  "mulai": 480.0,
+  "selesai": 480.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sebab -> le'",
+   "confidence": "low"
+  }
+ ]
+}

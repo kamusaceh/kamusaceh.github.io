@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B175-0092",
+ "berkas": "l/leukhub.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "leukhub",
+ "headword_verified": "leukhub",
+ "search_form": "leukhub",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 545, baris 7; kutipan mentah: leukhub zz bunyi ump orang menutup          buah balok yg diletakkan di ba- J1 PDF layout verification (layout_exact_or_normalized); source page 545.",
+ "jawi": "ليوخوب",
+ "halaman": {
+  "mulai": 545.0,
+  "selesai": 545.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "leukhub zz bunyi ump orang menutup          buah balok yg diletakkan di ba-",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B210-0025",
+ "berkas": "s/siri.json",
+ "volume_id": "J2",
+ "section_id": "B210",
+ "headword_original": "siri",
+ "headword_verified": "siri",
+ "search_form": "siri",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 335, baris 16; unit 331-340; kutipan mentah: siri n sj ikan laut Visual check PDF halaman 335: lema \"siri\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيري",
+ "halaman": {
+  "mulai": 335.0,
+  "selesai": 335.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "siri n sj ikan laut",
+   "confidence": "low"
+  }
+ ]
+}

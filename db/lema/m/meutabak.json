@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B181-0049",
+ "berkas": "m/meutabak.json",
+ "volume_id": "J2",
+ "section_id": "B181",
+ "headword_original": "meutabak",
+ "headword_verified": "meutabak",
+ "search_form": "meutabak",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 49, baris 16; unit 41-50; kutipan mentah: meutabak -> meureutabak. Visual check PDF halaman 49: lema \"meutabak\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ميوتاباک",
+ "halaman": {
+  "mulai": 49.0,
+  "selesai": 49.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "meutabak -> meureutabak.",
+   "confidence": "low"
+  }
+ ]
+}

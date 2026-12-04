@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B173-0111",
+ "berkas": "k/khirab.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "khirab",
+ "headword_verified": "khirab",
+ "search_form": "khirab",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 449, baris 28; kutipan mentah: khirab zz gurun, daerah yg tidak di-         meu-, memperdengarkan bunyi; J1 PDF layout verification (layout_exact_or_normalized); source page 449.",
+ "jawi": "خيراب",
+ "halaman": {
+  "mulai": 449.0,
+  "selesai": 449.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "khirab zz gurun, daerah yg tidak di-         meu-, memperdengarkan bunyi;",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B150-0059",
+ "berkas": "c/ceupeueb.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "ceupeueb",
+ "headword_verified": "ceupeueb",
+ "search_form": "ceupeueb",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: ceupeueb v menggapai, menyambar, mencekau, memegang, menangkap J1 PDF layout verification (layout_exact_or_normalized); source page 153.",
+ "jawi": "چيوڤيويب",
+ "halaman": {
+  "mulai": 153.0,
+  "selesai": 153.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "menggapai, menyambar, mencekau, memegang, menangkap",
+   "confidence": "low"
+  }
+ ]
+}

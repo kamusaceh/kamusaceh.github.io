@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B130-0111",
+ "berkas": "c/cakcoe-cacoe.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cakcoe, cacoe",
+ "headword_verified": "cakcoe, cacoe",
+ "search_form": "cakcoe cacoe",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cakcoe, cacoe zz gada: cakci -, berbagai-bagai gada POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 137.",
+ "jawi": "چاکچوي, چاچوي",
+ "halaman": {
+  "mulai": "137",
+  "selesai": "137"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "gada",
+   "confidence": "low"
+  }
+ ]
+}

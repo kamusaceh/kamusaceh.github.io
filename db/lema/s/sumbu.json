@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B212-0015",
+ "berkas": "s/sumbu.json",
+ "volume_id": "J2",
+ "section_id": "B212",
+ "headword_original": "sumbu",
+ "headword_verified": "sumbu",
+ "search_form": "sumbu",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 353, baris 13; unit 351-360; kutipan mentah: sumbu, n sumu, keusumbu sumbu              anak itu pipih, peu -, membuat Visual check PDF halaman 353: lema \"sumbu\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سومبو",
+ "halaman": {
+  "mulai": 353.0,
+  "selesai": 353.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sumbu, n sumu, keusumbu sumbu              anak itu pipih, peu -, membuat",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B178-0033",
+ "berkas": "m/makwareudi.json",
+ "volume_id": "J2",
+ "section_id": "B178",
+ "headword_original": "makwareudi",
+ "headword_verified": "makwareudi",
+ "search_form": "makwareudi",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 15, baris 3; batch evaluasi 10 halaman; kutipan mentah: makwareudi -> mawareudi. Visual check PDF halaman 15: lema \"makwareudi\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ماکواريودي",
+ "halaman": {
+  "mulai": 15.0,
+  "selesai": 15.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "makwareudi -> mawareudi.",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B201-0031",
+ "berkas": "r/rheng.json",
+ "volume_id": "J2",
+ "section_id": "B201",
+ "headword_original": "rheng",
+ "headword_verified": "rheng",
+ "search_form": "rheng",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 249, baris 3; unit 241-250; kutipan mentah: rheng —> sreng Visual check PDF halaman 249: lema \"rheng\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "رهيڠ",
+ "halaman": {
+  "mulai": 249.0,
+  "selesai": 249.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "rheng —> sreng",
+   "confidence": "low"
+  }
+ ]
+}

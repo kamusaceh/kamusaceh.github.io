@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B169-0090",
+ "berkas": "g/gatai.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "gatai",
+ "headword_verified": "gatai",
+ "search_form": "gatai",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 244, baris 26; kutipan mentah: gatai a gatal, ga(n)sang: fin - that       sang    lengan-lengan kayu; fapew - J1 PDF layout verification (layout_exact_or_normalized); source page 244.",
+ "jawi": "گاتاي",
+ "halaman": {
+  "mulai": 244.0,
+  "selesai": 244.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "gatai a gatal, ga(n)sang: fin - that       sang    lengan-lengan kayu; fapew -",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

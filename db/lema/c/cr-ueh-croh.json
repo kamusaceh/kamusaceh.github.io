@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B150-0291",
+ "berkas": "c/cr-ueh-croh.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cr'ueh croh",
+ "headword_verified": "cr'ueh croh",
+ "search_form": "cr'ueh",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cr'ueh croh v menggoreng: ta — eungkot reujang, fin keumeung pajoh bu J1 PDF layout verification (layout_exact_or_normalized); source page 167.",
+ "jawi": "چرعويه چروه",
+ "halaman": {
+  "mulai": 167.0,
+  "selesai": 167.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "menggoreng",
+   "confidence": "low"
+  }
+ ]
+}

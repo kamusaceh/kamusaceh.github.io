@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B209-0070",
+ "berkas": "s/silingkue.json",
+ "volume_id": "J2",
+ "section_id": "B209",
+ "headword_original": "silingkue",
+ "headword_verified": "silingkue",
+ "search_form": "silingkue",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 328, baris 28; unit 321-330; kutipan mentah: silingkue, n —* tingkue                simak v menyimak atau mendengar Visual check PDF halaman 328: lema \"silingkue\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيليڠکوي",
+ "halaman": {
+  "mulai": 328.0,
+  "selesai": 328.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "silingkue, n —* tingkue                simak v menyimak atau mendengar",
+   "confidence": "low"
+  }
+ ]
+}

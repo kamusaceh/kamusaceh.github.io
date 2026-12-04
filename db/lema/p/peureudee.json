@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B192-0018",
+ "berkas": "p/peureudee.json",
+ "volume_id": "J2",
+ "section_id": "B192",
+ "headword_original": "peureudee",
+ "headword_verified": "peureudee",
+ "search_form": "peureudee",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 153, baris 14; unit 151-160; kutipan mentah: peureudee n perdu, pangkal pohon,            dihabiskannya       semua,    lagee Ihan, Visual check PDF halaman 153: lema \"peureudee\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤيوريوديي",
+ "halaman": {
+  "mulai": 153.0,
+  "selesai": 153.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "peureudee n perdu, pangkal pohon,            dihabiskannya       semua,    lagee Ihan,",
+   "confidence": "low"
+  }
+ ]
+}

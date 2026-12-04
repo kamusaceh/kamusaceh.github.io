@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-A-0001",
+ "berkas": "a/a-1.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "a",
+ "headword_verified": "a",
+ "search_form": "a",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "uji 10 lema awal huruf A",
+ "jawi": "ا",
+ "halaman": {
+  "mulai": "24",
+  "selesai": "24"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "kakak perempuan",
+   "definition_verified": "kakak perempuan",
+   "confidence": "high"
+  }
+ ]
+}

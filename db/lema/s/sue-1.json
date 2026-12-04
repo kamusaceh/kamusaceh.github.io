@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B211-0043",
+ "berkas": "s/sue-1.json",
+ "volume_id": "J2",
+ "section_id": "B211",
+ "headword_original": "sue",
+ "headword_verified": "sue",
+ "search_form": "sue",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 348, baris 6; unit 341-350; kutipan mentah: sue n ampas, sisa yg terpakai lagi:            -, teu -, ditarik, dikeluarkan, ter- Visual check PDF halaman 348: lema \"sue\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سوي",
+ "halaman": {
+  "mulai": 348.0,
+  "selesai": 348.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sue n ampas, sisa yg terpakai lagi:            -, teu -, ditarik, dikeluarkan, ter-",
+   "confidence": "low"
+  }
+ ]
+}

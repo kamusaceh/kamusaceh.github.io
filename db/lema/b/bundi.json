@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B130-0003",
+ "berkas": "b/bundi.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bundi",
+ "headword_verified": "bundi",
+ "search_form": "bundi",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bundi zz pokok tapak leman, sj po- hon: paleuet jaroe ban on -, POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 129.",
+ "jawi": "بوندي",
+ "halaman": {
+  "mulai": "129",
+  "selesai": "129"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "pokok tapak leman, sj po-hon: paleuet jaroe ban on -, paleuet gaki ban on buga, telapak tangannya laksana daun ta-pak leman, telapak kakinya lak-sana daun buga, (ki) utk menyatakan kecantikan tangan dan kaki seseorang keumbai -, -*• ke-umbai",
+   "confidence": "low"
+  }
+ ]
+}

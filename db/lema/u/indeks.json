@@ -1,0 +1,495 @@
+[
+ {
+  "id": "J2-E-B193-0009",
+  "kata": "u",
+  "berkas": "u-1.json",
+  "homonim": 1
+ },
+ {
+  "id": "J2-E-B198-0008",
+  "kata": "u",
+  "berkas": "u-2.json",
+  "homonim": 2
+ },
+ {
+  "id": "J2-E-B223-0037",
+  "kata": "u",
+  "berkas": "u-3.json",
+  "homonim": 3
+ },
+ {
+  "id": "J2-E-B223-0038",
+  "kata": "uba",
+  "berkas": "uba.json"
+ },
+ {
+  "id": "J2-E-B224-0001",
+  "kata": "ubat",
+  "berkas": "ubat.json"
+ },
+ {
+  "id": "J2-E-B224-0002",
+  "kata": "ubeut",
+  "berkas": "ubeut.json"
+ },
+ {
+  "id": "J2-E-B224-0004",
+  "kata": "ubit, bubit, ubeut",
+  "berkas": "ubit-bubit-ubeut.json"
+ },
+ {
+  "id": "J2-E-B224-0005",
+  "kata": "ubo-ubo",
+  "berkas": "ubo-ubo.json"
+ },
+ {
+  "id": "J2-E-B224-0007",
+  "kata": "uboe",
+  "berkas": "uboe.json"
+ },
+ {
+  "id": "J2-E-B224-0008",
+  "kata": "ubon",
+  "berkas": "ubon.json"
+ },
+ {
+  "id": "J2-E-B224-0006",
+  "kata": "ucapan",
+  "berkas": "ucapan.json"
+ },
+ {
+  "id": "J2-E-B224-0009",
+  "kata": "ucho",
+  "berkas": "ucho.json"
+ },
+ {
+  "id": "J2-E-B224-0010",
+  "kata": "udehta",
+  "berkas": "udehta.json"
+ },
+ {
+  "id": "J2-E-B224-0011",
+  "kata": "udek",
+  "berkas": "udek.json"
+ },
+ {
+  "id": "J2-E-B224-0012",
+  "kata": "udep, hudep",
+  "berkas": "udep-hudep.json"
+ },
+ {
+  "id": "J2-E-B224-0013",
+  "kata": "udo",
+  "berkas": "udo.json"
+ },
+ {
+  "id": "J2-E-B224-0015",
+  "kata": "udo, 'udo",
+  "berkas": "udo-udo.json"
+ },
+ {
+  "id": "J2-E-B224-0014",
+  "kata": "ue",
+  "berkas": "ue.json"
+ },
+ {
+  "id": "J2-E-B224-0016",
+  "kata": "uek",
+  "berkas": "uek.json"
+ },
+ {
+  "id": "J2-E-B224-0018",
+  "kata": "uem",
+  "berkas": "uem.json"
+ },
+ {
+  "id": "J2-E-B224-0019",
+  "kata": "uet",
+  "berkas": "uet.json"
+ },
+ {
+  "id": "J1-E-B169-0161",
+  "kata": "ugeutib",
+  "berkas": "ugeutib.json",
+  "jenis": "v"
+ },
+ {
+  "id": "J2-E-B224-0020",
+  "kata": "ugoh",
+  "berkas": "ugoh.json"
+ },
+ {
+  "id": "J2-E-B224-0021",
+  "kata": "uih",
+  "berkas": "uih.json"
+ },
+ {
+  "id": "J1-E-B171-0021",
+  "kata": "Uija",
+  "berkas": "uija.json"
+ },
+ {
+  "id": "J2-E-B210-0036",
+  "kata": "Uiwaih",
+  "berkas": "uiwaih.json"
+ },
+ {
+  "id": "J2-E-B224-0022",
+  "kata": "uja",
+  "berkas": "uja.json"
+ },
+ {
+  "id": "J2-E-B224-0023",
+  "kata": "ujoe",
+  "berkas": "ujoe.json"
+ },
+ {
+  "id": "J2-E-B224-0024",
+  "kata": "ujud, wujud",
+  "berkas": "ujud-wujud.json"
+ },
+ {
+  "id": "J2-E-B224-0026",
+  "kata": "uk",
+  "berkas": "uk.json"
+ },
+ {
+  "id": "J2-E-B224-0025",
+  "kata": "ukheue",
+  "berkas": "ukheue.json"
+ },
+ {
+  "id": "J2-E-B224-0027",
+  "kata": "uko",
+  "berkas": "uko.json"
+ },
+ {
+  "id": "J2-E-B224-0028",
+  "kata": "ukob, ugob",
+  "berkas": "ukob-ugob.json"
+ },
+ {
+  "id": "J2-E-B224-0029",
+  "kata": "ukoh",
+  "berkas": "ukoh.json"
+ },
+ {
+  "id": "J1-E-B173-0058",
+  "kata": "ukub",
+  "berkas": "ukub.json"
+ },
+ {
+  "id": "J2-E-B224-0030",
+  "kata": "ulak-alek",
+  "berkas": "ulak-alek.json"
+ },
+ {
+  "id": "J2-E-B224-0031",
+  "kata": "ulam",
+  "berkas": "ulam.json"
+ },
+ {
+  "id": "J2-E-B224-0032",
+  "kata": "ulama, 'ulama",
+  "berkas": "ulama-ulama.json"
+ },
+ {
+  "id": "J2-E-B224-0034",
+  "kata": "ulat",
+  "berkas": "ulat.json"
+ },
+ {
+  "id": "J2-E-B224-0035",
+  "kata": "ulaya",
+  "berkas": "ulaya.json"
+ },
+ {
+  "id": "J2-E-B225-0001",
+  "kata": "uleebalang",
+  "berkas": "uleebalang.json"
+ },
+ {
+  "id": "J2-E-B225-0002",
+  "kata": "uli",
+  "berkas": "uli.json"
+ },
+ {
+  "id": "J2-E-B225-0003",
+  "kata": "uliek-ulien",
+  "berkas": "uliek-ulien.json"
+ },
+ {
+  "id": "J2-E-B225-0005",
+  "kata": "ulon",
+  "berkas": "ulon.json"
+ },
+ {
+  "id": "J2-E-B225-0006",
+  "kata": "''uma",
+  "berkas": "uma.json"
+ },
+ {
+  "id": "J2-E-B225-0007",
+  "kata": "umang",
+  "berkas": "umang.json"
+ },
+ {
+  "id": "J2-E-B225-0008",
+  "kata": "umat",
+  "berkas": "umat.json"
+ },
+ {
+  "id": "J2-E-B225-0009",
+  "kata": "umbak",
+  "berkas": "umbak.json"
+ },
+ {
+  "id": "J1-STG-G-W087",
+  "kata": "umbi",
+  "berkas": "umbi.json"
+ },
+ {
+  "id": "J2-E-B225-0010",
+  "kata": "umong",
+  "berkas": "umong.json"
+ },
+ {
+  "id": "J1-E-B171-0158",
+  "kata": "un, jeureumeung",
+  "berkas": "un-jeureumeung.json"
+ },
+ {
+  "id": "J2-E-B225-0029",
+  "kata": "un'oih, un'oh, un'osan",
+  "berkas": "un-oih-un-oh-un-osan.json"
+ },
+ {
+  "id": "J2-E-B225-0012",
+  "kata": "unam, unab",
+  "berkas": "unam-unab.json"
+ },
+ {
+  "id": "J2-E-B225-0013",
+  "kata": "unda-ande",
+  "berkas": "unda-ande.json"
+ },
+ {
+  "id": "J2-E-B225-0011",
+  "kata": "undang-undang",
+  "berkas": "undang-undang.json"
+ },
+ {
+  "id": "J2-E-B225-0014",
+  "kata": "undie",
+  "berkas": "undie.json"
+ },
+ {
+  "id": "J2-E-B225-0015",
+  "kata": "undo",
+  "berkas": "undo.json"
+ },
+ {
+  "id": "J2-E-B225-0017",
+  "kata": "uneu",
+  "berkas": "uneu.json"
+ },
+ {
+  "id": "J2-E-B225-0019",
+  "kata": "ung",
+  "berkas": "ung.json"
+ },
+ {
+  "id": "J2-E-B225-0021",
+  "kata": "unggai",
+  "berkas": "unggai.json"
+ },
+ {
+  "id": "J2-E-B225-0020",
+  "kata": "unggaih",
+  "berkas": "unggaih.json"
+ },
+ {
+  "id": "J2-E-B225-0018",
+  "kata": "ungiek",
+  "berkas": "ungiek.json"
+ },
+ {
+  "id": "J2-E-B225-0022",
+  "kata": "ungkak-ungkak",
+  "berkas": "ungkak-ungkak.json"
+ },
+ {
+  "id": "J2-E-B225-0023",
+  "kata": "ungki",
+  "berkas": "ungki.json"
+ },
+ {
+  "id": "J2-E-B225-0024",
+  "kata": "ungu",
+  "berkas": "ungu.json"
+ },
+ {
+  "id": "J2-E-B224-0003",
+  "kata": "uni",
+  "berkas": "uni-1.json",
+  "homonim": 1
+ },
+ {
+  "id": "J2-E-B226-0018",
+  "kata": "uni",
+  "berkas": "uni-2.json",
+  "homonim": 2
+ },
+ {
+  "id": "J2-E-B225-0025",
+  "kata": "unja",
+  "berkas": "unja.json"
+ },
+ {
+  "id": "J2-E-B225-0028",
+  "kata": "unoih, unoh",
+  "berkas": "unoih-unoh.json"
+ },
+ {
+  "id": "J2-E-B225-0026",
+  "kata": "untèe, meuuntee",
+  "berkas": "untee-meuuntee.json"
+ },
+ {
+  "id": "J2-E-B225-0027",
+  "kata": "untie, untieng",
+  "berkas": "untie-untieng.json"
+ },
+ {
+  "id": "J2-E-B226-0001",
+  "kata": "untot",
+  "berkas": "untot.json"
+ },
+ {
+  "id": "J2-E-B226-0002",
+  "kata": "unyat",
+  "berkas": "unyat.json"
+ },
+ {
+  "id": "J2-E-B226-0003",
+  "kata": "upahan",
+  "berkas": "upahan.json"
+ },
+ {
+  "id": "J2-E-B226-0005",
+  "kata": "upaih",
+  "berkas": "upaih.json"
+ },
+ {
+  "id": "J2-E-B226-0006",
+  "kata": "upak-upek",
+  "berkas": "upak-upek.json"
+ },
+ {
+  "id": "J2-E-B226-0007",
+  "kata": "upam",
+  "berkas": "upam.json"
+ },
+ {
+  "id": "J2-E-B226-0004",
+  "kata": "upat",
+  "berkas": "upat.json"
+ },
+ {
+  "id": "J2-E-B226-0008",
+  "kata": "upati",
+  "berkas": "upati.json"
+ },
+ {
+  "id": "J2-E-B226-0009",
+  "kata": "upeh",
+  "berkas": "upeh.json"
+ },
+ {
+  "id": "J2-E-B226-0010",
+  "kata": "upeuti, upati, mupeuti",
+  "berkas": "upeuti-upati-mupeuti.json"
+ },
+ {
+  "id": "J2-E-B226-0011",
+  "kata": "upie",
+  "berkas": "upie.json"
+ },
+ {
+  "id": "J1-E-B173-0068",
+  "kata": "upuk",
+  "berkas": "upuk.json",
+  "jenis": "v"
+ },
+ {
+  "id": "J2-E-B226-0012",
+  "kata": "ura",
+  "berkas": "ura.json"
+ },
+ {
+  "id": "J2-E-B226-0013",
+  "kata": "ura-ura",
+  "berkas": "ura-ura.json"
+ },
+ {
+  "id": "J2-E-B226-0014",
+  "kata": "urat",
+  "berkas": "urat.json"
+ },
+ {
+  "id": "J2-E-B226-0015",
+  "kata": "uret, urot",
+  "berkas": "uret-urot.json"
+ },
+ {
+  "id": "J2-E-B226-0016",
+  "kata": "ureueh",
+  "berkas": "ureueh.json"
+ },
+ {
+  "id": "J2-E-B226-0017",
+  "kata": "uri",
+  "berkas": "uri.json"
+ },
+ {
+  "id": "J2-E-B226-0019",
+  "kata": "uruek",
+  "berkas": "uruek.json"
+ },
+ {
+  "id": "J2-E-B226-0020",
+  "kata": "useuha",
+  "berkas": "useuha.json"
+ },
+ {
+  "id": "J1-E-B130-0045",
+  "kata": "^usok",
+  "berkas": "usok.json",
+  "jenis": "n"
+ },
+ {
+  "id": "J2-E-B226-0021",
+  "kata": "usongan",
+  "berkas": "usongan.json"
+ },
+ {
+  "id": "J2-E-B226-0023",
+  "kata": "'ut",
+  "berkas": "ut.json"
+ },
+ {
+  "id": "J2-E-B226-0024",
+  "kata": "uta-uta",
+  "berkas": "uta-uta.json"
+ },
+ {
+  "id": "J2-E-B226-0025",
+  "kata": "utak",
+  "berkas": "utak.json"
+ },
+ {
+  "id": "J2-E-B226-0022",
+  "kata": "utama",
+  "berkas": "utama.json"
+ }
+]

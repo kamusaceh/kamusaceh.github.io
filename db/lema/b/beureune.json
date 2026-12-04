@@ -1,0 +1,33 @@
+{
+ "id": "J1-E-B98-0046",
+ "berkas": "b/beureune.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "beureune",
+ "headword_verified": "beureune",
+ "search_form": "beureune",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; Evidence: beureune —• breune Visual PDF100 300dpi dikonfirmasi; homonim dipisahkan; POS zz tidak digunakan; tetap staging. J1 PDF layout verification (layout_exact_or_normalized); source page 100.",
+ "jawi": "بيوريوني",
+ "halaman": {
+  "mulai": "100",
+  "selesai": "100"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "confidence": "medium"
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-B39-001",
+   "target_text": "breune",
+   "relation": "see",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan silang tercetak; target belum dicocokkan."
+  }
+ ]
+}

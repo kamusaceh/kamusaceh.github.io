@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B180-0013",
+ "berkas": "m/meudeuli-meudali.json",
+ "volume_id": "J2",
+ "section_id": "B180",
+ "headword_original": "meudeuli,meudali",
+ "headword_verified": "meudeuli,meudali",
+ "search_form": "meudeuli,meudali",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Visual check PDF35 printed p589: headword terbaca “meudeuli, meudali”; karakter ü pada OCR adalah artefak dan dikoreksi.",
+ "jawi": "ميوديوو,ميودالي",
+ "halaman": {
+  "mulai": 35.0,
+  "selesai": 35.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "meudeuü,meudali n medali, sj bunyi-             yg dimainkan; meneu'èn aneuk",
+   "confidence": "low"
+  }
+ ]
+}

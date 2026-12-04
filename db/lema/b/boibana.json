@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B98-0297",
+ "berkas": "b/boibana.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "boibana",
+ "headword_verified": "boibana",
+ "search_form": "boibana",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: boibana, goibana a bangsat, ba- jing-n, penjahat, bedebah(dl hik): J1 PDF layout verification (layout_exact_or_normalized); source page 117.",
+ "jawi": "بويبانا",
+ "halaman": {
+  "mulai": 117.0,
+  "selesai": 117.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "bangsat, bajing-n, penjahat, bedebah(dl hik)",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0115",
+ "berkas": "d/dajeue.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "dajeue",
+ "headword_verified": "dajeue",
+ "search_form": "dajeue",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: dajeue zz dajal bermata sebelah yg digambarkan dl keadaan terbeleng gu, buruk, jahat: kah kgee - buta J1 PDF layout verification (layout_exact_or_normalized); source page 176.",
+ "jawi": "داجيوي",
+ "halaman": {
+  "mulai": "176",
+  "selesai": "176"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "zz dajal bermata sebelah yg digambarkan dl keadaan terbelenggu, buruk, jahat: - that buet gata, kelakuan Anda buruk sekali; - that babah gata, mulut Anda kotor sekali. - that aneuk nyoe! bangsat betul anak ini! mew - , berwatak jahat, culas, buruk",
+   "confidence": "low"
+  }
+ ]
+}

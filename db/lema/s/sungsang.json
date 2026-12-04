@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B212-0026",
+ "berkas": "s/sungsang.json",
+ "volume_id": "J2",
+ "section_id": "B212",
+ "headword_original": "sungsang",
+ "headword_verified": "sungsang",
+ "search_form": "sungsang",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 355, baris 27; unit 351-360; kutipan mentah: sungsang, a sÔngsang, sônsang sung-         buat sunyi; tapeu - bacut, kura- Visual check PDF halaman 355: lema \"sungsang\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سوڠساڠ",
+ "halaman": {
+  "mulai": 355.0,
+  "selesai": 355.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sungsang, a sÔngsang, sônsang sung-         buat sunyi; tapeu - bacut, kura-",
+   "confidence": "low"
+  }
+ ]
+}

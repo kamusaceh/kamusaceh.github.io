@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B170-0112",
+ "berkas": "h/hanyang.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "hanyang",
+ "headword_verified": "hanyang",
+ "search_form": "hanyang",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 304, baris 20; kutipan mentah: hanyang v membanting: ta - jih J1 PDF layout verification (layout_exact_or_normalized); source page 304.",
+ "jawi": "هاڽاڠ",
+ "halaman": {
+  "mulai": 304.0,
+  "selesai": 304.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "hanyang v membanting: ta - jih",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

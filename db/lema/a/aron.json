@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-A-0346",
+ "berkas": "a/aron.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "aron",
+ "headword_verified": "aron",
+ "search_form": "aron",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "boundary_uncertain J1 PDF layout verification (layout_exact_or_normalized); source page 58.",
+ "jawi": "ارون",
+ "halaman": {
+  "mulai": "58",
+  "selesai": "58"
+ },
+ "makna": [
+  {
+   "definition_raw": "cemara: bak aron, pohon cemara; sek'et boh-, penyakit batu ginjal; kgee ngeu bruek ngon nge maken treb maken tutong, spt [bersambung ke hlm. berikutnya: ‘arang tempurung dan arang cemara, semakin lama semakin keras nyalanya ...’]",
+   "confidence": "medium"
+  }
+ ]
+}

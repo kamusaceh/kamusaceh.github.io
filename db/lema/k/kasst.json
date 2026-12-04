@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B172-0134",
+ "berkas": "k/kasst.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "kasSt",
+ "headword_verified": "kasSt",
+ "search_form": "kasst",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 407, baris 6; kutipan mentah: kasSt zz kasut, sepatu, sandal: -> ka-    katoe zz kati, sj ukuran timbangan J1 PDF layout verification (layout_exact_or_normalized); source page 407.",
+ "jawi": "کاسست",
+ "halaman": {
+  "mulai": 407.0,
+  "selesai": 407.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kasSt zz kasut, sepatu, sandal: -> ka-    katoe zz kati, sj ukuran timbangan",
+   "confidence": "low"
+  }
+ ]
+}

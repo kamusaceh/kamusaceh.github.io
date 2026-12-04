@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B170-0150",
+ "berkas": "h/hit.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "hit",
+ "headword_verified": "hit",
+ "search_form": "hit",
+ "part_of_speech": "adv",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 316, baris 35; kutipan mentah: hit adv kekurangan seseorang, cacat :         uku bandum, Nah,di mana Anda J1 PDF layout verification (layout_exact_or_normalized); source page 316.",
+ "jawi": "هيت",
+ "halaman": {
+  "mulai": 316.0,
+  "selesai": 316.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "hit adv kekurangan seseorang, cacat :         uku bandum, Nah,di mana Anda",
+   "label": "adv",
+   "confidence": "low"
+  }
+ ]
+}

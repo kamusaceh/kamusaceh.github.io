@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B-0084",
+ "berkas": "b/bala-1.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "1bala",
+ "headword_verified": "1bala",
+ "search_form": "bala",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Bentuk homonim bernomor 1 dipertahankan. J1 PDF layout verification (manual_layout_review); source page 75.",
+ "jawi": "1بالا",
+ "halaman": {
+  "mulai": "75",
+  "selesai": "75"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "bahla, bala, bahaya, bencana; tulak —, menolak bala; ditimpa bala",
+   "definition_verified": "bahla, bala, bahaya, bencana; tulak —, menolak bala; ditimpa bala",
+   "confidence": "high"
+  }
+ ]
+}

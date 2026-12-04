@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B218-0019",
+ "berkas": "t/teureuban.json",
+ "volume_id": "J2",
+ "section_id": "B218",
+ "headword_original": "teureuban",
+ "headword_verified": "teureuban",
+ "search_form": "teureuban",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 417, baris 30; unit 411-420; kutipan mentah: teureuban a terban, runtuh, rusak             - buku nyan? Siapakah yg men- Visual check PDF halaman 417: lema \"teureuban\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تيوريوبان",
+ "halaman": {
+  "mulai": 417.0,
+  "selesai": 417.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "teureuban a terban, runtuh, rusak             - buku nyan? Siapakah yg men-",
+   "confidence": "low"
+  }
+ ]
+}

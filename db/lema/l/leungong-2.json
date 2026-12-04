@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B175-0122",
+ "berkas": "l/leungong-2.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "leungong",
+ "headword_verified": "leungong",
+ "search_form": "leungong",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 551, baris 34; kutipan mentah: leungong v lengung, menung: mew               dapat mengalir): ie -, air yg ber- J1 PDF layout verification (layout_exact_or_normalized); source page 551.",
+ "jawi": "ليوڠوڠ",
+ "halaman": {
+  "mulai": 551.0,
+  "selesai": 551.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "leungong v lengung, menung: mew               dapat mengalir): ie -, air yg ber-",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

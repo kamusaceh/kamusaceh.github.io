@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B196-0007",
+ "berkas": "p/p-ueb.json",
+ "volume_id": "J2",
+ "section_id": "B196",
+ "headword_original": "p'ueb",
+ "headword_verified": "p'ueb",
+ "search_form": "p'ueb",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 191, baris 32; unit 191-200; kutipan mentah: p'ueb n pipa, tabung, corong, be-          kan: ka leumah dalam-, sudah Visual check PDF halaman 191: lema \"p'ueb\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤعويب",
+ "halaman": {
+  "mulai": 191.0,
+  "selesai": 191.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "p'ueb n pipa, tabung, corong, be-          kan: ka leumah dalam-, sudah",
+   "confidence": "low"
+  }
+ ]
+}

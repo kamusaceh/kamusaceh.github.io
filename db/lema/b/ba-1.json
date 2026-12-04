@@ -1,0 +1,45 @@
+{
+ "id": "J1-E-B-0001",
+ "berkas": "b/ba-1.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "1ba",
+ "headword_verified": "1ba",
+ "search_form": "ba",
+ "homonym_no": "1",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Headword and definition visually read from PDF 68; examples recorded separately. J1 PDF layout verification (layout_global_match); source page 68.",
+ "jawi": "1با",
+ "halaman": {
+  "mulai": "68",
+  "selesai": "68"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "huruf kedua huruf Arab",
+   "confidence": "medium",
+   "contoh": [
+    {
+     "example_id": "J1-EX-B-0001",
+     "example_raw": "— di barôn saboh titek",
+     "translation_raw": "huruf ba bertitik sebuah di bawahnya",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0002",
+     "example_raw": "— mubuleuen siuroe",
+     "translation_raw": "huruf ba menyerupai bulan sehari",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "false"
+    }
+   ]
+  }
+ ]
+}

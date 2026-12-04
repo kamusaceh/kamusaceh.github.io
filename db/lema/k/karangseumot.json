@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B172-0120",
+ "berkas": "k/karangseumot.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "karangseumot",
+ "headword_verified": "karangseumot",
+ "search_form": "karangseumot",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 403, baris 13; kutipan mentah: karangseumot n sj kue kering, terbu-     ikat sesuatu dng banyak gulungan J1 PDF layout verification (layout_exact_or_normalized); source page 403.",
+ "jawi": "کاراڠسيوموت",
+ "halaman": {
+  "mulai": 403.0,
+  "selesai": 403.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "karangseumot n sj kue kering, terbu-     ikat sesuatu dng banyak gulungan",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

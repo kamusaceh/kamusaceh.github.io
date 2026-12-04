@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B204-0001",
+ "berkas": "r/rungkok-rungkok.json",
+ "volume_id": "J2",
+ "section_id": "B204",
+ "headword_original": "rungkok, rungkok",
+ "headword_verified": "rungkok, rungkok",
+ "search_form": "rungkok, rungkok",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 271, baris 28; unit 271-280; kutipan mentah: rungkok, rungkok a bengkok atau Visual check PDF halaman 271: lema \"rungkok, rungkok\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "روڠکوک, روڠکوک",
+ "halaman": {
+  "mulai": 271.0,
+  "selesai": 271.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "rungkok, rungkok a bengkok atau",
+   "confidence": "low"
+  }
+ ]
+}

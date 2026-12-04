@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B173-0127",
+ "berkas": "k/kiblat.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "kiblat",
+ "headword_verified": "kiblat",
+ "search_form": "kiblat",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 452, baris 16; kutipan mentah: kiblat zz kiblat, arab ke Ka'bah, mata        buat kesimpulan atau perumpama- J1 PDF layout verification (layout_exact_or_normalized); source page 452.",
+ "jawi": "کيبلات",
+ "halaman": {
+  "mulai": 452.0,
+  "selesai": 452.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kiblat zz kiblat, arab ke Ka'bah, mata        buat kesimpulan atau perumpama-",
+   "confidence": "low"
+  }
+ ]
+}

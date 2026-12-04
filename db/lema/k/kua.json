@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B174-0035",
+ "berkas": "k/kua.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "kua",
+ "headword_verified": "kua",
+ "search_form": "kua",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 480, baris 3; kutipan mentah: kua v berkukur, (suara bumng leuek        ak? ZzeZc mew - pZza? Anda jangan J1 PDF layout verification (layout_exact_or_normalized); source page 480.",
+ "jawi": "کوا",
+ "halaman": {
+  "mulai": 480.0,
+  "selesai": 480.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kua v berkukur, (suara bumng leuek        ak? ZzeZc mew - pZza? Anda jangan",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

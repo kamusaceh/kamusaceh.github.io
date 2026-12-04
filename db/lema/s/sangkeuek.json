@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B205-0072",
+ "berkas": "s/sangkeuek.json",
+ "volume_id": "J2",
+ "section_id": "B205",
+ "headword_original": "sangkeuek",
+ "headword_verified": "sangkeuek",
+ "search_form": "sangkeuek",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 290, baris 26; unit 281-290; kutipan mentah: sangkeuek n keranjang kecil yg            sangkôt-pawôt —> sangkot Visual check PDF halaman 290: lema \"sangkeuek\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ساڠکيويک",
+ "halaman": {
+  "mulai": 290.0,
+  "selesai": 290.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sangkeuek n keranjang kecil yg            sangkôt-pawôt —> sangkot",
+   "confidence": "low"
+  }
+ ]
+}

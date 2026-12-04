@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B207-0072",
+ "berkas": "s/seumeungeub.json",
+ "volume_id": "J2",
+ "section_id": "B207",
+ "headword_original": "seumeungeub",
+ "headword_verified": "seumeungeub",
+ "search_form": "seumeungeub",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 309, baris 22; unit 301-310; kutipan mentah: seumeungeub v menguap: bek ta -            seumpeuna -> sampeuna Visual check PDF halaman 309: lema \"seumeungeub\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيوميوڠيوب",
+ "halaman": {
+  "mulai": 309.0,
+  "selesai": 309.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "seumeungeub v menguap: bek ta -            seumpeuna -> sampeuna",
+   "confidence": "low"
+  }
+ ]
+}

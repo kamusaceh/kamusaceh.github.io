@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B180-0029",
+ "berkas": "m/meularat.json",
+ "volume_id": "J2",
+ "section_id": "B180",
+ "headword_original": "meularat",
+ "headword_verified": "meularat",
+ "search_form": "meularat",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Visual check PDF39 printed p593; kutipan OCR yang memuat karakter anomali dikoreksi ke bacaan visual “muliakan”.",
+ "jawi": "ميولارات",
+ "halaman": {
+  "mulai": 39.0,
+  "selesai": 39.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "meularat n kemelaratan, kesukaran,         wajib kita muüakan.",
+   "confidence": "low"
+  }
+ ]
+}

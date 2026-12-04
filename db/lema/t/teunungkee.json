@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B218-0004",
+ "berkas": "t/teunungkee.json",
+ "volume_id": "J2",
+ "section_id": "B218",
+ "headword_original": "teunungkèe",
+ "headword_verified": "teunungkèe",
+ "search_form": "teunungkèe",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 412, baris 41; unit 411-420; kutipan mentah: teunungkèe -> seunungkèe Visual check PDF halaman 412: lema \"teunungkèe\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تيونوڠکيي",
+ "halaman": {
+  "mulai": 412.0,
+  "selesai": 412.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "teunungkèe -> seunungkèe",
+   "confidence": "low"
+  }
+ ]
+}

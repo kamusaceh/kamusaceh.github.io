@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B208-0040",
+ "berkas": "s/seureukab.json",
+ "volume_id": "J2",
+ "section_id": "B208",
+ "headword_original": "seureukab",
+ "headword_verified": "seureukab",
+ "search_form": "seureukab",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 317, baris 15; unit 311-320; kutipan mentah: seureukab n angkar bambu yang             seureuma       n celak: plok - , kotak pe- Visual check PDF halaman 317: lema \"seureukab\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيوريوکاب",
+ "halaman": {
+  "mulai": 317.0,
+  "selesai": 317.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "seureukab n angkar bambu yang             seureuma       n celak: plok - , kotak pe-",
+   "confidence": "low"
+  }
+ ]
+}

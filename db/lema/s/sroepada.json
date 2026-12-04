@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B211-0021",
+ "berkas": "s/sroepada.json",
+ "volume_id": "J2",
+ "section_id": "B211",
+ "headword_original": "sroepada",
+ "headword_verified": "sroepada",
+ "search_form": "sroepada",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 344, baris 16; unit 341-350; kutipan mentah: sroepada n sroipada, sripada, sipada,       ngan Anda membuat orang ter- Visual check PDF halaman 344: lema \"sroepada\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سرويڤادا",
+ "halaman": {
+  "mulai": 344.0,
+  "selesai": 344.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sroepada n sroipada, sripada, sipada,       ngan Anda membuat orang ter-",
+   "confidence": "low"
+  }
+ ]
+}

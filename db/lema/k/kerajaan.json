@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B172-0139",
+ "berkas": "k/kerajaan.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "kerajaan",
+ "headword_verified": "kerajaan",
+ "search_form": "kerajaan",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 407, baris 39; kutipan mentah: kerajaan -> keureukon J1 PDF layout verification (layout_exact_or_normalized); source page 407.",
+ "jawi": "کيراجاان",
+ "halaman": {
+  "mulai": 407.0,
+  "selesai": 407.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kerajaan -> keureukon",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "id": "J1-E-B-0252",
+ "berkas": "b/beungu.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "beungu",
+ "headword_verified": "beungu",
+ "search_form": "beungu",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Visual PDF98 300dpi dikonfirmasi; belum final; tetap staging. J1 PDF layout verification (layout_exact_or_normalized); source page 98.",
+ "jawi": "بيوڠو",
+ "halaman": {
+  "mulai": "98",
+  "selesai": "98"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "→ beungeu",
+   "definition_verified": "→ beungeu",
+   "confidence": "high"
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-B37-002",
+   "target_text": "beungeu",
+   "relation": "see",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan silang tercetak; target belum dicocokkan."
+  }
+ ]
+}

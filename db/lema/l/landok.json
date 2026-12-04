@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B175-0002",
+ "berkas": "l/landok.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "landok",
+ "headword_verified": "landok",
+ "search_form": "landok",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 521, baris 12; kutipan mentah: landok zz lanau, lumpur, endapan:              keudundong, Biarkan tanaman si- J1 PDF layout verification (layout_exact_or_normalized); source page 521.",
+ "jawi": "لاندوک",
+ "halaman": {
+  "mulai": 521.0,
+  "selesai": 521.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "landok zz lanau, lumpur, endapan:              keudundong, Biarkan tanaman si-",
+   "confidence": "low"
+  }
+ ]
+}

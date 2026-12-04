@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B176-0014",
+ "berkas": "m/mah.json",
+ "volume_id": "J1",
+ "section_id": "B176",
+ "headword_original": "mah",
+ "headword_verified": "mah",
+ "search_form": "mah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 576, baris 10; kutipan mentah: mah zz kegelapan, gelap (hik):               kan (sesuatu yg sudah dicoba); 'oh J1 PDF layout verification (layout_exact_or_normalized); source page 576.",
+ "jawi": "ماه",
+ "halaman": {
+  "mulai": 576.0,
+  "selesai": 576.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "mah zz kegelapan, gelap (hik):               kan (sesuatu yg sudah dicoba); 'oh",
+   "confidence": "low"
+  }
+ ]
+}

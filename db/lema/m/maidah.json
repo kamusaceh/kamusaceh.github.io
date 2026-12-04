@@ -1,0 +1,27 @@
+{
+ "id": "J2-E-B178-0008",
+ "berkas": "m/maidah.json",
+ "volume_id": "J2",
+ "section_id": "B178",
+ "headword_original": "maidah",
+ "headword_verified": "maidah",
+ "search_form": "maidah",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 11, baris 40; kutipan mentah: maidah n maedah, perut: hana eumpeuen -, Tidak ada makanan dl perut(ku). -> pruet. Visual check PDF halaman 11: lema maidah, kelas kata n, definisi, contoh, dan rujukan terbaca jelas; batas entri tepat sebelum maih.",
+ "jawi": "مايداه",
+ "halaman": {
+  "mulai": 11.0,
+  "selesai": 11.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "maidah n maedah, perut: hana eum-",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

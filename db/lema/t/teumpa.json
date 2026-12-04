@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B217-0037",
+ "berkas": "t/teumpa.json",
+ "volume_id": "J2",
+ "section_id": "B217",
+ "headword_original": "teumpa",
+ "headword_verified": "teumpa",
+ "search_form": "teumpa",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 410, baris 4; unit 401-410; kutipan mentah: teumpa -> kirek, teubet, tasoe       teumpek -> deumpek Visual check PDF halaman 410: lema \"teumpa\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تيومڤا",
+ "halaman": {
+  "mulai": 410.0,
+  "selesai": 410.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "teumpa -> kirek, teubet, tasoe       teumpek -> deumpek",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B202-0023",
+ "berkas": "r/reulek.json",
+ "volume_id": "J2",
+ "section_id": "B202",
+ "headword_original": "reulek",
+ "headword_verified": "reulek",
+ "search_form": "reulek",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 254, baris 37; unit 251-260; kutipan mentah: reulek v memarang (tt cabang kayu, reuleuet n sj tanaman kumpai yg Visual check PDF halaman 254: lema \"reulek\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ريوليک",
+ "halaman": {
+  "mulai": 254.0,
+  "selesai": 254.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "reulek v memarang (tt cabang kayu, reuleuet n sj tanaman kumpai yg",
+   "confidence": "low"
+  }
+ ]
+}

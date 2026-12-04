@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B211-0023",
+ "berkas": "s/srot.json",
+ "volume_id": "J2",
+ "section_id": "B211",
+ "headword_original": "srôt",
+ "headword_verified": "srôt",
+ "search_form": "srôt",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 345, baris 5; unit 341-350; kutipan mentah: srôt, a rot jatuh ke bawah, lekas             haba nyan, Bulu saya merinding Visual check PDF halaman 345: lema \"srôt\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سروت",
+ "halaman": {
+  "mulai": 345.0,
+  "selesai": 345.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "srôt, a rot jatuh ke bawah, lekas             haba nyan, Bulu saya merinding",
+   "confidence": "low"
+  }
+ ]
+}

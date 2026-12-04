@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B209-0035",
+ "berkas": "s/sieng.json",
+ "volume_id": "J2",
+ "section_id": "B209",
+ "headword_original": "sieng",
+ "headword_verified": "sieng",
+ "search_form": "sieng",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 324, baris 47; unit 321-330; kutipan mentah: sieng v peusieng menyiang Visual check PDF halaman 324: lema \"sieng\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سييڠ",
+ "halaman": {
+  "mulai": 324.0,
+  "selesai": 324.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sieng v peusieng menyiang",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B98-0049",
+ "berkas": "b/beureuoh-2.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "beureuoh",
+ "headword_verified": "beureuoh",
+ "search_form": "beureuoh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; Evidence: beureuoh zz aneuk ulee —, anak tertua, anak yg lahir pertama J1 PDF layout verification (layout_exact_or_normalized); source page 100.",
+ "jawi": "بيوريووه",
+ "halaman": {
+  "mulai": 100.0,
+  "selesai": 100.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "aneuk ulee —, anak tertua, anak yg lahir pertama",
+   "confidence": "medium"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B210-0050",
+ "berkas": "s/soidina.json",
+ "volume_id": "J2",
+ "section_id": "B210",
+ "headword_original": "soidina",
+ "headword_verified": "soidina",
+ "search_form": "soidina",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 339, baris 6; unit 331-340; kutipan mentah: soidina n tuan, kami, majikan kami,        an mereka ada yg putus leher dan Visual check PDF halaman 339: lema \"soidina\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سويدينا",
+ "halaman": {
+  "mulai": 339.0,
+  "selesai": 339.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "soidina n tuan, kami, majikan kami,        an mereka ada yg putus leher dan",
+   "confidence": "low"
+  }
+ ]
+}

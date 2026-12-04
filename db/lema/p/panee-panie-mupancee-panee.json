@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B188-0012",
+ "berkas": "p/panee-panie-mupancee-panee.json",
+ "volume_id": "J2",
+ "section_id": "B188",
+ "headword_original": "panee, panie, mupancee-panee",
+ "headword_verified": "panee, panie, mupancee-panee",
+ "search_form": "panee, panie, mupancee-panee",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 114, baris 16; unit 111-120; kutipan mentah: panee, panie, mupancee-panee v ti- Visual check PDF halaman 114: lema \"panee, panie, mupancee-panee\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤانيي, ڤانيي, موڤانچيي-ڤانيي",
+ "halaman": {
+  "mulai": 114.0,
+  "selesai": 114.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "panee, panie, mupancee-panee v ti-",
+   "confidence": "low"
+  }
+ ]
+}

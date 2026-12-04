@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B184-0043",
+ "berkas": "n/nga-nga.json",
+ "volume_id": "J2",
+ "section_id": "B184",
+ "headword_original": "nga-nga",
+ "headword_verified": "nga-nga",
+ "search_form": "nga-nga",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 80, baris 19; unit 71-80; kutipan mentah: nga-nga a nga-nga: meu         , ternga-        hati; meu -, mengadu; watèe Visual check PDF halaman 80: lema \"nga-nga\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڠا-ڠا",
+ "halaman": {
+  "mulai": 80.0,
+  "selesai": 80.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "nga-nga a nga-nga: meu         , ternga-        hati; meu -, mengadu; watèe",
+   "confidence": "low"
+  }
+ ]
+}

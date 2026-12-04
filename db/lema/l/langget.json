@@ -1,0 +1,34 @@
+{
+ "id": "J1-E-A-0245",
+ "berkas": "l/langget.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "langget",
+ "headword_verified": "langget",
+ "search_form": "langget",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 51.",
+ "jawi": "لاڠگيت",
+ "halaman": {
+  "mulai": "51",
+  "selesai": "51"
+ },
+ "makna": [
+  {
+   "definition_raw": "(lebih banyak dl hik) anggit, lengkung; - keunengji hgee buleuen siuroe, lengkung alisnya menyerupai bulan sehari",
+   "confidence": "high",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0117",
+     "example_raw": "- keunengji hgee buleuen siuroe",
+     "translation_raw": "lengkung alisnya menyerupai bulan sehari",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    }
+   ]
+  }
+ ]
+}

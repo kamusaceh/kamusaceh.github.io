@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B195-0046",
+ "berkas": "p/pucat.json",
+ "volume_id": "J2",
+ "section_id": "B195",
+ "headword_original": "pucat",
+ "headword_verified": "pucat",
+ "search_form": "pucat",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 190, baris 15; unit 181-190; kutipan mentah: pucat a pucat, pudar, lesi: mukaji Visual check PDF halaman 190: lema \"pucat\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤوچات",
+ "halaman": {
+  "mulai": 190.0,
+  "selesai": 190.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pucat a pucat, pudar, lesi: mukaji",
+   "confidence": "low"
+  }
+ ]
+}

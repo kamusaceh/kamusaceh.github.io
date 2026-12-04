@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B172-0061",
+ "berkas": "k/kah.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "kah",
+ "headword_verified": "kah",
+ "search_form": "kah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 387, baris 15; kutipan mentah: kah zz kata ganti orang kedua, tang- J1 PDF layout verification (layout_exact_or_normalized); source page 387.",
+ "jawi": "کاه",
+ "halaman": {
+  "mulai": 387.0,
+  "selesai": 387.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kah zz kata ganti orang kedua, tang-",
+   "confidence": "low"
+  }
+ ]
+}

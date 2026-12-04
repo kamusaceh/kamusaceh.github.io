@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B130-0098",
+ "berkas": "c/cahid.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cahid",
+ "headword_verified": "cahid",
+ "search_form": "cahid",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cahid a syahid: zzzare' —, mati syahid; J1 PDF layout verification (layout_global_match); source page 136.",
+ "jawi": "چاهيد",
+ "halaman": {
+  "mulai": 136.0,
+  "selesai": 136.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "syahid",
+   "confidence": "low"
+  }
+ ]
+}

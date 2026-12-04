@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B191-0003",
+ "berkas": "p/peugagang.json",
+ "volume_id": "J2",
+ "section_id": "B191",
+ "headword_original": "peugagang",
+ "headword_verified": "peugagang",
+ "search_form": "peugagang",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 143, baris 19; unit 141-150; kutipan mentah: peugagang v pegang, tahan: se-                atas tilam dan seketika tertidur Visual check PDF halaman 143: lema \"peugagang\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤيوگاگاڠ",
+ "halaman": {
+  "mulai": 143.0,
+  "selesai": 143.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "peugagang v pegang, tahan: se-                atas tilam dan seketika tertidur",
+   "confidence": "low"
+  }
+ ]
+}

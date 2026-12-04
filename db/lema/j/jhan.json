@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B171-0170",
+ "berkas": "j/jhan.json",
+ "volume_id": "J1",
+ "section_id": "B171",
+ "headword_original": "jhan",
+ "headword_verified": "jhan",
+ "search_form": "jhan",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 369, baris 12; kutipan mentah: jhan zz jhan, tetangga (dl hik): bik J1 PDF layout verification (layout_exact_or_normalized); source page 369.",
+ "jawi": "جهان",
+ "halaman": {
+  "mulai": 369.0,
+  "selesai": 369.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "jhan zz jhan, tetangga (dl hik): bik",
+   "confidence": "low"
+  }
+ ]
+}

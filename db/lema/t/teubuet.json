@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B217-0002",
+ "berkas": "t/teubuet.json",
+ "volume_id": "J2",
+ "section_id": "B217",
+ "headword_original": "teubuet",
+ "headword_verified": "teubuet",
+ "search_form": "teubuet",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 401, baris 25; unit 401-410; kutipan mentah: teubuet v menggenggam atau meme- Visual check PDF halaman 401: lema \"teubuet\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تيوبويت",
+ "halaman": {
+  "mulai": 401.0,
+  "selesai": 401.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "teubuet v menggenggam atau meme-",
+   "confidence": "low"
+  }
+ ]
+}

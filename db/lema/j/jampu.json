@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B171-0088",
+ "berkas": "j/jampu.json",
+ "volume_id": "J1",
+ "section_id": "B171",
+ "headword_original": "jampu",
+ "headword_verified": "jampu",
+ "search_form": "jampu",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 349, baris 31; kutipan mentah: jampu v: campur: atra gata ngon atra J1 PDF layout verification (layout_exact_or_normalized); source page 349.",
+ "jawi": "جامڤو",
+ "halaman": {
+  "mulai": 349.0,
+  "selesai": 349.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "jampu v: campur: atra gata ngon atra",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

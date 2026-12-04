@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0193",
+ "berkas": "d/darah.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "darah",
+ "headword_verified": "darah",
+ "search_form": "darah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: darah zz darah: fin (ka) teuke —, saya (telah) datang bulan ->- buleuen POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 183.",
+ "jawi": "داراه",
+ "halaman": {
+  "mulai": "183",
+  "selesai": "183"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "darah: masa, seumayang; darah hitam, darah kotor; darah segumpal dl tang-n seorang anak yg bam lahir; darah (yg keluar) disukat, lubang (yg dilukai) diukur dl menentukan uang diat; darah yg membeku bekas peng-aniayaan; (hrf) nyawa dan darah serta darah dan lemah = cara hidup seseorang",
+   "confidence": "low"
+  }
+ ]
+}

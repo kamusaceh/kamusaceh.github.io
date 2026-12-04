@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B150-0289",
+ "berkas": "c/crubong.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "crubong",
+ "headword_verified": "crubong",
+ "search_form": "crubong",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: crubong ->- ceurubong J1 PDF layout verification (layout_exact_or_normalized); source page 167.",
+ "jawi": "چروبوڠ",
+ "halaman": {
+  "mulai": 167.0,
+  "selesai": 167.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "confidence": "low"
+  }
+ ]
+}

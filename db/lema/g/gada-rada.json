@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B169-0038",
+ "berkas": "g/gada-rada.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "gada, rada",
+ "headword_verified": "gada, rada",
+ "search_form": "gada, rada",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 229, baris 6; kutipan mentah: gada, rada v (dl hik) memerangi; ber-     kau pd tujuh buah rumah; geuma- J1 PDF layout verification (layout_exact_or_normalized); source page 229.",
+ "jawi": "گادا, رادا",
+ "halaman": {
+  "mulai": 229.0,
+  "selesai": 229.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "gada, rada v (dl hik) memerangi; ber-     kau pd tujuh buah rumah; geuma-",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

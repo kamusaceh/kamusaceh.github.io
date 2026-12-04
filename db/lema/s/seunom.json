@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B208-0019",
+ "berkas": "s/seunom.json",
+ "volume_id": "J2",
+ "section_id": "B208",
+ "headword_original": "seunom",
+ "headword_verified": "seunom",
+ "search_form": "seunom",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 313, baris 35; unit 311-320; kutipan mentah: seunom v menyelam, mencari se-              seunudang-v seuludang Visual check PDF halaman 313: lema \"seunom\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيونوم",
+ "halaman": {
+  "mulai": 313.0,
+  "selesai": 313.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "seunom v menyelam, mencari se-              seunudang-v seuludang",
+   "confidence": "low"
+  }
+ ]
+}

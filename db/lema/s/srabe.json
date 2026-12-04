@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B210-0058",
+ "berkas": "s/srabe.json",
+ "volume_id": "J2",
+ "section_id": "B210",
+ "headword_original": "srabè",
+ "headword_verified": "srabè",
+ "search_form": "srabè",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 340, baris 17; unit 331-340; kutipan mentah: srabè, n seurabè sj' penyengat yg            bersiung; peu -, membuat ber- Visual check PDF halaman 340: lema \"srabè\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سرابي",
+ "halaman": {
+  "mulai": 340.0,
+  "selesai": 340.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "srabè, n seurabè sj' penyengat yg            bersiung; peu -, membuat ber-",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "id": "J1-E-B-0092",
+ "berkas": "b/bale-bable.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "balé,bablé",
+ "headword_verified": "balé,bablé",
+ "search_form": "bale,bable",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Rujukan silang. J1 PDF layout verification (layout_exact_or_normalized); source page 75.",
+ "jawi": "بالي,بابلي",
+ "halaman": {
+  "mulai": "75",
+  "selesai": "75"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "→ bah",
+   "definition_verified": "→ bah",
+   "confidence": "high"
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-B15-005",
+   "target_text": "bah",
+   "relation": "see",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan tercetak; target belum dicocokkan."
+  }
+ ]
+}

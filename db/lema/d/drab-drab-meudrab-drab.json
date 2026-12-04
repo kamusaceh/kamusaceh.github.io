@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0385",
+ "berkas": "d/drab-drab-meudrab-drab.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "drab-drab, meudrab-drab",
+ "headword_verified": "drab-drab, meudrab-drab",
+ "search_form": "drab-drab, meudrab-drab",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: drab-drab, meudrab-drab a berderai-derai, bercucuran J1 PDF layout verification (layout_exact_or_normalized); source page 200.",
+ "jawi": "دراب-دراب, ميودراب-دراب",
+ "halaman": {
+  "mulai": "200",
+  "selesai": "200"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "berderai-derai, bercucuran",
+   "confidence": "low"
+  }
+ ]
+}

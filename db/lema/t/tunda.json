@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B222-0029",
+ "berkas": "t/tunda.json",
+ "volume_id": "J2",
+ "section_id": "B222",
+ "headword_original": "tunda",
+ "headword_verified": "tunda",
+ "search_form": "tunda",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 460, baris 5; unit 451-460; kutipan mentah: tunda n tunda, sesuatu yg ditarik di     hinggai a tunggal, satu, sendiri saja, Visual check PDF halaman 460: lema \"tunda\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "توندا",
+ "halaman": {
+  "mulai": 460.0,
+  "selesai": 460.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tunda n tunda, sesuatu yg ditarik di     hinggai a tunggal, satu, sendiri saja,",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B181-0001",
+ "berkas": "m/meunasabah.json",
+ "volume_id": "J2",
+ "section_id": "B181",
+ "headword_original": "meunasabah",
+ "headword_verified": "meunasabah",
+ "search_form": "meunasabah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 41, baris 9; unit 41-50; kutipan mentah: meunasabah -> meunasabat Visual check PDF halaman 41: lema \"meunasabah\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ميوناساباه",
+ "halaman": {
+  "mulai": 41.0,
+  "selesai": 41.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "meunasabah -> meunasabat",
+   "confidence": "low"
+  }
+ ]
+}

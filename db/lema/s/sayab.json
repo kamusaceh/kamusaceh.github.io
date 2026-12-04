@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B206-0047",
+ "berkas": "s/sayab.json",
+ "volume_id": "J2",
+ "section_id": "B206",
+ "headword_original": "sayab",
+ "headword_verified": "sayab",
+ "search_form": "sayab",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 296, baris 15; unit 291-300; kutipan mentah: sayab v memotong atau menyayat Visual check PDF halaman 296: lema \"sayab\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ساياب",
+ "halaman": {
+  "mulai": 296.0,
+  "selesai": 296.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sayab v memotong atau menyayat",
+   "confidence": "low"
+  }
+ ]
+}

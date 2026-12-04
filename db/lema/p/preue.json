@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B195-0025",
+ "berkas": "p/preue.json",
+ "volume_id": "J2",
+ "section_id": "B195",
+ "headword_original": "preue",
+ "headword_verified": "preue",
+ "search_form": "preue",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 185, baris 30; unit 181-190; kutipan mentah: preue n tempias, titik air hujan yg          nusia, setelah empat bulan men- Visual check PDF halaman 185: lema \"preue\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤريوي",
+ "halaman": {
+  "mulai": 185.0,
+  "selesai": 185.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "preue n tempias, titik air hujan yg          nusia, setelah empat bulan men-",
+   "confidence": "low"
+  }
+ ]
+}

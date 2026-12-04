@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0282",
+ "berkas": "d/deunak.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "deunak",
+ "headword_verified": "deunak",
+ "search_form": "deunak",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: deunak a denak, berkaki pendek\ndan bertubuh kuat, kerdil ren- J1 PDF layout verification (layout_exact_or_normalized); source page 190.",
+ "jawi": "ديوناک",
+ "halaman": {
+  "mulai": "190",
+  "selesai": "190"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "denak, berkaki pendek dan bertubuh kuat, kerdil rendah tetapi kuat",
+   "confidence": "low"
+  }
+ ]
+}

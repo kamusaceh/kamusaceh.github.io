@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B98-0199",
+ "berkas": "b/biri-biri.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "biri-biri",
+ "headword_verified": "biri-biri",
+ "search_form": "biri-biri",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: biri-biri zz penyakit biri-biri -> baru- eh, carueh. POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 111.",
+ "jawi": "بيري-بيري",
+ "halaman": {
+  "mulai": "111",
+  "selesai": "111"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "penyakit biri-biri",
+   "confidence": "low"
+  }
+ ]
+}

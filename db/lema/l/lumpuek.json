@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B176-0045",
+ "berkas": "l/lumpuek.json",
+ "volume_id": "J1",
+ "section_id": "B176",
+ "headword_original": "lumpuek",
+ "headword_verified": "lumpuek",
+ "search_form": "lumpuek",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 583, baris 10; kutipan mentah: lumpuek -> plumpuek. J1 PDF layout verification (layout_exact_or_normalized); source page 583.",
+ "jawi": "لومڤويک",
+ "halaman": {
+  "mulai": 583.0,
+  "selesai": 583.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lumpuek -> plumpuek.",
+   "confidence": "low"
+  }
+ ]
+}

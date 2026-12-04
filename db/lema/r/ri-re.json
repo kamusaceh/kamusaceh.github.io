@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B201-0036",
+ "berkas": "r/ri-re.json",
+ "volume_id": "J2",
+ "section_id": "B201",
+ "headword_original": "ri, re",
+ "headword_verified": "ri, re",
+ "search_form": "ri, re",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 249, baris 18; unit 241-250; kutipan mentah: ri, re n cara, peri, olah, laku, wajah, Visual check PDF halaman 249: lema \"ri, re\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ري, ري",
+ "halaman": {
+  "mulai": 249.0,
+  "selesai": 249.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ri, re n cara, peri, olah, laku, wajah,",
+   "confidence": "low"
+  }
+ ]
+}

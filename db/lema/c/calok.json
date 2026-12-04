@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B130-0132",
+ "berkas": "c/calok.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "calok",
+ "headword_verified": "calok",
+ "search_form": "calok",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: calok n tempat yg agak dalam, lubang di dl sawah, paya kecil berisi ah, hutan kecil di sebuah padang: hm - nyan na rimueng, dl hutan kecil itu terdapat harimau. gob- nyan teungoh geukeumawe bak - nyan, ia sedang memancing di paya kecil itu. mew —, berhu- tan kecil; mew umong nyoe, sawah ini berbenca-bencah J1 PDF layout verification (layout_exact_or_normalized); source page 138.",
+ "jawi": "چالوک",
+ "halaman": {
+  "mulai": 138.0,
+  "selesai": 138.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "tempat yg agak dalam, lubang di dl sawah, paya kecil berisi ah, hutan kecil di sebuah padang",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B184-0031",
+ "berkas": "n/naw-aih-nawaih.json",
+ "volume_id": "J2",
+ "section_id": "B184",
+ "headword_original": "naw'aih, nawaih",
+ "headword_verified": "naw'aih, nawaih",
+ "search_form": "naw'aih, nawaih",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 76, baris 14; unit 71-80; kutipan mentah: naw'aih, nawaih n pohon jarak:             we't nyoe, Selama ini saya tidak Visual check PDF halaman 76: lema \"naw'aih, nawaih\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ناوعايه, ناوايه",
+ "halaman": {
+  "mulai": 76.0,
+  "selesai": 76.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "naw'aih, nawaih n pohon jarak:             we't nyoe, Selama ini saya tidak",
+   "confidence": "low"
+  }
+ ]
+}

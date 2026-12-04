@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B172-0062",
+ "berkas": "f/fzwef.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "fzwef",
+ "headword_verified": "fzwef",
+ "search_form": "fzwef",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 387, baris 22; kutipan mentah: fzwef zz>>azz bek ta - mantong li ga-      - , menggunakan kata ganti tsb, J1 PDF layout verification (layout_exact_or_normalized); source page 387.",
+ "jawi": "فزويف",
+ "halaman": {
+  "mulai": 387.0,
+  "selesai": 387.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "fzwef zz>>azz bek ta - mantong li ga-      - , menggunakan kata ganti tsb,",
+   "confidence": "low"
+  }
+ ]
+}

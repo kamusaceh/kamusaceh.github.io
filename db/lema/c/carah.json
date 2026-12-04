@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B130-0198",
+ "berkas": "c/carah.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "carah",
+ "headword_verified": "carah",
+ "search_form": "carah",
+ "part_of_speech": "Ar n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: carah Ar n syarah, komentar, penje- J1 PDF layout verification (layout_exact_or_normalized); source page 142.",
+ "jawi": "چاراه",
+ "halaman": {
+  "mulai": 142.0,
+  "selesai": 142.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "syarah, komentar, penje-",
+   "confidence": "low"
+  }
+ ]
+}

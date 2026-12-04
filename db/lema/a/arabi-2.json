@@ -1,0 +1,34 @@
+{
+ "id": "J1-E-A-0313",
+ "berkas": "a/arabi-2.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "'arabi",
+ "headword_verified": "'arabi",
+ "search_form": "arabi",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 56.",
+ "jawi": "عارابي",
+ "halaman": {
+  "mulai": "56",
+  "selesai": "56"
+ },
+ "makna": [
+  {
+   "definition_raw": "secara Arab",
+   "confidence": "high",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0124",
+     "translation_raw": "secara Arab",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B173-0050",
+ "berkas": "k/keupalang.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "keupalang",
+ "headword_verified": "keupalang",
+ "search_form": "keupalang",
+ "part_of_speech": "adv",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 433, baris 29; kutipan mentah: keupalang adv kepalang, alang-alang, J1 PDF layout verification (layout_exact_or_normalized); source page 433.",
+ "jawi": "کيوڤالاڠ",
+ "halaman": {
+  "mulai": 433.0,
+  "selesai": 433.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "keupalang adv kepalang, alang-alang,",
+   "label": "adv",
+   "confidence": "low"
+  }
+ ]
+}

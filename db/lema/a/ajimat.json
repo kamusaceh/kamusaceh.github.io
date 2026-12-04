@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-A-0104",
+ "berkas": "a/ajimat.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "ajimat",
+ "headword_verified": "ajimat",
+ "search_form": "ajimat",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 35.",
+ "jawi": "اجيمات",
+ "halaman": {
+  "mulai": "35",
+  "selesai": "35"
+ },
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P035-003",
+   "target_text": "ajeumat",
+   "relation": "see",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 35; target belum dicocokkan."
+  }
+ ]
+}

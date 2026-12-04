@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B170-0018",
+ "berkas": "g/goseuti.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "goseuti",
+ "headword_verified": "goseuti",
+ "search_form": "goseuti",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 276, baris 43; kutipan mentah: goseuti a utama, sangat sempurna            derap? itu adalah bunyi serdadu J1 PDF layout verification (layout_exact_or_normalized); source page 276.",
+ "jawi": "گوسيوتي",
+ "halaman": {
+  "mulai": 276.0,
+  "selesai": 276.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "goseuti a utama, sangat sempurna            derap? itu adalah bunyi serdadu",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

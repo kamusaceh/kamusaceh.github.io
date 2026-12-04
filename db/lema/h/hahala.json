@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B170-0084",
+ "berkas": "h/hahala.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "hahala",
+ "headword_verified": "hahala",
+ "search_form": "hahala",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 297, baris 12; kutipan mentah: hahala -> hala4iala J1 PDF layout verification (layout_exact_or_normalized); source page 297.",
+ "jawi": "هاهالا",
+ "halaman": {
+  "mulai": 297.0,
+  "selesai": 297.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "hahala -> hala4iala",
+   "confidence": "low"
+  }
+ ]
+}

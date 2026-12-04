@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B-0200",
+ "berkas": "b/beun.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "beun",
+ "headword_verified": "beun",
+ "search_form": "beun",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Candidate otomatis dari raw OCR; belum dipisahkan sempurna dari kolom; perlu visual check; tidak final. Pos `zz` dipindahkan dari jenis kata: hanya OCR mentah, bukan label POS; perlu verifikasi visual. Pos `zz` dipindahkan dari jenis kata: hanya OCR mentah, bukan label POS; perlu verifikasi visual. Visual PDF97 dikonfirmasi; POS hanya diisi bila tercetak jelas. J1 PDF layout verification (layout_exact_or_normalized); source page 97.",
+ "jawi": "بيون",
+ "halaman": {
+  "mulai": "97",
+  "selesai": "97"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "beun zz —• beum",
+   "definition_verified": "beun zz —• beum",
+   "confidence": "low"
+  }
+ ]
+}

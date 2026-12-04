@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B118-0166",
+ "berkas": "b/buhu.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "buhu",
+ "headword_verified": "buhu",
+ "search_form": "buhu",
+ "part_of_speech": "Ar n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: buhu Ar n metmm, ukuran sya'h J1 PDF layout verification (layout_exact_or_normalized); source page 127.",
+ "jawi": "بوهو",
+ "halaman": {
+  "mulai": 127.0,
+  "selesai": 127.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "metmm, ukuran sya'h",
+   "confidence": "low"
+  }
+ ]
+}

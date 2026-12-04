@@ -1,0 +1,35 @@
+{
+ "id": "J1-E-B-0265",
+ "berkas": "b/beuringen-1.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "beuringën",
+ "headword_verified": "beuringën",
+ "search_form": "beuringën",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Visual PDF101 300dpi dikonfirmasi; operator Manus-lonaliakbar; tetap staging. J1 PDF layout verification (layout_exact_or_normalized); source page 101.",
+ "jawi": "بيوريڠين",
+ "halaman": {
+  "mulai": "101",
+  "selesai": "101"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "selalu menangis, bersikap licik → bringen",
+   "definition_verified": "selalu menangis, bersikap licik → bringen",
+   "confidence": "high"
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-B40-005",
+   "target_text": "bringen",
+   "relation": "see",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan silang tercetak; target belum dicocokkan."
+  }
+ ]
+}

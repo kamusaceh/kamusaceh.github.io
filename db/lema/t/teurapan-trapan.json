@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B218-0016",
+ "berkas": "t/teurapan-trapan.json",
+ "volume_id": "J2",
+ "section_id": "B218",
+ "headword_original": "teurapan, trapan",
+ "headword_verified": "teurapan, trapan",
+ "search_form": "teurapan, trapan",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 416, baris 35; unit 411-420; kutipan mentah: teurapan, trapan n terapan, pinggir- Visual check PDF halaman 416: lema \"teurapan, trapan\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تيوراڤان, تراڤان",
+ "halaman": {
+  "mulai": 416.0,
+  "selesai": 416.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "teurapan, trapan n terapan, pinggir-",
+   "confidence": "low"
+  }
+ ]
+}

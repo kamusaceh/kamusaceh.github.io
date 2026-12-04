@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B150-0078",
+ "berkas": "c/ceureuca.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "ceureuca",
+ "headword_verified": "ceureuca",
+ "search_form": "ceureuca",
+ "part_of_speech": "Skr v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: ceureuca Skr v mencerca, mencaci, J1 PDF layout verification (layout_exact_or_normalized); source page 154.",
+ "jawi": "چيوريوچا",
+ "halaman": {
+  "mulai": 154.0,
+  "selesai": 154.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "mencerca, mencaci, tidak menyukai, mengejak: buet nyan deesa Poteu Alhh, -r bak donya, perbuatan itu berdosa pd Allah, dan menjadi cercaan di dunia; mew —, dicerca; pew - , menyumh atau membiarkan dicerca",
+   "confidence": "low"
+  }
+ ]
+}

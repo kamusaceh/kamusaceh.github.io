@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B204-0027",
+ "berkas": "s/sabon.json",
+ "volume_id": "J2",
+ "section_id": "B204",
+ "headword_original": "sabon",
+ "headword_verified": "sabon",
+ "search_form": "sabon",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 277, baris 9; unit 271-280; kutipan mentah: sabon n sabun: - Ulen, sabun cuci;-          di antara keduanya: lambat pi Visual check PDF halaman 277: lema \"sabon\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سابون",
+ "halaman": {
+  "mulai": 277.0,
+  "selesai": 277.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sabon n sabun: - Ulen, sabun cuci;-          di antara keduanya: lambat pi",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B224-0001",
+ "berkas": "u/ubat.json",
+ "volume_id": "J2",
+ "section_id": "B224",
+ "headword_original": "ubat",
+ "headword_verified": "ubat",
+ "search_form": "ubat",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 471, baris 15; unit 471-480; kutipan mentah: ubat n obat utk menyembuhkan               bih-lebihan, (hrf ia berkata sebe- Visual check PDF halaman 471: lema \"ubat\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "وبات",
+ "halaman": {
+  "mulai": 471.0,
+  "selesai": 471.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ubat n obat utk menyembuhkan               bih-lebihan, (hrf ia berkata sebe-",
+   "confidence": "low"
+  }
+ ]
+}

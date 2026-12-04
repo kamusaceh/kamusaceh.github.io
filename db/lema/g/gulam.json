@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B170-0044",
+ "berkas": "g/gulam.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "gulam",
+ "headword_verified": "gulam",
+ "search_form": "gulam",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 284, baris 15; kutipan mentah: gulam v memikul: mew —, memikul;           dng ikan asing; - masam keueung J1 PDF layout verification (layout_exact_or_normalized); source page 284.",
+ "jawi": "گولام",
+ "halaman": {
+  "mulai": 284.0,
+  "selesai": 284.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "gulam v memikul: mew —, memikul;           dng ikan asing; - masam keueung",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

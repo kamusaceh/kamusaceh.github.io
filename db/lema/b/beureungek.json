@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B-0259",
+ "berkas": "b/beureungek.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "beureungek",
+ "headword_verified": "beureungek",
+ "search_form": "beureungek",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Visual PDF100 300dpi dikonfirmasi; tetap staging. J1 PDF layout verification (layout_exact_or_normalized); source page 100.",
+ "jawi": "بيوريوڠيک",
+ "halaman": {
+  "mulai": "100",
+  "selesai": "100"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "mu-, teu-, menembus cahaya (tt matahari), memperlihatkan diri; pu-, membuat bercahaya",
+   "definition_verified": "mu-, teu-, menembus cahaya (tt matahari), memperlihatkan diri; pu-, membuat bercahaya",
+   "confidence": "high"
+  }
+ ]
+}

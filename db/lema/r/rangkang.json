@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B199-0008",
+ "berkas": "r/rangkang.json",
+ "volume_id": "J2",
+ "section_id": "B199",
+ "headword_original": "rangkang",
+ "headword_verified": "rangkang",
+ "search_form": "rangkang",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 222, baris 19; unit 221-230; kutipan mentah: rangkang n pondok bertiang, rumah            kawa bak get -, Gongsenglah Visual check PDF halaman 222: lema \"rangkang\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "راڠکاڠ",
+ "halaman": {
+  "mulai": 222.0,
+  "selesai": 222.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "rangkang n pondok bertiang, rumah            kawa bak get -, Gongsenglah",
+   "confidence": "low"
+  }
+ ]
+}

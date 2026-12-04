@@ -1,0 +1,33 @@
+{
+ "id": "J1-E-A-0167",
+ "berkas": "a/aleupiah-alpiah.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "aleupiah,alpiah",
+ "headword_verified": "aleupiah,alpiah",
+ "search_form": "aleupiah",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 41.",
+ "jawi": "اليوڤياه,الڤياه",
+ "halaman": {
+  "mulai": "41",
+  "selesai": "41"
+ },
+ "makna": [
+  {
+   "definition_raw": "alfiyyah, nama sebuah karya Ibn Malik yg terkenal mengenai peramasastra bahasa Arab",
+   "confidence": "high"
+  }
+ ],
+ "varian": [
+  {
+   "variant_id": "J1-VAR-A-0021",
+   "variant_original": "alpiah",
+   "variant_type": "orthographic_variant",
+   "confidence": "high"
+  }
+ ]
+}

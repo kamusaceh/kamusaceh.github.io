@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B216-0011",
+ "berkas": "t/te.json",
+ "volume_id": "J2",
+ "section_id": "B216",
+ "headword_original": "te",
+ "headword_verified": "te",
+ "search_form": "te",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 395, baris 4; unit 391-400; kutipan mentah: te n teh: ie - , air teh; - kiat, air teh       pe\"      , memperdengarkan bunyi Visual check PDF halaman 395: lema \"te\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تي",
+ "halaman": {
+  "mulai": 395.0,
+  "selesai": 395.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "te n teh: ie - , air teh; - kiat, air teh       pe\"      , memperdengarkan bunyi",
+   "confidence": "low"
+  }
+ ]
+}

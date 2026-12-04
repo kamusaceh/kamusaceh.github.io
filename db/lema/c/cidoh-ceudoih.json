@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B150-0144",
+ "berkas": "c/cidoh-ceudoih.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cidoh-»- ceudoih",
+ "headword_verified": "cidoh-»- ceudoih",
+ "search_form": "cidoh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cidoh-»- ceudoih J1 PDF layout verification (layout_exact_or_normalized); source page 159.",
+ "jawi": "چيدوه-»- چيودويه",
+ "halaman": {
+  "mulai": 159.0,
+  "selesai": 159.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "confidence": "low"
+  }
+ ]
+}

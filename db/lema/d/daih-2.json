@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0130",
+ "berkas": "d/daih-2.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "daih",
+ "headword_verified": "daih",
+ "search_form": "daih",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: 2 daih bak - n sj tanaman rawa yg tingginya sampai dua meter J1 PDF layout verification (layout_exact_or_normalized); source page 177.",
+ "jawi": "دايه",
+ "halaman": {
+  "mulai": "177",
+  "selesai": "177"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "bak - n sj tanaman rawa yg tingginya sampai dua meter dan bersumbu pd bagian atasnya, jika sudah tua sumbu itu memecah menyerupai kapas",
+   "confidence": "low"
+  }
+ ]
+}

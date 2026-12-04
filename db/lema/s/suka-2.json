@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0039",
+ "berkas": "s/suka-2.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "suka",
+ "headword_verified": "suka",
+ "search_form": "suka",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: suka n cuka: — jok, — nipah, cuka yg diperoleh dr pohon enau atau nipah; mew —, bercuka; pew —, membubuhkan cuka J1 PDF layout verification (layout_exact_or_normalized); source page 170.",
+ "jawi": "سوکا",
+ "halaman": {
+  "mulai": "170",
+  "selesai": "170"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "cuka: — jok, — nipah, cuka yg diperoleh dr pohon enau atau nipah",
+   "confidence": "low"
+  }
+ ]
+}

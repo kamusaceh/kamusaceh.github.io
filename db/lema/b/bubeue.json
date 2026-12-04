@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B118-0124",
+ "berkas": "b/bubeue.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bubeue",
+ "headword_verified": "bubeue",
+ "search_form": "bubeue",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bubeue zz belarak, daun kelapa tua yg telah kering -*- *ue J1 PDF layout verification (layout_exact_or_normalized); source page 124.",
+ "jawi": "بوبيوي",
+ "halaman": {
+  "mulai": 124.0,
+  "selesai": 124.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "belarak, daun kelapa tua yg telah kering",
+   "confidence": "low"
+  }
+ ]
+}

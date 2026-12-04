@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B191-0033",
+ "berkas": "p/peungaba.json",
+ "volume_id": "J2",
+ "section_id": "B191",
+ "headword_original": "peungaba",
+ "headword_verified": "peungaba",
+ "search_form": "peungaba",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 146, baris 13; unit 141-150; kutipan mentah: peungaba n panas yg dipantulkan peunganja, a sipeunganja sekejap, Visual check PDF halaman 146: lema \"peungaba\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤيوڠابا",
+ "halaman": {
+  "mulai": 146.0,
+  "selesai": 146.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "peungaba n panas yg dipantulkan peunganja, a sipeunganja sekejap,",
+   "confidence": "low"
+  }
+ ]
+}

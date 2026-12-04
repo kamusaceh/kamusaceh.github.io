@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B185-0021",
+ "berkas": "n/nila.json",
+ "volume_id": "J2",
+ "section_id": "B185",
+ "headword_original": "nila",
+ "headword_verified": "nila",
+ "search_form": "nila",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 85, baris 3; unit 81-90; kutipan mentah: nila n nila (dl hik): mata putéh Visual check PDF halaman 85: lema \"nila\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "نيلا",
+ "halaman": {
+  "mulai": 85.0,
+  "selesai": 85.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "nila n nila (dl hik): mata putéh",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B150-0045",
+ "berkas": "c/ceungeh.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "ceungeh",
+ "headword_verified": "ceungeh",
+ "search_form": "ceungeh",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: ceungeh a cengis, berbau sangit, marah, masam: pat lungke tu-hong? — that bee, di mana ada tanduk terbakar? baunya sangit sekah; pew - , menimbulkan bau cengis J1 PDF layout verification (layout_exact_or_normalized); source page 152.",
+ "jawi": "چيوڠيه",
+ "halaman": {
+  "mulai": 152.0,
+  "selesai": 152.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "cengis, berbau sangit, marah, masam",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B178-0024",
+ "berkas": "m/makca.json",
+ "volume_id": "J2",
+ "section_id": "B178",
+ "headword_original": "makca",
+ "headword_verified": "makca",
+ "search_form": "makca",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 13, baris 33; batch evaluasi 10 halaman; kutipan mentah: makca -> maca. Visual check PDF halaman 13: lema \"makca\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ماکچا",
+ "halaman": {
+  "mulai": 13.0,
+  "selesai": 13.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "makca -> maca.",
+   "confidence": "low"
+  }
+ ]
+}

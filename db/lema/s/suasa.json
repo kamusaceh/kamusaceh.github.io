@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B211-0029",
+ "berkas": "s/suasa.json",
+ "volume_id": "J2",
+ "section_id": "B211",
+ "headword_original": "suasa",
+ "headword_verified": "suasa",
+ "search_form": "suasa",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 346, baris 13; unit 341-350; kutipan mentah: suasa n suasa, campuram emas dng Visual check PDF halaman 346: lema \"suasa\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سواسا",
+ "halaman": {
+  "mulai": 346.0,
+  "selesai": 346.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "suasa n suasa, campuram emas dng",
+   "confidence": "low"
+  }
+ ]
+}

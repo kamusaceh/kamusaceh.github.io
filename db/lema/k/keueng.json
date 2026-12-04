@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B172-0169",
+ "berkas": "k/keueng.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "keueng",
+ "headword_verified": "keueng",
+ "search_form": "keueng",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 420, baris 37; kutipan mentah: keueng zz dagu; tumpang—, meno-               ta itu. Keumeui, melakukan Zcewz J1 PDF layout verification (layout_exact_or_normalized); source page 420.",
+ "jawi": "کيويڠ",
+ "halaman": {
+  "mulai": 420.0,
+  "selesai": 420.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "keueng zz dagu; tumpang—, meno-               ta itu. Keumeui, melakukan Zcewz",
+   "confidence": "low"
+  }
+ ]
+}

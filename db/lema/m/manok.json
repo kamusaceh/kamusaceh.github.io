@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B179-0003",
+ "berkas": "m/manok.json",
+ "volume_id": "J2",
+ "section_id": "B179",
+ "headword_original": "manok",
+ "headword_verified": "manok",
+ "search_form": "manok",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 21, baris 22; unit 21-30; kutipan mentah: manok n ayam: - agam, ayam jan-       panjang         pd bagian bawah kaki- Visual check PDF halaman 21: lema \"manok\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "مانوک",
+ "halaman": {
+  "mulai": 21.0,
+  "selesai": 21.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "manok n ayam: - agam, ayam jan-       panjang         pd bagian bawah kaki-",
+   "confidence": "low"
+  }
+ ]
+}

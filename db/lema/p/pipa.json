@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B194-0003",
+ "berkas": "p/pipa.json",
+ "volume_id": "J2",
+ "section_id": "B194",
+ "headword_original": "pipa",
+ "headword_verified": "pipa",
+ "search_form": "pipa",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 171, baris 46; unit 171-180; kutipan mentah: pipa n tong besar yg berisi air di          -, kayu memipis yg berbentuk Visual check PDF halaman 171: lema \"pipa\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤيڤا",
+ "halaman": {
+  "mulai": 171.0,
+  "selesai": 171.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pipa n tong besar yg berisi air di          -, kayu memipis yg berbentuk",
+   "confidence": "low"
+  }
+ ]
+}

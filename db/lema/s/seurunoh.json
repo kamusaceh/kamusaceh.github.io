@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B208-0062",
+ "berkas": "s/seurunoh.json",
+ "volume_id": "J2",
+ "section_id": "B208",
+ "headword_original": "seurunoh",
+ "headword_verified": "seurunoh",
+ "search_form": "seurunoh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 319, baris 58; unit 311-320; kutipan mentah: seurunoh, a srunoh; meuseurunoh Visual check PDF halaman 319: lema \"seurunoh\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيورونوه",
+ "halaman": {
+  "mulai": 319.0,
+  "selesai": 319.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "seurunoh, a srunoh; meuseurunoh",
+   "confidence": "low"
+  }
+ ]
+}

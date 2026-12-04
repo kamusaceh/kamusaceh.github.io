@@ -1,0 +1,68 @@
+{
+ "id": "J1-E-B-0039",
+ "berkas": "b/bagia.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bagia",
+ "headword_verified": "bagia",
+ "search_form": "bagia",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Body headword bagia a setelah entry bagi; running head bagia dikecualikan. Contoh mu — diikuti rujukan untông, tuah. Semua data tetap staging. J1 PDF layout verification (layout_exact_or_normalized); source page 71.",
+ "jawi": "باگيا",
+ "halaman": {
+  "mulai": "71",
+  "selesai": "71"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "bahagia, selamat, untung",
+   "confidence": "high",
+   "contoh": [
+    {
+     "example_id": "J1-EX-B-0078",
+     "example_raw": "meutuah ngon —",
+     "translation_raw": "bertuah dan bahagia",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0079",
+     "example_raw": "le that — ateueh gobnyan",
+     "translation_raw": "ia banyak memperoleh kebahagiaan",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0080",
+     "example_raw": "mu —",
+     "translation_raw": "berbahagia",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    }
+   ]
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P071-001",
+   "target_text": "untông",
+   "relation": "see_also",
+   "resolution_status": "unresolved_target",
+   "notes": "Source arrow-reference preserved; target not yet matched to a verified entry."
+  },
+  {
+   "reference_id": "J1-REF-P071-002",
+   "target_text": "tuah",
+   "relation": "see_also",
+   "resolution_status": "unresolved_target",
+   "notes": "Source arrow-reference preserved; target not yet matched to a verified entry."
+  }
+ ]
+}

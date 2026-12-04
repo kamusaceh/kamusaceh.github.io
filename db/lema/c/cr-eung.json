@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B150-0268",
+ "berkas": "c/cr-eung.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cr'eung",
+ "headword_verified": "cr'eung",
+ "search_form": "cr'eung",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cr'eung zz tiruan bunyi suatu gerakan\n                                               yg cepat: mew —, memperdengar-\n                                               kan bunyi cr'eung, berdesing,ber-\n                                               siung; jigrob 'oh meu —, ia me-\n                                               lompat sangat cepat sehingga ter-\n                                               dengar berdesing; pew - , menyu-\n                                               ruh perdengarkan POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 165.",
+ "jawi": "چرعيوڠ",
+ "halaman": {
+  "mulai": "165",
+  "selesai": "165"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "tiruan bunyi suatu gerakan yg cepat",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B191-0024",
+ "berkas": "p/peunaga-bunot.json",
+ "volume_id": "J2",
+ "section_id": "B191",
+ "headword_original": "peunaga, bunot",
+ "headword_verified": "peunaga, bunot",
+ "search_form": "peunaga, bunot",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 145, baris 11; unit 141-150; kutipan mentah: peunaga, bunot n sj pohon setinggi    peundang n sj tanaman umbi yg Visual check PDF halaman 145: lema \"peunaga, bunot\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤيوناگا, بونوت",
+ "halaman": {
+  "mulai": 145.0,
+  "selesai": 145.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "peunaga, bunot n sj pohon setinggi    peundang n sj tanaman umbi yg",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B201-0041",
+ "berkas": "r/riang.json",
+ "volume_id": "J2",
+ "section_id": "B201",
+ "headword_original": "riang",
+ "headword_verified": "riang",
+ "search_form": "riang",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 250, baris 47; unit 241-250; kutipan mentah: riang —> reuyang Visual check PDF halaman 250: lema \"riang\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "رياڠ",
+ "halaman": {
+  "mulai": 250.0,
+  "selesai": 250.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "riang —> reuyang",
+   "confidence": "low"
+  }
+ ]
+}

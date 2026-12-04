@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B195-0019",
+ "berkas": "p/preuek.json",
+ "volume_id": "J2",
+ "section_id": "B195",
+ "headword_original": "preuek",
+ "headword_verified": "preuek",
+ "search_form": "preuek",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 185, baris 3; unit 181-190; kutipan mentah: preuek v menumpahkan, mencurah- Visual check PDF halaman 185: lema \"preuek\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤريويک",
+ "halaman": {
+  "mulai": 185.0,
+  "selesai": 185.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "preuek v menumpahkan, mencurah-",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B171-0168",
+ "berkas": "j/jinab.json",
+ "volume_id": "J1",
+ "section_id": "B171",
+ "headword_original": "jinab",
+ "headword_verified": "jinab",
+ "search_form": "jinab",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 369, baris 4; kutipan mentah: jinab a jauh sekah, nun jauh di sa-        2 J1 PDF layout verification (layout_exact_or_normalized); source page 369.",
+ "jawi": "جيناب",
+ "halaman": {
+  "mulai": 369.0,
+  "selesai": 369.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "jinab a jauh sekah, nun jauh di sa-        2",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

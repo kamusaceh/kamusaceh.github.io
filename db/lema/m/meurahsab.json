@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B181-0017",
+ "berkas": "m/meurahsab.json",
+ "volume_id": "J2",
+ "section_id": "B181",
+ "headword_original": "meurahsab",
+ "headword_verified": "meurahsab",
+ "search_form": "meurahsab",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 44, baris 32; unit 41-50; kutipan mentah: meurahsab -> meurah Visual check PDF halaman 44: lema \"meurahsab\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ميوراهساب",
+ "halaman": {
+  "mulai": 44.0,
+  "selesai": 44.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "meurahsab -> meurah",
+   "confidence": "low"
+  }
+ ]
+}

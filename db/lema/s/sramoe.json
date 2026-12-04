@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B211-0002",
+ "berkas": "s/sramoe.json",
+ "volume_id": "J2",
+ "section_id": "B211",
+ "headword_original": "sramoe",
+ "headword_verified": "sramoe",
+ "search_form": "sramoe",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 341, baris 11; unit 341-350; kutipan mentah: sramoe, n seuramoe serambi (ru-                meu — (—), memperdengarkan Visual check PDF halaman 341: lema \"sramoe\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سراموي",
+ "halaman": {
+  "mulai": 341.0,
+  "selesai": 341.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sramoe, n seuramoe serambi (ru-                meu — (—), memperdengarkan",
+   "confidence": "low"
+  }
+ ]
+}

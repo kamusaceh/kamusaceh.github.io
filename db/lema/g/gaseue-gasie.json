@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B169-0087",
+ "berkas": "g/gaseue-gasie.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "gaseue, gasie",
+ "headword_verified": "gaseue, gasie",
+ "search_form": "gaseue, gasie",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 243, baris 30; kutipan mentah: gaseue, gasie zz kasau: - rumoh nyan            orang yg sedang bergerak): 'oh J1 PDF layout verification (layout_exact_or_normalized); source page 243.",
+ "jawi": "گاسيوي, گاسيي",
+ "halaman": {
+  "mulai": 243.0,
+  "selesai": 243.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "gaseue, gasie zz kasau: - rumoh nyan            orang yg sedang bergerak): 'oh",
+   "confidence": "low"
+  }
+ ]
+}

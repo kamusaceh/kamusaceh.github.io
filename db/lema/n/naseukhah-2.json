@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B184-0041",
+ "berkas": "n/naseukhah-2.json",
+ "volume_id": "J2",
+ "section_id": "B184",
+ "headword_original": "naseukhah",
+ "headword_verified": "naseukhah",
+ "search_form": "naseukhah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 80, baris 13; unit 71-80; kutipan mentah: naseukhah n maskah, manuskrip,               seseorang atau sesuatu dng, mem- Visual check PDF halaman 80: lema \"naseukhah\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ناسيوخاه",
+ "halaman": {
+  "mulai": 80.0,
+  "selesai": 80.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "naseukhah n maskah, manuskrip,               seseorang atau sesuatu dng, mem-",
+   "confidence": "low"
+  }
+ ]
+}

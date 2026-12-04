@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B176-0021",
+ "berkas": "l/lot-let.json",
+ "volume_id": "J1",
+ "section_id": "B176",
+ "headword_original": "lot, let",
+ "headword_verified": "lot, let",
+ "search_form": "lot, let",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 577, baris 37; kutipan mentah: lot, let v cabut, meluru, menyam-             droeteu bak fin! Anda jangan J1 PDF layout verification (layout_exact_or_normalized); source page 577.",
+ "jawi": "لوت, ليت",
+ "halaman": {
+  "mulai": 577.0,
+  "selesai": 577.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lot, let v cabut, meluru, menyam-             droeteu bak fin! Anda jangan",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

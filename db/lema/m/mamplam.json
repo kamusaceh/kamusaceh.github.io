@@ -1,0 +1,27 @@
+{
+ "id": "J2-E-B178-0054",
+ "berkas": "m/mamplam.json",
+ "volume_id": "J2",
+ "section_id": "B178",
+ "headword_original": "mamplam",
+ "headword_verified": "mamplam",
+ "search_form": "mamplam",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 18, baris 7; batch evaluasi 10 halaman; kutipan mentah: mamplam n mampelam, mangga.              (utk anak-anak): - that buetjih, Visual check PDF halaman 18: lema \"mamplam\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "مامڤلام",
+ "halaman": {
+  "mulai": 18.0,
+  "selesai": 18.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "mamplam n mampelam, mangga.              (utk anak-anak): - that buetjih,",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

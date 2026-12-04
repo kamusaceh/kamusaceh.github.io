@@ -1,0 +1,35 @@
+{
+ "id": "J1-E-A-0051",
+ "berkas": "a/ade.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "ade",
+ "headword_verified": "ade",
+ "search_form": "ade",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 30.",
+ "jawi": "ادي",
+ "halaman": {
+  "mulai": "30",
+  "selesai": "30"
+ },
+ "makna": [
+  {
+   "definition_raw": "adil, pantas, layak: wali ngon dua saksi nyang -, wali dan dua orang saksi yg adil.",
+   "confidence": "high",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0013",
+     "example_raw": "wali ngon dua saksi nyang -",
+     "translation_raw": "wali dan dua orang saksi yg adil",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    }
+   ]
+  }
+ ]
+}

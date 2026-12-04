@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B207-0023",
+ "berkas": "s/seukanda.json",
+ "volume_id": "J2",
+ "section_id": "B207",
+ "headword_original": "seukanda",
+ "headword_verified": "seukanda",
+ "search_form": "seukanda",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 303, baris 25; unit 301-310; kutipan mentah: seukanda n nama laki-laki, kep dr           seukuet (= peunyeukuet) Visual check PDF halaman 303: lema \"seukanda\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيوکاندا",
+ "halaman": {
+  "mulai": 303.0,
+  "selesai": 303.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "seukanda n nama laki-laki, kep dr           seukuet (= peunyeukuet)",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B205-0002",
+ "berkas": "s/sakti.json",
+ "volume_id": "J2",
+ "section_id": "B205",
+ "headword_original": "sakti",
+ "headword_verified": "sakti",
+ "search_form": "sakti",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 281, baris 20; unit 281-290; kutipan mentah: sakti n kesaktian, sakti: pawang nyan Visual check PDF halaman 281: lema \"sakti\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ساکتي",
+ "halaman": {
+  "mulai": 281.0,
+  "selesai": 281.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sakti n kesaktian, sakti: pawang nyan",
+   "confidence": "low"
+  }
+ ]
+}

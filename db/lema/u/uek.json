@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B224-0016",
+ "berkas": "u/uek.json",
+ "volume_id": "J2",
+ "section_id": "B224",
+ "headword_original": "uek",
+ "headword_verified": "uek",
+ "search_form": "uek",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 475, baris 3; unit 471-480; kutipan mentah: uek n lundi; Pucut -, gelar panger-    ngisap candu); bak bumoe - Ion, Visual check PDF halaman 475: lema \"uek\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ويک",
+ "halaman": {
+  "mulai": 475.0,
+  "selesai": 475.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "uek n lundi; Pucut -, gelar panger-    ngisap candu); bak bumoe - Ion,",
+   "confidence": "low"
+  }
+ ]
+}

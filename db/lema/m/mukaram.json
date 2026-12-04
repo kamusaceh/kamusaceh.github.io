@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B183-0010",
+ "berkas": "m/mukaram.json",
+ "volume_id": "J2",
+ "section_id": "B183",
+ "headword_original": "mukaram",
+ "headword_verified": "mukaram",
+ "search_form": "mukaram",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 62, baris 26; unit 61-70; kutipan mentah: mukaram a mukaram, yg mulia, yg Visual check PDF halaman 62: lema \"mukaram\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "موکارام",
+ "halaman": {
+  "mulai": 62.0,
+  "selesai": 62.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "mukaram a mukaram, yg mulia, yg",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B171-0132",
+ "berkas": "j/jeumeurah-jomeurah.json",
+ "volume_id": "J1",
+ "section_id": "B171",
+ "headword_original": "jeumeurah, jomeurah",
+ "headword_verified": "jeumeurah, jomeurah",
+ "search_form": "jeumeurah, jomeurah",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 363, baris 5; kutipan mentah: jeumeurah, jomeurah v jumrah, me-          juk, dan jari tengah; si -(breueh, J1 PDF layout verification (layout_exact_or_normalized); source page 363.",
+ "jawi": "جيوميوراه, جوميوراه",
+ "halaman": {
+  "mulai": 363.0,
+  "selesai": 363.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "jeumeurah, jomeurah v jumrah, me-          juk, dan jari tengah; si -(breueh,",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B221-0003",
+ "berkas": "t/tot-tet-teut-tut.json",
+ "volume_id": "J2",
+ "section_id": "B221",
+ "headword_original": "tot, tet, teut, tut",
+ "headword_verified": "tot, tet, teut, tut",
+ "search_form": "tot, tet, teut, tut",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 441, baris 24; unit 441-450; kutipan mentah: tot, tet, teut, tut v membakar, mema-     tr'ang    n  tiruan   bunyi   logam  yg berde- Visual check PDF halaman 441: lema \"tot, tet, teut, tut\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "توت, تيت, تيوت, توت",
+ "halaman": {
+  "mulai": 441.0,
+  "selesai": 441.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tot, tet, teut, tut v membakar, mema-     tr'ang    n  tiruan   bunyi   logam  yg berde-",
+   "confidence": "low"
+  }
+ ]
+}

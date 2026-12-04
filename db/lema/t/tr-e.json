@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B221-0005",
+ "berkas": "t/tr-e.json",
+ "volume_id": "J2",
+ "section_id": "B221",
+ "headword_original": "tr'e",
+ "headword_verified": "tr'e",
+ "search_form": "tr'e",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 442, baris 4; unit 441-450; kutipan mentah: tr'e n tiruan bunyi yg resik, nyaring:         lamanya Visual check PDF halaman 442: lema \"tr'e\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ترعي",
+ "halaman": {
+  "mulai": 442.0,
+  "selesai": 442.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tr'e n tiruan bunyi yg resik, nyaring:         lamanya",
+   "confidence": "low"
+  }
+ ]
+}

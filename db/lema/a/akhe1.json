@@ -1,0 +1,28 @@
+{
+ "id": "J1-E-A-0121",
+ "berkas": "a/akhe1.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "akhe¹",
+ "headword_verified": "akhe¹",
+ "search_form": "akhe",
+ "homonym_no": "1",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (manual_layout_review); source page 36.",
+ "jawi": "اخي1",
+ "halaman": {
+  "mulai": "36",
+  "selesai": "36"
+ },
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P036-002",
+   "target_text": "ake",
+   "relation": "see",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 36; target belum dicocokkan."
+  }
+ ]
+}

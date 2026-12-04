@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B193-0031",
+ "berkas": "p/pingan.json",
+ "volume_id": "J2",
+ "section_id": "B193",
+ "headword_original": "pingan",
+ "headword_verified": "pingan",
+ "search_form": "pingan",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 169, baris 23; unit 161-170; kutipan mentah: pingan n pinggan. - dé, piring ceper,          punggong       ateueh lôn, Ia menjung- Visual check PDF halaman 169: lema \"pingan\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤيڠان",
+ "halaman": {
+  "mulai": 169.0,
+  "selesai": 169.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pingan n pinggan. - dé, piring ceper,          punggong       ateueh lôn, Ia menjung-",
+   "confidence": "low"
+  }
+ ]
+}

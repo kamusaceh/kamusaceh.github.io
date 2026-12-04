@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B172-0105",
+ "berkas": "p/pewe-2.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "pewe",
+ "headword_verified": "pewe",
+ "search_form": "pewe",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 396, baris 28; kutipan mentah: pewe zz^azz mew - tame? Apakah           danoh, lukanya mengandung na- J1 PDF layout verification (layout_exact_or_normalized); source page 396.",
+ "jawi": "ڤيوي",
+ "halaman": {
+  "mulai": 396.0,
+  "selesai": 396.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pewe zz^azz mew - tame? Apakah           danoh, lukanya mengandung na-",
+   "confidence": "low"
+  }
+ ]
+}

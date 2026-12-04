@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B169-0124",
+ "berkas": "g/geumbo-1.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "geumbo",
+ "headword_verified": "geumbo",
+ "search_form": "geumbo",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 251, baris 37; kutipan mentah: geumbo a gembur, kendor: kasb               h 'an jeuet gob eh, Janganlah Anda J1 PDF layout verification (layout_exact_or_normalized); source page 251.",
+ "jawi": "گيومبو",
+ "halaman": {
+  "mulai": 251.0,
+  "selesai": 251.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "geumbo a gembur, kendor: kasb               h 'an jeuet gob eh, Janganlah Anda",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

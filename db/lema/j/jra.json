@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B172-0003",
+ "berkas": "j/jra.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "jra",
+ "headword_verified": "jra",
+ "search_form": "jra",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 371, baris 23; kutipan mentah: jra a jera, tidak mau berbuat lagi J1 PDF layout verification (layout_exact_or_normalized); source page 371.",
+ "jawi": "جرا",
+ "halaman": {
+  "mulai": 371.0,
+  "selesai": 371.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "jra a jera, tidak mau berbuat lagi",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

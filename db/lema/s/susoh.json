@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B212-0041",
+ "berkas": "s/susoh.json",
+ "volume_id": "J2",
+ "section_id": "B212",
+ "headword_original": "susoh",
+ "headword_verified": "susoh",
+ "search_form": "susoh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 358, baris 34; unit 351-360; kutipan mentah: susoh n susuh: - manok nyan tajam Visual check PDF halaman 358: lema \"susoh\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سوسوه",
+ "halaman": {
+  "mulai": 358.0,
+  "selesai": 358.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "susoh n susuh: - manok nyan tajam",
+   "confidence": "low"
+  }
+ ]
+}

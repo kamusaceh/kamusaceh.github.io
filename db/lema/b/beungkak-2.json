@@ -1,0 +1,28 @@
+{
+ "id": "J1-E-B-0249",
+ "berkas": "b/beungkak-2.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "2beungkak",
+ "headword_verified": "2beungkak",
+ "search_form": "2beungkak",
+ "homonym_no": "2",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Visual PDF98 300dpi dikonfirmasi; belum final; tetap staging. J1 PDF layout verification (manual_layout_review); source page 98.",
+ "jawi": "2بيوڠکاک",
+ "halaman": {
+  "mulai": "98",
+  "selesai": "98"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "bengkak, membengkak",
+   "definition_verified": "bengkak, membengkak",
+   "confidence": "high"
+  }
+ ]
+}

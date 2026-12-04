@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B228-0014",
+ "berkas": "w/won-won-wen-wen-wan-wan.json",
+ "volume_id": "J2",
+ "section_id": "B228",
+ "headword_original": "won-won, wen-wen, wan-wan",
+ "headword_verified": "won-won, wen-wen, wan-wan",
+ "search_form": "won-won, wen-wen, wan-wan",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 514, baris 35; unit 511-520; kutipan mentah: won-won, wen-wen, wan-wan v me- wujud -> ujud Visual check PDF halaman 514: lema \"won-won, wen-wen, wan-wan\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "وون-وون, وين-وين, وان-وان",
+ "halaman": {
+  "mulai": 514.0,
+  "selesai": 514.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "won-won, wen-wen, wan-wan v me- wujud -> ujud",
+   "confidence": "low"
+  }
+ ]
+}

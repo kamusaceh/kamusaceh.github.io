@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B201-0044",
+ "berkas": "r/riba-meuriba.json",
+ "volume_id": "J2",
+ "section_id": "B201",
+ "headword_original": "riba, meuriba",
+ "headword_verified": "riba, meuriba",
+ "search_form": "riba, meuriba",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 250, baris 63; unit 241-250; kutipan mentah: riba, meuriba v berpindah tempat, Visual check PDF halaman 250: lema \"riba, meuriba\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ريبا, ميوريبا",
+ "halaman": {
+  "mulai": 250.0,
+  "selesai": 250.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "riba, meuriba v berpindah tempat,",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B169-0146",
+ "berkas": "g/geureuob-geuob.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "geureuob, geuob",
+ "headword_verified": "geureuob, geuob",
+ "search_form": "geureuob, geuob",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 258, baris 10; kutipan mentah: geureuob, geuob zz sendawa: bek ta - J1 PDF layout verification (layout_exact_or_normalized); source page 258.",
+ "jawi": "گيوريووب, گيووب",
+ "halaman": {
+  "mulai": 258.0,
+  "selesai": 258.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "geureuob, geuob zz sendawa: bek ta -",
+   "confidence": "low"
+  }
+ ]
+}

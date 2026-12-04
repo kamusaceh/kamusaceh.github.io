@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B223-0013",
+ "berkas": "t/tunye-tunyoe.json",
+ "volume_id": "J2",
+ "section_id": "B223",
+ "headword_original": "tunye, tunyoe",
+ "headword_verified": "tunye, tunyoe",
+ "search_form": "tunye, tunyoe",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 464, baris 29; unit 461-470; kutipan mentah: tunye, tunyoe a sangat, menyakitkan Visual check PDF halaman 464: lema \"tunye, tunyoe\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "توڽي, توڽوي",
+ "halaman": {
+  "mulai": 464.0,
+  "selesai": 464.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tunye, tunyoe a sangat, menyakitkan",
+   "confidence": "low"
+  }
+ ]
+}

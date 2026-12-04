@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B169-0115",
+ "berkas": "g/geulaga.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "geulaga",
+ "headword_verified": "geulaga",
+ "search_form": "geulaga",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 250, baris 5; kutipan mentah: geulaga ->• glaga J1 PDF layout verification (layout_exact_or_normalized); source page 250.",
+ "jawi": "گيولاگا",
+ "halaman": {
+  "mulai": 250.0,
+  "selesai": 250.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "geulaga ->• glaga",
+   "confidence": "low"
+  }
+ ]
+}

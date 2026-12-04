@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B98-0085",
+ "berkas": "b/bba.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bba",
+ "headword_verified": "bba",
+ "search_form": "bba",
+ "part_of_speech": "Ar n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bba Ar n laut, banyak, sangat ba-nyak: rakyat that - lam nang-groe nyan Visual PDF102 300dpi dikonfirmasi; operator Manus-lonaliakbar; POS zz tidak digunakan; tetap staging. J1 PDF layout verification (layout_exact_or_normalized); source page 102.",
+ "jawi": "ببا",
+ "halaman": {
+  "mulai": "102",
+  "selesai": "102"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "laut, banyak, sangat banyak",
+   "confidence": "low"
+  }
+ ]
+}

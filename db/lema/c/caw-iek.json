@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B130-0234",
+ "berkas": "c/caw-iek.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "caw'iek",
+ "headword_verified": "caw'iek",
+ "search_form": "caw'iek",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: caw'iek v mengait, mengikat pd ka- itan, menarik dng kaitan, mema- sang J1 PDF layout verification (layout_exact_or_normalized); source page 145.",
+ "jawi": "چاوعييک",
+ "halaman": {
+  "mulai": 145.0,
+  "selesai": 145.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "mengait, mengikat pd ka- itan, menarik dng kaitan, mema- sang",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B211-0013",
+ "berkas": "s/sreut.json",
+ "volume_id": "J2",
+ "section_id": "B211",
+ "headword_original": "sreut",
+ "headword_verified": "sreut",
+ "search_form": "sreut",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 343, baris 4; unit 341-350; kutipan mentah: sreut, a sreuk, seunsreut, seunreuk           hirup Visual check PDF halaman 343: lema \"sreut\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سريوت",
+ "halaman": {
+  "mulai": 343.0,
+  "selesai": 343.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sreut, a sreuk, seunsreut, seunreuk           hirup",
+   "confidence": "low"
+  }
+ ]
+}

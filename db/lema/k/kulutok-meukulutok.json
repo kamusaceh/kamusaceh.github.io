@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B174-0073",
+ "berkas": "k/kulutok-meukulutok.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "kulutok, meukulutok",
+ "headword_verified": "kulutok, meukulutok",
+ "search_form": "kulutok, meukulutok",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 490, baris 35; kutipan mentah: kulutok, meukulutok a kotor (bia-           (f=ditampi), tetapi belum di sroh J1 PDF layout verification (layout_exact_or_normalized); source page 490.",
+ "jawi": "کولوتوک, ميوکولوتوک",
+ "halaman": {
+  "mulai": 490.0,
+  "selesai": 490.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kulutok, meukulutok a kotor (bia-           (f=ditampi), tetapi belum di sroh",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B203-0008",
+ "berkas": "r/ruat-riwat.json",
+ "volume_id": "J2",
+ "section_id": "B203",
+ "headword_original": "ruat, riwat",
+ "headword_verified": "ruat, riwat",
+ "search_form": "ruat, riwat",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 262, baris 17; unit 261-270; kutipan mentah: ruat, riwat v memeras, memaksa :ji-      —» ampeh Visual check PDF halaman 262: lema \"ruat, riwat\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "روات, ريوات",
+ "halaman": {
+  "mulai": 262.0,
+  "selesai": 262.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ruat, riwat v memeras, memaksa :ji-      —» ampeh",
+   "confidence": "low"
+  }
+ ]
+}

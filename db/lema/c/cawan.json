@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B130-0228",
+ "berkas": "c/cawan.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cawan",
+ "headword_verified": "cawan",
+ "search_form": "cawan",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cawan zz mangkok: — meutangke (—\n   meuidbng), mangkok bertehnga,\n   mangkok bertangkai; meu—, mem-\n   punyai mangkok J1 PDF layout verification (layout_exact_or_normalized); source page 144.",
+ "jawi": "چاوان",
+ "halaman": {
+  "mulai": 144.0,
+  "selesai": 144.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "mangkok",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B223-0011",
+ "berkas": "t/tunu.json",
+ "volume_id": "J2",
+ "section_id": "B223",
+ "headword_original": "tunu",
+ "headword_verified": "tunu",
+ "search_form": "tunu",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 464, baris 13; unit 461-470; kutipan mentah: tunu a tunu, jengkel, tidak senang ha- Visual check PDF halaman 464: lema \"tunu\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تونو",
+ "halaman": {
+  "mulai": 464.0,
+  "selesai": 464.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tunu a tunu, jengkel, tidak senang ha-",
+   "confidence": "low"
+  }
+ ]
+}

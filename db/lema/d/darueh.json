@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0205",
+ "berkas": "d/darueh.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "darueh",
+ "headword_verified": "darueh",
+ "search_form": "darueh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: darueh zz derwis, santri Islam di ne-negeri Iran J1 PDF layout verification (layout_exact_or_normalized); source page 184.",
+ "jawi": "دارويه",
+ "halaman": {
+  "mulai": "184",
+  "selesai": "184"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "derwis, santri Islam di negeri Iran",
+   "confidence": "low"
+  }
+ ]
+}

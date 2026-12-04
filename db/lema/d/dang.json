@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0175",
+ "berkas": "d/dang.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "*dang",
+ "headword_verified": "*dang",
+ "search_form": "*dang",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: *dang zz alat utk memintal benang atau sutera POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 181.",
+ "jawi": "*داڠ",
+ "halaman": {
+  "mulai": "181",
+  "selesai": "181"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "alat utk memintal benang atau sutera",
+   "confidence": "low"
+  }
+ ]
+}

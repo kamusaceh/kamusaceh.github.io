@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B224-0023",
+ "berkas": "u/ujoe.json",
+ "volume_id": "J2",
+ "section_id": "B224",
+ "headword_original": "ujoe",
+ "headword_verified": "ujoe",
+ "search_form": "ujoe",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 476, baris 32; unit 471-480; kutipan mentah: ujoe v menguji keb3narannya, men- Visual check PDF halaman 476: lema \"ujoe\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "وجوي",
+ "halaman": {
+  "mulai": 476.0,
+  "selesai": 476.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ujoe v menguji keb3narannya, men-",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B174-0143",
+ "berkas": "l/lalat.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "lalat",
+ "headword_verified": "lalat",
+ "search_form": "lalat",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 513, baris 29; kutipan mentah: lalat zz lalat: - bu, lalat mmah yg               suatu; - mata bak jikalon piasan J1 PDF layout verification (layout_exact_or_normalized); source page 513.",
+ "jawi": "لالات",
+ "halaman": {
+  "mulai": 513.0,
+  "selesai": 513.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lalat zz lalat: - bu, lalat mmah yg               suatu; - mata bak jikalon piasan",
+   "confidence": "low"
+  }
+ ]
+}

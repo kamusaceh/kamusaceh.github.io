@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B130-0242",
+ "berkas": "c/ceb-1.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "ceb",
+ "headword_verified": "ceb",
+ "search_form": "ceb",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: ceb v mengerip,mengunggis, mengge- rumit, mengupas dng gigi, membu- ang kuht dan memakan isinya J1 PDF layout verification (layout_exact_or_normalized); source page 145.",
+ "jawi": "چيب",
+ "halaman": {
+  "mulai": 145.0,
+  "selesai": 145.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "mengerip,mengunggis, mengge- rumit, mengupas dng gigi, membu- ang kuht dan memakan isinya",
+   "confidence": "low"
+  }
+ ]
+}

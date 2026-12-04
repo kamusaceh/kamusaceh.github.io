@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B209-0079",
+ "berkas": "s/simu.json",
+ "volume_id": "J2",
+ "section_id": "B209",
+ "headword_original": "simu",
+ "headword_verified": "simu",
+ "search_form": "simu",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 330, baris 11; unit 321-330; kutipan mentah: simu, n simbu dalam bak simu Visual check PDF halaman 330: lema \"simu\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيمو",
+ "halaman": {
+  "mulai": 330.0,
+  "selesai": 330.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "simu, n simbu dalam bak simu",
+   "confidence": "low"
+  }
+ ]
+}

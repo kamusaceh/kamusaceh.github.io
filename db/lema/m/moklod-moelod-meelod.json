@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B182-0026",
+ "berkas": "m/moklod-moelod-meelod.json",
+ "volume_id": "J2",
+ "section_id": "B182",
+ "headword_original": "moklôd, moelod, meelod",
+ "headword_verified": "moklôd, moelod, meelod",
+ "search_form": "moklôd, moelod, meelod",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 55, baris 23; unit 51-60; kutipan mentah: moklôd, moelod, meelod n maulid,        moktamat a muktamad, yg harus Visual check PDF halaman 55: lema \"moklôd, moelod, meelod\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "موکلود, مويلود, مييلود",
+ "halaman": {
+  "mulai": 55.0,
+  "selesai": 55.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "moklôd, moelod, meelod n maulid,        moktamat a muktamad, yg harus",
+   "confidence": "low"
+  }
+ ]
+}

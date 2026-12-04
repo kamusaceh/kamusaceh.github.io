@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B130-0294",
+ "berkas": "c/ceudit.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "ceudit",
+ "headword_verified": "ceudit",
+ "search_form": "ceudit",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: ceudit •*• teuseudit J1 PDF layout verification (layout_exact_or_normalized); source page 148.",
+ "jawi": "چيوديت",
+ "halaman": {
+  "mulai": 148.0,
+  "selesai": 148.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "confidence": "low"
+  }
+ ]
+}

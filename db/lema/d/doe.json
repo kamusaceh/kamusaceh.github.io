@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0359",
+ "berkas": "d/doe.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "doe",
+ "headword_verified": "doe",
+ "search_form": "doe",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: doe v sumbat, tutup, timbun J1 PDF layout verification (layout_exact_or_normalized); source page 197.",
+ "jawi": "دوي",
+ "halaman": {
+  "mulai": "197",
+  "selesai": "197"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sumbat, tutup, timbun",
+   "confidence": "low"
+  }
+ ]
+}

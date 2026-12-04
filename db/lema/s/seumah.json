@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B207-0061",
+ "berkas": "s/seumah.json",
+ "volume_id": "J2",
+ "section_id": "B207",
+ "headword_original": "seumah",
+ "headword_verified": "seumah",
+ "search_form": "seumah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 307, baris 30; unit 301-310; kutipan mentah: seumah, v seumbah, sembah, meng-         seumanggi n semanggi, sj tanaman Visual check PDF halaman 307: lema \"seumah\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيوماه",
+ "halaman": {
+  "mulai": 307.0,
+  "selesai": 307.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "seumah, v seumbah, sembah, meng-         seumanggi n semanggi, sj tanaman",
+   "confidence": "low"
+  }
+ ]
+}

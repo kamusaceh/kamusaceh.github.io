@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-A-0069",
+ "berkas": "a/aduan.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "'aduan",
+ "headword_verified": "'aduan",
+ "search_form": "aduan",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 31.",
+ "jawi": "عادوان",
+ "halaman": {
+  "mulai": "31",
+  "selesai": "31"
+ },
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P031-028",
+   "target_text": "'aduat",
+   "relation": "redirect",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 31; target belum dicocokkan."
+  }
+ ]
+}

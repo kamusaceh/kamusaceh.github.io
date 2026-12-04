@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B198-0045",
+ "berkas": "r/rancak.json",
+ "volume_id": "J2",
+ "section_id": "B198",
+ "headword_original": "rancak",
+ "headword_verified": "rancak",
+ "search_form": "rancak",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 220, baris 32; unit 211-220; kutipan mentah: rancak a lincah, cekatan, pandai,           sokong, melakukan rande; meu- Visual check PDF halaman 220: lema \"rancak\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "رانچاک",
+ "halaman": {
+  "mulai": 220.0,
+  "selesai": 220.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "rancak a lincah, cekatan, pandai,           sokong, melakukan rande; meu-",
+   "confidence": "low"
+  }
+ ]
+}

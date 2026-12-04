@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B226-0005",
+ "berkas": "u/upaih.json",
+ "volume_id": "J2",
+ "section_id": "B226",
+ "headword_original": "upaih",
+ "headword_verified": "upaih",
+ "search_form": "upaih",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 492, baris 27; unit 491-500; kutipan mentah: upaih n pesuruh kantor atau agen po-   membusuk-busukkan seseorang di Visual check PDF halaman 492: lema \"upaih\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "وڤايه",
+ "halaman": {
+  "mulai": 492.0,
+  "selesai": 492.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "upaih n pesuruh kantor atau agen po-   membusuk-busukkan seseorang di",
+   "confidence": "low"
+  }
+ ]
+}

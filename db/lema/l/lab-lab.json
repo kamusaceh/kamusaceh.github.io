@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B174-0110",
+ "berkas": "l/lab-lab.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "lab-lab",
+ "headword_verified": "lab-lab",
+ "search_form": "lab-lab",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 502, baris 1; kutipan mentah: lab-lab a gelojoh dan makan cepat-       menjual (barang) ini tanpa meng- J1 PDF layout verification (layout_exact_or_normalized); source page 502.",
+ "jawi": "لاب-لاب",
+ "halaman": {
+  "mulai": 502.0,
+  "selesai": 502.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lab-lab a gelojoh dan makan cepat-       menjual (barang) ini tanpa meng-",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

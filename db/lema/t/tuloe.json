@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B222-0014",
+ "berkas": "t/tuloe.json",
+ "volume_id": "J2",
+ "section_id": "B222",
+ "headword_original": "tuloe",
+ "headword_verified": "tuloe",
+ "search_form": "tuloe",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 455, baris 12; unit 451-460; kutipan mentah: tuloe a tuli, pekak, sangat, luar biasa;        tolongan, bantuan; ngon - Allah, Visual check PDF halaman 455: lema \"tuloe\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تولوي",
+ "halaman": {
+  "mulai": 455.0,
+  "selesai": 455.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tuloe a tuli, pekak, sangat, luar biasa;        tolongan, bantuan; ngon - Allah,",
+   "confidence": "low"
+  }
+ ]
+}

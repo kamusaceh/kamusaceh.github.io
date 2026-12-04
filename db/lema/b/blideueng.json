@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B98-0262",
+ "berkas": "b/blideueng.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "blideueng",
+ "headword_verified": "blideueng",
+ "search_form": "blideueng",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: blideueng zz belidang, ikan parang-parang, sj ikan laut yg berbadan tipis dan panjang J1 PDF layout verification (layout_exact_or_normalized); source page 115.",
+ "jawi": "بليديويڠ",
+ "halaman": {
+  "mulai": 115.0,
+  "selesai": 115.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "belidang, ikan parang-parang, sj ikan laut yg berbadan tipis dan panjang",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B205-0014",
+ "berkas": "s/salat.json",
+ "volume_id": "J2",
+ "section_id": "B205",
+ "headword_original": "salat",
+ "headword_verified": "salat",
+ "search_form": "salat",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 282, baris 35; unit 281-290; kutipan mentah: salat n salat, sembahyang Visual check PDF halaman 282: lema \"salat\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سالات",
+ "halaman": {
+  "mulai": 282.0,
+  "selesai": 282.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "salat n salat, sembahyang",
+   "confidence": "low"
+  }
+ ]
+}

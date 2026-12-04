@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B204-0037",
+ "berkas": "s/sado.json",
+ "volume_id": "J2",
+ "section_id": "B204",
+ "headword_original": "sado",
+ "headword_verified": "sado",
+ "search_form": "sado",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 278, baris 26; unit 271-280; kutipan mentah: sado v menyepuh, bergabung: ji—            gi Visual check PDF halaman 278: lema \"sado\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سادو",
+ "halaman": {
+  "mulai": 278.0,
+  "selesai": 278.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sado v menyepuh, bergabung: ji—            gi",
+   "confidence": "low"
+  }
+ ]
+}

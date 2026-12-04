@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B173-0098",
+ "berkas": "k/khatam-khatem.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "khatam, khatem",
+ "headword_verified": "khatam, khatem",
+ "search_form": "khatam, khatem",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 446, baris 20; kutipan mentah: khatam, khatem zz cap, cincin mate-       gunakan utk mengejek, tetapi ti- J1 PDF layout verification (layout_exact_or_normalized); source page 446.",
+ "jawi": "خاتام, خاتيم",
+ "halaman": {
+  "mulai": 446.0,
+  "selesai": 446.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "khatam, khatem zz cap, cincin mate-       gunakan utk mengejek, tetapi ti-",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B212-0023",
+ "berkas": "s/sungko.json",
+ "volume_id": "J2",
+ "section_id": "B212",
+ "headword_original": "sungko",
+ "headword_verified": "sungko",
+ "search_form": "sungko",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 355, baris 10; unit 351-360; kutipan mentah: sungko, a sungkhô sungkur, me-              batang utk menangkap udang; Visual check PDF halaman 355: lema \"sungko\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سوڠکو",
+ "halaman": {
+  "mulai": 355.0,
+  "selesai": 355.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sungko, a sungkhô sungkur, me-              batang utk menangkap udang;",
+   "confidence": "low"
+  }
+ ]
+}

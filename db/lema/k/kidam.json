@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B173-0128",
+ "berkas": "k/kidam.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "kidam",
+ "headword_verified": "kidam",
+ "search_form": "kidam",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 452, baris 33; kutipan mentah: kidam n kaki (dl hik): bandum J1 PDF layout verification (layout_exact_or_normalized); source page 452.",
+ "jawi": "کيدام",
+ "halaman": {
+  "mulai": 452.0,
+  "selesai": 452.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kidam n kaki (dl hik): bandum",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

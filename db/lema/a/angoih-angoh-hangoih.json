@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-A-0259",
+ "berkas": "a/angoih-angoh-hangoih.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "angoih, angoh, hangoih",
+ "headword_verified": "angoih, angoh, hangoih",
+ "search_form": "angoih",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 52.",
+ "jawi": "اڠويه, اڠوه, هاڠويه",
+ "halaman": {
+  "mulai": "52",
+  "selesai": "52"
+ },
+ "makna": [
+  {
+   "definition_raw": "hangus, habis terbakar, hancur luluh: eungkbt panggang ka ~ ikan panggang sudah hangus, ~ that ate lon lon kalon aneuk nyan, hancur luluh hati saya melihat anak itu, peu~, menghanguskan; bek kapeu ~ u! jangan engkau hanguskan nasi!",
+   "confidence": "medium"
+  }
+ ]
+}

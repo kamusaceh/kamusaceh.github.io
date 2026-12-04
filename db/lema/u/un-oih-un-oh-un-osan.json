@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B225-0029",
+ "berkas": "u/un-oih-un-oh-un-osan.json",
+ "volume_id": "J2",
+ "section_id": "B225",
+ "headword_original": "un'oih, un'oh, un'osan",
+ "headword_verified": "un'oih, un'oh, un'osan",
+ "search_form": "un'oih, un'oh, un'osan",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 490, baris 25; unit 481-490; kutipan mentah: un'oih, un'oh, un'osan n keping              nyan si -? Berapakah harga su- Visual check PDF halaman 490: lema \"un'oih, un'oh, un'osan\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ونعويه, ونعوه, ونعوسان",
+ "halaman": {
+  "mulai": 490.0,
+  "selesai": 490.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "un'oih, un'oh, un'osan n keping              nyan si -? Berapakah harga su-",
+   "confidence": "low"
+  }
+ ]
+}

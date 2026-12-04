@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B175-0001",
+ "berkas": "l/lande.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "lande",
+ "headword_verified": "lande",
+ "search_form": "lande",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 521, baris 6; kutipan mentah: lande a landai, miring sedikit; -y              ke atas pematang sawah. meu—, J1 PDF layout verification (layout_exact_or_normalized); source page 521.",
+ "jawi": "لاندي",
+ "halaman": {
+  "mulai": 521.0,
+  "selesai": 521.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lande a landai, miring sedikit; -y              ke atas pematang sawah. meu—,",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

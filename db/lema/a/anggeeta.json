@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-A-0244",
+ "berkas": "a/anggeeta.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "anggeeta",
+ "headword_verified": "anggeeta",
+ "search_form": "anggeeta",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 51.",
+ "jawi": "اڠگييتا",
+ "halaman": {
+  "mulai": "51",
+  "selesai": "51"
+ },
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P051-004",
+   "target_text": "angeeta",
+   "relation": "redirect",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 51; target belum dicocokkan."
+  }
+ ]
+}

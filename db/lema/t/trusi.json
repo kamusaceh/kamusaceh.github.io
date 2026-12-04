@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B221-0016",
+ "berkas": "t/trusi.json",
+ "volume_id": "J2",
+ "section_id": "B221",
+ "headword_original": "trusi",
+ "headword_verified": "trusi",
+ "search_form": "trusi",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 447, baris 9; unit 441-450; kutipan mentah: trusi -> turusi Visual check PDF halaman 447: lema \"trusi\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تروسي",
+ "halaman": {
+  "mulai": 447.0,
+  "selesai": 447.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "trusi -> turusi",
+   "confidence": "low"
+  }
+ ]
+}

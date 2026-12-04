@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B169-0001",
+ "berkas": "e/et.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "et",
+ "headword_verified": "et",
+ "search_form": "et",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 219, baris 56; kutipan mentah: et n —, suara tangis yg halus. mew       didengar, menyatakan 'ew atas J1 PDF layout verification (layout_exact_or_normalized); source page 219.",
+ "jawi": "يت",
+ "halaman": {
+  "mulai": 219.0,
+  "selesai": 219.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "et n —, suara tangis yg halus. mew       didengar, menyatakan 'ew atas",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

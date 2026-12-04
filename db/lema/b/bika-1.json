@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B98-0140",
+ "berkas": "b/bika-1.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bika",
+ "headword_verified": "bika",
+ "search_form": "bika",
+ "part_of_speech": "adv",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bika adv bermaksud, berkehendak, merencanakan ingin melakukan sesuatu J1 PDF layout verification (layout_exact_or_normalized); source page 106.",
+ "jawi": "بيکا",
+ "halaman": {
+  "mulai": 106.0,
+  "selesai": 106.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "bermaksud, berkehendak, merencanakan ingin melakukan sesuatu",
+   "confidence": "low"
+  }
+ ]
+}

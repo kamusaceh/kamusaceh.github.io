@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B175-0184",
+ "berkas": "l/limpeng.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "limpeng",
+ "headword_verified": "limpeng",
+ "search_form": "limpeng",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 568, baris 31; kutipan mentah: limpeng n lemping, sj penganan,          lindan a sangat rindu, kerinduan yg J1 PDF layout verification (layout_exact_or_normalized); source page 568.",
+ "jawi": "ليمڤيڠ",
+ "halaman": {
+  "mulai": 568.0,
+  "selesai": 568.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "limpeng n lemping, sj penganan,          lindan a sangat rindu, kerinduan yg",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

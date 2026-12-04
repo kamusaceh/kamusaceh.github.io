@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B175-0128",
+ "berkas": "l/leupaih.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "leupaih",
+ "headword_verified": "leupaih",
+ "search_form": "leupaih",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 552, baris 38; kutipan mentah: leupaih a pergi, beangkat, bertolak, leup'ak zz bunyi mendebap suatu ben- J1 PDF layout verification (layout_exact_or_normalized); source page 552.",
+ "jawi": "ليوڤايه",
+ "halaman": {
+  "mulai": 552.0,
+  "selesai": 552.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "leupaih a pergi, beangkat, bertolak, leup'ak zz bunyi mendebap suatu ben-",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

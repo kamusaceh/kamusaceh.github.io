@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B-0171",
+ "berkas": "b/beucab-beucoh.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "beucab-beucoh",
+ "headword_verified": "beucab-beucoh",
+ "search_form": "beucab-beucoh",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Candidate otomatis dari raw OCR; belum dipisahkan sempurna dari kolom; perlu visual check; tidak final. J1 PDF layout verification (layout_exact_or_normalized); source page 93.",
+ "jawi": "بيوچاب-بيوچوه",
+ "halaman": {
+  "mulai": "93",
+  "selesai": "93"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "beucab-beucoh a sibuk, ramai, ri-       beudeuh'ah —•bedeu'ah",
+   "definition_verified": "beucab-beucoh a sibuk, ramai, ri-       beudeuh'ah —•bedeu'ah",
+   "confidence": "low"
+  }
+ ]
+}

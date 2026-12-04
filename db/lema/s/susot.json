@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B212-0045",
+ "berkas": "s/susot.json",
+ "volume_id": "J2",
+ "section_id": "B212",
+ "headword_original": "2susot",
+ "headword_verified": "2susot",
+ "search_form": "2susot",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 359, baris 28; unit 351-360; kutipan mentah: 2susot a susut, berkurang; breueh            Airnya sudah hampir kering, tam- Visual check PDF halaman 359: lema \"2susot\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "2سوسوت",
+ "halaman": {
+  "mulai": 359.0,
+  "selesai": 359.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "2susot a susut, berkurang; breueh            Airnya sudah hampir kering, tam-",
+   "confidence": "low"
+  }
+ ]
+}

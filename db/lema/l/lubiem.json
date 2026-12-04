@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B176-0023",
+ "berkas": "l/lubiem.json",
+ "volume_id": "J1",
+ "section_id": "B176",
+ "headword_original": "lubiem",
+ "headword_verified": "lubiem",
+ "search_form": "lubiem",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 578, baris 17; kutipan mentah: lubiem zz sj ikan laut, berkuht tebal J1 PDF layout verification (layout_exact_or_normalized); source page 578.",
+ "jawi": "لوبييم",
+ "halaman": {
+  "mulai": 578.0,
+  "selesai": 578.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lubiem zz sj ikan laut, berkuht tebal",
+   "confidence": "low"
+  }
+ ]
+}

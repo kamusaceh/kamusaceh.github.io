@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B186-0005",
+ "berkas": "n/nyidra-nyindra-indra.json",
+ "volume_id": "J2",
+ "section_id": "B186",
+ "headword_original": "nyidra, nyindra, indra",
+ "headword_verified": "nyidra, nyindra, indra",
+ "search_form": "nyidra, nyindra, indra",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 92, baris 23; unit 91-100; kutipan mentah: nyidra, nyindra, indra a nyonyak,           'èt, - ho, - nè, - ubit, - 'oh, Visual check PDF halaman 92: lema \"nyidra, nyindra, indra\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڽيدرا, ڽيندرا, يندرا",
+ "halaman": {
+  "mulai": 92.0,
+  "selesai": 92.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "nyidra, nyindra, indra a nyonyak,           'èt, - ho, - nè, - ubit, - 'oh,",
+   "confidence": "low"
+  }
+ ]
+}

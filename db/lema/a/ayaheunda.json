@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-A-0401",
+ "berkas": "a/ayaheunda.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "ayaheunda",
+ "headword_verified": "ayaheunda",
+ "search_form": "ayaheunda",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 66.",
+ "jawi": "اياهيوندا",
+ "halaman": {
+  "mulai": "66",
+  "selesai": "66"
+ },
+ "makna": [
+  {
+   "definition_raw": "ayahanda, ayah.",
+   "confidence": "high"
+  }
+ ]
+}

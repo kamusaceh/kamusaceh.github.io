@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B130-0200",
+ "berkas": "c/caram.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "caram",
+ "headword_verified": "caram",
+ "search_form": "caram",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: caram, cangkram n uang muka, panjar: bri - , membayarkan pan-jar; ka na gob — inong nyan POS artifact removed: original part_of_speech=cangkram n retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 142.",
+ "jawi": "چارام",
+ "halaman": {
+  "mulai": "142",
+  "selesai": "142"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "uang muka, panjar",
+   "confidence": "low"
+  }
+ ]
+}

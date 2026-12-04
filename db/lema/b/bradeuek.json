@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B118-0034",
+ "berkas": "b/bradeuek.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bradeuek",
+ "headword_verified": "bradeuek",
+ "search_form": "bradeuek",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; Evidence: bradeuek zz bertam, sj pohon palma yg menyerupai pohon salak > breut'am POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 119.",
+ "jawi": "براديويک",
+ "halaman": {
+  "mulai": "119",
+  "selesai": "119"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "bertam, sj pohon palma yg menyerupai pohon salak",
+   "confidence": "medium"
+  }
+ ]
+}

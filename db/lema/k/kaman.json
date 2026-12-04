@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B172-0088",
+ "berkas": "k/kaman.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "kaman",
+ "headword_verified": "kaman",
+ "search_form": "kaman",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 393, baris 23; kutipan mentah: kaman v mengatur, mengurus: wmw          dua   panita, dua ekor gajah diikat J1 PDF layout verification (layout_exact_or_normalized); source page 393.",
+ "jawi": "کامان",
+ "halaman": {
+  "mulai": 393.0,
+  "selesai": 393.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kaman v mengatur, mengurus: wmw          dua   panita, dua ekor gajah diikat",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

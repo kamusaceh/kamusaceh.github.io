@@ -1,0 +1,33 @@
+{
+ "id": "J1-E-B98-0061",
+ "berkas": "b/beurujuek.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "beurujuek",
+ "headword_verified": "beurujuek",
+ "search_form": "beurujuek",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: beurujuek —• brujuek Visual PDF101 300dpi dikonfirmasi; operator Manus-lonaliakbar; POS zz tidak digunakan; tetap staging. J1 PDF layout verification (layout_exact_or_normalized); source page 101.",
+ "jawi": "بيوروجويک",
+ "halaman": {
+  "mulai": "101",
+  "selesai": "101"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "confidence": "low"
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-B40-008",
+   "target_text": "brujuek",
+   "relation": "see",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan silang tercetak; target belum dicocokkan."
+  }
+ ]
+}

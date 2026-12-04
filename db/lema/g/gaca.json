@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B169-0037",
+ "berkas": "g/gaca.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "gaca",
+ "headword_verified": "gaca",
+ "search_form": "gaca",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 228, baris 28; kutipan mentah: gaca n tanaman inai, pacar: 'oh itam          cepat saya pulang, tentulah saya J1 PDF layout verification (layout_exact_or_normalized); source page 228.",
+ "jawi": "گاچا",
+ "halaman": {
+  "mulai": 228.0,
+  "selesai": 228.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "gaca n tanaman inai, pacar: 'oh itam          cepat saya pulang, tentulah saya",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

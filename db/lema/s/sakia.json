@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B205-0004",
+ "berkas": "s/sakia.json",
+ "volume_id": "J2",
+ "section_id": "B205",
+ "headword_original": "sakia",
+ "headword_verified": "sakia",
+ "search_form": "sakia",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 281, baris 51; unit 281-290; kutipan mentah: sakia n jenis anyaman dr daun kelapa Visual check PDF halaman 281: lema \"sakia\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ساکيا",
+ "halaman": {
+  "mulai": 281.0,
+  "selesai": 281.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sakia n jenis anyaman dr daun kelapa",
+   "confidence": "low"
+  }
+ ]
+}

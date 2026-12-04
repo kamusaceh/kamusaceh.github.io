@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B227-0007",
+ "berkas": "w/wahwoe-wawo.json",
+ "volume_id": "J2",
+ "section_id": "B227",
+ "headword_original": "wahwoe, wawo",
+ "headword_verified": "wahwoe, wawo",
+ "search_form": "wahwoe, wawo",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 505, baris 27; unit 501-510; kutipan mentah: wahwoe, wawo a berputar-putar ke         janji, Saya telah meludah tangga Visual check PDF halaman 505: lema \"wahwoe, wawo\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "واهووي, واوو",
+ "halaman": {
+  "mulai": 505.0,
+  "selesai": 505.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "wahwoe, wawo a berputar-putar ke         janji, Saya telah meludah tangga",
+   "confidence": "low"
+  }
+ ]
+}

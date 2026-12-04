@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B218-0017",
+ "berkas": "t/teupeuk.json",
+ "volume_id": "J2",
+ "section_id": "B218",
+ "headword_original": "teupeuk",
+ "headword_verified": "teupeuk",
+ "search_form": "teupeuk",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 416, baris 45; unit 411-420; kutipan mentah: teupeuk v menampar dng tangan ko- Visual check PDF halaman 416: lema \"teupeuk\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تيوڤيوک",
+ "halaman": {
+  "mulai": 416.0,
+  "selesai": 416.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "teupeuk v menampar dng tangan ko-",
+   "confidence": "low"
+  }
+ ]
+}

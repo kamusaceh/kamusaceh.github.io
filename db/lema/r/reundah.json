@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B201-0002",
+ "berkas": "r/reundah.json",
+ "volume_id": "J2",
+ "section_id": "B201",
+ "headword_original": "reundah",
+ "headword_verified": "reundah",
+ "search_form": "reundah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 241, baris 28; unit 241-250; kutipan mentah: reundah a rendah, pendek, kecil,       pd merpati); - leuek, bulu rintik Visual check PDF halaman 241: lema \"reundah\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ريونداه",
+ "halaman": {
+  "mulai": 241.0,
+  "selesai": 241.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "reundah a rendah, pendek, kecil,       pd merpati); - leuek, bulu rintik",
+   "confidence": "low"
+  }
+ ]
+}

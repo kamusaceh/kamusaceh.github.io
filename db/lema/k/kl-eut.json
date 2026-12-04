@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B173-0169",
+ "berkas": "k/kl-eut.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "kl'eut",
+ "headword_verified": "kl'eut",
+ "search_form": "kl'eut",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 463, baris 33; kutipan mentah: kl'eut zz timan bunyi atau gerakan         atau membiarkan berteriak: teu - J1 PDF layout verification (layout_exact_or_normalized); source page 463.",
+ "jawi": "کلعيوت",
+ "halaman": {
+  "mulai": 463.0,
+  "selesai": 463.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kl'eut zz timan bunyi atau gerakan         atau membiarkan berteriak: teu -",
+   "confidence": "low"
+  }
+ ]
+}

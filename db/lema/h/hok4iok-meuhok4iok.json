@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B170-0155",
+ "berkas": "h/hok4iok-meuhok4iok.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "hok4iok, meuhok4iok",
+ "headword_verified": "hok4iok, meuhok4iok",
+ "search_form": "hok4iok, meuhok4iok",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 319, baris 5; kutipan mentah: hok4iok, meuhok4iok a keadaan J1 PDF layout verification (layout_exact_or_normalized); source page 319.",
+ "jawi": "هوک4يوک, ميوهوک4يوک",
+ "halaman": {
+  "mulai": 319.0,
+  "selesai": 319.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "hok4iok, meuhok4iok a keadaan",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B181-0013",
+ "berkas": "m/meuuntee.json",
+ "volume_id": "J2",
+ "section_id": "B181",
+ "headword_original": "meuuntèe",
+ "headword_verified": "meuuntèe",
+ "search_form": "meuuntèe",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 44, baris 8; unit 41-50; kutipan mentah: meuuntèe -> muntèe Visual check PDF halaman 44: lema \"meuuntèe\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ميوونتيي",
+ "halaman": {
+  "mulai": 44.0,
+  "selesai": 44.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "meuuntèe -> muntèe",
+   "confidence": "low"
+  }
+ ]
+}

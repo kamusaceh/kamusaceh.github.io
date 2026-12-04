@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B170-0115",
+ "berkas": "h/hareuga-areuga.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "hareuga, areuga",
+ "headword_verified": "hareuga, areuga",
+ "search_form": "hareuga, areuga",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 305, baris 28; kutipan mentah: hareuga, areuga n harga, nilai, spt, J1 PDF layout verification (layout_exact_or_normalized); source page 305.",
+ "jawi": "هاريوگا, اريوگا",
+ "halaman": {
+  "mulai": 305.0,
+  "selesai": 305.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "hareuga, areuga n harga, nilai, spt,",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

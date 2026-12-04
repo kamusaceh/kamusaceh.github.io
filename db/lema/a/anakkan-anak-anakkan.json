@@ -1,0 +1,52 @@
+{
+ "id": "J1-E-A-0225",
+ "berkas": "a/anakkan-anak-anakkan.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "anakkan, anak-anakkan",
+ "headword_verified": "anakkan, anak-anakkan",
+ "search_form": "anakkan",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 48.",
+ "jawi": "اناککان, اناک-اناککان",
+ "halaman": {
+  "mulai": "48",
+  "selesai": "48"
+ },
+ "makna": [
+  {
+   "definition_raw": "(dl hik) bidadari: cahya seumeuloh sangat trang bandrang, tamse ~ dalam ceuruga, cahaya bersinar terang-benderang laksana bidadari dl sorga",
+   "confidence": "high",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0107",
+     "example_raw": "cahya seumeuloh sangat trang bandrang, tamse ~ dalam ceuruga",
+     "translation_raw": "cahaya bersinar terang-benderang laksana bidadari dl sorga",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    }
+   ]
+  }
+ ],
+ "varian": [
+  {
+   "variant_id": "J1-VAR-A-0029",
+   "variant_original": "anak-anakkan",
+   "variant_type": "orthographic_variant",
+   "confidence": "high"
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P048-005",
+   "target_text": "budiadari",
+   "relation": "see_also",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 48; target belum dicocokkan."
+  }
+ ]
+}

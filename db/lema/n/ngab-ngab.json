@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B184-0045",
+ "berkas": "n/ngab-ngab.json",
+ "volume_id": "J2",
+ "section_id": "B184",
+ "headword_original": "ngab-ngab",
+ "headword_verified": "ngab-ngab",
+ "search_form": "ngab-ngab",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 80, baris 29; unit 71-80; kutipan mentah: ngab-ngab a berdenyut-denyut (sa-           ngamok v mengamuk, menyerbu (dl Visual check PDF halaman 80: lema \"ngab-ngab\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڠاب-ڠاب",
+ "halaman": {
+  "mulai": 80.0,
+  "selesai": 80.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ngab-ngab a berdenyut-denyut (sa-           ngamok v mengamuk, menyerbu (dl",
+   "confidence": "low"
+  }
+ ]
+}

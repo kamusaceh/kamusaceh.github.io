@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B212-0032",
+ "berkas": "s/surah.json",
+ "volume_id": "J2",
+ "section_id": "B212",
+ "headword_original": "surah",
+ "headword_verified": "surah",
+ "search_form": "surah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 356, baris 28; unit 351-360; kutipan mentah: surah n gambar, bentuk, cara, surah     surang-sareng a ke berbagai-bagai Visual check PDF halaman 356: lema \"surah\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سوراه",
+ "halaman": {
+  "mulai": 356.0,
+  "selesai": 356.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "surah n gambar, bentuk, cara, surah     surang-sareng a ke berbagai-bagai",
+   "confidence": "low"
+  }
+ ]
+}

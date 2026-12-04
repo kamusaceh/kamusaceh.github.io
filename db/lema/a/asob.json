@@ -1,0 +1,35 @@
+{
+ "id": "J1-E-A-0366",
+ "berkas": "a/asob.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "asob",
+ "headword_verified": "asob",
+ "search_form": "asob",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 61.",
+ "jawi": "اسوب",
+ "halaman": {
+  "mulai": "61",
+  "selesai": "61"
+ },
+ "makna": [
+  {
+   "definition_raw": "menghasut, memfitnah, menimbulkan kejahatan: ji asob prang nanggroe Aceh, jikheun jipeh-peh jipubloe ba, ia menghasut Aceh spy berperang dan berkata bahwa ia akan menghancurkannya dan menjadikan penduduknya sbg budak belian",
+   "confidence": "medium",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0132",
+     "example_raw": "ji asob prang nanggroe Aceh",
+     "translation_raw": "ia menghasut Aceh spy berperang dan berkata bahwa ia akan menghancurkannya dan menjadikan penduduknya sbg budak belian",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "true"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B187-0005",
+ "berkas": "p/padok.json",
+ "volume_id": "J2",
+ "section_id": "B187",
+ "headword_original": "padok",
+ "headword_verified": "padok",
+ "search_form": "padok",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 103, baris 14; unit 101-110; kutipan mentah: padok v berpaduk, membuang atau          tidak terkalahkan: sabe-, hana ti- Visual check PDF halaman 103: lema \"padok\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤادوک",
+ "halaman": {
+  "mulai": 103.0,
+  "selesai": 103.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "padok v berpaduk, membuang atau          tidak terkalahkan: sabe-, hana ti-",
+   "confidence": "low"
+  }
+ ]
+}

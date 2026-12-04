@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B173-0061",
+ "berkas": "k/kreuh-um.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "kreuh'um",
+ "headword_verified": "kreuh'um",
+ "search_form": "kreuh'um",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 435, baris 31; kutipan mentah: kreuh'um n bunyi berdering atau J1 PDF layout verification (layout_exact_or_normalized); source page 435.",
+ "jawi": "کريوهعوم",
+ "halaman": {
+  "mulai": 435.0,
+  "selesai": 435.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kreuh'um n bunyi berdering atau",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

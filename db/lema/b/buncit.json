@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B130-0001",
+ "berkas": "b/buncit.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "buncit",
+ "headword_verified": "buncit",
+ "search_form": "buncit",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: buncit a bunch, gembung, sangat besar: ji pajbh bu 'oh — pruet- pruetjih, ia makan nasi banyak J1 PDF layout verification (layout_exact_or_normalized); source page 129.",
+ "jawi": "بونچيت",
+ "halaman": {
+  "mulai": 129.0,
+  "selesai": 129.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "bunch, gembung, sangat besar: ji pajbh bu 'oh — pruet-pruetjih, ia makan nasi banyak sekah sehingga buncit perutnya",
+   "confidence": "low"
+  }
+ ]
+}

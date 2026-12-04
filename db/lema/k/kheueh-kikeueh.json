@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B173-0147",
+ "berkas": "k/kheueh-kikeueh.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "kheueh, kikeueh",
+ "headword_verified": "kheueh, kikeueh",
+ "search_form": "kheueh, kikeueh",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 457, baris 20; kutipan mentah: kheueh, kikeueh v mengais (ump                pemberian salam dan pertanya- J1 PDF layout verification (layout_exact_or_normalized); source page 457.",
+ "jawi": "خيويه, کيکيويه",
+ "halaman": {
+  "mulai": 457.0,
+  "selesai": 457.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kheueh, kikeueh v mengais (ump                pemberian salam dan pertanya-",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

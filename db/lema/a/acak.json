@@ -1,0 +1,49 @@
+{
+ "id": "J1-E-A-0022",
+ "berkas": "a/acak.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "acak",
+ "headword_verified": "acak",
+ "search_form": "acak",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "dua makna dipisahkan karena sumber memberi dua definisi",
+ "jawi": "اچاک",
+ "halaman": {
+  "mulai": "26",
+  "selesai": "26"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "bayangan atau bentuk yang tampak bagus dari jauh",
+   "definition_verified": "bayangan atau bentuk yang tampak bagus dari jauh",
+   "confidence": "high"
+  },
+  {
+   "sense_no": "2",
+   "definition_raw": "getaran udara yang disebabkan panas",
+   "definition_verified": "getaran udara yang disebabkan panas",
+   "confidence": "high"
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P026-018",
+   "target_text": "abang",
+   "relation": "see_also",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan tercetak pada PDF 26; target belum dicocokkan dengan entri lain."
+  },
+  {
+   "reference_id": "J1-REF-P026-019",
+   "target_text": "sigak",
+   "relation": "see_also",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan tercetak pada PDF 26; target belum dicocokkan dengan entri lain."
+  }
+ ]
+}

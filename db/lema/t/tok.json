@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B220-0026",
+ "berkas": "t/tok.json",
+ "volume_id": "J2",
+ "section_id": "B220",
+ "headword_original": "tok",
+ "headword_verified": "tok",
+ "search_form": "tok",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 439, baris 26; unit 431-440; kutipan mentah: tok n tiruan bunyi, (ump ketukan Visual check PDF halaman 439: lema \"tok\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "توک",
+ "halaman": {
+  "mulai": 439.0,
+  "selesai": 439.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tok n tiruan bunyi, (ump ketukan",
+   "confidence": "low"
+  }
+ ]
+}

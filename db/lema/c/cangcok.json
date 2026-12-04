@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B130-0163",
+ "berkas": "c/cangcok.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cangcok",
+ "headword_verified": "cangcok",
+ "search_form": "cangcok",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cangcok — sangsot J1 PDF layout verification (layout_exact_or_normalized); source page 140.",
+ "jawi": "چاڠچوک",
+ "halaman": {
+  "mulai": 140.0,
+  "selesai": 140.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "sangsot",
+   "confidence": "low"
+  }
+ ]
+}

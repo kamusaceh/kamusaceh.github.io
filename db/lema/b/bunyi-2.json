@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B191-0032",
+ "berkas": "b/bunyi-2.json",
+ "volume_id": "J2",
+ "section_id": "B191",
+ "headword_original": "bunyi",
+ "headword_verified": "bunyi",
+ "search_form": "bunyi",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 146, baris 8; unit 141-150; kutipan mentah: bunyi p'eung; jitampa 'oh mu-      ubat -, obat mesiu Visual check PDF halaman 146: lema \"bunyi\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "بوڽي",
+ "halaman": {
+  "mulai": 146.0,
+  "selesai": 146.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "bunyi p'eung; jitampa 'oh mu-      ubat -, obat mesiu",
+   "confidence": "low"
+  }
+ ]
+}

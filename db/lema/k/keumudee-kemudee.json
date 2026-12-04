@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B173-0039",
+ "berkas": "k/keumudee-kemudee.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "keumudee, kemudee",
+ "headword_verified": "keumudee, kemudee",
+ "search_form": "keumudee, kemudee",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 428, baris 25; kutipan mentah: keumudee, kemudee zz mengkudu,             tangkai kemudi; on— daun kemu- J1 PDF layout verification (layout_exact_or_normalized); source page 428.",
+ "jawi": "کيوموديي, کيموديي",
+ "halaman": {
+  "mulai": 428.0,
+  "selesai": 428.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "keumudee, kemudee zz mengkudu,             tangkai kemudi; on— daun kemu-",
+   "confidence": "low"
+  }
+ ]
+}

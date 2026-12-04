@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B-0137",
+ "berkas": "b/barot.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "barot",
+ "headword_verified": "barot",
+ "search_form": "barot",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Candidate otomatis dari raw OCR; belum dipisahkan sempurna dari kolom; perlu visual check; tidak final. Pos `zz` dipindahkan dari jenis kata: hanya OCR mentah, bukan label POS; perlu verifikasi visual. Pos `zz` dipindahkan dari jenis kata: hanya OCR mentah, bukan label POS; perlu verifikasi visual. J1 PDF layout verification (layout_exact_or_normalized); source page 85.",
+ "jawi": "باروت",
+ "halaman": {
+  "mulai": "85",
+  "selesai": "85"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "barot zz barut, pembalut perut, per-          nya. bakk —, menterjemahkan,",
+   "definition_verified": "barot zz barut, pembalut perut, per-          nya. bakk —, menterjemahkan,",
+   "confidence": "low"
+  }
+ ]
+}

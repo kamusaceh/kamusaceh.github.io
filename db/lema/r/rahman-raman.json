@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B198-0003",
+ "berkas": "r/rahman-raman.json",
+ "volume_id": "J2",
+ "section_id": "B198",
+ "headword_original": "rahman, raman",
+ "headword_verified": "rahman, raman",
+ "search_form": "rahman, raman",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 211, baris 29; unit 211-220; kutipan mentah: rahman, raman a rahman, pengasih,              dipergunakan, biasanya memanggil Visual check PDF halaman 211: lema \"rahman, raman\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "راهمان, رامان",
+ "halaman": {
+  "mulai": 211.0,
+  "selesai": 211.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "rahman, raman a rahman, pengasih,              dipergunakan, biasanya memanggil",
+   "confidence": "low"
+  }
+ ]
+}

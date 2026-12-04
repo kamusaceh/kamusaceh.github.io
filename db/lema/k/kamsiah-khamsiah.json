@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B172-0096",
+ "berkas": "k/kamsiah-khamsiah.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "kamsiah, khamsiah",
+ "headword_verified": "kamsiah, khamsiah",
+ "search_form": "kamsiah, khamsiah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 395, baris 19; kutipan mentah: kamsiah, khamsiah zz Kamis (istilah             tahun 1607 - 1636 M, letaknya J1 PDF layout verification (layout_exact_or_normalized); source page 395.",
+ "jawi": "کامسياه, خامسياه",
+ "halaman": {
+  "mulai": 395.0,
+  "selesai": 395.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kamsiah, khamsiah zz Kamis (istilah             tahun 1607 - 1636 M, letaknya",
+   "confidence": "low"
+  }
+ ]
+}

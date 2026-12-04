@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B182-0013",
+ "berkas": "m/mirahpati-mirapati.json",
+ "volume_id": "J2",
+ "section_id": "B182",
+ "headword_original": "mirahpati, mirapati",
+ "headword_verified": "mirahpati, mirapati",
+ "search_form": "mirahpati, mirapati",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 53, baris 24; unit 51-60; kutipan mentah: mirahpati, mirapati n merpati, sj sa-    pala orang. Janganlah menjadikan Visual check PDF halaman 53: lema \"mirahpati, mirapati\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ميراهڤاتي, ميراڤاتي",
+ "halaman": {
+  "mulai": 53.0,
+  "selesai": 53.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "mirahpati, mirapati n merpati, sj sa-    pala orang. Janganlah menjadikan",
+   "confidence": "low"
+  }
+ ]
+}

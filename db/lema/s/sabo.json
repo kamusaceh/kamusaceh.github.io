@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B204-0026",
+ "berkas": "s/sabo.json",
+ "volume_id": "J2",
+ "section_id": "B204",
+ "headword_original": "2sabo",
+ "headword_verified": "2sabo",
+ "search_form": "2sabo",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 277, baris 3; unit 271-280; kutipan mentah: 2sabo a subur, bercampur tak keru-           pan santun; Bd sadaratan Visual check PDF halaman 277: lema \"2sabo\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "2سابو",
+ "halaman": {
+  "mulai": 277.0,
+  "selesai": 277.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "2sabo a subur, bercampur tak keru-           pan santun; Bd sadaratan",
+   "confidence": "low"
+  }
+ ]
+}

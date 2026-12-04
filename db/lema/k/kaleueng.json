@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B172-0080",
+ "berkas": "k/kaleueng.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "kaleueng",
+ "headword_verified": "kaleueng",
+ "search_form": "kaleueng",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 391, baris 22; kutipan mentah: kaleueng v menempatkan tatakan             ia menyerahkan sebuah dokumen J1 PDF layout verification (layout_exact_or_normalized); source page 391.",
+ "jawi": "کاليويڠ",
+ "halaman": {
+  "mulai": 391.0,
+  "selesai": 391.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kaleueng v menempatkan tatakan             ia menyerahkan sebuah dokumen",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

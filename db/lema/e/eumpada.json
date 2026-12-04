@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B169-0005",
+ "berkas": "e/eumpada.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "eumpada",
+ "headword_verified": "eumpada",
+ "search_form": "eumpada",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 221, baris 4; kutipan mentah: eumpada zz kata ganti orang pertama     bulkan perasaan muak: — inong, J1 PDF layout verification (layout_exact_or_normalized); source page 221.",
+ "jawi": "يومڤادا",
+ "halaman": {
+  "mulai": 221.0,
+  "selesai": 221.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "eumpada zz kata ganti orang pertama     bulkan perasaan muak: — inong,",
+   "confidence": "low"
+  }
+ ]
+}

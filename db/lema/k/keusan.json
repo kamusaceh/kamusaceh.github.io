@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B173-0074",
+ "berkas": "k/keusan.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "keusan",
+ "headword_verified": "keusan",
+ "search_form": "keusan",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 439, baris 23; kutipan mentah: keusan a tegap (hanya utk orang): J1 PDF layout verification (layout_exact_or_normalized); source page 439.",
+ "jawi": "کيوسان",
+ "halaman": {
+  "mulai": 439.0,
+  "selesai": 439.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "keusan a tegap (hanya utk orang):",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B209-0049",
+ "berkas": "s/sikandawatra.json",
+ "volume_id": "J2",
+ "section_id": "B209",
+ "headword_original": "sikandawatra",
+ "headword_verified": "sikandawatra",
+ "search_form": "sikandawatra",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 326, baris 20; unit 321-330; kutipan mentah: sikandawatra -> gandawatra                 sikumbob —> kumbob Visual check PDF halaman 326: lema \"sikandawatra\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيکانداواترا",
+ "halaman": {
+  "mulai": 326.0,
+  "selesai": 326.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sikandawatra -> gandawatra                 sikumbob —> kumbob",
+   "confidence": "low"
+  }
+ ]
+}

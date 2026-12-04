@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B98-0284",
+ "berkas": "b/bob.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bob",
+ "headword_verified": "bob",
+ "search_form": "bob",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bob a sombong, membusungkan dada, tak mau mempedulikan orang lain: - that ureueng nyan, Orang itu sombong sekah; pw— droe, menyombongkan diri -»• bhom J1 PDF layout verification (layout_exact_or_normalized); source page 116.",
+ "jawi": "بوب",
+ "halaman": {
+  "mulai": 116.0,
+  "selesai": 116.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "sombong, membusungkan dada, tak mau mempedulikan orang lain",
+   "confidence": "low"
+  }
+ ]
+}

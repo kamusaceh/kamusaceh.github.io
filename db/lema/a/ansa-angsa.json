@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-A-0266",
+ "berkas": "a/ansa-angsa.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "ansa, angsa",
+ "headword_verified": "ansa, angsa",
+ "search_form": "ansa",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 52.",
+ "jawi": "انسا, اڠسا",
+ "halaman": {
+  "mulai": "52",
+  "selesai": "52"
+ },
+ "makna": [
+  {
+   "definition_raw": "angsa; bak rumoh nyan na geupeuhra itek —, di rumah itu orang memelihara itik angsa.",
+   "confidence": "medium"
+  }
+ ]
+}

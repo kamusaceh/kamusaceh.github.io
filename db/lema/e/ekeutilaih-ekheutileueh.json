@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0480",
+ "berkas": "e/ekeutilaih-ekheutileueh.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "ekeutilaih, ekheutileueh",
+ "headword_verified": "ekeutilaih, ekheutileueh",
+ "search_form": "ekeutilaih",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: ekeutilaih, ekheutileueh zz ikhtilaf, perbedaan pendapat POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 216.",
+ "jawi": "يکيوتيلايه, يخيوتيليويه",
+ "halaman": {
+  "mulai": "216",
+  "selesai": "216"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ikhtilaf, perbedaan pendapat",
+   "confidence": "low"
+  }
+ ]
+}

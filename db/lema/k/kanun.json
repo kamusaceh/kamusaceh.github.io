@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B172-0109",
+ "berkas": "k/kanun.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "kanun",
+ "headword_verified": "kanun",
+ "search_form": "kanun",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 398, baris 24; kutipan mentah: kanun zz kanun, peraturan, undang-       ladang; - labt, kenduri laut yang J1 PDF layout verification (layout_exact_or_normalized); source page 398.",
+ "jawi": "کانون",
+ "halaman": {
+  "mulai": 398.0,
+  "selesai": 398.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kanun zz kanun, peraturan, undang-       ladang; - labt, kenduri laut yang",
+   "confidence": "low"
+  }
+ ]
+}

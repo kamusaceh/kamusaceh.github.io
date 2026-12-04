@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B192-0007",
+ "berkas": "p/peunyurek.json",
+ "volume_id": "J2",
+ "section_id": "B192",
+ "headword_original": "peunyurek",
+ "headword_verified": "peunyurek",
+ "search_form": "peunyurek",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 151, baris 32; unit 151-160; kutipan mentah: peunyurek n alat utk mengukir;             wa, Isteri yg baik budi pekertinya Visual check PDF halaman 151: lema \"peunyurek\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤيوڽوريک",
+ "halaman": {
+  "mulai": 151.0,
+  "selesai": 151.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "peunyurek n alat utk mengukir;             wa, Isteri yg baik budi pekertinya",
+   "confidence": "low"
+  }
+ ]
+}

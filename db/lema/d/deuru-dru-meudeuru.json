@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0301",
+ "berkas": "d/deuru-dru-meudeuru.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "deuru, dru, meudeuru",
+ "headword_verified": "deuru, dru, meudeuru",
+ "search_form": "deuru, dru, meudeuru",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: deuru, dru, meudeuru a mendem, sangat cepat, menembus, menusuk: cagee jiplueng ka meu - J1 PDF layout verification (layout_exact_or_normalized); source page 192.",
+ "jawi": "ديورو, درو, ميوديورو",
+ "halaman": {
+  "mulai": "192",
+  "selesai": "192"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "mendem, sangat cepat, menembus, menusuk: cagee jiplueng ka meu -, Sang beruang berlari sangat cepat. bee narawaseutu that meu - hana tara, bau narwastu menusuk tak ada taranya",
+   "confidence": "low"
+  }
+ ]
+}

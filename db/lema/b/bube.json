@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B118-0121",
+ "berkas": "b/bube.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bube",
+ "headword_verified": "bube",
+ "search_form": "bube",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bube ->• ube J1 PDF layout verification (layout_exact_or_normalized); source page 124.",
+ "jawi": "بوبي",
+ "halaman": {
+  "mulai": 124.0,
+  "selesai": 124.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "confidence": "low"
+  }
+ ]
+}

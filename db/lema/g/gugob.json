@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B170-0042",
+ "berkas": "g/gugob.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "gugob",
+ "headword_verified": "gugob",
+ "search_form": "gugob",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 283, baris 33; kutipan mentah: gugob n (dl hik) ruang gelap yg tertu-        dr suasa; - /earning, kuku kam- J1 PDF layout verification (layout_exact_or_normalized); source page 283.",
+ "jawi": "گوگوب",
+ "halaman": {
+  "mulai": 283.0,
+  "selesai": 283.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "gugob n (dl hik) ruang gelap yg tertu-        dr suasa; - /earning, kuku kam-",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

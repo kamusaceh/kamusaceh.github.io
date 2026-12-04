@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B217-0028",
+ "berkas": "t/teumee-teumeung.json",
+ "volume_id": "J2",
+ "section_id": "B217",
+ "headword_original": "teumee, teumeung",
+ "headword_verified": "teumee, teumeung",
+ "search_form": "teumee, teumeung",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 408, baris 21; unit 401-410; kutipan mentah: teumee, teumeung v bertemu, ber- Visual check PDF halaman 408: lema \"teumee, teumeung\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تيوميي, تيوميوڠ",
+ "halaman": {
+  "mulai": 408.0,
+  "selesai": 408.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "teumee, teumeung v bertemu, ber-",
+   "confidence": "low"
+  }
+ ]
+}

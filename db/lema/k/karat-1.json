@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B172-0121",
+ "berkas": "k/karat-1.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "karat",
+ "headword_verified": "karat",
+ "search_form": "karat",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 403, baris 19; kutipan mentah: karat v berikhtiar dng sekuat tenaga,    tapen- tika bak reujang, kapai J1 PDF layout verification (layout_exact_or_normalized); source page 403.",
+ "jawi": "کارات",
+ "halaman": {
+  "mulai": 403.0,
+  "selesai": 403.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "karat v berikhtiar dng sekuat tenaga,    tapen- tika bak reujang, kapai",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

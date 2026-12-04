@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B171-0060",
+ "berkas": "j/jaba.json",
+ "volume_id": "J1",
+ "section_id": "B171",
+ "headword_original": "jaba",
+ "headword_verified": "jaba",
+ "search_form": "jaba",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 342, baris 8; kutipan mentah: jaba v 1 kotek ayam yg hendak ber-      jadam y jajam J1 PDF layout verification (layout_exact_or_normalized); source page 342.",
+ "jawi": "جابا",
+ "halaman": {
+  "mulai": 342.0,
+  "selesai": 342.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "jaba v 1 kotek ayam yg hendak ber-      jadam y jajam",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

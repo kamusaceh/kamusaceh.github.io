@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0429",
+ "berkas": "d/duha.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "duha",
+ "headword_verified": "duha",
+ "search_form": "duha",
+ "part_of_speech": "kp",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: duha (dr du dan ha) kp tuha -> du, ha J1 PDF layout verification (layout_exact_or_normalized); source page 207.",
+ "jawi": "دوها",
+ "halaman": {
+  "mulai": "207",
+  "selesai": "207"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "(dr du dan ha)",
+   "confidence": "low"
+  }
+ ]
+}

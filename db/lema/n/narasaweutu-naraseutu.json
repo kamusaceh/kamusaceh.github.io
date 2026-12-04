@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B184-0029",
+ "berkas": "n/narasaweutu-naraseutu.json",
+ "volume_id": "J2",
+ "section_id": "B184",
+ "headword_original": "narasaweutu, naraseutu",
+ "headword_verified": "narasaweutu, naraseutu",
+ "search_form": "narasaweutu, naraseutu",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 75, baris 41; unit 71-80; kutipan mentah: narasaweutu, naraseutu n narwastu,             begini nasib saya! Visual check PDF halaman 75: lema \"narasaweutu, naraseutu\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ناراساويوتو, ناراسيوتو",
+ "halaman": {
+  "mulai": 75.0,
+  "selesai": 75.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "narasaweutu, naraseutu n narwastu,             begini nasib saya!",
+   "confidence": "low"
+  }
+ ]
+}

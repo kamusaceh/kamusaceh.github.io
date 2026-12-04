@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B190-0008",
+ "berkas": "p/payang.json",
+ "volume_id": "J2",
+ "section_id": "B190",
+ "headword_original": "payang",
+ "headword_verified": "payang",
+ "search_form": "payang",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 133, baris 17; unit 131-140; kutipan mentah: payang n payang, (spt pukat, tetapi       -,   kain   yg   dipasang pada payung; Visual check PDF halaman 133: lema \"payang\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤاياڠ",
+ "halaman": {
+  "mulai": 133.0,
+  "selesai": 133.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "payang n payang, (spt pukat, tetapi       -,   kain   yg   dipasang pada payung;",
+   "confidence": "low"
+  }
+ ]
+}

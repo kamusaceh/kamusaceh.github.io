@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B174-0021",
+ "berkas": "k/kreh.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "kreh",
+ "headword_verified": "kreh",
+ "search_form": "kreh",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 475, baris 12; kutipan mentah: kreh v memotong kech-kech (ump           tah dua patah kata ->          krak J1 PDF layout verification (layout_exact_or_normalized); source page 475.",
+ "jawi": "کريه",
+ "halaman": {
+  "mulai": 475.0,
+  "selesai": 475.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kreh v memotong kech-kech (ump           tah dua patah kata ->          krak",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

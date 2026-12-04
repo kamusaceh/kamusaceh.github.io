@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B202-0025",
+ "berkas": "r/reuloh.json",
+ "volume_id": "J2",
+ "section_id": "B202",
+ "headword_original": "reuloh",
+ "headword_verified": "reuloh",
+ "search_form": "reuloh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 255, baris 19; unit 251-260; kutipan mentah: reuloh v menjolok, mencolok, menu-         sar perut tidak berakal, ka jitoh-, Visual check PDF halaman 255: lema \"reuloh\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ريولوه",
+ "halaman": {
+  "mulai": 255.0,
+  "selesai": 255.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "reuloh v menjolok, mencolok, menu-         sar perut tidak berakal, ka jitoh-,",
+   "confidence": "low"
+  }
+ ]
+}

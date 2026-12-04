@@ -1,0 +1,19 @@
+{
+ "id": "J1-RECON-C-0006",
+ "berkas": "c/ceuken.json",
+ "volume_id": "J1",
+ "section_id": "C",
+ "headword_original": "ceuken",
+ "headword_verified": "ceuken",
+ "search_form": "ceuken",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Rekonsiliasi independen PDF J1, halaman 149; lema terbaca eksplisit pada layout PDF dan tidak ditemukan pada DB sebelum penambahan. Jawi adalah transliterasi heuristik otomatis, bukan validasi ahli.",
+ "jawi": "چيوکن",
+ "halaman": {
+  "mulai": "149",
+  "selesai": "149"
+ }
+}

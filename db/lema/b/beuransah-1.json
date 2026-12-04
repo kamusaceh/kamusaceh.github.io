@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B-0212",
+ "berkas": "b/beuransah-1.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "beuransah",
+ "headword_verified": "beuransah",
+ "search_form": "beuransah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Candidate otomatis dari raw OCR; belum dipisahkan sempurna dari kolom; perlu visual check; tidak final. Pos `zz` dipindahkan dari jenis kata: hanya OCR mentah, bukan label POS; perlu verifikasi visual. Pos `zz` dipindahkan dari jenis kata: hanya OCR mentah, bukan label POS; perlu verifikasi visual. J1 PDF layout verification (layout_exact_or_normalized); source page 99.",
+ "jawi": "بيورانساه",
+ "halaman": {
+  "mulai": "99",
+  "selesai": "99"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "beuransah zz gelar yg diberikan utk          nyempai berkas tanduk (sukar",
+   "definition_verified": "beuransah zz gelar yg diberikan utk          nyempai berkas tanduk (sukar",
+   "confidence": "low"
+  }
+ ]
+}

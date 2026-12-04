@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B171-0126",
+ "berkas": "j/jeuet.json",
+ "volume_id": "J1",
+ "section_id": "B171",
+ "headword_original": "jeuet",
+ "headword_verified": "jeuet",
+ "search_form": "jeuet",
+ "part_of_speech": "adv",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 360, baris 30; kutipan mentah: jeuet adv dapat, mampu, sanggup,            lah saya pindahkan ke bab lain. J1 PDF layout verification (layout_exact_or_normalized); source page 360.",
+ "jawi": "جيويت",
+ "halaman": {
+  "mulai": 360.0,
+  "selesai": 360.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "jeuet adv dapat, mampu, sanggup,            lah saya pindahkan ke bab lain.",
+   "label": "adv",
+   "confidence": "low"
+  }
+ ]
+}

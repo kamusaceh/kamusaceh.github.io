@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B207-0065",
+ "berkas": "s/seumar-e.json",
+ "volume_id": "J2",
+ "section_id": "B207",
+ "headword_original": "seumar'è",
+ "headword_verified": "seumar'è",
+ "search_form": "seumar'è",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 308, baris 20; unit 301-310; kutipan mentah: seumar'è n sj cacing yang terdapat seumeu'ah (Ar sum'ah) n nafsu Visual check PDF halaman 308: lema \"seumar'è\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيومارعي",
+ "halaman": {
+  "mulai": 308.0,
+  "selesai": 308.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "seumar'è n sj cacing yang terdapat seumeu'ah (Ar sum'ah) n nafsu",
+   "confidence": "low"
+  }
+ ]
+}

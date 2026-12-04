@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B171-0106",
+ "berkas": "j/jarak.json",
+ "volume_id": "J1",
+ "section_id": "B171",
+ "headword_original": "jarak",
+ "headword_verified": "jarak",
+ "search_form": "jarak",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 355, baris 7; kutipan mentah: jarak a jauh: - that fin jak uroe            harimau): aneuk -, jari; z'zzozzg - J1 PDF layout verification (layout_exact_or_normalized); source page 355.",
+ "jawi": "جاراک",
+ "halaman": {
+  "mulai": 355.0,
+  "selesai": 355.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "jarak a jauh: - that fin jak uroe            harimau): aneuk -, jari; z'zzozzg -",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B197-0016",
+ "berkas": "r/ra-ra-meura-ra.json",
+ "volume_id": "J2",
+ "section_id": "B197",
+ "headword_original": "ra-ra, meura-ra",
+ "headword_verified": "ra-ra, meura-ra",
+ "search_form": "ra-ra, meura-ra",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 206, baris 2; unit 201-210; kutipan mentah: ra-ra, meura-ra a tidak tetap, ber-        Kedua orang yg bersengketa (hrf Visual check PDF halaman 206: lema \"ra-ra, meura-ra\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "را-را, ميورا-را",
+ "halaman": {
+  "mulai": 206.0,
+  "selesai": 206.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ra-ra, meura-ra a tidak tetap, ber-        Kedua orang yg bersengketa (hrf",
+   "confidence": "low"
+  }
+ ]
+}

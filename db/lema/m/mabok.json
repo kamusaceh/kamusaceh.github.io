@@ -1,0 +1,27 @@
+{
+ "id": "J2-E-B177-0004",
+ "berkas": "m/mabok.json",
+ "volume_id": "J2",
+ "section_id": "B177",
+ "headword_original": "mabok",
+ "headword_verified": "mabok",
+ "search_form": "mabok",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat hasil evaluasi OCR dua kolom halaman 10, baris 14; kutipan mentah: mabok a mabuk: - bang, — bokbang, madah n madah, kata pujian, nasihat: Visual check PDF halaman 10: lema mabok, kelas kata a, dan definisi mabuk terbaca jelas; batas entri tepat sebelum madah.",
+ "jawi": "مابوک",
+ "halaman": {
+  "mulai": 10.0,
+  "selesai": 10.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "mabok a mabuk: - bang, — bokbang, madah n madah, kata pujian, nasihat:",
+   "label": "a",
+   "confidence": "medium"
+  }
+ ]
+}

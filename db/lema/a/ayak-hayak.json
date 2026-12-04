@@ -1,0 +1,66 @@
+{
+ "id": "J1-E-A-0402",
+ "berkas": "a/ayak-hayak.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "ayak, hayak",
+ "headword_verified": "ayak, hayak",
+ "search_form": "ayak",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 66.",
+ "jawi": "اياک, هاياک",
+ "halaman": {
+  "mulai": "66",
+  "selesai": "66"
+ },
+ "makna": [
+  {
+   "definition_raw": "ayakan, mengayak, cara menceraikan antah dng beras atau tepung: teuppng nyoe ta — bak halbih; ayaklah tepung ini sampai halus. meu - (-), bergoyang (-goyang); pakon meu - rumoh? Mengapa rumah bergoyang? si inong idn teungah jimeu -, anak perempuan saya sedang mengayak (tepung); peu -, sengaja mengayak; tameu - bak reujang, uroe ka seupot! ayaklah segera hari sudah sore —• hayak, sayak, seureuke",
+   "confidence": "medium",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0159",
+     "example_raw": "teuppng nyoe ta — bak halbih; pakon meu - rumoh?; si inong idn teungah jimeu -; tameu - bak reujang, uroe ka seupot!",
+     "translation_raw": "ayaklah tepung ini sampai halus; Mengapa rumah bergoyang?; anak perempuan saya sedang mengayak (tepung); ayaklah segera hari sudah sore",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "true"
+    }
+   ]
+  }
+ ],
+ "varian": [
+  {
+   "variant_id": "J1-VAR-A-0043",
+   "variant_original": "hayak",
+   "variant_type": "orthographic_variant",
+   "confidence": "medium"
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P066-001",
+   "target_text": "hayak",
+   "relation": "see_also",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 66; target belum dicocokkan."
+  },
+  {
+   "reference_id": "J1-REF-P066-002",
+   "target_text": "sayak",
+   "relation": "see_also",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 66; target belum dicocokkan."
+  },
+  {
+   "reference_id": "J1-REF-P066-003",
+   "target_text": "seureuke",
+   "relation": "see_also",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 66; target belum dicocokkan."
+  }
+ ]
+}

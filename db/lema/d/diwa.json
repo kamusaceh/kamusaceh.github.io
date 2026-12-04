@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0347",
+ "berkas": "d/diwa.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "diwa",
+ "headword_verified": "diwa",
+ "search_form": "diwa",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: 2\ndiwa ukuran timbangan utk me- nimbang ikan kayu (keumamih), sama dng 150 katoe (kati) J1 PDF layout verification (layout_exact_or_normalized); source page 196.",
+ "jawi": "ديوا",
+ "halaman": {
+  "mulai": "196",
+  "selesai": "196"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ukuran timbangan utk menimbang ikan kayu (keumamih), sama dng 150 katoe (kati): siteungoh -, setengah diwa; sz'sw- kee -, seperempat dhva; zzazzg- . groe -, negeri Diwa yg terletak di pantai Koromandel tempat menghasilkan ikan kayu dan peuda -; pulo - , pulau-pulau Maladiwa tempat menghasilkan ikan kayu",
+   "confidence": "low"
+  }
+ ]
+}

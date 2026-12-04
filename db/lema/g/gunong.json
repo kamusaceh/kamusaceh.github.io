@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B170-0063",
+ "berkas": "g/gunong.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "gunong",
+ "headword_verified": "gunong",
+ "search_form": "gunong",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 288, baris 32; kutipan mentah: gunong n gunung: - sauhwah, nama             nya berbentuk bulatan4)ulatan ke- J1 PDF layout verification (layout_exact_or_normalized); source page 288.",
+ "jawi": "گونوڠ",
+ "halaman": {
+  "mulai": 288.0,
+  "selesai": 288.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "gunong n gunung: - sauhwah, nama             nya berbentuk bulatan4)ulatan ke-",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

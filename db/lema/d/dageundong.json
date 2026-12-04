@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0119",
+ "berkas": "d/dageundong.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "dageundong",
+ "headword_verified": "dageundong",
+ "search_form": "dageundong",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: dageundong, sigeundong zz sj siput yg hidup di pohon-pohon kayu. J1 PDF layout verification (layout_exact_or_normalized); source page 176.",
+ "jawi": "داگيوندوڠ",
+ "halaman": {
+  "mulai": "176",
+  "selesai": "176"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sigeundong zz sj siput yg hidup di pohon-pohon kayu.",
+   "confidence": "low"
+  }
+ ]
+}

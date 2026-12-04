@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B169-0045",
+ "berkas": "g/gaki.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "gaki",
+ "headword_verified": "gaki",
+ "search_form": "gaki",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 232, baris 10; kutipan mentah: gaki zz kaki, bagian bawah suatu ben-       geumah, melakukan perbuatan J1 PDF layout verification (layout_exact_or_normalized); source page 232.",
+ "jawi": "گاکي",
+ "halaman": {
+  "mulai": 232.0,
+  "selesai": 232.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "gaki zz kaki, bagian bawah suatu ben-       geumah, melakukan perbuatan",
+   "confidence": "low"
+  }
+ ]
+}

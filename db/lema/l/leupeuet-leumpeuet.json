@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B175-0134",
+ "berkas": "l/leupeuet-leumpeuet.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "leupeuet, leumpeuet",
+ "headword_verified": "leupeuet, leumpeuet",
+ "search_form": "leupeuet, leumpeuet",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 554, baris 29; kutipan mentah: leupeuet, leumpeuet zz bilai, bilur,         kuht pemtnya bergantung-gan- J1 PDF layout verification (layout_exact_or_normalized); source page 554.",
+ "jawi": "ليوڤيويت, ليومڤيويت",
+ "halaman": {
+  "mulai": 554.0,
+  "selesai": 554.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "leupeuet, leumpeuet zz bilai, bilur,         kuht pemtnya bergantung-gan-",
+   "confidence": "low"
+  }
+ ]
+}

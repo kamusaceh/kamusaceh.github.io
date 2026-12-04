@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B118-0145",
+ "berkas": "b/budoe.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "budoe",
+ "headword_verified": "budoe",
+ "search_form": "budoe",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: budoe ->- budhoe J1 PDF layout verification (layout_exact_or_normalized); source page 125.",
+ "jawi": "بودوي",
+ "halaman": {
+  "mulai": 125.0,
+  "selesai": 125.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B207-0066",
+ "berkas": "s/seumayang.json",
+ "volume_id": "J2",
+ "section_id": "B207",
+ "headword_original": "seumayang",
+ "headword_verified": "seumayang",
+ "search_form": "seumayang",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 308, baris 23; unit 301-310; kutipan mentah: seumayang v sembahyang, bersem-             diri: narit nyoe kon -, eleuham Visual check PDF halaman 308: lema \"seumayang\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيوماياڠ",
+ "halaman": {
+  "mulai": 308.0,
+  "selesai": 308.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "seumayang v sembahyang, bersem-             diri: narit nyoe kon -, eleuham",
+   "confidence": "low"
+  }
+ ]
+}

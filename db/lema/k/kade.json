@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B172-0063",
+ "berkas": "k/kade.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "kade",
+ "headword_verified": "kade",
+ "search_form": "kade",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 387, baris 28; kutipan mentah: kade a kadh, sangat berkuasa (sifat           -, timoh iku jeuet keu gajah, An- J1 PDF layout verification (layout_exact_or_normalized); source page 387.",
+ "jawi": "کادي",
+ "halaman": {
+  "mulai": 387.0,
+  "selesai": 387.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kade a kadh, sangat berkuasa (sifat           -, timoh iku jeuet keu gajah, An-",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

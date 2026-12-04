@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B223-0003",
+ "berkas": "t/tungkiek.json",
+ "volume_id": "J2",
+ "section_id": "B223",
+ "headword_original": "tungkiek",
+ "headword_verified": "tungkiek",
+ "search_form": "tungkiek",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 462, baris 3; unit 461-470; kutipan mentah: tungkiek n congak, penyakit telinga              that, bunyi senapan keras sekali; Visual check PDF halaman 462: lema \"tungkiek\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "توڠکييک",
+ "halaman": {
+  "mulai": 462.0,
+  "selesai": 462.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tungkiek n congak, penyakit telinga              that, bunyi senapan keras sekali;",
+   "confidence": "low"
+  }
+ ]
+}

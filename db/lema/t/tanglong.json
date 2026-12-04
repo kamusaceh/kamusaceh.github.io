@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B215-0014",
+ "berkas": "t/tanglong.json",
+ "volume_id": "J2",
+ "section_id": "B215",
+ "headword_original": "tanglong",
+ "headword_verified": "tanglong",
+ "search_form": "tanglong",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 385, baris 6; unit 381-390; kutipan mentah: tanglong n tanglung, lentera, lampi-    tanjong n tanjung, (lebih lazim di- Visual check PDF halaman 385: lema \"tanglong\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تاڠلوڠ",
+ "halaman": {
+  "mulai": 385.0,
+  "selesai": 385.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tanglong n tanglung, lentera, lampi-    tanjong n tanjung, (lebih lazim di-",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B172-0168",
+ "berkas": "k/keueh.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "keueh",
+ "headword_verified": "keueh",
+ "search_form": "keueh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 420, baris 22; kutipan mentah: keueh zz mata uang Aceh lama dr                ada gunanya mengajar itik bere- J1 PDF layout verification (layout_exact_or_normalized); source page 420.",
+ "jawi": "کيويه",
+ "halaman": {
+  "mulai": 420.0,
+  "selesai": 420.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "keueh zz mata uang Aceh lama dr                ada gunanya mengajar itik bere-",
+   "confidence": "low"
+  }
+ ]
+}

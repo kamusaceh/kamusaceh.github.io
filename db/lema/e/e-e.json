@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0456",
+ "berkas": "e/e-e.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "e-'e",
+ "headword_verified": "e-'e",
+ "search_form": "e-'e",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: e-'e bunyi srune atau yg sempa dng itu J1 PDF layout verification (layout_exact_or_normalized); source page 212.",
+ "jawi": "ي-عي",
+ "halaman": {
+  "mulai": "212",
+  "selesai": "212"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "bunyi srune atau yg sempa dng itu",
+   "confidence": "low"
+  }
+ ]
+}

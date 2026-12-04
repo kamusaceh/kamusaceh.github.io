@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B174-0037",
+ "berkas": "k/kuah.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "kuah",
+ "headword_verified": "kuah",
+ "search_form": "kuah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 480, baris 17; kutipan mentah: kuah zz kuah, gulai (daging, sayur-ma-     Syiah Abdoraoh; bajee -, Baju J1 PDF layout verification (layout_exact_or_normalized); source page 480.",
+ "jawi": "کواه",
+ "halaman": {
+  "mulai": 480.0,
+  "selesai": 480.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kuah zz kuah, gulai (daging, sayur-ma-     Syiah Abdoraoh; bajee -, Baju",
+   "confidence": "low"
+  }
+ ]
+}

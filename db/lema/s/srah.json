@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B210-0061",
+ "berkas": "s/srah.json",
+ "volume_id": "J2",
+ "section_id": "B210",
+ "headword_original": "srah",
+ "headword_verified": "srah",
+ "search_form": "srah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 340, baris 33; unit 331-340; kutipan mentah: srah v peusrah menyerahkan, mem- Visual check PDF halaman 340: lema \"srah\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سراه",
+ "halaman": {
+  "mulai": 340.0,
+  "selesai": 340.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "srah v peusrah menyerahkan, mem-",
+   "confidence": "low"
+  }
+ ]
+}

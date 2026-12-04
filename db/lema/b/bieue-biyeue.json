@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B98-0129",
+ "berkas": "b/bieue-biyeue.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bieue, biyeue",
+ "headword_verified": "bieue, biyeue",
+ "search_form": "bieue biyeue",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bieue, biyeue v membiarkan sesuatu, menyumh, membenarkan J1 PDF layout verification (layout_exact_or_normalized); source page 106.",
+ "jawi": "بييوي, بيييوي",
+ "halaman": {
+  "mulai": 106.0,
+  "selesai": 106.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "membiarkan sesuatu, menyumh, membenarkan, memanjakan, merusakkan akhlak (seorang anak)",
+   "confidence": "low"
+  }
+ ]
+}

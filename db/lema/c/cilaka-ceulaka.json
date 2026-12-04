@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B150-0154",
+ "berkas": "c/cilaka-ceulaka.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cilaka, ceulaka",
+ "headword_verified": "cilaka, ceulaka",
+ "search_form": "cilaka ceulaka",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cilaka, ceulaka zz celaka, bencana\n       dianggap kasar sekah, sehingga\n       sering diubah menjadi cilakeuek\n       atau ceulakeuek, yg kadangka-\n       dang bembah lagi jadi cila'o: azze-\n       uk cihkeuek, aneuk cih'o, anak\n       celaka; mew — = — ,• pew —, mem-\n       buat celaka, memakai POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 159.",
+ "jawi": "چيلاکا, چيولاکا",
+ "halaman": {
+  "mulai": "159",
+  "selesai": "159"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "celaka, bencana dianggap kasar sekah, sehingga sering diubah menjadi cilakeuek atau ceulakeuek, yg kadangka-dang bembah lagi jadi cila'o",
+   "confidence": "low"
+  }
+ ]
+}

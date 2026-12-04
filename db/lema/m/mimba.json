@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B182-0006",
+ "berkas": "m/mimba.json",
+ "volume_id": "J2",
+ "section_id": "B182",
+ "headword_original": "mimba",
+ "headword_verified": "mimba",
+ "search_form": "mimba",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 51, baris 43; unit 51-60; kutipan mentah: mimba -> bimba Visual check PDF halaman 51: lema \"mimba\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ميمبا",
+ "halaman": {
+  "mulai": 51.0,
+  "selesai": 51.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "mimba -> bimba",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B169-0151",
+ "berkas": "g/geureutok.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "geureutok",
+ "headword_verified": "geureutok",
+ "search_form": "geureutok",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 258, baris 50; kutipan mentah: geureutok v mengebut, mengebas: ta          an): 'oh leupaih dataj'itamong-, J1 PDF layout verification (layout_exact_or_normalized); source page 258.",
+ "jawi": "گيوريوتوک",
+ "halaman": {
+  "mulai": 258.0,
+  "selesai": 258.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "geureutok v mengebut, mengebas: ta          an): 'oh leupaih dataj'itamong-,",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B171-0169",
+ "berkas": "j/jinoh.json",
+ "volume_id": "J1",
+ "section_id": "B171",
+ "headword_original": "jinoh",
+ "headword_verified": "jinoh",
+ "search_form": "jinoh",
+ "part_of_speech": "adv",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 369, baris 5; kutipan mentah: jinoh adv mau, berkehendak: Zzizzz J1 PDF layout verification (layout_exact_or_normalized); source page 369.",
+ "jawi": "جينوه",
+ "halaman": {
+  "mulai": 369.0,
+  "selesai": 369.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "jinoh adv mau, berkehendak: Zzizzz",
+   "label": "adv",
+   "confidence": "low"
+  }
+ ]
+}

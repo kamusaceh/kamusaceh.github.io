@@ -1,0 +1,109 @@
+{
+ "id": "J1-E-B-0079",
+ "berkas": "b/bako.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bako",
+ "headword_verified": "bako",
+ "search_form": "bako",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Entri lintas halaman: mulai di PDF74 kolom kanan dan selesai di PDF75 kolom kiri; bentuk, contoh, dan turunan dipertahankan. J1 PDF layout verification (layout_exact_or_normalized); source page 74.",
+ "jawi": "باکو",
+ "halaman": {
+  "mulai": "74",
+  "selesai": "75"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "keturunan baik-baik, cakap, sombong, celaka",
+   "definition_verified": "keturunan baik-baik, cakap, sombong, celaka",
+   "confidence": "high",
+   "contoh": [
+    {
+     "example_id": "J1-EX-B-0215",
+     "example_raw": "ureueng bako",
+     "example_verified": "ureueng bako",
+     "translation_raw": "orang yg berketurunan baik-baik",
+     "translation_verified": "orang yg berketurunan baik-baik",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0216",
+     "example_raw": "keubeue nyoe bako that bak jijak buet",
+     "example_verified": "keubeue nyoe bako that bak jijak buet",
+     "translation_raw": "kerbau itu cakap sekali bekerja",
+     "translation_verified": "kerbau itu cakap sekali bekerja",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0217",
+     "example_raw": "Kayee nyoe bako that taboh keu alat rumoh, sireutoh thon h'an keumeukab",
+     "example_verified": "Kayee nyoe bako that taboh keu alat rumoh, sireutoh thon h'an keumeukab",
+     "translation_raw": "kayu ini baik sekali utk dijadikan alat perumahan karena seratus tahun lagi ia tidak akan dimakan asai",
+     "translation_verified": "kayu ini baik sekali utk dijadikan alat perumahan karena seratus tahun lagi ia tidak akan dimakan asai",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0218",
+     "example_raw": "jih ka bako that ka bako that jinoe, hana jipeuduli le kue geutanyoe",
+     "example_verified": "jih ka bako that ka bako that jinoe, hana jipeuduli le kue geutanyoe",
+     "translation_raw": "ia sombong benar karena tidak menghiraukan kita lagi sekarang",
+     "translation_verified": "ia sombong benar karena tidak menghiraukan kita lagi sekarang",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0219",
+     "example_raw": "ka bako geutanyoe, h'an jeuet tawoe, njeuen raya mat",
+     "example_verified": "ka bako geutanyoe, h'an jeuet tawoe, njeuen raya mat",
+     "translation_raw": "celaka kita tidak dapat pulang lagi karena hujan lebat sekali",
+     "translation_verified": "celaka kita tidak dapat pulang lagi karena hujan lebat sekali",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0220",
+     "example_raw": "mw bako",
+     "example_verified": "mw bako",
+     "translation_raw": "berlaku sombong",
+     "translation_verified": "berlaku sombong",
+     "example_type": "derived_usage",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0221",
+     "example_raw": "pu bako",
+     "example_verified": "pu bako",
+     "translation_raw": "menyombongkan",
+     "translation_verified": "menyombongkan",
+     "example_type": "derived_usage",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0222",
+     "example_raw": "pu bako droe",
+     "example_verified": "pu bako droe",
+     "translation_raw": "menyombongkan diri",
+     "translation_verified": "menyombongkan diri",
+     "example_type": "derived_usage",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    }
+   ]
+  }
+ ]
+}

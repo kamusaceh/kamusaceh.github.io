@@ -1,0 +1,19 @@
+{
+ "id": "J2-RECON-P-0003",
+ "berkas": "p/patihah-ar-fatihah.json",
+ "volume_id": "J2",
+ "section_id": "P",
+ "headword_original": "patihah (Ar fatihah)",
+ "headword_verified": "patihah (Ar fatihah)",
+ "search_form": "patihah (Ar fatihah)",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Rekonsiliasi independen PDF J2, halaman 130; lema terbaca eksplisit pada layout PDF dan tidak ditemukan pada DB sebelum penambahan. Jawi transliterasi heuristik otomatis, bukan validasi ahli.",
+ "jawi": "ڤاتيحه (عر فاتيحه)",
+ "halaman": {
+  "mulai": "130",
+  "selesai": "130"
+ }
+}

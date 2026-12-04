@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B169-0192",
+ "berkas": "g/glanteue-geulanteue.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "glanteue, geulanteue",
+ "headword_verified": "glanteue, geulanteue",
+ "search_form": "glanteue, geulanteue",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 268, baris 37; kutipan mentah: glanteue, geulanteue n halilintar:          penduduk pinggir gunung. mew - , J1 PDF layout verification (layout_exact_or_normalized); source page 268.",
+ "jawi": "گلانتيوي, گيولانتيوي",
+ "halaman": {
+  "mulai": 268.0,
+  "selesai": 268.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "glanteue, geulanteue n halilintar:          penduduk pinggir gunung. mew - ,",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

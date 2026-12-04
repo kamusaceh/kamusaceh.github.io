@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B216-0019",
+ "berkas": "t/teubang.json",
+ "volume_id": "J2",
+ "section_id": "B216",
+ "headword_original": "teubang",
+ "headword_verified": "teubang",
+ "search_form": "teubang",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 400, baris 15; unit 391-400; kutipan mentah: teubang v menebang; bèk ta - bak          yg memanjakan anak angkatnya, Visual check PDF halaman 400: lema \"teubang\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تيوباڠ",
+ "halaman": {
+  "mulai": 400.0,
+  "selesai": 400.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "teubang v menebang; bèk ta - bak          yg memanjakan anak angkatnya,",
+   "confidence": "low"
+  }
+ ]
+}

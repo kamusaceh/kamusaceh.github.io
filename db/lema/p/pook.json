@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B195-0002",
+ "berkas": "p/pook.json",
+ "volume_id": "J2",
+ "section_id": "B195",
+ "headword_original": "pook",
+ "headword_verified": "pook",
+ "search_form": "pook",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 181, baris 8; unit 181-190; kutipan mentah: pook n momok, hantu: lagee-, Rupa            sengaja). -> br'èt-br'ot. Visual check PDF halaman 181: lema \"pook\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤووک",
+ "halaman": {
+  "mulai": 181.0,
+  "selesai": 181.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pook n momok, hantu: lagee-, Rupa            sengaja). -> br'èt-br'ot.",
+   "confidence": "low"
+  }
+ ]
+}

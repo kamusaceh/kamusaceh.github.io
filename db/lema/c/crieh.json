@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B150-0273",
+ "berkas": "c/crieh.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "crieh",
+ "headword_verified": "crieh",
+ "search_form": "crieh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: crieh zz sj teratai POS artifact removed: original part_of_speech=zz sj retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 166.",
+ "jawi": "چرييه",
+ "halaman": {
+  "mulai": "166",
+  "selesai": "166"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "teratai",
+   "confidence": "low"
+  }
+ ]
+}

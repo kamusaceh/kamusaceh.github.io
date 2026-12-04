@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B223-0027",
+ "berkas": "t/tutot-tutet.json",
+ "volume_id": "J2",
+ "section_id": "B223",
+ "headword_original": "tutot, tutet",
+ "headword_verified": "tutot, tutet",
+ "search_form": "tutot, tutet",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 467, baris 17; unit 461-470; kutipan mentah: tutot, tutet a keliru, bingung (ump Visual check PDF halaman 467: lema \"tutot, tutet\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "توتوت, توتيت",
+ "halaman": {
+  "mulai": 467.0,
+  "selesai": 467.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tutot, tutet a keliru, bingung (ump",
+   "confidence": "low"
+  }
+ ]
+}

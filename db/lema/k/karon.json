@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B172-0127",
+ "berkas": "k/karon.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "karon",
+ "headword_verified": "karon",
+ "search_form": "karon",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 405, baris 18; kutipan mentah: karon zz, areuta Karon harta, kekaya-        bek tapeu-, fin teungoh meuasoe J1 PDF layout verification (layout_exact_or_normalized); source page 405.",
+ "jawi": "کارون",
+ "halaman": {
+  "mulai": 405.0,
+  "selesai": 405.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "karon zz, areuta Karon harta, kekaya-        bek tapeu-, fin teungoh meuasoe",
+   "confidence": "low"
+  }
+ ]
+}

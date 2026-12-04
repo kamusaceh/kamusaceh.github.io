@@ -1,0 +1,34 @@
+{
+ "id": "J1-E-A-0372",
+ "berkas": "a/at-iet.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "'at-'iet",
+ "headword_verified": "'at-'iet",
+ "search_form": "at-iet",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 62.",
+ "jawi": "عات-عييت",
+ "halaman": {
+  "mulai": "62",
+  "selesai": "62"
+ },
+ "makna": [
+  {
+   "definition_raw": "berkakalik bunyi 'iet,(ump) bunyi menciut gesekan cabang-cabang kayu atau pintu: soe buka pinto — sabS? siapa yg membuka pintu dan selalu memperdengarkan bunyi menciut? peu—, menciut-ciutkan; bek kapeu — pinto, jangan engkau biarkan pintu berbunyi menciut-ciut. —•ceu'at-ceu' iet, keuceu'at4teuceu'iet, kr'ab-kr'ieb",
+   "confidence": "medium",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0135",
+     "example_raw": "soe buka pinto — sabS?",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "true"
+    }
+   ]
+  }
+ ]
+}

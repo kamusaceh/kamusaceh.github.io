@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B98-0012",
+ "berkas": "b/beunot.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "beunot",
+ "headword_verified": "beunot",
+ "search_form": "beunot",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: beunot—•bunot Visual scan dikonfirmasi; POS zz tidak dipakai; tetap staging. J1 PDF layout verification (layout_exact_or_normalized); source page 98.",
+ "jawi": "بيونوت",
+ "halaman": {
+  "mulai": "98",
+  "selesai": "98"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "confidence": "low"
+  }
+ ]
+}

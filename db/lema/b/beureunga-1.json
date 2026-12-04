@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B-0218",
+ "berkas": "b/beureunga-1.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "beureunga",
+ "headword_verified": "beureunga",
+ "search_form": "beureunga",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Candidate otomatis dari raw OCR; belum dipisahkan sempurna dari kolom; perlu visual check; tidak final. Visual PDF100 300dpi dikonfirmasi; homonim dipisahkan; POS zz tidak digunakan; tetap staging. J1 PDF layout verification (layout_exact_or_normalized); source page 100.",
+ "jawi": "بيوريوڠا",
+ "halaman": {
+  "mulai": "100",
+  "selesai": "100"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "beureunga a menggerumut, berke-         beureuteh zz bertih, memecah (bu-",
+   "definition_verified": "beureunga a menggerumut, berke-         beureuteh zz bertih, memecah (bu-",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B130-0201",
+ "berkas": "c/carat-sarat.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "carat, sarat",
+ "headword_verified": "carat, sarat",
+ "search_form": "carat sarat",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: carat, sarat zz syarat, sesuatu yg dituntut, tanda, gejala, bukti, mantra POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 142.",
+ "jawi": "چارات, سارات",
+ "halaman": {
+  "mulai": "142",
+  "selesai": "142"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "syarat, sesuatu yg dituntut, tanda, gejala, bukti, mantra",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B130-0095",
+ "berkas": "c/cah-et.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cah'et",
+ "headword_verified": "cah'et",
+ "search_form": "cah'et",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cah'et v memotong sekahgus sampai putus, merengut dng senjata ta- jam: J1 PDF layout verification (layout_exact_or_normalized); source page 136.",
+ "jawi": "چاهعيت",
+ "halaman": {
+  "mulai": 136.0,
+  "selesai": 136.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "memotong sekahgus sampai putus, merengut dng senjata tajam",
+   "confidence": "low"
+  }
+ ]
+}

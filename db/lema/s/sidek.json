@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B209-0023",
+ "berkas": "s/sidek.json",
+ "volume_id": "J2",
+ "section_id": "B209",
+ "headword_original": "sidek",
+ "headword_verified": "sidek",
+ "search_form": "sidek",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 323, baris 34; unit 321-330; kutipan mentah: sidek v menyelidiki, memeriksa, me-            nyembelih; seumeusie, penyembe- Visual check PDF halaman 323: lema \"sidek\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيديک",
+ "halaman": {
+  "mulai": 323.0,
+  "selesai": 323.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sidek v menyelidiki, memeriksa, me-            nyembelih; seumeusie, penyembe-",
+   "confidence": "low"
+  }
+ ]
+}

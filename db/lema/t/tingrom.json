@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B220-0012",
+ "berkas": "t/tingrom.json",
+ "volume_id": "J2",
+ "section_id": "B220",
+ "headword_original": "tingrom",
+ "headword_verified": "tingrom",
+ "search_form": "tingrom",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 434, baris 23; unit 431-440; kutipan mentah: tingrom -> tinggrom Visual check PDF halaman 434: lema \"tingrom\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تيڠروم",
+ "halaman": {
+  "mulai": 434.0,
+  "selesai": 434.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tingrom -> tinggrom",
+   "confidence": "low"
+  }
+ ]
+}

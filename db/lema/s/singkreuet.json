@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B210-0006",
+ "berkas": "s/singkreuet.json",
+ "volume_id": "J2",
+ "section_id": "B210",
+ "headword_original": "singkreuet",
+ "headword_verified": "singkreuet",
+ "search_form": "singkreuet",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 332, baris 12; unit 331-340; kutipan mentah: singkreuet, v singkruet menyengkelit, sinthob, v sintob menghempas kuat- Visual check PDF halaman 332: lema \"singkreuet\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيڠکريويت",
+ "halaman": {
+  "mulai": 332.0,
+  "selesai": 332.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "singkreuet, v singkruet menyengkelit, sinthob, v sintob menghempas kuat-",
+   "confidence": "low"
+  }
+ ]
+}

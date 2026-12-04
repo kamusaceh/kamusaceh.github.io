@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B199-0010",
+ "berkas": "r/rangkeuem.json",
+ "volume_id": "J2",
+ "section_id": "B199",
+ "headword_original": "rangkeuem",
+ "headword_verified": "rangkeuem",
+ "search_form": "rangkeuem",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 222, baris 36; unit 221-230; kutipan mentah: rangkeuem n rintangan, pengempang, ranjak v bergerak ke berbagai-bagai Visual check PDF halaman 222: lema \"rangkeuem\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "راڠکيويم",
+ "halaman": {
+  "mulai": 222.0,
+  "selesai": 222.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "rangkeuem n rintangan, pengempang, ranjak v bergerak ke berbagai-bagai",
+   "confidence": "low"
+  }
+ ]
+}

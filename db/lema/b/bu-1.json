@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B118-0106",
+ "berkas": "b/bu-1.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bu",
+ "headword_verified": "bu",
+ "search_form": "bu",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bu n nasi, makanan, waktu makan: ureueng Pidie, - iejikira, ureueng Aceh kurpueng leubeh h'anjikira, orang Pidie menghitung hai yg sekecilkecilnya, orang Aceh (Aceh Besar) lebih dan kurang tidak menghitungnya; - pajeh, beras ketan dicampur gula yg dikukus; - reuteuek, nasi kacang; - sijuek, nasi dingin; - suri, J1 PDF layout verification (layout_exact_or_normalized); source page 123.",
+ "jawi": "بو",
+ "halaman": {
+  "mulai": 123.0,
+  "selesai": 123.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "nasi, makanan, waktu makan",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0167",
+ "berkas": "d/damoh.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "damoh",
+ "headword_verified": "damoh",
+ "search_form": "damoh",
+ "part_of_speech": "a (dl hik)",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: damoh a (dl hik): thon nyoe — that boh kayee, Tahun ini banyak sekah buah-buahan; rakyat - bu-kon bubarang, Banyaknya rakyat tidak terkira; maken — jiteuka sbsah, semakin banyak datang kesusahan J1 PDF layout verification (layout_exact_or_normalized); source page 181.",
+ "jawi": "داموه",
+ "halaman": {
+  "mulai": "181",
+  "selesai": "181"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "thon nyoe — that boh kayee, Tahun ini banyak sekah buah-buahan; rakyat - bu-kon bubarang, Banyaknya rakyat tidak terkira; maken — jiteuka sbsah, semakin banyak datang kesusahan",
+   "confidence": "low"
+  }
+ ]
+}

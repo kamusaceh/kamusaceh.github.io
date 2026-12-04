@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B210-0033",
+ "berkas": "s/sita.json",
+ "volume_id": "J2",
+ "section_id": "B210",
+ "headword_original": "sita",
+ "headword_verified": "sita",
+ "search_form": "sita",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 336, baris 11; unit 331-340; kutipan mentah: sita n besi, waja (dl hik): h'ankeu           an, memusuhi; sabab péteunah Visual check PDF halaman 336: lema \"sita\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيتا",
+ "halaman": {
+  "mulai": 336.0,
+  "selesai": 336.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sita n besi, waja (dl hik): h'ankeu           an, memusuhi; sabab péteunah",
+   "confidence": "low"
+  }
+ ]
+}

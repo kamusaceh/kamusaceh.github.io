@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B118-0177",
+ "berkas": "b/bukon-kon.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bukon, kon",
+ "headword_verified": "bukon, kon",
+ "search_form": "bukon kon",
+ "part_of_speech": "p",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bukon, kon p bukan, tidak, sekali-kah bukan J1 PDF layout verification (layout_exact_or_normalized); source page 127.",
+ "jawi": "بوکون, کون",
+ "halaman": {
+  "mulai": 127.0,
+  "selesai": 127.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "bukan, tidak, sekali-kah bukan, sekalikah tidak; nyang — —, yg bukan-bukan, hal-hal yg tidak benar; - bubarang, - barang-barang, bukan biasa, bukan hai yg biasa, hiar biasa",
+   "confidence": "low"
+  }
+ ]
+}

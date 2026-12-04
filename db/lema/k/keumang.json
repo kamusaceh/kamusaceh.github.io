@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B173-0028",
+ "berkas": "k/keumang.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "keumang",
+ "headword_verified": "keumang",
+ "search_form": "keumang",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 425, baris 5; kutipan mentah: keumang v berkembang, terbuka,            sutra kembar, (dipergunakan utk J1 PDF layout verification (layout_exact_or_normalized); source page 425.",
+ "jawi": "کيوماڠ",
+ "halaman": {
+  "mulai": 425.0,
+  "selesai": 425.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "keumang v berkembang, terbuka,            sutra kembar, (dipergunakan utk",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

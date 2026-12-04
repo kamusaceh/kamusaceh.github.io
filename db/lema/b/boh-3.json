@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B98-0294",
+ "berkas": "b/boh-3.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "*boh",
+ "headword_verified": "*boh",
+ "search_form": "boh",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: *boh v membubul (jala, anyaman):                           pakon hana ta- jeue nyang ka J1 PDF layout verification (layout_exact_or_normalized); source page 117.",
+ "jawi": "*بوه",
+ "halaman": {
+  "mulai": 117.0,
+  "selesai": 117.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "membubul (jala, anyaman)",
+   "confidence": "low"
+  }
+ ]
+}

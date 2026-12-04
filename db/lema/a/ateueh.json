@@ -1,0 +1,34 @@
+{
+ "id": "J1-E-A-0378",
+ "berkas": "a/ateueh.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "ateueh",
+ "headword_verified": "ateueh",
+ "search_form": "ateueh",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Continues from PDF page 62. J1 PDF layout verification (layout_exact_or_normalized); source page 62.",
+ "jawi": "اتيويه",
+ "halaman": {
+  "mulai": "62",
+  "selesai": "62"
+ },
+ "makna": [
+  {
+   "definition_raw": "atas, melintasi, terhadap, dl hal, menurut, mengenal, tentang: peu nyang rhot bunos di — apa yg jatuh dr atas? pakon gata kk saksi — jih, mengapa Anda menjadi saksi thdnya? ton bleo brang nyoe — neuyue gobnyan; saya membeli barang ini menurut pesanan dia; meu —, meninggi, bersikap tinggi, sombong —• cong, manyang",
+   "confidence": "medium",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0139",
+     "example_raw": "pakon gata kk saksi — jih",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "true"
+    }
+   ]
+  }
+ ]
+}

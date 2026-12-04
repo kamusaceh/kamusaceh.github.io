@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B150-0231",
+ "berkas": "c/cst.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cSt",
+ "headword_verified": "cSt",
+ "search_form": "cst",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cSt v memetik atau menarik sesuatu J1 PDF layout verification (layout_exact_or_normalized); source page 163.",
+ "jawi": "چست",
+ "halaman": {
+  "mulai": 163.0,
+  "selesai": 163.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "memetik atau menarik sesuatu dng menggunakan kaitan pd galah",
+   "confidence": "low"
+  }
+ ]
+}

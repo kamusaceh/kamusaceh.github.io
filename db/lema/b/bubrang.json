@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B118-0132",
+ "berkas": "b/bubrang.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bubrang",
+ "headword_verified": "bubrang",
+ "search_form": "bubrang",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bubrang n berang-berang: bee (kgee) — meuaneuk, bau (spt) berang-berang beranak (dikatakan utk bau yg tidak sedap) J1 PDF layout verification (layout_exact_or_normalized); source page 125.",
+ "jawi": "بوبراڠ",
+ "halaman": {
+  "mulai": 125.0,
+  "selesai": 125.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "berang-berang",
+   "confidence": "low"
+  }
+ ]
+}

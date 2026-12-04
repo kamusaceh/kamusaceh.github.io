@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B207-0041",
+ "berkas": "s/seuleusoe.json",
+ "volume_id": "J2",
+ "section_id": "B207",
+ "headword_original": "seuleusoe",
+ "headword_verified": "seuleusoe",
+ "search_form": "seuleusoe",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 305, baris 27; unit 301-310; kutipan mentah: seuleusoe a selesai, berakhir, siap, Visual check PDF halaman 305: lema \"seuleusoe\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيوليوسوي",
+ "halaman": {
+  "mulai": 305.0,
+  "selesai": 305.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "seuleusoe a selesai, berakhir, siap,",
+   "confidence": "low"
+  }
+ ]
+}

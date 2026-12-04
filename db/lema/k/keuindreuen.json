@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B173-0001",
+ "berkas": "k/keuindreuen.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "keuindreuen",
+ "headword_verified": "keuindreuen",
+ "search_form": "keuindreuen",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 421, baris 22; kutipan mentah: keuindreuen -> indra J1 PDF layout verification (layout_exact_or_normalized); source page 421.",
+ "jawi": "کيويندريوين",
+ "halaman": {
+  "mulai": 421.0,
+  "selesai": 421.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "keuindreuen -> indra",
+   "confidence": "low"
+  }
+ ]
+}

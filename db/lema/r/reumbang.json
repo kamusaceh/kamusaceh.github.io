@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B202-0027",
+ "berkas": "r/reumbang.json",
+ "volume_id": "J2",
+ "section_id": "B202",
+ "headword_original": "reumbang",
+ "headword_verified": "reumbang",
+ "search_form": "reumbang",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 255, baris 38; unit 251-260; kutipan mentah: reumbang a rembang, tepat, sesuai, Visual check PDF halaman 255: lema \"reumbang\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ريومباڠ",
+ "halaman": {
+  "mulai": 255.0,
+  "selesai": 255.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "reumbang a rembang, tepat, sesuai,",
+   "confidence": "low"
+  }
+ ]
+}

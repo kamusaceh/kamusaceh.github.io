@@ -1,0 +1,44 @@
+{
+ "id": "J1-E-A-0091",
+ "berkas": "a/a-i.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "'a-'i",
+ "headword_verified": "'a-'i",
+ "search_form": "'a-'i",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 33.",
+ "jawi": "عا-عي",
+ "halaman": {
+  "mulai": "33",
+  "selesai": "33"
+ },
+ "makna": [
+  {
+   "definition_raw": "bunyi kuntilanak, berkahkah berbunyi 'i-'i",
+   "confidence": "medium",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0036",
+     "example_raw": "meu -, memperdengarkan bunyi 'i-'i; burong jiklik meu -, tapi na cit meu cit meu 'i-'i",
+     "translation_raw": "kuntilanak memperdengarkan suara 'a-'i, tetapi ada juga 'i-'i",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "true"
+    }
+   ]
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P033-009",
+   "target_text": "'i-'i",
+   "relation": "see",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 33; target belum dicocokkan."
+  }
+ ]
+}

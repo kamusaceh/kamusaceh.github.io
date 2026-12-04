@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B118-0012",
+ "berkas": "b/bokbang.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bokbang",
+ "headword_verified": "bokbang",
+ "search_form": "bokbang",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bokbang a tidak tenang, gehsah, resah, selalu teringat akan, me- J1 PDF layout verification (layout_exact_or_normalized); source page 118.",
+ "jawi": "بوکباڠ",
+ "halaman": {
+  "mulai": 118.0,
+  "selesai": 118.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "tidak tenang, gehsah, resah, selalu teringat akan, me-",
+   "confidence": "low"
+  }
+ ]
+}

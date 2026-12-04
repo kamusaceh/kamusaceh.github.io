@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B172-0152",
+ "berkas": "k/keseumeh.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "keseumeh",
+ "headword_verified": "keseumeh",
+ "search_form": "keseumeh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 413, baris 22; kutipan mentah: keseumeh zz kismis, biasanya dicam- J1 PDF layout verification (layout_exact_or_normalized); source page 413.",
+ "jawi": "کيسيوميه",
+ "halaman": {
+  "mulai": 413.0,
+  "selesai": 413.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "keseumeh zz kismis, biasanya dicam-",
+   "confidence": "low"
+  }
+ ]
+}

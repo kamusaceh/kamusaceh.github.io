@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B170-0130",
+ "berkas": "h/h-e.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "h'e",
+ "headword_verified": "h'e",
+ "search_form": "h'e",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 310, baris 3; kutipan mentah: h'e zz raja pd permainan kartu: — si-     iapun tertawa. mew - , tertawa ter- J1 PDF layout verification (layout_exact_or_normalized); source page 310.",
+ "jawi": "هعي",
+ "halaman": {
+  "mulai": 310.0,
+  "selesai": 310.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "h'e zz raja pd permainan kartu: — si-     iapun tertawa. mew - , tertawa ter-",
+   "confidence": "low"
+  }
+ ]
+}

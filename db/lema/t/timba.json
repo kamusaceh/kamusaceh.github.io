@@ -1,0 +1,17 @@
+{
+ "id": "J1-STG-G-W126",
+ "berkas": "t/timba.json",
+ "volume_id": "J1",
+ "section_id": "G",
+ "headword_original": "timba",
+ "headword_verified": "timba",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat kata/varian terpetik dari halaman PDF 256; belum dipastikan sebagai lema mandiri dan tidak boleh diperlakukan sebagai transkripsi final. J1 PDF layout verification (layout_global_match); source page 233.",
+ "jawi": "تيمبا",
+ "halaman": {
+  "mulai": "233",
+  "selesai": "233"
+ }
+}

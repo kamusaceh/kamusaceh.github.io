@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B174-0167",
+ "berkas": "l/lanam.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "lanam",
+ "headword_verified": "lanam",
+ "search_form": "lanam",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 519, baris 26; kutipan mentah: lanam a jauh sekali, tinggi sekah,             dah, sirih, dua buth telur mentah. J1 PDF layout verification (layout_exact_or_normalized); source page 519.",
+ "jawi": "لانام",
+ "halaman": {
+  "mulai": 519.0,
+  "selesai": 519.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lanam a jauh sekali, tinggi sekah,             dah, sirih, dua buth telur mentah.",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

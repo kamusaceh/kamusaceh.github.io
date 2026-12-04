@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B174-0056",
+ "berkas": "k/kueueng.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "kueueng",
+ "headword_verified": "kueueng",
+ "search_form": "kueueng",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 486, baris 5; kutipan mentah: kueueng v melingkarkan, memilin,,,            tertahan-tahan: pazcozz mew- — ? J1 PDF layout verification (layout_exact_or_normalized); source page 486.",
+ "jawi": "کويويڠ",
+ "halaman": {
+  "mulai": 486.0,
+  "selesai": 486.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kueueng v melingkarkan, memilin,,,            tertahan-tahan: pazcozz mew- — ?",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

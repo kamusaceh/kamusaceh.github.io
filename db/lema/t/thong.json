@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B219-0008",
+ "berkas": "t/thong.json",
+ "volume_id": "J2",
+ "section_id": "B219",
+ "headword_original": "thong",
+ "headword_verified": "thong",
+ "search_form": "thong",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 425, baris 3; unit 421-430; kutipan mentah: thong -> th'ong Visual check PDF halaman 425: lema \"thong\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "توڠ",
+ "halaman": {
+  "mulai": 425.0,
+  "selesai": 425.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "thong -> th'ong",
+   "confidence": "low"
+  }
+ ]
+}

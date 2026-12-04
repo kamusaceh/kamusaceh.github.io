@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0449",
+ "berkas": "d/dusen.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "dusen",
+ "headword_verified": "dusen",
+ "search_form": "dusen",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: dusen, luseh zz dusin, lusin: si ~ , selusin; bungkbih ~ , sj sapu tangan yg bagian tepinya berpetak-petak; mew ~ (~), berlusin (-lusin) POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 209.",
+ "jawi": "دوسين",
+ "halaman": {
+  "mulai": "209",
+  "selesai": "209"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lusin, lusin: si ~ , selusin; bungkbih ~ , sj sapu tangan yg bagian tepinya berpetak-petak; mew ~ (~), berlusin (-lusin)",
+   "confidence": "low"
+  }
+ ]
+}

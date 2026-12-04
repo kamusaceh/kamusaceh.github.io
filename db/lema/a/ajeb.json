@@ -1,0 +1,58 @@
+{
+ "id": "J1-E-A-0099",
+ "berkas": "a/ajeb.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "'ajeb",
+ "headword_verified": "'ajeb",
+ "search_form": "ajeb",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 34.",
+ "jawi": "عاجيب",
+ "halaman": {
+  "mulai": "34",
+  "selesai": "34"
+ },
+ "makna": [
+  {
+   "definition_raw": "ajaib, mengherankan, ganjil, aneh",
+   "confidence": "medium",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0042",
+     "example_raw": "teu -, heran-heran; hireuen teu -, melakukan sesuatu yang mengherankan; bek meung haba jipeu -, nyang kon narit jijak buka",
+     "translation_raw": "menambah-nambah cerita sehingga terdengar ajaib; yang rahasia pun dibeberkannya",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "true"
+    }
+   ]
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P034-020",
+   "target_text": "'ajab",
+   "relation": "related",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 34; target belum dicocokkan."
+  },
+  {
+   "reference_id": "J1-REF-P034-021",
+   "target_text": "'ajayeb",
+   "relation": "related",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 34; target belum dicocokkan."
+  },
+  {
+   "reference_id": "J1-REF-P034-022",
+   "target_text": "hereuen",
+   "relation": "related",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 34; target belum dicocokkan."
+  }
+ ]
+}

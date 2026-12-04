@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B207-0031",
+ "berkas": "s/seulampee.json",
+ "volume_id": "J2",
+ "section_id": "B207",
+ "headword_original": "seulampee",
+ "headword_verified": "seulampee",
+ "search_form": "seulampee",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 304, baris 17; unit 301-310; kutipan mentah: seulampee, n, seunampèe, teulampèe,        dua buah gunung yg tinggi di da- Visual check PDF halaman 304: lema \"seulampee\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيولامڤيي",
+ "halaman": {
+  "mulai": 304.0,
+  "selesai": 304.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "seulampee, n, seunampèe, teulampèe,        dua buah gunung yg tinggi di da-",
+   "confidence": "low"
+  }
+ ]
+}

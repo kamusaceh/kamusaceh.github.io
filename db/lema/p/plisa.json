@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B194-0030",
+ "berkas": "p/plisa.json",
+ "volume_id": "J2",
+ "section_id": "B194",
+ "headword_original": "plisa",
+ "headword_verified": "plisa",
+ "search_form": "plisa",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 177, baris 4; unit 171-180; kutipan mentah: plisa -> kacang, Visual check PDF halaman 177: lema \"plisa\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤليسا",
+ "halaman": {
+  "mulai": 177.0,
+  "selesai": 177.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "plisa -> kacang,",
+   "confidence": "low"
+  }
+ ]
+}

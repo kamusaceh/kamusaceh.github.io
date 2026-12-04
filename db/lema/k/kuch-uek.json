@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B174-0046",
+ "berkas": "k/kuch-uek.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "kuch'uek",
+ "headword_verified": "kuch'uek",
+ "search_form": "kuch'uek",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 483, baris 7; kutipan mentah: kuch'uek a khusyuuk kusuk, rendah          Orang macam Anda tidak diterhna J1 PDF layout verification (layout_exact_or_normalized); source page 483.",
+ "jawi": "کوچعويک",
+ "halaman": {
+  "mulai": 483.0,
+  "selesai": 483.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kuch'uek a khusyuuk kusuk, rendah          Orang macam Anda tidak diterhna",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

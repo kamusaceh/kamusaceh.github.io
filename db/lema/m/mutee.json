@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B183-0046",
+ "berkas": "m/mutee.json",
+ "volume_id": "J2",
+ "section_id": "B183",
+ "headword_original": "mutee",
+ "headword_verified": "mutee",
+ "search_form": "mutee",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 68, baris 34; unit 61-70; kutipan mentah: mutee -> muntè' Visual check PDF halaman 68: lema \"mutee\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "موتيي",
+ "halaman": {
+  "mulai": 68.0,
+  "selesai": 68.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "mutee -> muntè'",
+   "confidence": "low"
+  }
+ ]
+}

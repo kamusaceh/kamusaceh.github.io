@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B180-0031",
+ "berkas": "m/meuleuha.json",
+ "volume_id": "J2",
+ "section_id": "B180",
+ "headword_original": "meuleuha",
+ "headword_verified": "meuleuha",
+ "search_form": "meuleuha",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 39, baris 20; unit 31-40; kutipan mentah: meuleuha a terkenal, berkat, restu,       tahun Visual check PDF halaman 39: lema \"meuleuha\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ميوليوها",
+ "halaman": {
+  "mulai": 39.0,
+  "selesai": 39.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "meuleuha a terkenal, berkat, restu,       tahun",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B173-0014",
+ "berkas": "k/keukura-kura-kura.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "keukura, kura-kura",
+ "headword_verified": "keukura, kura-kura",
+ "search_form": "keukura, kura-kura",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 423, baris 7; kutipan mentah: keukura, kura-kura n kura-kura yg hi-     keulasi -> klasi J1 PDF layout verification (layout_exact_or_normalized); source page 423.",
+ "jawi": "کيوکورا, کورا-کورا",
+ "halaman": {
+  "mulai": 423.0,
+  "selesai": 423.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "keukura, kura-kura n kura-kura yg hi-     keulasi -> klasi",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

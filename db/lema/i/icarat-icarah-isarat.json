@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B171-0013",
+ "berkas": "i/icarat-icarah-isarat.json",
+ "volume_id": "J1",
+ "section_id": "B171",
+ "headword_original": "icarat, icarah, isarat",
+ "headword_verified": "icarat, icarah, isarat",
+ "search_form": "icarat, icarah, isarat",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 326, baris 10; kutipan mentah: icarat, icarah, isarat n isyarat, pe-         kenduri maulid; - peujamee, J1 PDF layout verification (layout_exact_or_normalized); source page 326.",
+ "jawi": "يچارات, يچاراه, يسارات",
+ "halaman": {
+  "mulai": 326.0,
+  "selesai": 326.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "icarat, icarah, isarat n isyarat, pe-         kenduri maulid; - peujamee,",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

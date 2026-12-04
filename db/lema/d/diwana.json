@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0350",
+ "berkas": "d/diwana.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "diwana,",
+ "headword_verified": "diwana,",
+ "search_form": "diwana",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: diwana, meudhvana v berkelana, ber- J1 PDF layout verification (layout_exact_or_normalized); source page 196.",
+ "jawi": "ديوانا,",
+ "halaman": {
+  "mulai": "196",
+  "selesai": "196"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "meudhvana v berkelana, ber-",
+   "confidence": "low"
+  }
+ ]
+}

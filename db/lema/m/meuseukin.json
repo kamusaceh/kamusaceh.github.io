@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B181-0041",
+ "berkas": "m/meuseukin.json",
+ "volume_id": "J2",
+ "section_id": "B181",
+ "headword_original": "meuseukin",
+ "headword_verified": "meuseukin",
+ "search_form": "meuseukin",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 48, baris 33; unit 41-50; kutipan mentah: meuseukin n miskin (seringkah diper-    2 Visual check PDF halaman 48: lema \"meuseukin\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ميوسيوکين",
+ "halaman": {
+  "mulai": 48.0,
+  "selesai": 48.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "meuseukin n miskin (seringkah diper-    2",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,623 @@
+[
+ {
+  "id": "J2-E-B186-0016",
+  "kata": "6n",
+  "berkas": "n-1.json",
+  "homonim": 1
+ },
+ {
+  "id": "J2-E-B214-0004",
+  "kata": "n",
+  "berkas": "n-2.json",
+  "homonim": 2
+ },
+ {
+  "id": "J2-E-B185-0028",
+  "kata": "n'oh",
+  "berkas": "n-oh.json"
+ },
+ {
+  "id": "J2-E-B183-0048",
+  "kata": "na",
+  "berkas": "na-1.json",
+  "homonim": 1
+ },
+ {
+  "id": "J2-RECON-N-0001",
+  "kata": "na",
+  "berkas": "na-2.json",
+  "jenis": "adv",
+  "homonim": 2
+ },
+ {
+  "id": "J2-E-B183-0050",
+  "kata": "nab",
+  "berkas": "nab.json"
+ },
+ {
+  "id": "J2-E-B183-0049",
+  "kata": "nabeuet",
+  "berkas": "nabeuet.json"
+ },
+ {
+  "id": "J2-E-B184-0004",
+  "kata": "nada",
+  "berkas": "nada.json"
+ },
+ {
+  "id": "J2-E-B184-0006",
+  "kata": "nadi",
+  "berkas": "nadi.json"
+ },
+ {
+  "id": "J2-E-B184-0007",
+  "kata": "naeb",
+  "berkas": "naeb.json"
+ },
+ {
+  "id": "J2-E-B184-0008",
+  "kata": "naga",
+  "berkas": "naga.json"
+ },
+ {
+  "id": "J2-E-B184-0001",
+  "kata": "nagasari",
+  "berkas": "nagasari.json"
+ },
+ {
+  "id": "J2-E-B184-0002",
+  "kata": "nagataru",
+  "berkas": "nagataru.json"
+ },
+ {
+  "id": "J2-E-B184-0003",
+  "kata": "nah'i",
+  "berkas": "nah-i.json"
+ },
+ {
+  "id": "J2-E-B184-0005",
+  "kata": "nah'u",
+  "berkas": "nah-u.json"
+ },
+ {
+  "id": "J2-E-B184-0009",
+  "kata": "nahuda, lahuda",
+  "berkas": "nahuda-lahuda.json"
+ },
+ {
+  "id": "J2-E-B184-0010",
+  "kata": "najih",
+  "berkas": "najih.json"
+ },
+ {
+  "id": "J2-E-B206-0070",
+  "kata": "nak",
+  "berkas": "nak.json"
+ },
+ {
+  "id": "J2-E-B184-0011",
+  "kata": "'nakai",
+  "berkas": "nakai.json"
+ },
+ {
+  "id": "J2-E-B184-0012",
+  "kata": "nakat",
+  "berkas": "nakat.json"
+ },
+ {
+  "id": "J2-E-B184-0013",
+  "kata": "naki",
+  "berkas": "naki.json"
+ },
+ {
+  "id": "J2-E-B184-0014",
+  "kata": "naknak",
+  "berkas": "naknak.json"
+ },
+ {
+  "id": "J2-E-B184-0015",
+  "kata": "nala, nangla",
+  "berkas": "nala-nangla.json"
+ },
+ {
+  "id": "J2-E-B184-0016",
+  "kata": "naleueng",
+  "berkas": "naleueng.json"
+ },
+ {
+  "id": "J1-E-B170-0101",
+  "kata": "nama",
+  "berkas": "nama.json"
+ },
+ {
+  "id": "J2-E-B184-0017",
+  "kata": "nana",
+  "berkas": "nana.json"
+ },
+ {
+  "id": "J2-E-B184-0018",
+  "kata": "nang",
+  "berkas": "nang.json"
+ },
+ {
+  "id": "J2-E-B184-0019",
+  "kata": "nanggri",
+  "berkas": "nanggri.json"
+ },
+ {
+  "id": "J2-E-B184-0020",
+  "kata": "napeusu, napsu",
+  "berkas": "napeusu-napsu.json"
+ },
+ {
+  "id": "J2-E-B184-0022",
+  "kata": "naph'aih",
+  "berkas": "naph-aih.json"
+ },
+ {
+  "id": "J2-E-B184-0023",
+  "kata": "naphi",
+  "berkas": "naphi.json"
+ },
+ {
+  "id": "J2-E-B184-0025",
+  "kata": "napiri",
+  "berkas": "napiri.json"
+ },
+ {
+  "id": "J2-E-B184-0026",
+  "kata": "napoh, lapôh",
+  "berkas": "napoh-lapoh.json"
+ },
+ {
+  "id": "J2-E-B184-0027",
+  "kata": "napsu",
+  "berkas": "napsu.json"
+ },
+ {
+  "id": "J2-E-B184-0029",
+  "kata": "narasaweutu, naraseutu",
+  "berkas": "narasaweutu-naraseutu.json"
+ },
+ {
+  "id": "J2-E-B184-0021",
+  "kata": "narit, meunarit, marit",
+  "berkas": "narit-meunarit-marit.json"
+ },
+ {
+  "id": "J2-E-B184-0024",
+  "kata": "naseukhah",
+  "berkas": "naseukhah-1.json",
+  "homonim": 1
+ },
+ {
+  "id": "J2-E-B184-0041",
+  "kata": "naseukhah",
+  "berkas": "naseukhah-2.json",
+  "homonim": 2
+ },
+ {
+  "id": "J1-STG-G-W131",
+  "kata": "nasi",
+  "berkas": "nasi-1.json",
+  "homonim": 1
+ },
+ {
+  "id": "J2-E-B218-0028",
+  "kata": "nasi",
+  "berkas": "nasi-2.json",
+  "homonim": 2
+ },
+ {
+  "id": "J2-E-B184-0028",
+  "kata": "nasib, naséb",
+  "berkas": "nasib-naseb.json"
+ },
+ {
+  "id": "J2-E-B184-0030",
+  "kata": "nasuha",
+  "berkas": "nasuha.json"
+ },
+ {
+  "id": "J2-E-B184-0031",
+  "kata": "naw'aih, nawaih",
+  "berkas": "naw-aih-nawaih.json"
+ },
+ {
+  "id": "J2-E-B184-0032",
+  "kata": "naw'ong",
+  "berkas": "naw-ong.json"
+ },
+ {
+  "id": "J2-E-B184-0033",
+  "kata": "nècaya, naseucaya",
+  "berkas": "necaya-naseucaya.json"
+ },
+ {
+  "id": "J2-E-B184-0034",
+  "kata": "neh",
+  "berkas": "neh.json"
+ },
+ {
+  "id": "J2-E-B184-0035",
+  "kata": "nèkmat",
+  "berkas": "nekmat.json"
+ },
+ {
+  "id": "J2-E-B184-0036",
+  "kata": "nenek",
+  "berkas": "nenek.json"
+ },
+ {
+  "id": "J2-E-B184-0037",
+  "kata": "nèng, hanèng",
+  "berkas": "neng-haneng.json"
+ },
+ {
+  "id": "J1-E-B175-0013",
+  "kata": "neu, haba",
+  "berkas": "neu-haba.json",
+  "jenis": "a"
+ },
+ {
+  "id": "J2-E-B184-0038",
+  "kata": "neuh'aih",
+  "berkas": "neuh-aih.json"
+ },
+ {
+  "id": "J2-E-B184-0039",
+  "kata": "neuraka",
+  "berkas": "neuraka.json"
+ },
+ {
+  "id": "J2-E-B184-0040",
+  "kata": "neuseukah",
+  "berkas": "neuseukah.json"
+ },
+ {
+  "id": "J2-E-B184-0042",
+  "kata": "nga",
+  "berkas": "nga.json"
+ },
+ {
+  "id": "J2-E-B184-0043",
+  "kata": "nga-nga",
+  "berkas": "nga-nga.json"
+ },
+ {
+  "id": "J2-E-B184-0045",
+  "kata": "ngab-ngab",
+  "berkas": "ngab-ngab.json"
+ },
+ {
+  "id": "J2-E-B184-0046",
+  "kata": "ngabô",
+  "berkas": "ngabo.json"
+ },
+ {
+  "id": "J2-E-B184-0044",
+  "kata": "ngah",
+  "berkas": "ngah.json"
+ },
+ {
+  "id": "J2-E-B190-0022",
+  "kata": "ngapet",
+  "berkas": "ngapet.json"
+ },
+ {
+  "id": "J2-E-B184-0047",
+  "kata": "ngè-ngo",
+  "berkas": "nge-ngo.json"
+ },
+ {
+  "id": "J2-E-B185-0001",
+  "kata": "ngèng-ngèng",
+  "berkas": "ngeng-ngeng.json"
+ },
+ {
+  "id": "J2-E-B185-0002",
+  "kata": "ngeu",
+  "berkas": "ngeu.json"
+ },
+ {
+  "id": "J2-E-B185-0003",
+  "kata": "ngeudéh",
+  "berkas": "ngeudeh.json"
+ },
+ {
+  "id": "J2-E-B185-0004",
+  "kata": "ngeuldh",
+  "berkas": "ngeuldh.json"
+ },
+ {
+  "id": "J2-E-B185-0005",
+  "kata": "ngeun-ngeun",
+  "berkas": "ngeun-ngeun.json"
+ },
+ {
+  "id": "J2-E-B185-0007",
+  "kata": "nggeu",
+  "berkas": "nggeu.json"
+ },
+ {
+  "id": "J2-E-B185-0008",
+  "kata": "nggeuk-nggeuk",
+  "berkas": "nggeuk-nggeuk.json"
+ },
+ {
+  "id": "J2-E-B185-0011",
+  "kata": "ngieng",
+  "berkas": "ngieng.json"
+ },
+ {
+  "id": "J2-E-B185-0012",
+  "kata": "ngigoe",
+  "berkas": "ngigoe.json"
+ },
+ {
+  "id": "J2-E-B185-0006",
+  "kata": "ngirap",
+  "berkas": "ngirap.json"
+ },
+ {
+  "id": "J1-E-B169-0125",
+  "kata": "ngis",
+  "berkas": "ngis.json"
+ },
+ {
+  "id": "J2-E-B185-0013",
+  "kata": "ngom",
+  "berkas": "ngom.json"
+ },
+ {
+  "id": "J2-E-B185-0014",
+  "kata": "ngom-ngom",
+  "berkas": "ngom-ngom.json"
+ },
+ {
+  "id": "J2-E-B185-0015",
+  "kata": "ngon",
+  "berkas": "ngon.json"
+ },
+ {
+  "id": "J2-E-B185-0016",
+  "kata": "ngui",
+  "berkas": "ngui.json"
+ },
+ {
+  "id": "J2-E-B185-0020",
+  "kata": "ni",
+  "berkas": "ni-1.json",
+  "homonim": 1
+ },
+ {
+  "id": "J2-RECON-N-0002",
+  "kata": "ni",
+  "berkas": "ni-2.json",
+  "jenis": "n",
+  "homonim": 2
+ },
+ {
+  "id": "J2-E-B185-0017",
+  "kata": "nidéh",
+  "berkas": "nideh.json"
+ },
+ {
+  "id": "J2-E-B185-0018",
+  "kata": "nie",
+  "berkas": "nie.json"
+ },
+ {
+  "id": "J2-E-B185-0019",
+  "kata": "nieh",
+  "berkas": "nieh.json"
+ },
+ {
+  "id": "J2-E-B185-0022",
+  "kata": "nikah",
+  "berkas": "nikah.json"
+ },
+ {
+  "id": "J2-E-B185-0021",
+  "kata": "nila",
+  "berkas": "nila.json"
+ },
+ {
+  "id": "J2-RECON-N-0003",
+  "kata": "nipeh",
+  "berkas": "nipeh.json",
+  "jenis": "n"
+ },
+ {
+  "id": "J2-E-B185-0023",
+  "kata": "niph'aih",
+  "berkas": "niph-aih.json"
+ },
+ {
+  "id": "J2-RECON-N-0004",
+  "kata": "nira, ie nira",
+  "berkas": "nira-ie-nira.json",
+  "jenis": "n"
+ },
+ {
+  "id": "J2-E-B185-0024",
+  "kata": "niran",
+  "berkas": "niran.json"
+ },
+ {
+  "id": "J2-E-B185-0025",
+  "kata": "niréh",
+  "berkas": "nireh.json"
+ },
+ {
+  "id": "J2-E-B185-0026",
+  "kata": "nirôh, lirôh, nirô, lirô",
+  "berkas": "niroh-liroh-niro-liro.json"
+ },
+ {
+  "id": "J2-E-B185-0030",
+  "kata": "noi",
+  "berkas": "noi.json"
+ },
+ {
+  "id": "J2-E-B185-0031",
+  "kata": "noih, noeh",
+  "berkas": "noih-noeh.json"
+ },
+ {
+  "id": "J2-E-B185-0033",
+  "kata": "nok",
+  "berkas": "nok.json"
+ },
+ {
+  "id": "J2-E-B185-0032",
+  "kata": "nok, ngok",
+  "berkas": "nok-ngok.json"
+ },
+ {
+  "id": "J2-E-B185-0034",
+  "kata": "nona",
+  "berkas": "nona.json"
+ },
+ {
+  "id": "J2-E-B185-0035",
+  "kata": "noteupah",
+  "berkas": "noteupah.json"
+ },
+ {
+  "id": "J2-E-B185-0027",
+  "kata": "ntuek",
+  "berkas": "ntuek.json"
+ },
+ {
+  "id": "J2-E-B185-0029",
+  "kata": "nu",
+  "berkas": "nu.json"
+ },
+ {
+  "id": "J2-E-B179-0007",
+  "kata": "nucia",
+  "berkas": "nucia.json"
+ },
+ {
+  "id": "J2-E-B185-0036",
+  "kata": "nuga",
+  "berkas": "nuga.json"
+ },
+ {
+  "id": "J2-RECON-N-0005",
+  "kata": "numôi, numbôi (Ingg)",
+  "berkas": "numoi-numboi-ingg.json",
+  "jenis": "n"
+ },
+ {
+  "id": "J2-E-B185-0041",
+  "kata": "nuntut, meununtut",
+  "berkas": "nuntut-meununtut.json"
+ },
+ {
+  "id": "J2-E-B185-0038",
+  "kata": "nuraga",
+  "berkas": "nuraga.json"
+ },
+ {
+  "id": "J2-E-B185-0042",
+  "kata": "nuraka, neuraka, noraka",
+  "berkas": "nuraka-neuraka-noraka.json"
+ },
+ {
+  "id": "J2-E-B207-0013",
+  "kata": "nya",
+  "berkas": "nya.json"
+ },
+ {
+  "id": "J2-E-B185-0039",
+  "kata": "nyab",
+  "berkas": "nyab.json"
+ },
+ {
+  "id": "J2-E-B185-0037",
+  "kata": "nyab, nyhab",
+  "berkas": "nyab-nyhab.json"
+ },
+ {
+  "id": "J2-E-B185-0040",
+  "kata": "nyabak, meunyabak",
+  "berkas": "nyabak-meunyabak.json"
+ },
+ {
+  "id": "J2-E-B185-0043",
+  "kata": "nyala",
+  "berkas": "nyala.json"
+ },
+ {
+  "id": "J2-E-B185-0044",
+  "kata": "nyaman",
+  "berkas": "nyaman.json"
+ },
+ {
+  "id": "J2-E-B185-0045",
+  "kata": "nyampang, jampang, yampang",
+  "berkas": "nyampang-jampang-yampang.json"
+ },
+ {
+  "id": "J2-E-B185-0047",
+  "kata": "nyanyi, nyai",
+  "berkas": "nyanyi-nyai.json"
+ },
+ {
+  "id": "J2-E-B185-0048",
+  "kata": "nyanyoe, nyanyi",
+  "berkas": "nyanyoe-nyanyi.json"
+ },
+ {
+  "id": "J2-E-B185-0046",
+  "kata": "nyaréng",
+  "berkas": "nyareng.json"
+ },
+ {
+  "id": "J2-E-B186-0001",
+  "kata": "nyèb-nyèb, meunyèb-nyèb",
+  "berkas": "nyeb-nyeb-meunyeb-nyeb.json"
+ },
+ {
+  "id": "J2-E-B186-0002",
+  "kata": "nyheh, nyeh",
+  "berkas": "nyheh-nyeh.json"
+ },
+ {
+  "id": "J2-E-B186-0003",
+  "kata": "nyhob",
+  "berkas": "nyhob.json"
+ },
+ {
+  "id": "J2-E-B186-0004",
+  "kata": "nyhue",
+  "berkas": "nyhue.json"
+ },
+ {
+  "id": "J2-E-B186-0005",
+  "kata": "nyidra, nyindra, indra",
+  "berkas": "nyidra-nyindra-indra.json"
+ },
+ {
+  "id": "J2-E-B186-0006",
+  "kata": "nyo",
+  "berkas": "nyo.json"
+ },
+ {
+  "id": "J2-E-B179-0025",
+  "kata": "nyot",
+  "berkas": "nyot.json"
+ },
+ {
+  "id": "J2-E-B186-0007",
+  "kata": "nyue,nyhue",
+  "berkas": "nyue-nyhue.json"
+ },
+ {
+  "id": "J2-E-B186-0008",
+  "kata": "nyuló",
+  "berkas": "nyulo.json"
+ }
+]

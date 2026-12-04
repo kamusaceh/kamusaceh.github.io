@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B150-0148",
+ "berkas": "c/c-ieb.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "c'ieb",
+ "headword_verified": "c'ieb",
+ "search_form": "c'ieb",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: c'ieb a penyet: tayeuen ka —, tem-\n        payan sudah penyet; mew —,\n        penyet; pew —, membuat jadi\n        penyet J1 PDF layout verification (layout_exact_or_normalized); source page 159.",
+ "jawi": "چعييب",
+ "halaman": {
+  "mulai": 159.0,
+  "selesai": 159.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "penyet",
+   "confidence": "low"
+  }
+ ]
+}

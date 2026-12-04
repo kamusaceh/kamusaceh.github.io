@@ -1,0 +1,34 @@
+{
+ "id": "J1-E-A-0123",
+ "berkas": "a/akhi.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "akhi",
+ "headword_verified": "akhi",
+ "search_form": "akhi",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 37.",
+ "jawi": "اخي",
+ "halaman": {
+  "mulai": "37",
+  "selesai": "37"
+ },
+ "makna": [
+  {
+   "definition_raw": "sahabatku, saudaraku; sunggoh sunggoh",
+   "confidence": "medium"
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P037-001",
+   "target_text": "dudoe",
+   "relation": "see",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 37; target belum dicocokkan."
+  }
+ ]
+}

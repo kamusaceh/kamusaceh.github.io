@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B207-0044",
+ "berkas": "s/seulimbot.json",
+ "volume_id": "J2",
+ "section_id": "B207",
+ "headword_original": "seulimbôt",
+ "headword_verified": "seulimbôt",
+ "search_form": "seulimbôt",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 305, baris 41; unit 301-310; kutipan mentah: seulimbôt, n limbôt, seulimbot seli- Visual check PDF halaman 305: lema \"seulimbôt\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيوليمبوت",
+ "halaman": {
+  "mulai": 305.0,
+  "selesai": 305.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "seulimbôt, n limbôt, seulimbot seli-",
+   "confidence": "low"
+  }
+ ]
+}

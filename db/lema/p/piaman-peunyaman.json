@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B193-0013",
+ "berkas": "p/piaman-peunyaman.json",
+ "volume_id": "J2",
+ "section_id": "B193",
+ "headword_original": "piaman, peunyaman",
+ "headword_verified": "piaman, peunyaman",
+ "search_form": "piaman, peunyaman",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 163, baris 17; unit 161-170; kutipan mentah: piaman, peunyaman n pinjaman: —               reukat ka -, Jalan utk mencari Visual check PDF halaman 163: lema \"piaman, peunyaman\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤيامان, ڤيوڽامان",
+ "halaman": {
+  "mulai": 163.0,
+  "selesai": 163.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "piaman, peunyaman n pinjaman: —               reukat ka -, Jalan utk mencari",
+   "confidence": "low"
+  }
+ ]
+}

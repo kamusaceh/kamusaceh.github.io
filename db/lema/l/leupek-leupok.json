@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B175-0132",
+ "berkas": "l/leupek-leupok.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "leupek-leupok",
+ "headword_verified": "leupek-leupok",
+ "search_form": "leupek-leupok",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 554, baris 6; kutipan mentah: leupek-leupok ->        leupak-leupok,        tidur di tikar rotan shg badan J1 PDF layout verification (layout_exact_or_normalized); source page 554.",
+ "jawi": "ليوڤيک-ليوڤوک",
+ "halaman": {
+  "mulai": 554.0,
+  "selesai": 554.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "leupek-leupok ->        leupak-leupok,        tidur di tikar rotan shg badan",
+   "confidence": "low"
+  }
+ ]
+}

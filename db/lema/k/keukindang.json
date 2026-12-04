@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B173-0005",
+ "berkas": "k/keukindang.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "keukindang",
+ "headword_verified": "keukindang",
+ "search_form": "keukindang",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 422, baris 7; kutipan mentah: keukindang zz torak kosong dr rotan J1 PDF layout verification (layout_exact_or_normalized); source page 422.",
+ "jawi": "کيوکينداڠ",
+ "halaman": {
+  "mulai": 422.0,
+  "selesai": 422.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "keukindang zz torak kosong dr rotan",
+   "confidence": "low"
+  }
+ ]
+}

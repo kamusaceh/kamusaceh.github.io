@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B199-0026",
+ "berkas": "r/rateb.json",
+ "volume_id": "J2",
+ "section_id": "B199",
+ "headword_original": "rateb",
+ "headword_verified": "rateb",
+ "search_form": "rateb",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 228, baris 33; unit 221-230; kutipan mentah: rateb n ratib, sj latihan agama dng      mana?      meu—,       melakukan Visual check PDF halaman 228: lema \"rateb\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "راتيب",
+ "halaman": {
+  "mulai": 228.0,
+  "selesai": 228.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "rateb n ratib, sj latihan agama dng      mana?      meu—,       melakukan",
+   "confidence": "low"
+  }
+ ]
+}

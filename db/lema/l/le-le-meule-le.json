@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B175-0051",
+ "berkas": "l/le-le-meule-le.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "le-le', meule'-le",
+ "headword_verified": "le-le', meule'-le",
+ "search_form": "le-le', meule'-le",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 536, baris 11; kutipan mentah: le-le', meule'-le a keadaan hampir ter-        onyak-anyik, sedang mengonyak- J1 PDF layout verification (layout_exact_or_normalized); source page 536.",
+ "jawi": "لي-ليع, ميوليع-لي",
+ "halaman": {
+  "mulai": 536.0,
+  "selesai": 536.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "le-le', meule'-le a keadaan hampir ter-        onyak-anyik, sedang mengonyak-",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

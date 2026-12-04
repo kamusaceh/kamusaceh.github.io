@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B222-0005",
+ "berkas": "t/tuik.json",
+ "volume_id": "J2",
+ "section_id": "B222",
+ "headword_original": "tuik",
+ "headword_verified": "tuik",
+ "search_form": "tuik",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 452, baris 18; unit 451-460; kutipan mentah: tuik -> tuwik Visual check PDF halaman 452: lema \"tuik\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تويک",
+ "halaman": {
+  "mulai": 452.0,
+  "selesai": 452.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tuik -> tuwik",
+   "confidence": "low"
+  }
+ ]
+}

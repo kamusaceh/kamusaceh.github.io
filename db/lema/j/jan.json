@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B171-0092",
+ "berkas": "j/jan.json",
+ "volume_id": "J1",
+ "section_id": "B171",
+ "headword_original": "jan",
+ "headword_verified": "jan",
+ "search_form": "jan",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 350, baris 17; kutipan mentah: jan zz keselamatan, waktu, jikalau:       bila-bila saja pun boleh, terse- J1 PDF layout verification (layout_exact_or_normalized); source page 350.",
+ "jawi": "جان",
+ "halaman": {
+  "mulai": 350.0,
+  "selesai": 350.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "jan zz keselamatan, waktu, jikalau:       bila-bila saja pun boleh, terse-",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B192-0013",
+ "berkas": "p/peuranjat-peurancat-keur-njat.json",
+ "volume_id": "J2",
+ "section_id": "B192",
+ "headword_original": "peuranjat, peurancat, keur-njat",
+ "headword_verified": "peuranjat, peurancat, keur-njat",
+ "search_form": "peuranjat, peurancat, keur-njat",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 152, baris 18; unit 151-160; kutipan mentah: peuranjat, peurancat, keur-njat a       peureubuetan, preubuetan n perbuat- Visual check PDF halaman 152: lema \"peuranjat, peurancat, keur-njat\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤيورانجات, ڤيورانچات, کيور-نجات",
+ "halaman": {
+  "mulai": 152.0,
+  "selesai": 152.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "peuranjat, peurancat, keur-njat a       peureubuetan, preubuetan n perbuat-",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B228-0011",
+ "berkas": "w/wexek.json",
+ "volume_id": "J2",
+ "section_id": "B228",
+ "headword_original": "wexek",
+ "headword_verified": "wexek",
+ "search_form": "wexek",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 513, baris 24; unit 511-520; kutipan mentah: wexek v membagi: - areuta, mem- wite n witir: seumayang -, sembah- Visual check PDF halaman 513: lema \"wexek\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ويکسيک",
+ "halaman": {
+  "mulai": 513.0,
+  "selesai": 513.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "wexek v membagi: - areuta, mem- wite n witir: seumayang -, sembah-",
+   "confidence": "low"
+  }
+ ]
+}

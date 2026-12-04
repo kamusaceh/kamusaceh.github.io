@@ -1,0 +1,57 @@
+{
+ "id": "J1-E-A-0020",
+ "berkas": "a/abuen.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "abuen",
+ "headword_verified": "abuen",
+ "search_form": "abuen",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "makna ekonomi dan rujukan silang",
+ "jawi": "ابوين",
+ "halaman": {
+  "mulai": "26",
+  "selesai": "26"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kelebihan, nilai lebih dalam urusan dagang yang diperoleh pembeli di luar perseroan",
+   "definition_verified": "kelebihan, nilai lebih dalam urusan dagang yang diperoleh pembeli di luar perseroan",
+   "confidence": "high"
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P026-012",
+   "target_text": "balong",
+   "relation": "see_also",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan tercetak pada PDF 26; target belum dicocokkan dengan entri lain."
+  },
+  {
+   "reference_id": "J1-REF-P026-013",
+   "target_text": "bungong",
+   "relation": "see_also",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan tercetak pada PDF 26; target belum dicocokkan dengan entri lain."
+  },
+  {
+   "reference_id": "J1-REF-P026-014",
+   "target_text": "hareukat",
+   "relation": "see_also",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan tercetak pada PDF 26; target belum dicocokkan dengan entri lain."
+  },
+  {
+   "reference_id": "J1-REF-P026-015",
+   "target_text": "laba",
+   "relation": "see_also",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan tercetak pada PDF 26; target belum dicocokkan dengan entri lain."
+  }
+ ]
+}

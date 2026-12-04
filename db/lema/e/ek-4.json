@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B183-0018",
+ "berkas": "e/ek-4.json",
+ "volume_id": "J2",
+ "section_id": "B183",
+ "headword_original": "èk",
+ "headword_verified": "èk",
+ "search_form": "èk",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 64, baris 12; unit 61-70; kutipan mentah: èk a munafik, orang yg berpura-        cin; pu-, menurap dng munjeng. Visual check PDF halaman 64: lema \"èk\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "يک",
+ "halaman": {
+  "mulai": 64.0,
+  "selesai": 64.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "èk a munafik, orang yg berpura-        cin; pu-, menurap dng munjeng.",
+   "confidence": "low"
+  }
+ ]
+}

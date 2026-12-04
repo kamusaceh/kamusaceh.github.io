@@ -1,0 +1,35 @@
+{
+ "id": "J1-E-A-0161",
+ "berkas": "a/alet.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "alet",
+ "headword_verified": "alet",
+ "search_form": "alet",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "boundary_uncertain J1 PDF layout verification (layout_exact_or_normalized); source page 40.",
+ "jawi": "اليت",
+ "halaman": {
+  "mulai": "40",
+  "selesai": "40"
+ },
+ "makna": [
+  {
+   "definition_raw": "mengasah, menggosok, mengusap, mengelus-ngehis",
+   "confidence": "high",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0084",
+     "example_raw": "ta - sikin nyoe; hana teu-doh ji - mise",
+     "translation_raw": "asahlah pisau ini; tidak henti-hentinya ia mengusap-usap kumisnya",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    }
+   ]
+  }
+ ]
+}

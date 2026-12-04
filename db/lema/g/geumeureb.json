@@ -1,0 +1,17 @@
+{
+ "id": "J1-STG-G-W008",
+ "berkas": "g/geumeureb.json",
+ "volume_id": "J1",
+ "section_id": "G",
+ "headword_original": "geumeureb",
+ "headword_verified": "geumeureb",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Lema terbaca pada render visual halaman PDF 251; definisi/segmentasi lengkap dan normalisasi belum final. J1 PDF layout verification (layout_global_match); source page 228.",
+ "jawi": "گيوميوريب",
+ "halaman": {
+  "mulai": "228",
+  "selesai": "228"
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "id": "J1-E-B-0005",
+ "berkas": "b/baba-1.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "baba",
+ "headword_verified": "baba",
+ "search_form": "baba",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Headword and short definition visually read on PDF 68; entry completes before the next lemma babab. J1 PDF layout verification (layout_exact_or_normalized); source page 68.",
+ "jawi": "بابا",
+ "halaman": {
+  "mulai": "68",
+  "selesai": "68"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "panggilan kpd orang Cina peranakan",
+   "confidence": "medium",
+   "contoh": [
+    {
+     "example_id": "J1-EX-B-0009",
+     "example_raw": "— eek",
+     "translation_raw": "toke",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "false"
+    }
+   ]
+  }
+ ]
+}

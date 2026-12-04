@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B223-0030",
+ "berkas": "t/tutok.json",
+ "volume_id": "J2",
+ "section_id": "B223",
+ "headword_original": "tutok",
+ "headword_verified": "tutok",
+ "search_form": "tutok",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Visual check PDF467 printed p1021: headword terbaca “tutok” tanpa aksen; karakter OCR sebelumnya adalah artefak dan telah diganti menjadi u.",
+ "jawi": "توتوک",
+ "halaman": {
+  "mulai": 467.0,
+  "selesai": 467.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tutok -> cutok",
+   "confidence": "low"
+  }
+ ]
+}

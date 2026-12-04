@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B172-0143",
+ "berkas": "k/kawet.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "kawet",
+ "headword_verified": "kawet",
+ "search_form": "kawet",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 409, baris 16; kutipan mentah: kawet -> kawot J1 PDF layout verification (layout_exact_or_normalized); source page 409.",
+ "jawi": "کاويت",
+ "halaman": {
+  "mulai": 409.0,
+  "selesai": 409.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kawet -> kawot",
+   "confidence": "low"
+  }
+ ]
+}

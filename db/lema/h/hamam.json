@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B170-0102",
+ "berkas": "h/hamam.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "hamam",
+ "headword_verified": "hamam",
+ "search_form": "hamam",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 301, baris 25; kutipan mentah: hamam zz (dl hik) mandi hangat,             jatuh ke bumi tidak sadarkan diri J1 PDF layout verification (layout_exact_or_normalized); source page 301.",
+ "jawi": "هامام",
+ "halaman": {
+  "mulai": 301.0,
+  "selesai": 301.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "hamam zz (dl hik) mandi hangat,             jatuh ke bumi tidak sadarkan diri",
+   "confidence": "low"
+  }
+ ]
+}

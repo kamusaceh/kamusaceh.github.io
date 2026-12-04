@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0007",
+ "berkas": "c/cub.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cub",
+ "headword_verified": "cub",
+ "search_form": "cub",
+ "part_of_speech": "p",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cub p interjeksi utk menyatakan su- atu gerakan yg tiba-tiba J1 PDF layout verification (layout_exact_or_normalized); source page 168.",
+ "jawi": "چوب",
+ "halaman": {
+  "mulai": "168",
+  "selesai": "168"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "interjeksi utk menyatakan su- atu gerakan yg tiba-tiba",
+   "confidence": "low"
+  }
+ ]
+}

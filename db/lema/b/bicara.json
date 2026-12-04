@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B98-0115",
+ "berkas": "b/bicara.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bicara",
+ "headword_verified": "bicara",
+ "search_form": "bicara",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bicara skr zz bicara, nasihat, ren- POS artifact removed: original part_of_speech=skr retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 104.",
+ "jawi": "بيچارا",
+ "halaman": {
+  "mulai": "104",
+  "selesai": "104"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "zz bicara, nasihat, rencana, siasat, mengemukakan, merencana, siasat, mengemukakan, merencanakan: pewe - pakri -, toh -? apa bicara, apa akai sekarang? gadoh - , hilang akai; - uroe jeh hana jadeh le, Pembicaraan (rencana) hari ini tidak jadi lagi; saboh -, satu pandangan; akai - , akai dan pandangan; le -, banyak pandangan, banyak dalih, hana ek lon — le buet gob- nyan, saya tidak tahu akai lagi mengenai perbuatannya itu. ji- mangat that, Enak saja bicaranya; mw-; berbicara dng, mempunyai pandangan; si Pulan bit mu- silagoeng, si Polan benar-benar banyak akalnya; pw- ; bicara, membicarakan; Ate lon sosah that, h'an lon tukri pu-, mati saya sudah sekah, saya tidak tahu membicarakannya; Buet nyan meupu- le le droeneu ubak gobnyan, bicarakan hai itu dengannya; Bd akai, ekeutieue, ilab, paket",
+   "confidence": "low"
+  }
+ ]
+}

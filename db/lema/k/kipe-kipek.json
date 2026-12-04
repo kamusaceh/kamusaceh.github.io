@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B173-0145",
+ "berkas": "k/kipe-kipek.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "kipe, kipek",
+ "headword_verified": "kipe, kipek",
+ "search_form": "kipe, kipek",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 456, baris 26; kutipan mentah: kipe, kipek zz kantong kecil dr kulit      yg selalu mencatat amal seseo- J1 PDF layout verification (layout_exact_or_normalized); source page 456.",
+ "jawi": "کيڤي, کيڤيک",
+ "halaman": {
+  "mulai": 456.0,
+  "selesai": 456.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kipe, kipek zz kantong kecil dr kulit      yg selalu mencatat amal seseo-",
+   "confidence": "low"
+  }
+ ]
+}

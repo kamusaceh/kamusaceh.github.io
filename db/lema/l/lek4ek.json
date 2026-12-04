@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B175-0053",
+ "berkas": "l/lek4ek.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "lek4ek",
+ "headword_verified": "lek4ek",
+ "search_form": "lek4ek",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 536, baris 23; kutipan mentah: lek4ek v membelai, mengusap (ump J1 PDF layout verification (layout_exact_or_normalized); source page 536.",
+ "jawi": "ليک4يک",
+ "halaman": {
+  "mulai": 536.0,
+  "selesai": 536.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lek4ek v membelai, mengusap (ump",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

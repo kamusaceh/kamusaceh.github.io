@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B174-0145",
+ "berkas": "l/laloe.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "laloe",
+ "headword_verified": "laloe",
+ "search_form": "laloe",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 514, baris 21; kutipan mentah: laloe a asyik dng sesuatu hai, terbe-         ka geupeuteupat neubeuet gata ji- J1 PDF layout verification (layout_exact_or_normalized); source page 514.",
+ "jawi": "لالوي",
+ "halaman": {
+  "mulai": 514.0,
+  "selesai": 514.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "laloe a asyik dng sesuatu hai, terbe-         ka geupeuteupat neubeuet gata ji-",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

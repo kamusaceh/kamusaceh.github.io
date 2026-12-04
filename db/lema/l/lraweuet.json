@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B199-0032",
+ "berkas": "l/lraweuet.json",
+ "volume_id": "J2",
+ "section_id": "B199",
+ "headword_original": "lraweuet",
+ "headword_verified": "lraweuet",
+ "search_form": "lraweuet",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 230, baris 28; unit 221-230; kutipan mentah: lraweuet v menyisir rambut dgn              (pikiran) Anda dikacaukan oleh Visual check PDF halaman 230: lema \"lraweuet\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "لراويويت",
+ "halaman": {
+  "mulai": 230.0,
+  "selesai": 230.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lraweuet v menyisir rambut dgn              (pikiran) Anda dikacaukan oleh",
+   "confidence": "low"
+  }
+ ]
+}

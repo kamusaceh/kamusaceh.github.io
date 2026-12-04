@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B130-0292",
+ "berkas": "c/ceudeut.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "ceudeut",
+ "headword_verified": "ceudeut",
+ "search_form": "ceudeut",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: ceudeut a menjulur, mencuat, meng-gembung, membengkak, mene-gang: pruet ka -, pakri jijak lorn? pemtnya sudah mengembung se-kah, mengapa ia berjalan lagi? mew - , bercuat;mew - , membuat mencuat; Bd cateueng J1 PDF layout verification (layout_exact_or_normalized); source page 148.",
+ "jawi": "چيوديوت",
+ "halaman": {
+  "mulai": 148.0,
+  "selesai": 148.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "menjulur, mencuat, menggembung, membengkak, menegang:",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B210-0048",
+ "berkas": "s/soiden.json",
+ "volume_id": "J2",
+ "section_id": "B210",
+ "headword_original": "soiden",
+ "headword_verified": "soiden",
+ "search_form": "soiden",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 339, baris 2; unit 331-340; kutipan mentah: soiden n tuan, majikan -> soida, sông-abong; a meusông-abông seram- Visual check PDF halaman 339: lema \"soiden\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سويدين",
+ "halaman": {
+  "mulai": 339.0,
+  "selesai": 339.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "soiden n tuan, majikan -> soida, sông-abong; a meusông-abông seram-",
+   "confidence": "low"
+  }
+ ]
+}

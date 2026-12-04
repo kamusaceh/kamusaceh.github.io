@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B-0206",
+ "berkas": "b/beungkak-3.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "beungkak",
+ "headword_verified": "beungkak",
+ "search_form": "beungkak",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Candidate otomatis dari raw OCR; belum dipisahkan sempurna dari kolom; perlu visual check; tidak final. J1 PDF layout verification (layout_exact_or_normalized); source page 98.",
+ "jawi": "بيوڠکاک",
+ "halaman": {
+  "mulai": "98",
+  "selesai": "98"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "beungkak a tuli, pekak, berat pen-           sang secara mehntang. pw-, mem-",
+   "definition_verified": "beungkak a tuli, pekak, berat pen-           sang secara mehntang. pw-, mem-",
+   "confidence": "low"
+  }
+ ]
+}

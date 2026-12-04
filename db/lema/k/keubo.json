@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B172-0156",
+ "berkas": "k/keubo.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "keubo",
+ "headword_verified": "keubo",
+ "search_form": "keubo",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 415, baris 37; kutipan mentah: keubo zz sj kotak yg bentuknya bu- J1 PDF layout verification (layout_exact_or_normalized); source page 415.",
+ "jawi": "کيوبو",
+ "halaman": {
+  "mulai": 415.0,
+  "selesai": 415.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "keubo zz sj kotak yg bentuknya bu-",
+   "confidence": "low"
+  }
+ ]
+}

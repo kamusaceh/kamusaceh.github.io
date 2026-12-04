@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B185-0008",
+ "berkas": "n/nggeuk-nggeuk.json",
+ "volume_id": "J2",
+ "section_id": "B185",
+ "headword_original": "nggeuk-nggeuk",
+ "headword_verified": "nggeuk-nggeuk",
+ "search_form": "nggeuk-nggeuk",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 82, baris 12; unit 81-90; kutipan mentah: nggeuk-nggeuk n sj ikan laut yg pan-     ngirap Visual check PDF halaman 82: lema \"nggeuk-nggeuk\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڠگيوک-ڠگيوک",
+ "halaman": {
+  "mulai": 82.0,
+  "selesai": 82.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "nggeuk-nggeuk n sj ikan laut yg pan-     ngirap",
+   "confidence": "low"
+  }
+ ]
+}

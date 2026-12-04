@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B175-0172",
+ "berkas": "l/likek-meulikek.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "likek, meulikek",
+ "headword_verified": "likek, meulikek",
+ "search_form": "likek, meulikek",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 566, baris 18; kutipan mentah: likek, meulikek a kental; -> hkat.           Teungku itu telah meninggal J1 PDF layout verification (layout_exact_or_normalized); source page 566.",
+ "jawi": "ليکيک, ميوليکيک",
+ "halaman": {
+  "mulai": 566.0,
+  "selesai": 566.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "likek, meulikek a kental; -> hkat.           Teungku itu telah meninggal",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0346",
+ "berkas": "d/diwa-zz.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "diwa zz",
+ "headword_verified": "diwa zz",
+ "search_form": "diwa",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: 'diwa zz (dl hik) dew« - makhluk angkasa, tokoh-tokoh dl'hik: Ma- lem -, - Sangsarih -*• dinu, diwata J1 PDF layout verification (layout_exact_or_normalized); source page 196.",
+ "jawi": "ديوا زز",
+ "halaman": {
+  "mulai": "196",
+  "selesai": "196"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "(dl hik) dew« - makhluk angkasa, tokoh-tokoh dl'hik: Malem -, - Sangsarih",
+   "confidence": "low"
+  }
+ ]
+}

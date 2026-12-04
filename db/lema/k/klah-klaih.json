@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B173-0158",
+ "berkas": "k/klah-klaih.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "klah, klaih",
+ "headword_verified": "klah, klaih",
+ "search_form": "klah, klaih",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 460, baris 26; kutipan mentah: klah, klaih zz pengikat, ban (dr ro-          kawanan hewan bar): Zz'azz ik fin J1 PDF layout verification (layout_exact_or_normalized); source page 460.",
+ "jawi": "کلاه, کلايه",
+ "halaman": {
+  "mulai": 460.0,
+  "selesai": 460.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "klah, klaih zz pengikat, ban (dr ro-          kawanan hewan bar): Zz'azz ik fin",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B184-0019",
+ "berkas": "n/nanggri.json",
+ "volume_id": "J2",
+ "section_id": "B184",
+ "headword_original": "nanggri",
+ "headword_verified": "nanggri",
+ "search_form": "nanggri",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 74, baris 27; unit 71-80; kutipan mentah: nanggri -> nanggroe Visual check PDF halaman 74: lema \"nanggri\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ناڠگري",
+ "halaman": {
+  "mulai": 74.0,
+  "selesai": 74.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "nanggri -> nanggroe",
+   "confidence": "low"
+  }
+ ]
+}

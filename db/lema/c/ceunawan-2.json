@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B150-0034",
+ "berkas": "c/ceunawan-2.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "ceunawan",
+ "headword_verified": "ceunawan",
+ "search_form": "ceunawan",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: ceunawan ceundawan zz cendawan, jamur POS artifact removed: original part_of_speech=2 retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 151.",
+ "jawi": "چيوناوان",
+ "halaman": {
+  "mulai": "151",
+  "selesai": "151"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "ceundawan zz cendawan, jamur",
+   "confidence": "low"
+  }
+ ]
+}

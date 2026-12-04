@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B196-0016",
+ "berkas": "p/pula-puloe.json",
+ "volume_id": "J2",
+ "section_id": "B196",
+ "headword_original": "pula-puloe",
+ "headword_verified": "pula-puloe",
+ "search_form": "pula-puloe",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 194, baris 23; unit 191-200; kutipan mentah: pula-puloe a sangat sibuk, ke sana         lagi dng (biasanya) adik perem- Visual check PDF halaman 194: lema \"pula-puloe\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤولا-ڤولوي",
+ "halaman": {
+  "mulai": 194.0,
+  "selesai": 194.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pula-puloe a sangat sibuk, ke sana         lagi dng (biasanya) adik perem-",
+   "confidence": "low"
+  }
+ ]
+}

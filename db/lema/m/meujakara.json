@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B180-0025",
+ "berkas": "m/meujakara.json",
+ "volume_id": "J2",
+ "section_id": "B180",
+ "headword_original": "meujakara",
+ "headword_verified": "meujakara",
+ "search_form": "meujakara",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 37, baris 14; unit 31-40; kutipan mentah: meujakara -> mujakarah Visual check PDF halaman 37: lema \"meujakara\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ميوجاکارا",
+ "halaman": {
+  "mulai": 37.0,
+  "selesai": 37.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "meujakara -> mujakarah",
+   "confidence": "low"
+  }
+ ]
+}

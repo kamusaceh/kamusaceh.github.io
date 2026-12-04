@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B219-0016",
+ "berkas": "t/tiga.json",
+ "volume_id": "J2",
+ "section_id": "B219",
+ "headword_original": "tiga",
+ "headword_verified": "tiga",
+ "search_form": "tiga",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 427, baris 17; unit 421-430; kutipan mentah: tiga n tiga, (dl hik, selanjutnya me-         atau telinga seorang anak nakal): Visual check PDF halaman 427: lema \"tiga\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تيگا",
+ "halaman": {
+  "mulai": 427.0,
+  "selesai": 427.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tiga n tiga, (dl hik, selanjutnya me-         atau telinga seorang anak nakal):",
+   "confidence": "low"
+  }
+ ]
+}

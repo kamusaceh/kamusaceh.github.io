@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0255",
+ "berkas": "d/denden.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "denden",
+ "headword_verified": "denden",
+ "search_form": "denden",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: 'denden zz capung: ija bulee -,\n   sj kain baju yg sangat halus dan\n   tembus pandang J1 PDF layout verification (layout_exact_or_normalized); source page 188.",
+ "jawi": "ديندين",
+ "halaman": {
+  "mulai": "188",
+  "selesai": "188"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sj kain baju yg sangat halus dan tembus pandang",
+   "confidence": "low"
+  }
+ ]
+}

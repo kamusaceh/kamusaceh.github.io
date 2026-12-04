@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0173",
+ "berkas": "d/daneui.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "daneui",
+ "headword_verified": "daneui",
+ "search_form": "daneui",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: daneui zz danur, air yg keluar dr mayat: bek le kapajoh kuah, 'oh mate le that —, Janganlah engkau banyak makan kuah, jika meninggal akan banyak mengeluarkan danur; meu—, berdanur, mengeluarkan danur POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 181.",
+ "jawi": "دانيوي",
+ "halaman": {
+  "mulai": "181",
+  "selesai": "181"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "danur, air yg keluar dr mayat; meu—, berdanur, mengeluarkan danur",
+   "confidence": "low"
+  }
+ ]
+}

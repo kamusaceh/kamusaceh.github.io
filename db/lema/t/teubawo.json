@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B216-0020",
+ "berkas": "t/teubawo.json",
+ "volume_id": "J2",
+ "section_id": "B216",
+ "headword_original": "teubawo",
+ "headword_verified": "teubawo",
+ "search_form": "teubawo",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 400, baris 28; unit 391-400; kutipan mentah: teubawo v muncul, timbul (ump pi-          pa Visual check PDF halaman 400: lema \"teubawo\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تيوباوو",
+ "halaman": {
+  "mulai": 400.0,
+  "selesai": 400.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "teubawo v muncul, timbul (ump pi-          pa",
+   "confidence": "low"
+  }
+ ]
+}

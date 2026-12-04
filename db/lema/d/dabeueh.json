@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0105",
+ "berkas": "d/dabeueh.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "dabeueh",
+ "headword_verified": "dabeueh",
+ "search_form": "dabeueh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: dabeueh zz barang: — pewe nyang taseubn di gata? barang apa yg Anda junjung itu? J1 PDF layout verification (layout_exact_or_normalized); source page 175.",
+ "jawi": "دابيويه",
+ "halaman": {
+  "mulai": "175",
+  "selesai": "175"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "barang: — pewe nyang taseubn di gata? barang apa yg Anda junjung itu? - fin ka u kapai, barang-barang saya telah dimuat ke dl kapal; - peukan, barang-barang makanan yg tidak dpt disimpan lama dan dpt dibeli di pasar spt juadah dll; - ranub ramuan sirih; mew —, mempunyai barang, membawa barang",
+   "confidence": "low"
+  }
+ ]
+}

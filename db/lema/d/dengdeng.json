@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0259",
+ "berkas": "d/dengdeng.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "dengdeng",
+ "headword_verified": "dengdeng",
+ "search_form": "dengdeng",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: dengdeng v memamerkan, mem-\n   pertunjukkan, mempertontonkan\n   sesuatu yg tidak sehamsnya diper-\n   lihatkan: bek ta       ija bak ret,\n   janganlah Anda memamerkan\n   kain di jalan; mew       , dipamer- J1 PDF layout verification (layout_exact_or_normalized); source page 188.",
+ "jawi": "ديڠديڠ",
+ "halaman": {
+  "mulai": "188",
+  "selesai": "188"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "memamerkan, mempertunjukkan, mempertontonkan sesuatu yg tidak sehamsnya diperlihatkan",
+   "confidence": "low"
+  }
+ ]
+}

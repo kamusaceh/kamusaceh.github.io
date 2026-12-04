@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B224-0011",
+ "berkas": "u/udek.json",
+ "volume_id": "J2",
+ "section_id": "B224",
+ "headword_original": "udek",
+ "headword_verified": "udek",
+ "search_form": "udek",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 473, baris 13; unit 471-480; kutipan mentah: udek n udip, sj ikan parang-parang           anjing itu hidup, ia setia sekali Visual check PDF halaman 473: lema \"udek\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "وديک",
+ "halaman": {
+  "mulai": 473.0,
+  "selesai": 473.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "udek n udip, sj ikan parang-parang           anjing itu hidup, ia setia sekali",
+   "confidence": "low"
+  }
+ ]
+}

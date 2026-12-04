@@ -1,0 +1,34 @@
+{
+ "id": "J1-E-A-0376",
+ "berkas": "a/atawa.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "atawa",
+ "headword_verified": "atawa",
+ "search_form": "atawa",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 62.",
+ "jawi": "اتاوا",
+ "halaman": {
+  "mulai": "62",
+  "selesai": "62"
+ },
+ "makna": [
+  {
+   "definition_raw": "atau: nyoe — jeh, ini atau itu; nyo — kon, benar atau tidak",
+   "confidence": "high",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0137",
+     "example_raw": "nyoe — jeh; nyo — kon",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    }
+   ]
+  }
+ ]
+}

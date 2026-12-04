@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B222-0001",
+ "berkas": "t/tuha.json",
+ "volume_id": "J2",
+ "section_id": "B222",
+ "headword_original": "tuha",
+ "headword_verified": "tuha",
+ "search_form": "tuha",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 451, baris 8; unit 451-460; kutipan mentah: tuha a tua (utk orang, hewan dan            ning tua; mirah -, merau tua; - Visual check PDF halaman 451: lema \"tuha\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "توها",
+ "halaman": {
+  "mulai": 451.0,
+  "selesai": 451.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tuha a tua (utk orang, hewan dan            ning tua; mirah -, merau tua; -",
+   "confidence": "low"
+  }
+ ]
+}

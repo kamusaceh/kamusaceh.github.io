@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B209-0065",
+ "berkas": "s/silampara.json",
+ "volume_id": "J2",
+ "section_id": "B209",
+ "headword_original": "silampara",
+ "headword_verified": "silampara",
+ "search_form": "silampara",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 327, baris 38; unit 321-330; kutipan mentah: silampara, n silangpara pulasan, kepu-          bermain pedang, pendekar, meng- Visual check PDF halaman 327: lema \"silampara\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيلامڤارا",
+ "halaman": {
+  "mulai": 327.0,
+  "selesai": 327.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "silampara, n silangpara pulasan, kepu-          bermain pedang, pendekar, meng-",
+   "confidence": "low"
+  }
+ ]
+}

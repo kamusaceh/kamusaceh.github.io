@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B174-0071",
+ "berkas": "k/kulup-ieh-meukulup-ieh.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "kulup'ieh, meukulup'ieh",
+ "headword_verified": "kulup'ieh, meukulup'ieh",
+ "search_form": "kulup'ieh, meukulup'ieh",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 490, baris 23; kutipan mentah: kulup'ieh, meukulup'ieh a kotor             - peunoh kuta, asap mengepul- J1 PDF layout verification (layout_exact_or_normalized); source page 490.",
+ "jawi": "کولوڤعييه, ميوکولوڤعييه",
+ "halaman": {
+  "mulai": 490.0,
+  "selesai": 490.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kulup'ieh, meukulup'ieh a kotor             - peunoh kuta, asap mengepul-",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

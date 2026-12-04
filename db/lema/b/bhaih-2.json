@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B98-0087",
+ "berkas": "b/bhaih-2.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bhaih",
+ "headword_verified": "bhaih",
+ "search_form": "bhaih",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bhaih zz bagian di buku, perihal, hai, masalah J1 PDF layout verification (layout_exact_or_normalized); source page 102.",
+ "jawi": "بهايه",
+ "halaman": {
+  "mulai": 102.0,
+  "selesai": 102.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "bagian di buku, perihal, hai, masalah",
+   "confidence": "low"
+  }
+ ]
+}

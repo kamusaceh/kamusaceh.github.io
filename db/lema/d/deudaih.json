@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0266",
+ "berkas": "d/deudaih.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "deudaih",
+ "headword_verified": "deudaih",
+ "search_form": "deudaih",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: deudaih v mendadar telur: ta - boh\nmanok nyoe, dadarlah telur ayam\nini. mew - (teu -), membuat\ntelur dadar; deumeudaih, sedang\nmendadar; teungoh ji - , ia se-\ndang mendadar J1 PDF layout verification (layout_exact_or_normalized); source page 188.",
+ "jawi": "ديودايه",
+ "halaman": {
+  "mulai": "188",
+  "selesai": "188"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "mendadar telur",
+   "confidence": "low"
+  }
+ ]
+}

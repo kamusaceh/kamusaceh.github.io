@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0451",
+ "berkas": "d/duson.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "duson",
+ "headword_verified": "duson",
+ "search_form": "duson",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: duson zz dusun, pedalaman, udik, kurang sopan: neukrah rakyat banda ngon -, Ia menger-hkan rakyatnya dr kota dan dusun (dl hik); ureueng -, orang dusun; POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 209.",
+ "jawi": "دوسون",
+ "halaman": {
+  "mulai": "209",
+  "selesai": "209"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "dusun, pedalaman, udik, kurang sopan: neukrah rakyat banda ngon -, Ia menger-hkan rakyatnya dr kota dan dusun (dl hik); ureueng -, orang dusun; meu-, menyempai keadaan di dusun; ureueng nyan meu - that, Orang itu menyerupai orang dusun. pew - (-) droe, bersikap kurang sopan, berlaku spt orang dusun yg tidak tahu adat sopan-santun",
+   "confidence": "low"
+  }
+ ]
+}

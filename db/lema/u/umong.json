@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B225-0010",
+ "berkas": "u/umong.json",
+ "volume_id": "J2",
+ "section_id": "B225",
+ "headword_original": "umong",
+ "headword_verified": "umong",
+ "search_form": "umong",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 485, baris 9; unit 481-490; kutipan mentah: umong n sawah, petak bertanggul        umpaih -> eumpaih Visual check PDF halaman 485: lema \"umong\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "وموڠ",
+ "halaman": {
+  "mulai": 485.0,
+  "selesai": 485.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "umong n sawah, petak bertanggul        umpaih -> eumpaih",
+   "confidence": "low"
+  }
+ ]
+}

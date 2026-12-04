@@ -1,0 +1,17 @@
+{
+ "id": "J1-STG-G-W029",
+ "berkas": "g/geunue.json",
+ "volume_id": "J1",
+ "section_id": "G",
+ "headword_original": "geunue",
+ "headword_verified": "geunue",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Lema terbaca pada render visual halaman PDF 254 atau 255; definisi, tanda diakritik, segmentasi, dan normalisasi belum final. J1 PDF layout verification (layout_global_match); source page 232.",
+ "jawi": "گيونوي",
+ "halaman": {
+  "mulai": "232",
+  "selesai": "232"
+ }
+}

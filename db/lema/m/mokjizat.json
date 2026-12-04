@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B182-0025",
+ "berkas": "m/mokjizat.json",
+ "volume_id": "J2",
+ "section_id": "B182",
+ "headword_original": "mokjizat",
+ "headword_verified": "mokjizat",
+ "search_form": "mokjizat",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 55, baris 22; unit 51-60; kutipan mentah: mokjizat -> mokjidat Visual check PDF halaman 55: lema \"mokjizat\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "موکجيزات",
+ "halaman": {
+  "mulai": 55.0,
+  "selesai": 55.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "mokjizat -> mokjidat",
+   "confidence": "low"
+  }
+ ]
+}

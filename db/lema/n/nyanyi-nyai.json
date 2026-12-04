@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B185-0047",
+ "berkas": "n/nyanyi-nyai.json",
+ "volume_id": "J2",
+ "section_id": "B185",
+ "headword_original": "nyanyi, nyai",
+ "headword_verified": "nyanyi, nyai",
+ "search_form": "nyanyi, nyai",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 90, baris 37; unit 81-90; kutipan mentah: nyanyi, nyai n nyai, perempuan Visual check PDF halaman 90: lema \"nyanyi, nyai\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڽاڽي, ڽاي",
+ "halaman": {
+  "mulai": 90.0,
+  "selesai": 90.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "nyanyi, nyai n nyai, perempuan",
+   "confidence": "low"
+  }
+ ]
+}

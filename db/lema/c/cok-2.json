@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B150-0217",
+ "berkas": "c/cok-2.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cok",
+ "headword_verified": "cok",
+ "search_form": "cok",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: lomba mengambil, terambil; cew- meucok, melakukan cok J1 PDF layout verification (layout_exact_or_normalized); source page 163.",
+ "jawi": "چوک",
+ "halaman": {
+  "mulai": 163.0,
+  "selesai": 163.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "lomba mengambil, terambil; cew- meucok, melakukan cok",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B169-0165",
+ "berkas": "g/geuti-guti-keuti.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "geuti,guti,keuti",
+ "headword_verified": "geuti,guti,keuti",
+ "search_form": "geuti,guti,keuti",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 261, baris 36; kutipan mentah: geuti,guti,keuti v mengetik dngjari        kan pengapitan, sedang melaku- J1 PDF layout verification (layout_exact_or_normalized); source page 261.",
+ "jawi": "گيوتي,گوتي,کيوتي",
+ "halaman": {
+  "mulai": 261.0,
+  "selesai": 261.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "geuti,guti,keuti v mengetik dngjari        kan pengapitan, sedang melaku-",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

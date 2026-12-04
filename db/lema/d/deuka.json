@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B168-0276",
+ "berkas": "d/deuka.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "deuka",
+ "headword_verified": "deuka",
+ "search_form": "deuka",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: deuka -»- leuka J1 PDF layout verification (layout_exact_or_normalized); source page 189.",
+ "jawi": "ديوکا",
+ "halaman": {
+  "mulai": "189",
+  "selesai": "189"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "confidence": "low"
+  }
+ ]
+}

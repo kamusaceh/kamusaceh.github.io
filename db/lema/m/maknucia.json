@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B178-0030",
+ "berkas": "m/maknucia.json",
+ "volume_id": "J2",
+ "section_id": "B178",
+ "headword_original": "maknucia",
+ "headword_verified": "maknucia",
+ "search_form": "maknucia",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 14, baris 33; batch evaluasi 10 halaman; kutipan mentah: maknucia -> manusia. Visual check PDF halaman 14: lema \"maknucia\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ماکنوچيا",
+ "halaman": {
+  "mulai": 14.0,
+  "selesai": 14.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "maknucia -> manusia.",
+   "confidence": "low"
+  }
+ ]
+}

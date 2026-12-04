@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0294",
+ "berkas": "d/deungon.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "deungon",
+ "headword_verified": "deungon",
+ "search_form": "deungon",
+ "part_of_speech": "p",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: deungon, ngon p meuteumee —, bertemu dng; jijak - yahji J1 PDF layout verification (layout_exact_or_normalized); source page 191.",
+ "jawi": "ديوڠون",
+ "halaman": {
+  "mulai": "191",
+  "selesai": "191"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "meuteumee —, bertemu dng; — hana sapeue, tanpa sesuatu; — mudah, dng mudah; — hukom, menurut hukum; — printah, dng perintah; — teukeudi Tuhan dng takdir Tuhan",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B173-0057",
+ "berkas": "k/keurawang.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "keurawang",
+ "headword_verified": "keurawang",
+ "search_form": "keurawang",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 435, baris 22; kutipan mentah: keurawang -> krawang J1 PDF layout verification (layout_exact_or_normalized); source page 435.",
+ "jawi": "کيوراواڠ",
+ "halaman": {
+  "mulai": 435.0,
+  "selesai": 435.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "keurawang -> krawang",
+   "confidence": "low"
+  }
+ ]
+}

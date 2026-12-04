@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-A-0181",
+ "berkas": "a/alue.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "alue",
+ "headword_verified": "alue",
+ "search_form": "alue",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 42.",
+ "jawi": "الوي",
+ "halaman": {
+  "mulai": "42",
+  "selesai": "42"
+ },
+ "makna": [
+  {
+   "definition_raw": "anak cabang sungai atau rawa yg buntu, alur, jalur, nama kampung; gampong —, sebuah kampung dekat Ulee Lheue; meu — —, beralur-alur atau berjalur-jalur; taplah padebak meu — —, Belahlah padi sehingga berjalur, peu —, menjadikan alur; phon jeuet — nyoe jipeu — lé ie raya, mula-mula terjadi alur ini krn dibentuk oleh banjir",
+   "confidence": "medium"
+  }
+ ]
+}

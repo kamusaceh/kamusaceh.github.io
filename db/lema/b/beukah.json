@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B-0184",
+ "berkas": "b/beukah.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "beukah",
+ "headword_verified": "beukah",
+ "search_form": "beukah",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Candidate otomatis dari raw OCR; belum dipisahkan sempurna dari kolom; perlu visual check; tidak final. J1 PDF layout verification (layout_exact_or_normalized); source page 95.",
+ "jawi": "بيوکاه",
+ "halaman": {
+  "mulai": "95",
+  "selesai": "95"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "beukah a koyak, msak, pecah, pa-           beukeusit (dl hik) p jika, demikian,",
+   "definition_verified": "beukah a koyak, msak, pecah, pa-           beukeusit (dl hik) p jika, demikian,",
+   "confidence": "low"
+  }
+ ]
+}

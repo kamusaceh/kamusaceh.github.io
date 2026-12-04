@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B191-0028",
+ "berkas": "p/peunapat-peundapat.json",
+ "volume_id": "J2",
+ "section_id": "B191",
+ "headword_original": "peunapat, peundapat",
+ "headword_verified": "peunapat, peundapat",
+ "search_form": "peunapat, peundapat",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 145, baris 26; unit 141-150; kutipan mentah: peunapat, peundapat n pendapat,          tanah: mu-, mempunyai —\\muka Visual check PDF halaman 145: lema \"peunapat, peundapat\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤيوناڤات, ڤيونداڤات",
+ "halaman": {
+  "mulai": 145.0,
+  "selesai": 145.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "peunapat, peundapat n pendapat,          tanah: mu-, mempunyai —\\muka",
+   "confidence": "low"
+  }
+ ]
+}

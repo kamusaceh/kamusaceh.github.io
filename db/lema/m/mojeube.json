@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B182-0020",
+ "berkas": "m/mojeube.json",
+ "volume_id": "J2",
+ "section_id": "B182",
+ "headword_original": "mojeube",
+ "headword_verified": "mojeube",
+ "search_form": "mojeube",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 55, baris 4; unit 51-60; kutipan mentah: mojeube n wali -, wali mujbir, wah         Mahaperkasa, baik hati, dermawan Visual check PDF halaman 55: lema \"mojeube\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "موجيوبي",
+ "halaman": {
+  "mulai": 55.0,
+  "selesai": 55.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "mojeube n wali -, wali mujbir, wah         Mahaperkasa, baik hati, dermawan",
+   "confidence": "low"
+  }
+ ]
+}

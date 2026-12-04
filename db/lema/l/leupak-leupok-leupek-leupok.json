@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B175-0129",
+ "berkas": "l/leupak-leupok-leupek-leupok.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "leupak-leupok, leupek-leupok",
+ "headword_verified": "leupak-leupok, leupek-leupok",
+ "search_form": "leupak-leupok, leupek-leupok",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 553, baris 20; kutipan mentah: leupak-leupok, leupek-leupok a ber-          Begitu datang, duduklah ia dng J1 PDF layout verification (layout_exact_or_normalized); source page 553.",
+ "jawi": "ليوڤاک-ليوڤوک, ليوڤيک-ليوڤوک",
+ "halaman": {
+  "mulai": 553.0,
+  "selesai": 553.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "leupak-leupok, leupek-leupok a ber-          Begitu datang, duduklah ia dng",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

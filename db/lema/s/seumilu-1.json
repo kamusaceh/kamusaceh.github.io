@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B207-0068",
+ "berkas": "s/seumilu-1.json",
+ "volume_id": "J2",
+ "section_id": "B207",
+ "headword_original": "2seumilu",
+ "headword_verified": "2seumilu",
+ "search_form": "2seumilu",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 309, baris 4; unit 301-310; kutipan mentah: 2seumilu a silau, kabur: h'an jeuet Visual check PDF halaman 309: lema \"2seumilu\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "2سيوميلو",
+ "halaman": {
+  "mulai": 309.0,
+  "selesai": 309.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "2seumilu a silau, kabur: h'an jeuet",
+   "confidence": "low"
+  }
+ ]
+}

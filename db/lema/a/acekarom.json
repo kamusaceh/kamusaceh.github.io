@@ -1,0 +1,40 @@
+{
+ "id": "J1-E-A-0026",
+ "berkas": "a/acekarom.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "acekarom",
+ "headword_verified": "acèkarom",
+ "search_form": "acekarom",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Scan PDF27 cetak p.4 pada 500 dpi mengonfirmasi lema `acèkarom`, batas entri, POS n, dan definisi kain biru tua. Bentuk OCR di headword_original dipertahankan; headword_verified mengikuti ejaan cetak dengan grave accent.",
+ "jawi": "اچيکاروم",
+ "halaman": {
+  "mulai": "27",
+  "selesai": "27"
+ },
+ "makna": [
+  {
+   "definition_raw": "acehkarom, kacekarom, cekarom; sj kain berwarna biru tua yang dipergunakan utk selimut dsb",
+   "definition_verified": "acèhkarom, kacekarom, cèkarom; sj kain berwarna biru tua yang dipergunakan utk selimut dsb",
+   "confidence": "high"
+  }
+ ],
+ "varian": [
+  {
+   "variant_id": "J1-VAR-A-0001",
+   "variant_original": "kacekarom",
+   "variant_type": "orthographic_variant",
+   "confidence": "high"
+  },
+  {
+   "variant_id": "J1-VAR-A-0002",
+   "variant_original": "cekarom",
+   "variant_type": "orthographic_variant",
+   "confidence": "high"
+  }
+ ]
+}

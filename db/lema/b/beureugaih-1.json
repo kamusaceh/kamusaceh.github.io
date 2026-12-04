@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B-0214",
+ "berkas": "b/beureugaih-1.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "beureugaih",
+ "headword_verified": "beureugaih",
+ "search_form": "beureugaih",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Candidate otomatis dari raw OCR; belum dipisahkan sempurna dari kolom; perlu visual check; tidak final. J1 PDF layout verification (layout_exact_or_normalized); source page 99.",
+ "jawi": "بيوريوگايه",
+ "halaman": {
+  "mulai": "99",
+  "selesai": "99"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "beureugaih n berkas, sj kapal api            - , harta ini tak ada berkatnya;",
+   "definition_verified": "beureugaih n berkas, sj kapal api            - , harta ini tak ada berkatnya;",
+   "confidence": "low"
+  }
+ ]
+}

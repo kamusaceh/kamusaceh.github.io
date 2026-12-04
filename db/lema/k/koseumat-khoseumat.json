@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B173-0183",
+ "berkas": "k/koseumat-khoseumat.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "koseumat, khoseumat",
+ "headword_verified": "koseumat, khoseumat",
+ "search_form": "koseumat, khoseumat",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 470, baris 24; kutipan mentah: koseumat, khoseumat n kesumat,             uen, khotbah sembahyang memin- J1 PDF layout verification (layout_exact_or_normalized); source page 470.",
+ "jawi": "کوسيومات, خوسيومات",
+ "halaman": {
+  "mulai": 470.0,
+  "selesai": 470.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "koseumat, khoseumat n kesumat,             uen, khotbah sembahyang memin-",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B130-0076",
+ "berkas": "c/cabot.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cabot",
+ "headword_verified": "cabot",
+ "search_form": "cabot",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; Evidence: cabot v mencabut: soe aneuk kayee? siapakah yg mencabut anak kayu itu? J1 PDF layout verification (layout_exact_or_normalized); source page 135.",
+ "jawi": "چابوت",
+ "halaman": {
+  "mulai": 135.0,
+  "selesai": 135.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "mencabut",
+   "confidence": "medium"
+  }
+ ]
+}

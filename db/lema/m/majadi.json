@@ -1,0 +1,27 @@
+{
+ "id": "J2-E-B178-0013",
+ "berkas": "m/majadi.json",
+ "volume_id": "J2",
+ "section_id": "B178",
+ "headword_original": "majadi",
+ "headword_verified": "majadi",
+ "search_form": "majadi",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 12, baris 23; kutipan mentah: majadi n mayazi, kiasan, tidak sungguh-sungguh, tidak nyata (hik). Visual check PDF halaman 12: lema majadi, kelas kata n, definisi, contoh, dan batas entri terbaca jelas; batas entri tepat sebelum majai.",
+ "jawi": "ماجادي",
+ "halaman": {
+  "mulai": 12.0,
+  "selesai": 12.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "majadi n mayazi, kiasan, tidak sung-        air di sungai, sawah, berseri-",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

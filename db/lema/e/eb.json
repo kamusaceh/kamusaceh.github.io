@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0458",
+ "berkas": "e/eb.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "'eb",
+ "headword_verified": "'eb",
+ "search_form": "'eb",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: 'eb bunyi kech yg samar-samar (ump ayam betina): mew - , berbunyi 'eb J1 PDF layout verification (layout_exact_or_normalized); source page 212.",
+ "jawi": "عيب",
+ "halaman": {
+  "mulai": "212",
+  "selesai": "212"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "bunyi kech yg samar-samar (ump ayam betina)",
+   "confidence": "low"
+  }
+ ]
+}

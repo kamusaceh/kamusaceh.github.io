@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B172-0060",
+ "berkas": "k/kadaih.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "kadaih",
+ "headword_verified": "kadaih",
+ "search_form": "kadaih",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 387, baris 6; kutipan mentah: kadaih -> kadah J1 PDF layout verification (layout_exact_or_normalized); source page 387.",
+ "jawi": "کادايه",
+ "halaman": {
+  "mulai": 387.0,
+  "selesai": 387.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kadaih -> kadah",
+   "confidence": "low"
+  }
+ ]
+}

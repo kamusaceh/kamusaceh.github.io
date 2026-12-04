@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B174-0126",
+ "berkas": "l/lagi.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "lagi",
+ "headword_verified": "lagi",
+ "search_form": "lagi",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 508, baris 9; kutipan mentah: lagi v membanting, melempar, me- J1 PDF layout verification (layout_exact_or_normalized); source page 508.",
+ "jawi": "لاگي",
+ "halaman": {
+  "mulai": 508.0,
+  "selesai": 508.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lagi v membanting, melempar, me-",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

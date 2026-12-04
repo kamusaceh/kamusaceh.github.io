@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B217-0003",
+ "berkas": "t/teubok.json",
+ "volume_id": "J2",
+ "section_id": "B217",
+ "headword_original": "teubok",
+ "headword_verified": "teubok",
+ "search_form": "teubok",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 401, baris 26; unit 401-410; kutipan mentah: teubok v menebuk atau menembuk,            gamg dng cepat, menggapai dng Visual check PDF halaman 401: lema \"teubok\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تيوبوک",
+ "halaman": {
+  "mulai": 401.0,
+  "selesai": 401.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "teubok v menebuk atau menembuk,            gamg dng cepat, menggapai dng",
+   "confidence": "low"
+  }
+ ]
+}

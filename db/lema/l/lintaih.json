@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B176-0003",
+ "berkas": "l/lintaih.json",
+ "volume_id": "J1",
+ "section_id": "B176",
+ "headword_original": "lintaih",
+ "headword_verified": "lintaih",
+ "search_form": "lintaih",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 571, baris 25; kutipan mentah: lintaih v melintasi, memperlihatkan J1 PDF layout verification (layout_exact_or_normalized); source page 571.",
+ "jawi": "لينتايه",
+ "halaman": {
+  "mulai": 571.0,
+  "selesai": 571.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lintaih v melintasi, memperlihatkan",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

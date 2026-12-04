@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B169-0181",
+ "berkas": "g/gheng.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "gheng",
+ "headword_verified": "gheng",
+ "search_form": "gheng",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 265, baris 16; kutipan mentah: gheng v giling: z'zzozzg zz^azz teungoh       nis rasanya J1 PDF layout verification (layout_exact_or_normalized); source page 265.",
+ "jawi": "غيڠ",
+ "halaman": {
+  "mulai": 265.0,
+  "selesai": 265.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "gheng v giling: z'zzozzg zz^azz teungoh       nis rasanya",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B175-0095",
+ "berkas": "l/leukiet.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "leukiet",
+ "headword_verified": "leukiet",
+ "search_form": "leukiet",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 545, baris 24; kutipan mentah: leukiet a lekit, bkat, bergetah-getah      dng pengalas; praho nyang meung J1 PDF layout verification (layout_exact_or_normalized); source page 545.",
+ "jawi": "ليوکييت",
+ "halaman": {
+  "mulai": 545.0,
+  "selesai": 545.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "leukiet a lekit, bkat, bergetah-getah      dng pengalas; praho nyang meung",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

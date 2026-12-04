@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B130-0002",
+ "berkas": "b/bunda.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bunda",
+ "headword_verified": "bunda",
+ "search_form": "bunda",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; Evidence: bunda zz bunda, ibu POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 129.",
+ "jawi": "بوندا",
+ "halaman": {
+  "mulai": "129",
+  "selesai": "129"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "bunda, ibu",
+   "confidence": "medium"
+  }
+ ]
+}

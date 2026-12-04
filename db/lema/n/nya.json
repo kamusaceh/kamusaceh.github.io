@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B207-0013",
+ "berkas": "n/nya.json",
+ "volume_id": "J2",
+ "section_id": "B207",
+ "headword_original": "nya",
+ "headword_verified": "nya",
+ "search_form": "nya",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 302, baris 24; unit 301-310; kutipan mentah: nya -> amak Visual check PDF halaman 302: lema \"nya\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڽا",
+ "halaman": {
+  "mulai": 302.0,
+  "selesai": 302.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "nya -> amak",
+   "confidence": "low"
+  }
+ ]
+}

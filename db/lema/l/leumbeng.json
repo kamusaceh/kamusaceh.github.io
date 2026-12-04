@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B175-0107",
+ "berkas": "l/leumbeng.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "leumbeng",
+ "headword_verified": "leumbeng",
+ "search_form": "leumbeng",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 547, baris 24; kutipan mentah: leumbeng zz lembing, tombak: meu-,        agam, sapi jantan; - inong, sapi J1 PDF layout verification (layout_exact_or_normalized); source page 547.",
+ "jawi": "ليومبيڠ",
+ "halaman": {
+  "mulai": 547.0,
+  "selesai": 547.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "leumbeng zz lembing, tombak: meu-,        agam, sapi jantan; - inong, sapi",
+   "confidence": "low"
+  }
+ ]
+}

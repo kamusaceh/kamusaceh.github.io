@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B98-0103",
+ "berkas": "b/bhuek-2.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bhuek",
+ "headword_verified": "bhuek",
+ "search_form": "bhuek",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bhuek a tenggelam, mati lemas (dl ah atau asap), sibuk: J1 PDF layout verification (layout_exact_or_normalized); source page 103.",
+ "jawi": "بهويک",
+ "halaman": {
+  "mulai": 103.0,
+  "selesai": 103.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "tenggelam, mati lemas (dl ah atau asap), sibuk",
+   "confidence": "low"
+  }
+ ]
+}

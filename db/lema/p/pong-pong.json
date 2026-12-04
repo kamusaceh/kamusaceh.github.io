@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B195-0001",
+ "berkas": "p/pong-pong.json",
+ "volume_id": "J2",
+ "section_id": "B195",
+ "headword_original": "pong-pông",
+ "headword_verified": "pong-pông",
+ "search_form": "pong-pông",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 181, baris 3; unit 181-190; kutipan mentah: pong-pông n bunyi ump orang me-             mu-, anak yg boros. Visual check PDF halaman 181: lema \"pong-pông\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤوڠ-ڤوڠ",
+ "halaman": {
+  "mulai": 181.0,
+  "selesai": 181.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pong-pông n bunyi ump orang me-             mu-, anak yg boros.",
+   "confidence": "low"
+  }
+ ]
+}

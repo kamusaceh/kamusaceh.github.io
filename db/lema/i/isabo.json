@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B204-0025",
+ "berkas": "i/isabo.json",
+ "volume_id": "J2",
+ "section_id": "B204",
+ "headword_original": "Isabo",
+ "headword_verified": "Isabo",
+ "search_form": "isabo",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 276, baris 38; unit 271-280; kutipan mentah: Isabo n: layeue sabo, sj kain layar. Visual check PDF halaman 276: lema \"Isabo\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "يسابو",
+ "halaman": {
+  "mulai": 276.0,
+  "selesai": 276.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "Isabo n: layeue sabo, sj kain layar.",
+   "confidence": "low"
+  }
+ ]
+}

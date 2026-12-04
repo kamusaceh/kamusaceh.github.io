@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0476",
+ "berkas": "e/ek-2.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "ek",
+ "headword_verified": "ek",
+ "search_form": "ek",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: ek kesanggupan melakukan sesuatu, kehamsan, mau J1 PDF layout verification (layout_exact_or_normalized); source page 215.",
+ "jawi": "يک",
+ "halaman": {
+  "mulai": "215",
+  "selesai": "215"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kesanggupan melakukan sesuatu, kehamsan, mau",
+   "confidence": "low"
+  }
+ ]
+}

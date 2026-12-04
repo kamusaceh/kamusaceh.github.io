@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B171-0056",
+ "berkas": "i/isib.json",
+ "volume_id": "J1",
+ "section_id": "B171",
+ "headword_original": "isib",
+ "headword_verified": "isib",
+ "search_form": "isib",
+ "part_of_speech": "adv",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 339, baris 18; kutipan mentah: isib adv sekhanya, jikalau: - tajak J1 PDF layout verification (layout_exact_or_normalized); source page 339.",
+ "jawi": "يسيب",
+ "halaman": {
+  "mulai": 339.0,
+  "selesai": 339.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "isib adv sekhanya, jikalau: - tajak",
+   "label": "adv",
+   "confidence": "low"
+  }
+ ]
+}

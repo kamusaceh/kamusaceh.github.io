@@ -1,0 +1,78 @@
+{
+ "id": "J1-E-B-0074",
+ "berkas": "b/bakat-2.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "2bakat",
+ "headword_verified": "2bakat",
+ "search_form": "bakat",
+ "homonym_no": "2",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Printed definition “bakat, jejak, bekas”. Five examples and a printed arrow reference to euncit; ends before bakeusih. The target is not yet present in the live entries. Staging. J1 PDF layout verification (layout_exact_or_normalized); source page 74.",
+ "jawi": "2باکات",
+ "halaman": {
+  "mulai": "74",
+  "selesai": "74"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "bakat, jejak, bekas",
+   "confidence": "high",
+   "contoh": [
+    {
+     "example_id": "J1-EX-B-0206",
+     "example_raw": "— ureueng jak",
+     "translation_raw": "jejak kaki orang",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0207",
+     "example_raw": "tajak seutèt —",
+     "translation_raw": "pergilah Anda mengikuti jejaknya",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0208",
+     "example_raw": "ka gadoh —",
+     "translation_raw": "sudah hilang jejaknya",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0209",
+     "example_raw": "mu —",
+     "translation_raw": "berbekas, diketahui jejaknya",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0210",
+     "example_raw": "areuta nyang gadoh di sidéh ma mu —?",
+     "translation_raw": "sudahkah barang yg hilang di sana diketahui jejaknya?",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    }
+   ]
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P074-001",
+   "target_text": "euncit",
+   "relation": "see_also",
+   "resolution_status": "unresolved_target",
+   "notes": "Printed arrow “→ euncit” retained as a cross-reference. No matching entry found in live entries A2:F488; target remains pending future review."
+  }
+ ]
+}

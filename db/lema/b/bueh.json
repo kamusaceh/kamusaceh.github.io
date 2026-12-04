@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B118-0151",
+ "berkas": "b/bueh.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bueh",
+ "headword_verified": "bueh",
+ "search_form": "bueh",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bueh a buas, berbahaya, jahat, ga- / nas: rimueng -, harimau ganas J1 PDF layout verification (layout_exact_or_normalized); source page 126.",
+ "jawi": "بويه",
+ "halaman": {
+  "mulai": 126.0,
+  "selesai": 126.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "buas, berbahaya, jahat, ga- nas",
+   "confidence": "low"
+  }
+ ]
+}

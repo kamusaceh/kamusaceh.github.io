@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B170-0048",
+ "berkas": "g/gule.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "gule",
+ "headword_verified": "gule",
+ "search_form": "gule",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 284, baris 30; kutipan mentah: gule v menggulingkan: - fozzg, meng-       - peng keu fin, Usahakanlah uang J1 PDF layout verification (layout_exact_or_normalized); source page 284.",
+ "jawi": "گولي",
+ "halaman": {
+  "mulai": 284.0,
+  "selesai": 284.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "gule v menggulingkan: - fozzg, meng-       - peng keu fin, Usahakanlah uang",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

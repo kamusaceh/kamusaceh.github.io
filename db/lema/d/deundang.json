@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0285",
+ "berkas": "d/deundang.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "deundang",
+ "headword_verified": "deundang",
+ "search_form": "deundang",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: deundang zz burung dendang, sj itik\nliar pemakan ikan dan katak: POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 190.",
+ "jawi": "ديونداڠ",
+ "halaman": {
+  "mulai": "190",
+  "selesai": "190"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "burung dendang, sj itik liar pemakan ikan dan katak",
+   "confidence": "low"
+  }
+ ]
+}

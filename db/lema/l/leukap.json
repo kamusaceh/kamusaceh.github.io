@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B175-0090",
+ "berkas": "l/leukap.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "leukap",
+ "headword_verified": "leukap",
+ "search_form": "leukap",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 544, baris 37; kutipan mentah: leukap a lekap; meuleukap melekap,            kh'um) zz bunyi ump potongan J1 PDF layout verification (layout_exact_or_normalized); source page 544.",
+ "jawi": "ليوکاڤ",
+ "halaman": {
+  "mulai": 544.0,
+  "selesai": 544.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "leukap a lekap; meuleukap melekap,            kh'um) zz bunyi ump potongan",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

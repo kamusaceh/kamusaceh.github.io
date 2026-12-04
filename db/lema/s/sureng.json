@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B212-0035",
+ "berkas": "s/sureng.json",
+ "volume_id": "J2",
+ "section_id": "B212",
+ "headword_original": "sureng",
+ "headword_verified": "sureng",
+ "search_form": "sureng",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 357, baris 14; unit 351-360; kutipan mentah: sureng, a meusureng tidak lurus,              dijadikan alat-alat perumahan dan Visual check PDF halaman 357: lema \"sureng\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سوريڠ",
+ "halaman": {
+  "mulai": 357.0,
+  "selesai": 357.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sureng, a meusureng tidak lurus,              dijadikan alat-alat perumahan dan",
+   "confidence": "low"
+  }
+ ]
+}

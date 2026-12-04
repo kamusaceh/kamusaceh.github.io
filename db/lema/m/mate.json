@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B179-0030",
+ "berkas": "m/mate.json",
+ "volume_id": "J2",
+ "section_id": "B179",
+ "headword_original": "mate",
+ "headword_verified": "mate",
+ "search_form": "mate",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 27, baris 36; unit 21-30; kutipan mentah: mate a mati krn hal yg wajar atau           - keuh! Jika engkau berdiri di si- Visual check PDF halaman 27: lema \"mate\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ماتي",
+ "halaman": {
+  "mulai": 27.0,
+  "selesai": 27.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "mate a mati krn hal yg wajar atau           - keuh! Jika engkau berdiri di si-",
+   "confidence": "low"
+  }
+ ]
+}

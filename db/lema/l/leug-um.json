@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B175-0084",
+ "berkas": "l/leug-um.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "leug'um",
+ "headword_verified": "leug'um",
+ "search_form": "leug'um",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 543, baris 21; kutipan mentah: leug'um zz bunyi pukulan berat yg J1 PDF layout verification (layout_exact_or_normalized); source page 543.",
+ "jawi": "ليوگعوم",
+ "halaman": {
+  "mulai": 543.0,
+  "selesai": 543.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "leug'um zz bunyi pukulan berat yg",
+   "confidence": "low"
+  }
+ ]
+}

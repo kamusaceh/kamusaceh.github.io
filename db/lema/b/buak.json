@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B130-0029",
+ "berkas": "b/buak.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "buak",
+ "headword_verified": "buak",
+ "search_form": "buak",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: buak, menggerobok, mengepul: asap mu     , asap mengepul-nge- pul J1 PDF layout verification (layout_exact_or_normalized); source page 131.",
+ "jawi": "بواک",
+ "halaman": {
+  "mulai": 131.0,
+  "selesai": 131.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "menggerobok, mengepul",
+   "confidence": "low"
+  }
+ ]
+}

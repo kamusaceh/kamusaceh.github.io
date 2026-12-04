@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B203-0033",
+ "berkas": "i/irumpet.json",
+ "volume_id": "J2",
+ "section_id": "B203",
+ "headword_original": "Irumpet",
+ "headword_verified": "Irumpet",
+ "search_form": "irumpet",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 269, baris 14; unit 261-270; kutipan mentah: Irumpet a robek, sobek, kotak (tt              reptana, LINN./POIR); bak-, ba- Visual check PDF halaman 269: lema \"Irumpet\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "يرومڤيت",
+ "halaman": {
+  "mulai": 269.0,
+  "selesai": 269.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "Irumpet a robek, sobek, kotak (tt              reptana, LINN./POIR); bak-, ba-",
+   "confidence": "low"
+  }
+ ]
+}

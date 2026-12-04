@@ -1,0 +1,27 @@
+{
+ "id": "J2-E-B178-0028",
+ "berkas": "m/makmum.json",
+ "volume_id": "J2",
+ "section_id": "B178",
+ "headword_original": "makmum",
+ "headword_verified": "makmum",
+ "search_form": "makmum",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 14, baris 21; batch evaluasi 10 halaman; kutipan mentah: makmum n makmum, seseorang             tik, nama pulo geukheun Pulo Visual check PDF halaman 14: lema \"makmum\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ماکموم",
+ "halaman": {
+  "mulai": 14.0,
+  "selesai": 14.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "makmum n makmum, seseorang             tik, nama pulo geukheun Pulo",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

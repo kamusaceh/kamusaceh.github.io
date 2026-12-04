@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B130-0287",
+ "berkas": "c/ceuboi.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "ceuboi",
+ "headword_verified": "ceuboi",
+ "search_form": "ceuboi",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: ceuboi a kusut, kacau-balau (tt rambut): mew - , berambut kusut; pew - , mengusutkan Bd caboi, cawoi J1 PDF layout verification (layout_exact_or_normalized); source page 148.",
+ "jawi": "چيوبوي",
+ "halaman": {
+  "mulai": 148.0,
+  "selesai": 148.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "kusut, kacau-balau (tt rambut):",
+   "confidence": "low"
+  }
+ ]
+}

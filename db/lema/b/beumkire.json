@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B-0242",
+ "berkas": "b/beumkire.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "beumkirè",
+ "headword_verified": "beumkirè",
+ "search_form": "beumkirè",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Visual PDF97 dikonfirmasi; contoh belum dipisah; tetap staging. J1 PDF layout verification (layout_exact_or_normalized); source page 97.",
+ "jawi": "بيومکيري",
+ "halaman": {
+  "mulai": "97",
+  "selesai": "97"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sj biang keringat, biji panas, sj penyakit kulit pd anak-anak → maji, reuôh",
+   "definition_verified": "sj biang keringat, biji panas, sj penyakit kulit pd anak-anak → maji, reuôh",
+   "confidence": "high"
+  }
+ ]
+}

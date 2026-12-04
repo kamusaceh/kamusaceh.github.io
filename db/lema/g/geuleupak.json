@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B169-0119",
+ "berkas": "g/geuleupak.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "geuleupak",
+ "headword_verified": "geuleupak",
+ "search_form": "geuleupak",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 250, baris 19; kutipan mentah: geuleupak ->-jeuleupak J1 PDF layout verification (layout_exact_or_normalized); source page 250.",
+ "jawi": "گيوليوڤاک",
+ "halaman": {
+  "mulai": 250.0,
+  "selesai": 250.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "geuleupak ->-jeuleupak",
+   "confidence": "low"
+  }
+ ]
+}

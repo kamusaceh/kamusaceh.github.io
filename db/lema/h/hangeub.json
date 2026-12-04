@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B170-0108",
+ "berkas": "h/hangeub.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "hangeub",
+ "headword_verified": "hangeub",
+ "search_form": "hangeub",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 303, baris 38; kutipan mentah: hangeub v menyesakkan, terganggu            hantar, terletak; fin ih teu -• J1 PDF layout verification (layout_exact_or_normalized); source page 303.",
+ "jawi": "هاڠيوب",
+ "halaman": {
+  "mulai": 303.0,
+  "selesai": 303.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "hangeub v menyesakkan, terganggu            hantar, terletak; fin ih teu -•",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

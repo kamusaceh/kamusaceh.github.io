@@ -1,0 +1,45 @@
+{
+ "id": "J1-E-A-0046",
+ "berkas": "a/adat-1.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "2adat",
+ "headword_verified": "2adat",
+ "search_form": "adat",
+ "homonym_no": "2",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "boundary_uncertain: continued at PDF pages 29 and 30 J1 PDF layout verification (layout_exact_or_normalized); source page 28.",
+ "jawi": "2ادات",
+ "halaman": {
+  "mulai": "28",
+  "selesai": "29"
+ },
+ "makna": [
+  {
+   "definition_raw": "adat, kebiasaan, kelaziman, peraturan, ketentuan, adat-istiadat (nenek-moyang), adat turun-temurun: - poteu meureuhom, adat almarhum yg teramat mulia; - meukuta Alam, adat Meukuta Alam; Hukom ngon — h'an jeuet ere lagee dat ngon sipheuet (pb) hukum dan adat tidak dapat diceraikan spt Zat (Tuhan) dng ... sifat Nya. —, hukom, reusam, kanum, adat berasal dr raja-raja; hukom adalah ketentuan agama, reusam dan kanun adalah peraturan atau ketentuan-ketentuan raja yg sedang memerintah. bak — ka jikab, bak hukom ka jikulom, telah dimakan oleh adat dan dikunyah oleh hukum (pb) = suatu perkara yang tidak dpt diselesaikan lagi, baik menurut adat maupun menurut hukum krn saksi-saksinya telah meninggal; adatolah ketentuan Tuhan; — meuhakamah undang-undang, peraturan-peraturan peradilan; — na dua, adatolah nyang hana meuubah, — meuhakamah nyang tamong bak hukom, ada dua jenis undang-undang, yi ketentuan Allah yg tidak berubah-ubah dan undang-undang peradilan yg tunduk kpd hukum agama. — eseuti —, adat istiadat; bak —, menurut adat; meu —, beradat, menjadikan sesuatu sebagai adat kebiasaan atau kelaziman; buet nyan ka meu -, h'an jeuet h'an taseutet, pekerjaan itu sudah menjadi suatu kelaziman, tidak boleh tidak harus kita ikuti. teu -, beradat, terbiasa; peu —, mengadatkan; peu — bak gob, mengadatkan pd seseorang; bek tapeu - droeteu meurukok, jangan Anda membiasakan diri Anda merokok",
+   "confidence": "medium",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0012",
+     "example_raw": "Hukom ngon — h'an jeuet ere lagee dat ngon sipheuet",
+     "translation_raw": "hukum dan adat tidak dapat diceraikan spt Zat (Tuhan) dng sifat Nya",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "true"
+    }
+   ]
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P028-022",
+   "target_text": "adat istiadat",
+   "relation": "see",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 28; target belum dicocokkan."
+  }
+ ]
+}

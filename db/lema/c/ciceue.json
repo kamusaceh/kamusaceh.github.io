@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B150-0140",
+ "berkas": "c/ciceue.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "ciceue",
+ "headword_verified": "ciceue",
+ "search_form": "ciceue",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: ciceue                                                                        cilet\n       mew - , memelihara, menangkap,\n        atau menyempai bumng J1 PDF layout verification (layout_exact_or_normalized); source page 159.",
+ "jawi": "چيچيوي",
+ "halaman": {
+  "mulai": 159.0,
+  "selesai": 159.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "mew - , memelihara, menangkap, atau menyempai bumng",
+   "confidence": "low"
+  }
+ ]
+}

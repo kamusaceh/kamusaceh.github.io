@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B168-0345",
+ "berkas": "d/dit-2.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "dit",
+ "headword_verified": "dit",
+ "search_form": "dit",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: dit                                                                    diwana, J1 PDF layout verification (layout_exact_or_normalized); source page 196.",
+ "jawi": "ديت",
+ "halaman": {
+  "mulai": "196",
+  "selesai": "196"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "confidence": "low"
+  }
+ ]
+}

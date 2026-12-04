@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B130-0216",
+ "berkas": "c/catadeuria-catadria-catatria-cataria-citadeuria-citadria-citatria-cita-ria.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "catadeuria, catadria, catatria, cataria, citadeuria, citadria, citatria, cita-ria",
+ "headword_verified": "catadeuria, catadria, catatria, cataria, citadeuria, citadria, citatria, cita-ria",
+ "search_form": "catadeuria",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: catadeuria, catadria, catatria, cataria, citadeuria, citadria, citatria, cita-ria a girang, riang, suka hati, sukacita, besar hati J1 PDF layout verification (manual_layout_review); source page 143.",
+ "jawi": "چاتاديوريا, چاتادريا, چاتاتريا, چاتاريا, چيتاديوريا, چيتادريا, چيتاتريا, چيتا-ريا",
+ "halaman": {
+  "mulai": 143.0,
+  "selesai": 143.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "girang, riang, suka hati, sukacita, besar hati",
+   "confidence": "low"
+  }
+ ]
+}

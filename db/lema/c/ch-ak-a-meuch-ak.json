@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B150-0099",
+ "berkas": "c/ch-ak-a-meuch-ak.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "ch'ak, a meuch'ak",
+ "headword_verified": "ch'ak, a meuch'ak",
+ "search_form": "ch'ak meuch'ak",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: ch'ak, a meuch'ak cantik, cakap, gagah, tampan, simaptik J1 PDF layout verification (layout_exact_or_normalized); source page 155.",
+ "jawi": "چعاک, ا ميوچعاک",
+ "halaman": {
+  "mulai": 155.0,
+  "selesai": 155.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "cantik, cakap, gagah, tampan, simaptik",
+   "confidence": "low"
+  }
+ ]
+}

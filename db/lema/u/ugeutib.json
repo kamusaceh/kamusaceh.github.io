@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B169-0161",
+ "berkas": "u/ugeutib.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "ugeutib",
+ "headword_verified": "ugeutib",
+ "search_form": "ugeutib",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 261, baris 9; kutipan mentah: ugeutib v terjatuh, terpelanting, J1 PDF layout verification (layout_exact_or_normalized); source page 261.",
+ "jawi": "وگيوتيب",
+ "halaman": {
+  "mulai": 261.0,
+  "selesai": 261.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ugeutib v terjatuh, terpelanting,",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

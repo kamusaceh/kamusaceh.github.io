@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B170-0124",
+ "berkas": "z/z-zzozzg.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "z'zzozzg",
+ "headword_verified": "z'zzozzg",
+ "search_form": "z'zzozzg",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 309, baris 6; kutipan mentah: z'zzozzg zzyazz hana jichin keu kkoe      kan ke sana kemari; bek tapeu - J1 PDF layout verification (layout_exact_or_normalized); source page 309.",
+ "jawi": "زعززوززگ",
+ "halaman": {
+  "mulai": 309.0,
+  "selesai": 309.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "z'zzozzg zzyazz hana jichin keu kkoe      kan ke sana kemari; bek tapeu -",
+   "confidence": "low"
+  }
+ ]
+}

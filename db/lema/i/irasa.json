@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B199-0019",
+ "berkas": "i/irasa.json",
+ "volume_id": "J2",
+ "section_id": "B199",
+ "headword_original": "Irasa",
+ "headword_verified": "Irasa",
+ "search_form": "irasa",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 226, baris 31; unit 221-230; kutipan mentah: Irasa n rasa, perasaan, pendapat,           terbagi-bagi, rezeki sudah dike- Visual check PDF halaman 226: lema \"Irasa\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "يراسا",
+ "halaman": {
+  "mulai": 226.0,
+  "selesai": 226.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "Irasa n rasa, perasaan, pendapat,           terbagi-bagi, rezeki sudah dike-",
+   "confidence": "low"
+  }
+ ]
+}

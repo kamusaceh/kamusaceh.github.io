@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B205-0063",
+ "berkas": "s/sangkadu.json",
+ "volume_id": "J2",
+ "section_id": "B205",
+ "headword_original": "sangkadu",
+ "headword_verified": "sangkadu",
+ "search_form": "sangkadu",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 289, baris 40; unit 281-290; kutipan mentah: sangkadu n, ulat sangkadu, sj ulat Visual check PDF halaman 289: lema \"sangkadu\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ساڠکادو",
+ "halaman": {
+  "mulai": 289.0,
+  "selesai": 289.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sangkadu n, ulat sangkadu, sj ulat",
+   "confidence": "low"
+  }
+ ]
+}

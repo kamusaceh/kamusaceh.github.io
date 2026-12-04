@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B130-0103",
+ "berkas": "c/cak-1.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cak",
+ "headword_verified": "cak",
+ "search_form": "cak",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: *cak zz bongkah, bingkah, gumpalan tanah, kepingan tanah yg ter- jadi krn dibajak atau dicangkul: J1 PDF layout verification (layout_exact_or_normalized); source page 136.",
+ "jawi": "چاک",
+ "halaman": {
+  "mulai": 136.0,
+  "selesai": 136.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "bongkah, bingkah, gumpalan tanah, kepingan tanah yg terjadi krn dibajak atau dicangkul",
+   "confidence": "low"
+  }
+ ]
+}

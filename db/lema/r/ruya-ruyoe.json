@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B204-0011",
+ "berkas": "r/ruya-ruyoe.json",
+ "volume_id": "J2",
+ "section_id": "B204",
+ "headword_original": "ruya-ruyoe",
+ "headword_verified": "ruya-ruyoe",
+ "search_form": "ruya-ruyoe",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 274, baris 4; unit 271-280; kutipan mentah: ruya-ruyoe a compang-camping, rom- Visual check PDF halaman 274: lema \"ruya-ruyoe\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "رويا-رويوي",
+ "halaman": {
+  "mulai": 274.0,
+  "selesai": 274.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ruya-ruyoe a compang-camping, rom-",
+   "confidence": "low"
+  }
+ ]
+}

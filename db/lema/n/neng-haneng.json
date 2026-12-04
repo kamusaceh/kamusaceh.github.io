@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B184-0037",
+ "berkas": "n/neng-haneng.json",
+ "volume_id": "J2",
+ "section_id": "B184",
+ "headword_original": "nèng, hanèng",
+ "headword_verified": "nèng, hanèng",
+ "search_form": "nèng, hanèng",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 78, baris 45; unit 71-80; kutipan mentah: nèng, hanèng a bersih, apik, segar       panggil dng sebutan jih (dia), Visual check PDF halaman 78: lema \"nèng, hanèng\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "نيڠ, هانيڠ",
+ "halaman": {
+  "mulai": 78.0,
+  "selesai": 78.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "nèng, hanèng a bersih, apik, segar       panggil dng sebutan jih (dia),",
+   "confidence": "low"
+  }
+ ]
+}

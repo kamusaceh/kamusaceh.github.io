@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B186-0010",
+ "berkas": "o/o-2.json",
+ "volume_id": "J2",
+ "section_id": "B186",
+ "headword_original": "'o",
+ "headword_verified": "'o",
+ "search_form": "'o",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 94, baris 10; unit 91-100; kutipan mentah: 'o n seruan menggiakan: ya, bagus,         ta - lé, Janganlah Anda menceri- Visual check PDF halaman 94: lema \"'o\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "عو",
+ "halaman": {
+  "mulai": 94.0,
+  "selesai": 94.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "'o n seruan menggiakan: ya, bagus,         ta - lé, Janganlah Anda menceri-",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B208-0045",
+ "berkas": "s/seureupa.json",
+ "volume_id": "J2",
+ "section_id": "B208",
+ "headword_original": "seureupa",
+ "headword_verified": "seureupa",
+ "search_form": "seureupa",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 318, baris 6; unit 311-320; kutipan mentah: seureupa a selesai, berakhir, habis,        praho jipeu -, lanja jipeurab jiek Visual check PDF halaman 318: lema \"seureupa\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيوريوڤا",
+ "halaman": {
+  "mulai": 318.0,
+  "selesai": 318.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "seureupa a selesai, berakhir, habis,        praho jipeu -, lanja jipeurab jiek",
+   "confidence": "low"
+  }
+ ]
+}

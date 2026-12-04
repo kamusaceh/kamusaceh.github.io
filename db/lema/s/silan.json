@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B209-0066",
+ "berkas": "s/silan.json",
+ "volume_id": "J2",
+ "section_id": "B209",
+ "headword_original": "silan",
+ "headword_verified": "silan",
+ "search_form": "silan",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 327, baris 40; unit 321-330; kutipan mentah: silan n Sailan, Srilanka, Ceylon:               pukulan atau serangan): meu'en Visual check PDF halaman 327: lema \"silan\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيلان",
+ "halaman": {
+  "mulai": 327.0,
+  "selesai": 327.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "silan n Sailan, Srilanka, Ceylon:               pukulan atau serangan): meu'en",
+   "confidence": "low"
+  }
+ ]
+}

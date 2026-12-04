@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B171-0156",
+ "berkas": "j/jeureumai.json",
+ "volume_id": "J1",
+ "section_id": "B171",
+ "headword_original": "jeureumai",
+ "headword_verified": "jeureumai",
+ "search_form": "jeureumai",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 366, baris 32; kutipan mentah: jeureumai zz jermal J1 PDF layout verification (layout_exact_or_normalized); source page 366.",
+ "jawi": "جيوريوماي",
+ "halaman": {
+  "mulai": 366.0,
+  "selesai": 366.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "jeureumai zz jermal",
+   "confidence": "low"
+  }
+ ]
+}

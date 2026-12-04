@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B211-0053",
+ "berkas": "s/suet.json",
+ "volume_id": "J2",
+ "section_id": "B211",
+ "headword_original": "suet",
+ "headword_verified": "suet",
+ "search_form": "suet",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 348, baris 54; unit 341-350; kutipan mentah: suet v menarik, mengeluarkan, me-            itu, ia tinggal kotongnya saja; Visual check PDF halaman 348: lema \"suet\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سويت",
+ "halaman": {
+  "mulai": 348.0,
+  "selesai": 348.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "suet v menarik, mengeluarkan, me-            itu, ia tinggal kotongnya saja;",
+   "confidence": "low"
+  }
+ ]
+}

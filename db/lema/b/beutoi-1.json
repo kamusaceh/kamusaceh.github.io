@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B-0267",
+ "berkas": "b/beutoi-1.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "beutôi",
+ "headword_verified": "beutôi",
+ "search_form": "beutôi",
+ "part_of_speech": "a",
+ "confidence": "low",
+ "status": "duplicate",
+ "needs_visual_check": "TRUE",
+ "notes": "Record redundan; kanonik: J1-E-B98-0077; operator Manus-lonaliakbar.",
+ "jawi": "بيوتوي",
+ "halaman": {
+  "mulai": "101",
+  "selesai": "101"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "betul, benar, tepat, sebenarnya, jujur, sewajarnya, baik",
+   "definition_verified": "betul, benar, tepat, sebenarnya, jujur, sewajarnya, baik",
+   "confidence": "high"
+  }
+ ]
+}

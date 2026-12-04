@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B170-0107",
+ "berkas": "h/hanget-hangek.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "hanget, hangek",
+ "headword_verified": "hanget, hangek",
+ "search_form": "hanget, hangek",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 303, baris 33; kutipan mentah: hanget, hangek a berbau angit spt       lianggo ill ->- angoih J1 PDF layout verification (layout_exact_or_normalized); source page 303.",
+ "jawi": "هاڠيت, هاڠيک",
+ "halaman": {
+  "mulai": 303.0,
+  "selesai": 303.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "hanget, hangek a berbau angit spt       lianggo ill ->- angoih",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

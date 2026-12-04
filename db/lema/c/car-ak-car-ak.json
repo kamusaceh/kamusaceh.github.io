@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B130-0197",
+ "berkas": "c/car-ak-car-ak.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "car'ak, car'ak",
+ "headword_verified": "car'ak, car'ak",
+ "search_form": "car'ak car'ak",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: car'ak, car'ak Ar zz syarak, hukum agama Islam, peraturan-peraturan agama Islam; mew ~ mempunyai hukum agama -> car'at POS artifact removed: original part_of_speech=Ar zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 142.",
+ "jawi": "چارعاک, چارعاک",
+ "halaman": {
+  "mulai": "142",
+  "selesai": "142"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "syarak, hukum agama Islam, peraturan-peraturan agama Islam; mew ~ mempunyai hukum agama",
+   "confidence": "low"
+  }
+ ]
+}

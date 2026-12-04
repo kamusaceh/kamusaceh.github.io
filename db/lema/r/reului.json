@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B202-0024",
+ "berkas": "r/reului.json",
+ "volume_id": "J2",
+ "section_id": "B202",
+ "headword_original": "reului",
+ "headword_verified": "reului",
+ "search_form": "reului",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 255, baris 6; unit 251-260; kutipan mentah: reului a teduh, ki perlindungan:          lantai, nanggroe Pidie - peuet Visual check PDF halaman 255: lema \"reului\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ريولوي",
+ "halaman": {
+  "mulai": 255.0,
+  "selesai": 255.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "reului a teduh, ki perlindungan:          lantai, nanggroe Pidie - peuet",
+   "confidence": "low"
+  }
+ ]
+}

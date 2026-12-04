@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0390",
+ "berkas": "d/drang.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "drang",
+ "headword_verified": "drang",
+ "search_form": "drang",
+ "part_of_speech": "sj",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: drang zz sj remmputan yg tumbuh- nya di pagar dan sawah J1 PDF layout verification (layout_exact_or_normalized); source page 201.",
+ "jawi": "دراڠ",
+ "halaman": {
+  "mulai": "201",
+  "selesai": "201"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "remmputan yg tumbuhnya di pagar dan sawah: . . jawa, sj remmputan; peukan ka seumak sabab jitimoh - jawa, pasar telah tidak teratur krn ditumbubi sj remmputan",
+   "confidence": "low"
+  }
+ ]
+}

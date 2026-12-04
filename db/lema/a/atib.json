@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-A-0380",
+ "berkas": "a/atib.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "atib",
+ "headword_verified": "atib",
+ "search_form": "atib",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 63.",
+ "jawi": "اتيب",
+ "halaman": {
+  "mulai": "63",
+  "selesai": "63"
+ },
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P063-001",
+   "target_text": "hatib",
+   "relation": "redirect",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 63; target belum dicocokkan."
+  }
+ ]
+}

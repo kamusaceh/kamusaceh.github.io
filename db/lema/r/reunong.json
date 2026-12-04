@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B201-0012",
+ "berkas": "r/reunong.json",
+ "volume_id": "J2",
+ "section_id": "B201",
+ "headword_original": "reunong",
+ "headword_verified": "reunong",
+ "search_form": "reunong",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 243, baris 25; unit 241-250; kutipan mentah: reunong n galah, tongkat panjang yg          Mengapa Anda selalu membual? Visual check PDF halaman 243: lema \"reunong\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ريونوڠ",
+ "halaman": {
+  "mulai": 243.0,
+  "selesai": 243.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "reunong n galah, tongkat panjang yg          Mengapa Anda selalu membual?",
+   "confidence": "low"
+  }
+ ]
+}

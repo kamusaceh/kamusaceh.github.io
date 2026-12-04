@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B-0140",
+ "berkas": "b/basah.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "basah",
+ "headword_verified": "basah",
+ "search_form": "basah",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Candidate otomatis dari raw OCR; belum dipisahkan sempurna dari kolom; perlu visual check; tidak final. J1 PDF layout verification (layout_exact_or_normalized); source page 86.",
+ "jawi": "باساه",
+ "halaman": {
+  "mulai": "86",
+  "selesai": "86"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "basah a basah, lembab, berair;                 •^asi zz basi, tempat nasi dr porse-",
+   "definition_verified": "basah a basah, lembab, berair;                 •^asi zz basi, tempat nasi dr porse-",
+   "confidence": "low"
+  }
+ ]
+}

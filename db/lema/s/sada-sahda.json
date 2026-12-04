@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B204-0032",
+ "berkas": "s/sada-sahda.json",
+ "volume_id": "J2",
+ "section_id": "B204",
+ "headword_original": "sada, sahda",
+ "headword_verified": "sada, sahda",
+ "search_form": "sada, sahda",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 277, baris 33; unit 271-280; kutipan mentah: sada, sahda a tanpa suatu kekura-            perhiasan yg dipinjam dr sese- Visual check PDF halaman 277: lema \"sada, sahda\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سادا, ساهدا",
+ "halaman": {
+  "mulai": 277.0,
+  "selesai": 277.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sada, sahda a tanpa suatu kekura-            perhiasan yg dipinjam dr sese-",
+   "confidence": "low"
+  }
+ ]
+}

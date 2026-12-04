@@ -1,0 +1,35 @@
+{
+ "id": "J1-E-A-0148",
+ "berkas": "a/alang.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "alang",
+ "headword_verified": "alang",
+ "search_form": "alang",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "boundary_uncertain J1 PDF layout verification (layout_exact_or_normalized); source page 38.",
+ "jawi": "الاڠ",
+ "halaman": {
+  "mulai": "38",
+  "selesai": "38"
+ },
+ "makna": [
+  {
+   "definition_raw": "tanggung, kekurangan, keperluan, tidak mencukupi",
+   "confidence": "medium",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0072",
+     "example_raw": "ija nyoe - that; lon - that keu peng, neupeuutang siat; meunyo neutulong lon bek -",
+     "translation_raw": "Kain ini tanggung sekali (tidak mencukupi utk keperluan); Saya sangat memerlukan uang, pinjamkanlah sebentar; Jika Anda menolong saya, janganlah tanggung-tanggung, tolonglah dng sempurna",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "true"
+    }
+   ]
+  }
+ ]
+}

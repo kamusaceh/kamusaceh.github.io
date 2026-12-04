@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B211-0048",
+ "berkas": "s/sugara.json",
+ "volume_id": "J2",
+ "section_id": "B211",
+ "headword_original": "sugara",
+ "headword_verified": "sugara",
+ "search_form": "sugara",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 348, baris 42; unit 341-350; kutipan mentah: sugara n segara, laut, samudera (di Visual check PDF halaman 348: lema \"sugara\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سوگارا",
+ "halaman": {
+  "mulai": 348.0,
+  "selesai": 348.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sugara n segara, laut, samudera (di",
+   "confidence": "low"
+  }
+ ]
+}

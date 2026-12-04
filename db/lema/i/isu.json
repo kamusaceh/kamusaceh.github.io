@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B211-0025",
+ "berkas": "i/isu.json",
+ "volume_id": "J2",
+ "section_id": "B211",
+ "headword_original": "Isu",
+ "headword_verified": "Isu",
+ "search_form": "isu",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 345, baris 23; unit 341-350; kutipan mentah: Isu n suara, bunyi, gema, nada: Visual check PDF halaman 345: lema \"Isu\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "يسو",
+ "halaman": {
+  "mulai": 345.0,
+  "selesai": 345.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "Isu n suara, bunyi, gema, nada:",
+   "confidence": "low"
+  }
+ ]
+}

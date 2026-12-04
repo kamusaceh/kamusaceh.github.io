@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B172-0067",
+ "berkas": "k/kai-1.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "kai",
+ "headword_verified": "kai",
+ "search_form": "kai",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 388, baris 12; kutipan mentah: kai zz ukuran isi, terutama utk mena-        mereka berbahasa Arab karena J1 PDF layout verification (layout_exact_or_normalized); source page 388.",
+ "jawi": "کاي",
+ "halaman": {
+  "mulai": 388.0,
+  "selesai": 388.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kai zz ukuran isi, terutama utk mena-        mereka berbahasa Arab karena",
+   "confidence": "low"
+  }
+ ]
+}

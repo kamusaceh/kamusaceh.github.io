@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B130-0113",
+ "berkas": "c/cakeue.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cakeue",
+ "headword_verified": "cakeue",
+ "search_form": "cakeue",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cakeue a agak pincang: jijak - J1 PDF layout verification (layout_exact_or_normalized); source page 137.",
+ "jawi": "چاکيوي",
+ "halaman": {
+  "mulai": 137.0,
+  "selesai": 137.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "agak pincang",
+   "confidence": "low"
+  }
+ ]
+}

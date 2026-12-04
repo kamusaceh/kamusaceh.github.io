@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B208-0012",
+ "berkas": "s/seungeu.json",
+ "volume_id": "J2",
+ "section_id": "B208",
+ "headword_original": "seungeu",
+ "headword_verified": "seungeu",
+ "search_form": "seungeu",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 312, baris 8; unit 311-320; kutipan mentah: seungeu v memakan lauk-pauk nasi         seungkoe a sakit yang mencucuk- Visual check PDF halaman 312: lema \"seungeu\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيوڠيو",
+ "halaman": {
+  "mulai": 312.0,
+  "selesai": 312.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "seungeu v memakan lauk-pauk nasi         seungkoe a sakit yang mencucuk-",
+   "confidence": "low"
+  }
+ ]
+}

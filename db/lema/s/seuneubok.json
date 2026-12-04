@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B208-0007",
+ "berkas": "s/seuneubok.json",
+ "volume_id": "J2",
+ "section_id": "B208",
+ "headword_original": "seuneubôk",
+ "headword_verified": "seuneubôk",
+ "search_form": "seuneubôk",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 311, baris 24; unit 311-320; kutipan mentah: seuneubôk, n seunubôk, neubôk                 tempayan yang dipanggang di Visual check PDF halaman 311: lema \"seuneubôk\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيونيوبوک",
+ "halaman": {
+  "mulai": 311.0,
+  "selesai": 311.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "seuneubôk, n seunubôk, neubôk                 tempayan yang dipanggang di",
+   "confidence": "low"
+  }
+ ]
+}

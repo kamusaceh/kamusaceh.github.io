@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B198-0013",
+ "berkas": "r/rakta.json",
+ "volume_id": "J2",
+ "section_id": "B198",
+ "headword_original": "rakta",
+ "headword_verified": "rakta",
+ "search_form": "rakta",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 214, baris 21; unit 211-220; kutipan mentah: rakta n kereta, singgasana, biasanya Visual check PDF halaman 214: lema \"rakta\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "راکتا",
+ "halaman": {
+  "mulai": 214.0,
+  "selesai": 214.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "rakta n kereta, singgasana, biasanya",
+   "confidence": "low"
+  }
+ ]
+}

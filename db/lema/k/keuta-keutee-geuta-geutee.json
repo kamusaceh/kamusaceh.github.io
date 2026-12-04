@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B173-0078",
+ "berkas": "k/keuta-keutee-geuta-geutee.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "keuta-keutee, geuta-geutee",
+ "headword_verified": "keuta-keutee, geuta-geutee",
+ "search_form": "keuta-keutee, geuta-geutee",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 439, baris 40; kutipan mentah: keuta-keutee, geuta-geutee zz bu- J1 PDF layout verification (layout_exact_or_normalized); source page 439.",
+ "jawi": "کيوتا-کيوتيي, گيوتا-گيوتيي",
+ "halaman": {
+  "mulai": 439.0,
+  "selesai": 439.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "keuta-keutee, geuta-geutee zz bu-",
+   "confidence": "low"
+  }
+ ]
+}

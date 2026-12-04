@@ -1,0 +1,27 @@
+{
+ "id": "J2-E-B177-0009",
+ "berkas": "m/mad.json",
+ "volume_id": "J2",
+ "section_id": "B177",
+ "headword_original": "mad",
+ "headword_verified": "mad",
+ "search_form": "mad",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat hasil evaluasi OCR dua kolom halaman 10, baris 37; kutipan mentah: mad n tanda panjang alif inong nyan ban Iheueh -, Wanita. Visual check PDF halaman 10: lema mad, kelas kata n, dan definisi tanda panjang alif terbaca jelas; batas entri tepat sebelum madeueng.",
+ "jawi": "ماد",
+ "halaman": {
+  "mulai": 10.0,
+  "selesai": 10.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "mad n tanda panjang alif                inong nyan ban Iheueh -, Wanita",
+   "label": "n",
+   "confidence": "medium"
+  }
+ ]
+}

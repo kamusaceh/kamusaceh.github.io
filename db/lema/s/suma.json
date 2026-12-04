@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B212-0010",
+ "berkas": "s/suma.json",
+ "volume_id": "J2",
+ "section_id": "B212",
+ "headword_original": "suma",
+ "headword_verified": "suma",
+ "search_form": "suma",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 352, baris 29; unit 351-360; kutipan mentah: suma a sedang sembuh, sedang naik Visual check PDF halaman 352: lema \"suma\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سوما",
+ "halaman": {
+  "mulai": 352.0,
+  "selesai": 352.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "suma a sedang sembuh, sedang naik",
+   "confidence": "low"
+  }
+ ]
+}

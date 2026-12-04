@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B175-0072",
+ "berkas": "l/leubui.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "leubui",
+ "headword_verified": "leubui",
+ "search_form": "leubui",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 541, baris 34; kutipan mentah: leubui a mengantuk, mata merasa             leuek -> pileuek J1 PDF layout verification (layout_exact_or_normalized); source page 541.",
+ "jawi": "ليوبوي",
+ "halaman": {
+  "mulai": 541.0,
+  "selesai": 541.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "leubui a mengantuk, mata merasa             leuek -> pileuek",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

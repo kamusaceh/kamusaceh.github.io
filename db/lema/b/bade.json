@@ -1,0 +1,36 @@
+{
+ "id": "J1-E-B-0022",
+ "berkas": "b/bade.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "badè",
+ "headword_verified": "badè",
+ "search_form": "bade",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Aksen grave pada è terlihat pada scan; entri berakhir sebelum badèe. J1 PDF layout verification (layout_exact_or_normalized); source page 70.",
+ "jawi": "بادي",
+ "halaman": {
+  "mulai": "70",
+  "selesai": "70"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "badai, topan",
+   "confidence": "high",
+   "contoh": [
+    {
+     "example_id": "J1-EX-B-0050",
+     "example_raw": "angen —",
+     "translation_raw": "angin ribut",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B170-0160",
+ "berkas": "h/hobo-hubo4iubo.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "hobo, hubo4iubo",
+ "headword_verified": "hobo, hubo4iubo",
+ "search_form": "hobo, hubo4iubo",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 320, baris 28; kutipan mentah: hobo, hubo4iubo zz rawa-rawa yg di-         cing dng kawi hue; bek meu — ija J1 PDF layout verification (layout_exact_or_normalized); source page 320.",
+ "jawi": "هوبو, هوبو4يوبو",
+ "halaman": {
+  "mulai": 320.0,
+  "selesai": 320.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "hobo, hubo4iubo zz rawa-rawa yg di-         cing dng kawi hue; bek meu — ija",
+   "confidence": "low"
+  }
+ ]
+}

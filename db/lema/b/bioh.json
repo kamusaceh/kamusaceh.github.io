@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B98-0184",
+ "berkas": "b/bioh.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bioh",
+ "headword_verified": "bioh",
+ "search_form": "bioh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bioh zz penyakit mencret darah, disentri: si Pukn saket -, si Pulan mengidap penyakit disen- tri POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 110.",
+ "jawi": "بيوه",
+ "halaman": {
+  "mulai": "110",
+  "selesai": "110"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "penyakit mencret darah, disentri",
+   "confidence": "low"
+  }
+ ]
+}

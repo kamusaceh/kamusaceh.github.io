@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B196-0032",
+ "berkas": "p/punoe-pune.json",
+ "volume_id": "J2",
+ "section_id": "B196",
+ "headword_original": "punoe, punè",
+ "headword_verified": "punoe, punè",
+ "search_form": "punoe, punè",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 198, baris 22; unit 191-200; kutipan mentah: punoe, punè n punai, sj burung dara:    puntu n gelang lengan, (pd pakaian Visual check PDF halaman 198: lema \"punoe, punè\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤونوي, ڤوني",
+ "halaman": {
+  "mulai": 198.0,
+  "selesai": 198.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "punoe, punè n punai, sj burung dara:    puntu n gelang lengan, (pd pakaian",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B-0239",
+ "berkas": "b/bibi-1.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bibi",
+ "headword_verified": "bibi",
+ "search_form": "bibi",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Candidate otomatis dari raw OCR; belum dipisahkan sempurna dari kolom; perlu visual check; tidak final. Pos `zz` dipindahkan dari jenis kata: hanya OCR mentah, bukan label POS; perlu verifikasi visual. Pos `zz` dipindahkan dari jenis kata: hanya OCR mentah, bukan label POS; perlu verifikasi visual. J1 PDF layout verification (layout_exact_or_normalized); source page 104.",
+ "jawi": "بيبي",
+ "halaman": {
+  "mulai": "104",
+  "selesai": "104"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "bibi zz bibir: - cumeh, - sum-              le -, banyak pandangan, banyak",
+   "definition_verified": "bibi zz bibir: - cumeh, - sum-              le -, banyak pandangan, banyak",
+   "confidence": "low"
+  }
+ ]
+}

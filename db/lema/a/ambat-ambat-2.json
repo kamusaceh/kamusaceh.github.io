@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-A-0199",
+ "berkas": "a/ambat-ambat-2.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "ambat-ambat",
+ "headword_verified": "ambat-ambat",
+ "search_form": "ambat-ambat",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 45.",
+ "jawi": "امبات-امبات",
+ "halaman": {
+  "mulai": "45",
+  "selesai": "45"
+ },
+ "makna": [
+  {
+   "definition_raw": "mengingat-ingat, memperhatikan, mengamat-amati: si Pulen bak lôn — — lagée-lagée lôn turi rupa tapi hana lôn tusee, Kalau saya ingat-ingat, rasa-rasanya saya mengenal rupa si Pola itu, tetapi saya tidak mengetahui namanya lagi! bak lôn — rupa gobnyan, lagée-lagée na tom meurumpok lôn ngon gobnyan, kalau saya memperhatikan rupanya, rasa-rasanya saya pernah bertemu dengannya; jinoe gata padum na umu? — hom! Bak lôn — — (=bak, ubé — — lôn) aléh na peuet plôh thôn, berapa umur Anda sekarang? — entahlah! menurut pengamat saya, barangkali empat puluh tahun; teu — ka teu —, hana lôn ingat, saya sudah mengingat-ingat, (tetapi) tidak teringat; cuba tapeu —, Coba Anda ingat-ingat!",
+   "confidence": "medium"
+  }
+ ]
+}

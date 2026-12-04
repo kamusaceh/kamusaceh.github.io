@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B98-0089",
+ "berkas": "b/bhak-4.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bhak",
+ "headword_verified": "bhak",
+ "search_form": "bhak",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bhak a lelah sekali, dl keadaan terengah-engah, berhenti (tt angin) J1 PDF layout verification (layout_exact_or_normalized); source page 102.",
+ "jawi": "بهاک",
+ "halaman": {
+  "mulai": 102.0,
+  "selesai": 102.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "lelah sekali, dl keadaan terengah-engah, berhenti (tt angin)",
+   "confidence": "low"
+  }
+ ]
+}

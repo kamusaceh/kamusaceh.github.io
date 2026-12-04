@@ -1,0 +1,34 @@
+{
+ "id": "J1-E-A-0201",
+ "berkas": "a/ambong-1.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "ambong",
+ "headword_verified": "ambong",
+ "search_form": "ambong",
+ "homonym_no": "1",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 45.",
+ "jawi": "امبوڠ",
+ "halaman": {
+  "mulai": "45",
+  "selesai": "45"
+ },
+ "makna": [
+  {
+   "definition_raw": "ringan (yg dapat terapung di air): kuruboih nyoe — that, Karung ini ringan sekali. — that badan lôn, nyeum nyang mangat lôn éh mantong; badan saya terasa ringan sekali, rasa-rasanya lebih enak jika saya tidur saja.",
+   "confidence": "medium"
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P045-007",
+   "target_text": "ampong",
+   "relation": "see",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 45; target belum dicocokkan."
+  }
+ ]
+}

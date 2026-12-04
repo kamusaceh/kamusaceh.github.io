@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B118-0164",
+ "berkas": "b/buhak.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "buhak",
+ "headword_verified": "buhak",
+ "search_form": "buhak",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: buhak a bercakap angin, menyom- / bong, bermegah-megah, membo- J1 PDF layout verification (layout_exact_or_normalized); source page 126.",
+ "jawi": "بوهاک",
+ "halaman": {
+  "mulai": 126.0,
+  "selesai": 126.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "bercakap angin, menyom- bong, bermegah-megah, membo- hong",
+   "confidence": "low"
+  }
+ ]
+}

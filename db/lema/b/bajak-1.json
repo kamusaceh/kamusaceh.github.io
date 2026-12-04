@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B-0060",
+ "berkas": "b/bajak-1.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "1bajak",
+ "headword_verified": "1bajak",
+ "search_form": "bajak",
+ "homonym_no": "1",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Body homonym 1bajak; complete within PDF72. Staging. J1 PDF layout verification (manual_layout_review); source page 72.",
+ "jawi": "1باجاک",
+ "halaman": {
+  "mulai": "72",
+  "selesai": "72"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tali-tali rotan pd ujung pukat",
+   "confidence": "high"
+  }
+ ]
+}

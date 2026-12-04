@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B226-0006",
+ "berkas": "u/upak-upek.json",
+ "volume_id": "J2",
+ "section_id": "B226",
+ "headword_original": "upak-upek",
+ "headword_verified": "upak-upek",
+ "search_form": "upak-upek",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 492, baris 30; unit 491-500; kutipan mentah: upak-upek v opak-apik, memberi ke-     Anda mengumpat orang, meu—, Visual check PDF halaman 492: lema \"upak-upek\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "وڤاک-وڤيک",
+ "halaman": {
+  "mulai": 492.0,
+  "selesai": 492.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "upak-upek v opak-apik, memberi ke-     Anda mengumpat orang, meu—,",
+   "confidence": "low"
+  }
+ ]
+}

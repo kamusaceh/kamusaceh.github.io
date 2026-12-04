@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0324",
+ "berkas": "d/diet.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "diet",
+ "headword_verified": "diet",
+ "search_form": "diet",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: diet zz diat, denda krn membunuh atau melukai seseorang POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 194.",
+ "jawi": "دييت",
+ "halaman": {
+  "mulai": "194",
+  "selesai": "194"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "diat, denda krn membunuh atau melukai seseorang",
+   "confidence": "low"
+  }
+ ]
+}

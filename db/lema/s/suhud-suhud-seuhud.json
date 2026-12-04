@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0033",
+ "berkas": "s/suhud-suhud-seuhud.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "suhud, suhud, seuhud",
+ "headword_verified": "suhud, suhud, seuhud",
+ "search_form": "suhud",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: suhud, suhud, seuhud zz saksi, me- nyaksikan, menjadi saksi: ijek —, ia menyaksikan POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 170.",
+ "jawi": "سوهود, سوهود, سيوهود",
+ "halaman": {
+  "mulai": "170",
+  "selesai": "170"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "saksi, menyaksikan, menjadi saksi",
+   "confidence": "low"
+  }
+ ]
+}

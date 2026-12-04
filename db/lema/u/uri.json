@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B226-0017",
+ "berkas": "u/uri.json",
+ "volume_id": "J2",
+ "section_id": "B226",
+ "headword_original": "uri",
+ "headword_verified": "uri",
+ "search_form": "uri",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 496, baris 27; unit 491-500; kutipan mentah: uri n sj ruam yg berwarna merah,            kan menjadi s— nyoe, sehari ini, Visual check PDF halaman 496: lema \"uri\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "وري",
+ "halaman": {
+  "mulai": 496.0,
+  "selesai": 496.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "uri n sj ruam yg berwarna merah,            kan menjadi s— nyoe, sehari ini,",
+   "confidence": "low"
+  }
+ ]
+}

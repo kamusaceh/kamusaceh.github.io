@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B130-0034",
+ "berkas": "b/buren.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "buren",
+ "headword_verified": "buren",
+ "search_form": "buren",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; Evidence: buren -*• buron J1 PDF layout verification (layout_exact_or_normalized); source page 131.",
+ "jawi": "بورين",
+ "halaman": {
+  "mulai": 131.0,
+  "selesai": 131.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "confidence": "medium"
+  }
+ ]
+}

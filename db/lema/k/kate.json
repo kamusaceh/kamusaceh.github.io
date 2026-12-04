@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B172-0135",
+ "berkas": "k/kate.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "kate",
+ "headword_verified": "kate",
+ "search_form": "kate",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 407, baris 8; kutipan mentah: kate zz anyaman rotan, bambu;                bang dng ukuran tsb; - Acih, J1 PDF layout verification (layout_exact_or_normalized); source page 407.",
+ "jawi": "کاتي",
+ "halaman": {
+  "mulai": 407.0,
+  "selesai": 407.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kate zz anyaman rotan, bambu;                bang dng ukuran tsb; - Acih,",
+   "confidence": "low"
+  }
+ ]
+}

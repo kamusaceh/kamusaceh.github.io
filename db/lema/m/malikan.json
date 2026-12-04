@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B178-0042",
+ "berkas": "m/malikan.json",
+ "volume_id": "J2",
+ "section_id": "B178",
+ "headword_original": "malikan",
+ "headword_verified": "malikan",
+ "search_form": "malikan",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 16, baris 22; batch evaluasi 10 halaman; kutipan mentah: malikan -> malingkan. Visual check PDF halaman 16: lema \"malikan\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ماليکان",
+ "halaman": {
+  "mulai": 16.0,
+  "selesai": 16.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "malikan -> malingkan.",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-A-0160",
+ "berkas": "a/alepeulam.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "alepeulam",
+ "headword_verified": "alepeulam",
+ "search_form": "alepeulam",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 40.",
+ "jawi": "اليڤيولام",
+ "halaman": {
+  "mulai": "40",
+  "selesai": "40"
+ },
+ "makna": [
+  {
+   "definition_raw": "alif-lam-mim, nama surat kedua Alquran yg dimulai dng huruf-huruf alif, lam, mim",
+   "confidence": "high"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B150-0043",
+ "berkas": "c/ceungai.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "ceungai",
+ "headword_verified": "ceungai",
+ "search_form": "ceungai",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: ceungai zz cengal, sj pohon hutan yg kayunya dipergunakan utk bahan mmah dan perahu J1 PDF layout verification (layout_exact_or_normalized); source page 152.",
+ "jawi": "چيوڠاي",
+ "halaman": {
+  "mulai": 152.0,
+  "selesai": 152.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "zz cengal, sj pohon hutan yg kayunya dipergunakan utk bahan mmah dan perahu",
+   "confidence": "low"
+  }
+ ]
+}

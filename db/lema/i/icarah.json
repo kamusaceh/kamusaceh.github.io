@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B171-0012",
+ "berkas": "i/icarah.json",
+ "volume_id": "J1",
+ "section_id": "B171",
+ "headword_original": "icarah",
+ "headword_verified": "icarah",
+ "search_form": "icarah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 326, baris 9; kutipan mentah: icarah -> icarat J1 PDF layout verification (layout_exact_or_normalized); source page 326.",
+ "jawi": "يچاراه",
+ "halaman": {
+  "mulai": 326.0,
+  "selesai": 326.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "icarah -> icarat",
+   "confidence": "low"
+  }
+ ]
+}

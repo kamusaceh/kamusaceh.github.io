@@ -1,0 +1,35 @@
+{
+ "id": "J1-E-A-0311",
+ "berkas": "a/arab-2.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "arab",
+ "headword_verified": "arab",
+ "search_form": "arab",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Printed lowercase headword with an initial apostrophe-like mark in the scan/OCR; the entry line is read as arab, while the following redirect is separately recorded below. J1 PDF layout verification (layout_exact_or_normalized); source page 56.",
+ "jawi": "اراب",
+ "halaman": {
+  "mulai": "56",
+  "selesai": "56"
+ },
+ "makna": [
+  {
+   "definition_raw": "arab",
+   "confidence": "medium",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0123",
+     "example_raw": "nanggroe-, negeri Arab; ureueng-, orang Arab; meu-, menyerupai Arab; gobnyan rupa meu-, wajahnya menyerupai orang Arab; peu-, bersikap spt orang Arab",
+     "translation_raw": "negeri Arab; orang Arab; menyerupai Arab; wajahnya menyerupai orang Arab; bersikap seperti orang Arab",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "true"
+    }
+   ]
+  }
+ ]
+}

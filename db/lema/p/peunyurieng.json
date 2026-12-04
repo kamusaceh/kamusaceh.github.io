@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B192-0008",
+ "berkas": "p/peunyurieng.json",
+ "volume_id": "J2",
+ "section_id": "B192",
+ "headword_original": "peunyurieng",
+ "headword_verified": "peunyurieng",
+ "search_form": "peunyurieng",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 151, baris 35; unit 151-160; kutipan mentah: peunyurieng -> seunurieng. Visual check PDF halaman 151: lema \"peunyurieng\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤيوڽورييڠ",
+ "halaman": {
+  "mulai": 151.0,
+  "selesai": 151.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "peunyurieng -> seunurieng.",
+   "confidence": "low"
+  }
+ ]
+}

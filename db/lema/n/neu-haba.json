@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B175-0013",
+ "berkas": "n/neu-haba.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "neu, haba",
+ "headword_verified": "neu, haba",
+ "search_form": "neu, haba",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 523, baris 23; kutipan mentah: neu, haba A geunue lakee - droe             berpengalaman. singkat-, singkat J1 PDF layout verification (layout_exact_or_normalized); source page 523.",
+ "jawi": "نيو, هابا",
+ "halaman": {
+  "mulai": 523.0,
+  "selesai": 523.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "neu, haba A geunue lakee - droe             berpengalaman. singkat-, singkat",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

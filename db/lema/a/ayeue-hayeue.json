@@ -1,0 +1,43 @@
+{
+ "id": "J1-E-A-0409",
+ "berkas": "a/ayeue-hayeue.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "ayeue, hayeue",
+ "headword_verified": "ayeue, hayeue",
+ "search_form": "ayeue",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Entry runs across page break; see next page for continuation. J1 PDF layout verification (layout_exact_or_normalized); source page 66.",
+ "jawi": "اييوي, هاييوي",
+ "halaman": {
+  "mulai": "66",
+  "selesai": "67"
+ },
+ "makna": [
+  {
+   "definition_raw": "puding, tidak sadarkan diri, pening: si inong saket - mantong, hana haba, hana tuto, gadis itu sakit, ia merasa pening saja dan tidak berkata apa-apa, gumpa 'oh — teuh sare, gempa yg memusingkan kepala kita. peu — droe, memusingkan diri; Bd hayat, mabok avon",
+   "confidence": "medium",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0164",
+     "example_raw": "si inong saket - mantong, hana haba, hana tuto; gumpa 'oh — teuh sare",
+     "translation_raw": "gadis itu sakit, ia merasa pening saja dan tidak berkata apa-apa; gempa yg memusingkan kepala kita",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "true"
+    }
+   ]
+  }
+ ],
+ "varian": [
+  {
+   "variant_id": "J1-VAR-A-0045",
+   "variant_original": "hayeue",
+   "variant_type": "orthographic_variant",
+   "confidence": "medium"
+  }
+ ]
+}

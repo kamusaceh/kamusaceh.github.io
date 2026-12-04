@@ -1,0 +1,27 @@
+{
+ "id": "J2-E-B177-0010",
+ "berkas": "m/madeueng-deumadeueng.json",
+ "volume_id": "J2",
+ "section_id": "B177",
+ "headword_original": "madeueng, deumadeueng",
+ "headword_verified": "madeueng, deumadeueng",
+ "search_form": "madeueng, deumadeueng",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat hasil evaluasi OCR dua kolom halaman 10, baris 43; kutipan mentah: madeueng, deumadeueng v. Visual check PDF halaman 10–11: lema dan kelas kata v terbaca jelas; definisi berlanjut dari bagian bawah halaman 10 ke bagian atas halaman 11, sehingga page_end diperbarui menjadi 11; batas entri terverifikasi sebelum madi.",
+ "jawi": "ماديويڠ, ديوماديويڠ",
+ "halaman": {
+  "mulai": 10.0,
+  "selesai": 11.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "madeueng, deumadeueng v",
+   "label": "v",
+   "confidence": "medium"
+  }
+ ]
+}

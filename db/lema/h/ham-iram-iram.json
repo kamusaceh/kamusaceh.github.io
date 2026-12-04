@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B171-0050",
+ "berkas": "h/ham-iram-iram.json",
+ "volume_id": "J1",
+ "section_id": "B171",
+ "headword_original": "ham, iram-iram",
+ "headword_verified": "ham, iram-iram",
+ "search_form": "ham, iram-iram",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 337, baris 21; kutipan mentah: ham, iram-iram zz rumbai-rumbai yg      gata dum bek -, Itulah sebabnya J1 PDF layout verification (layout_exact_or_normalized); source page 337.",
+ "jawi": "هام, يرام-يرام",
+ "halaman": {
+  "mulai": 337.0,
+  "selesai": 337.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ham, iram-iram zz rumbai-rumbai yg      gata dum bek -, Itulah sebabnya",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B98-0044",
+ "berkas": "b/beureulian-2.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "beureulian",
+ "headword_verified": "beureulian",
+ "search_form": "beureulian",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; Evidence: beureulian zz berlian, intan J1 PDF layout verification (layout_exact_or_normalized); source page 100.",
+ "jawi": "بيوريوليان",
+ "halaman": {
+  "mulai": 100.0,
+  "selesai": 100.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "berlian, intan",
+   "confidence": "medium"
+  }
+ ]
+}

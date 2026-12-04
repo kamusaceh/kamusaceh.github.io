@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B175-0093",
+ "berkas": "l/leukh-um.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "leukh'um",
+ "headword_verified": "leukh'um",
+ "search_form": "leukh'um",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 545, baris 11; kutipan mentah: leukh'um zz bunyi pukulan dng pe-           —> ret, bambu, kayu yg diletak- J1 PDF layout verification (layout_exact_or_normalized); source page 545.",
+ "jawi": "ليوخعوم",
+ "halaman": {
+  "mulai": 545.0,
+  "selesai": 545.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "leukh'um zz bunyi pukulan dng pe-           —> ret, bambu, kayu yg diletak-",
+   "confidence": "low"
+  }
+ ]
+}

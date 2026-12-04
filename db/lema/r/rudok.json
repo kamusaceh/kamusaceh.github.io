@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B203-0014",
+ "berkas": "r/rudok.json",
+ "volume_id": "J2",
+ "section_id": "B203",
+ "headword_original": "rudok",
+ "headword_verified": "rudok",
+ "search_form": "rudok",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 263, baris 37; unit 261-270; kutipan mentah: rudok v menusuk dgn benda tajam, rueng n belakang, punggung (tt orang, Visual check PDF halaman 263: lema \"rudok\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "رودوک",
+ "halaman": {
+  "mulai": 263.0,
+  "selesai": 263.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "rudok v menusuk dgn benda tajam, rueng n belakang, punggung (tt orang,",
+   "confidence": "low"
+  }
+ ]
+}

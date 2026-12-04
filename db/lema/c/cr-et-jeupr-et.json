@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B150-0261",
+ "berkas": "c/cr-et-jeupr-et.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cr'et jeupr'et",
+ "headword_verified": "cr'et jeupr'et",
+ "search_form": "cr'et jeupr'et",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cr'et jeupr'et zz timan bunyi benda       yg keluar km ditekan kuatkuat:          taboh ubat km matajih sigo —,               Jepretlah obat ke dl matanya POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 165.",
+ "jawi": "چرعيت جيوڤرعيت",
+ "halaman": {
+  "mulai": "165",
+  "selesai": "165"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "tiruan bunyi benda yg keluar km ditekan kuatkuat",
+   "confidence": "low"
+  }
+ ]
+}

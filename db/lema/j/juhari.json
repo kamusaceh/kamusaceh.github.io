@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B172-0022",
+ "berkas": "j/juhari.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "juhari",
+ "headword_verified": "juhari",
+ "search_form": "juhari",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 376, baris 10; kutipan mentah: juhari zz (dl hik) jauhari, orang yg        Anda memperlambat saya, beri- J1 PDF layout verification (layout_exact_or_normalized); source page 376.",
+ "jawi": "جوهاري",
+ "halaman": {
+  "mulai": 376.0,
+  "selesai": 376.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "juhari zz (dl hik) jauhari, orang yg        Anda memperlambat saya, beri-",
+   "confidence": "low"
+  }
+ ]
+}

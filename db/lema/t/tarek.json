@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B215-0027",
+ "berkas": "t/tarek.json",
+ "volume_id": "J2",
+ "section_id": "B215",
+ "headword_original": "tarek",
+ "headword_verified": "tarek",
+ "search_form": "tarek",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 389, baris 33; unit 381-390; kutipan mentah: tarek v menarik, menghela, tegang,         kukan sesuatu dng segala keku- Visual check PDF halaman 389: lema \"tarek\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تاريک",
+ "halaman": {
+  "mulai": 389.0,
+  "selesai": 389.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tarek v menarik, menghela, tegang,         kukan sesuatu dng segala keku-",
+   "confidence": "low"
+  }
+ ]
+}

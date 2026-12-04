@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B172-0049",
+ "berkas": "k/kabong.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "kabong",
+ "headword_verified": "kabong",
+ "search_form": "kabong",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 384, baris 27; kutipan mentah: kabong a meukabong berkabung (dl J1 PDF layout verification (layout_exact_or_normalized); source page 384.",
+ "jawi": "کابوڠ",
+ "halaman": {
+  "mulai": 384.0,
+  "selesai": 384.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kabong a meukabong berkabung (dl",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

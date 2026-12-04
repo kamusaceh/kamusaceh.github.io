@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B207-0006",
+ "berkas": "s/seudol.json",
+ "volume_id": "J2",
+ "section_id": "B207",
+ "headword_original": "2seudol",
+ "headword_verified": "2seudol",
+ "search_form": "2seudol",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 301, baris 29; unit 301-310; kutipan mentah: 2seudol v memukul, menghantam:           luarkan kata-kata kotor atau yg Visual check PDF halaman 301: lema \"2seudol\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "2سيودول",
+ "halaman": {
+  "mulai": 301.0,
+  "selesai": 301.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "2seudol v memukul, menghantam:           luarkan kata-kata kotor atau yg",
+   "confidence": "low"
+  }
+ ]
+}

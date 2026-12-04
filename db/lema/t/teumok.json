@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B217-0035",
+ "berkas": "t/teumok.json",
+ "volume_id": "J2",
+ "section_id": "B217",
+ "headword_original": "teumok",
+ "headword_verified": "teumok",
+ "search_form": "teumok",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 409, baris 24; unit 401-410; kutipan mentah: teumok v menyudu, menyendok,                 kedua belah tangan kesana ke ma- Visual check PDF halaman 409: lema \"teumok\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تيوموک",
+ "halaman": {
+  "mulai": 409.0,
+  "selesai": 409.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "teumok v menyudu, menyendok,                 kedua belah tangan kesana ke ma-",
+   "confidence": "low"
+  }
+ ]
+}

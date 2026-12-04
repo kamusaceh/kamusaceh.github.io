@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B174-0094",
+ "berkas": "k/kuro.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "kuro",
+ "headword_verified": "kuro",
+ "search_form": "kuro",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 497, baris 21; kutipan mentah: kuro zz kurau, sj ikan laut yg panjang-      di sini. Kita tidak dapat keluar la- J1 PDF layout verification (layout_exact_or_normalized); source page 497.",
+ "jawi": "کورو",
+ "halaman": {
+  "mulai": 497.0,
+  "selesai": 497.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kuro zz kurau, sj ikan laut yg panjang-      di sini. Kita tidak dapat keluar la-",
+   "confidence": "low"
+  }
+ ]
+}

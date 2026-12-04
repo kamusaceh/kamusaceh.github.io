@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B171-0172",
+ "berkas": "j/jing.json",
+ "volume_id": "J1",
+ "section_id": "B171",
+ "headword_original": "jing",
+ "headword_verified": "jing",
+ "search_form": "jing",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 369, baris 26; kutipan mentah: jing v mengangkat kaki ke atas: — !           membayar utang. Bd wiet J1 PDF layout verification (layout_exact_or_normalized); source page 369.",
+ "jawi": "جيڠ",
+ "halaman": {
+  "mulai": 369.0,
+  "selesai": 369.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "jing v mengangkat kaki ke atas: — !           membayar utang. Bd wiet",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0492",
+ "berkas": "e/ella.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "ella",
+ "headword_verified": "ella",
+ "search_form": "ella",
+ "part_of_speech": "adv",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: ella adv selain, melainkan; hana fin bri meuneukat nyoe - jiteuka droeji keudroe, Saya tidak akan melepaskan barang-barang dagang-an ini kecuali ia sendiri yg datang J1 PDF layout verification (layout_exact_or_normalized); source page 217.",
+ "jawi": "يللا",
+ "halaman": {
+  "mulai": "217",
+  "selesai": "217"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "selain, melainkan",
+   "confidence": "low"
+  }
+ ]
+}

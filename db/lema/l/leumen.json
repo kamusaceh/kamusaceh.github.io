@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B175-0109",
+ "berkas": "l/leumen.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "leumen",
+ "headword_verified": "leumen",
+ "search_form": "leumen",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 547, baris 33; kutipan mentah: leumen —> lumen J1 PDF layout verification (layout_exact_or_normalized); source page 547.",
+ "jawi": "ليومين",
+ "halaman": {
+  "mulai": 547.0,
+  "selesai": 547.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "leumen —> lumen",
+   "confidence": "low"
+  }
+ ]
+}

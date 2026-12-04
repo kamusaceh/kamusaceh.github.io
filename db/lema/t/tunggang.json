@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B222-0033",
+ "berkas": "t/tunggang.json",
+ "volume_id": "J2",
+ "section_id": "B222",
+ "headword_original": "tunggang",
+ "headword_verified": "tunggang",
+ "search_form": "tunggang",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 460, baris 31; unit 451-460; kutipan mentah: tunggang a keras kepala, degil, tidak        tenggara; timu -, timur tenggara; Visual check PDF halaman 460: lema \"tunggang\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "توڠگاڠ",
+ "halaman": {
+  "mulai": 460.0,
+  "selesai": 460.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tunggang a keras kepala, degil, tidak        tenggara; timu -, timur tenggara;",
+   "confidence": "low"
+  }
+ ]
+}

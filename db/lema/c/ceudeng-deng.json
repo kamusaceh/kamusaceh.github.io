@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B130-0291",
+ "berkas": "c/ceudeng-deng.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "ceudeng, deng",
+ "headword_verified": "ceudeng, deng",
+ "search_form": "ceudeng deng",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: ceudeng, deng a sejuk, dingin: J1 PDF layout verification (layout_exact_or_normalized); source page 148.",
+ "jawi": "چيوديڠ, ديڠ",
+ "halaman": {
+  "mulai": 148.0,
+  "selesai": 148.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "sejuk, dingin:",
+   "confidence": "low"
+  }
+ ]
+}

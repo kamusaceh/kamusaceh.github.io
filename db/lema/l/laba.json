@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B174-0111",
+ "berkas": "l/laba.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "Laba",
+ "headword_verified": "Laba",
+ "search_form": "laba",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 502, baris 8; kutipan mentah: Laba zz laba, keuntungan: - sihare-      tertawa sebab ia sangat suka ber- J1 PDF layout verification (layout_exact_or_normalized); source page 502.",
+ "jawi": "لابا",
+ "halaman": {
+  "mulai": 502.0,
+  "selesai": 502.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "Laba zz laba, keuntungan: - sihare-      tertawa sebab ia sangat suka ber-",
+   "confidence": "low"
+  }
+ ]
+}

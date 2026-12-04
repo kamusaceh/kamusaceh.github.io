@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B207-0058",
+ "berkas": "s/seumamu.json",
+ "volume_id": "J2",
+ "section_id": "B207",
+ "headword_original": "seumamu",
+ "headword_verified": "seumamu",
+ "search_form": "seumamu",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 307, baris 17; unit 301-310; kutipan mentah: seumamu -> seumambu Visual check PDF halaman 307: lema \"seumamu\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيومامو",
+ "halaman": {
+  "mulai": 307.0,
+  "selesai": 307.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "seumamu -> seumambu",
+   "confidence": "low"
+  }
+ ]
+}

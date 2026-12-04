@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B179-0023",
+ "berkas": "m/maseutuli-mputuli.json",
+ "volume_id": "J2",
+ "section_id": "B179",
+ "headword_original": "maseutuli, mputuli",
+ "headword_verified": "maseutuli, mputuli",
+ "search_form": "maseutuli, mputuli",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 25, baris 9; unit 21-30; kutipan mentah: maseutuli, mputuli n mastuli, sj kain       an; teumpat mu -, pegangan Visual check PDF halaman 25: lema \"maseutuli, mputuli\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ماسيوتولي, مڤوتولي",
+ "halaman": {
+  "mulai": 25.0,
+  "selesai": 25.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "maseutuli, mputuli n mastuli, sj kain       an; teumpat mu -, pegangan",
+   "confidence": "low"
+  }
+ ]
+}

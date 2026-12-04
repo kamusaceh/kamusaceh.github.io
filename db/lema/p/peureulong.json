@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B192-0026",
+ "berkas": "p/peureulong.json",
+ "volume_id": "J2",
+ "section_id": "B192",
+ "headword_original": "peureulong",
+ "headword_verified": "peureulong",
+ "search_form": "peureulong",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 154, baris 30; unit 151-160; kutipan mentah: peureulong n tubir, lubang yg di, ke-     cara berkelakar: ek nok, tahi Visual check PDF halaman 154: lema \"peureulong\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤيوريولوڠ",
+ "halaman": {
+  "mulai": 154.0,
+  "selesai": 154.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "peureulong n tubir, lubang yg di, ke-     cara berkelakar: ek nok, tahi",
+   "confidence": "low"
+  }
+ ]
+}

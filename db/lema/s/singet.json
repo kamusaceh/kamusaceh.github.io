@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B210-0001",
+ "berkas": "s/singet.json",
+ "volume_id": "J2",
+ "section_id": "B210",
+ "headword_original": "singet",
+ "headword_verified": "singet",
+ "search_form": "singet",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 331, baris 5; unit 331-340; kutipan mentah: singet, a sih'èt miring ke suatu            kah Visual check PDF halaman 331: lema \"singet\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيڠيت",
+ "halaman": {
+  "mulai": 331.0,
+  "selesai": 331.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "singet, a sih'èt miring ke suatu            kah",
+   "confidence": "low"
+  }
+ ]
+}

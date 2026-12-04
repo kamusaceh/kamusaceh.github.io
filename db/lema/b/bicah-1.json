@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B-0240",
+ "berkas": "b/bicah-1.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bicah",
+ "headword_verified": "bicah",
+ "search_form": "bicah",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Candidate otomatis dari raw OCR; belum dipisahkan sempurna dari kolom; perlu visual check; tidak final. J1 PDF layout verification (layout_exact_or_normalized); source page 104.",
+ "jawi": "بيچاه",
+ "halaman": {
+  "mulai": "104",
+  "selesai": "104"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "bicah a pecah, porak-poranda, ter-         silagoeng, si Polan benar-benar",
+   "definition_verified": "bicah a pecah, porak-poranda, ter-         silagoeng, si Polan benar-benar",
+   "confidence": "low"
+  }
+ ]
+}

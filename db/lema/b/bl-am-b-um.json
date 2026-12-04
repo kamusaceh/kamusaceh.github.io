@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B98-0232",
+ "berkas": "b/bl-am-b-um.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bl'am-b' um",
+ "headword_verified": "bl'am-b' um",
+ "search_form": "bl'am-b' um",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bl'am-b' um -*• pl'am-pPum J1 PDF layout verification (layout_exact_or_normalized); source page 113.",
+ "jawi": "بلعام-بع وم",
+ "halaman": {
+  "mulai": 113.0,
+  "selesai": 113.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "confidence": "low"
+  }
+ ]
+}

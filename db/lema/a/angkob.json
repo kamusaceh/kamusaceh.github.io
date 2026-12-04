@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-A-0257",
+ "berkas": "a/angkob.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "angkob",
+ "headword_verified": "angkob",
+ "search_form": "angkob",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 52.",
+ "jawi": "اڠکوب",
+ "halaman": {
+  "mulai": "52",
+  "selesai": "52"
+ },
+ "makna": [
+  {
+   "definition_raw": "alat penjepit janggut atau bulu hidung; aneuk-bykee idong, alat penjepit bulu hidung",
+   "confidence": "medium"
+  }
+ ]
+}

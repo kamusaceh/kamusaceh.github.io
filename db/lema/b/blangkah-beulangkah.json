@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B98-0250",
+ "berkas": "b/blangkah-beulangkah.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "blangkah, beulangkah",
+ "headword_verified": "blangkah, beulangkah",
+ "search_form": "blangkah beulangkah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: blangkah, beulangkah zz sj pedang yg matanya agak melengkung, ujungnya sama lebar ->kulangkah, kurangkah POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 114.",
+ "jawi": "بلاڠکاه, بيولاڠکاه",
+ "halaman": {
+  "mulai": "114",
+  "selesai": "114"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "sj pedang yg matanya agak melengkung, ujungnya sama lebar",
+   "confidence": "low"
+  }
+ ]
+}

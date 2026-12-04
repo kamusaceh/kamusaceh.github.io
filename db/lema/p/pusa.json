@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B197-0007",
+ "berkas": "p/pusa.json",
+ "volume_id": "J2",
+ "section_id": "B197",
+ "headword_original": "pusa",
+ "headword_verified": "pusa",
+ "search_form": "pusa",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 202, baris 11; unit 201-210; kutipan mentah: pusa n pusaran, rambut yg berben-        mu-,     berpusat, mempunyai pusat, Visual check PDF halaman 202: lema \"pusa\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤوسا",
+ "halaman": {
+  "mulai": 202.0,
+  "selesai": 202.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pusa n pusaran, rambut yg berben-        mu-,     berpusat, mempunyai pusat,",
+   "confidence": "low"
+  }
+ ]
+}

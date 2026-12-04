@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B219-0014",
+ "berkas": "t/tibok.json",
+ "volume_id": "J2",
+ "section_id": "B219",
+ "headword_original": "tibok",
+ "headword_verified": "tibok",
+ "search_form": "tibok",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 425, baris 27; unit 421-430; kutipan mentah: tibok v menyendok dan menuang Visual check PDF halaman 425: lema \"tibok\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تيبوک",
+ "halaman": {
+  "mulai": 425.0,
+  "selesai": 425.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tibok v menyendok dan menuang",
+   "confidence": "low"
+  }
+ ]
+}

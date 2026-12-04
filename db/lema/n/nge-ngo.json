@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B184-0047",
+ "berkas": "n/nge-ngo.json",
+ "volume_id": "J2",
+ "section_id": "B184",
+ "headword_original": "ngè-ngo",
+ "headword_verified": "ngè-ngo",
+ "search_form": "ngè-ngo",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 80, baris 39; unit 71-80; kutipan mentah: ngè-ngo v melihat ke kiri dan ke ka- Visual check PDF halaman 80: lema \"ngè-ngo\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڠي-ڠو",
+ "halaman": {
+  "mulai": 80.0,
+  "selesai": 80.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ngè-ngo v melihat ke kiri dan ke ka-",
+   "confidence": "low"
+  }
+ ]
+}

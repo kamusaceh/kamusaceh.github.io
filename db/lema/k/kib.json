@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B173-0125",
+ "berkas": "k/kib.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "kib",
+ "headword_verified": "kib",
+ "search_form": "kib",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 452, baris 9; kutipan mentah: kib zz suara msa, harimau, memperde-          kan, menyindh: hak ureueng J1 PDF layout verification (layout_exact_or_normalized); source page 452.",
+ "jawi": "کيب",
+ "halaman": {
+  "mulai": 452.0,
+  "selesai": 452.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kib zz suara msa, harimau, memperde-          kan, menyindh: hak ureueng",
+   "confidence": "low"
+  }
+ ]
+}

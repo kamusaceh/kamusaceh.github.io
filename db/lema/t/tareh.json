@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B215-0026",
+ "berkas": "t/tareh.json",
+ "volume_id": "J2",
+ "section_id": "B215",
+ "headword_original": "tareh",
+ "headword_verified": "tareh",
+ "search_form": "tareh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 389, baris 8; unit 381-390; kutipan mentah: tareh v mem barut atau mengikat            saya kekenyangan; - that ie, Visual check PDF halaman 389: lema \"tareh\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تاريه",
+ "halaman": {
+  "mulai": 389.0,
+  "selesai": 389.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tareh v mem barut atau mengikat            saya kekenyangan; - that ie,",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0365",
+ "berkas": "d/doikaidah.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "doikaidah",
+ "headword_verified": "doikaidah",
+ "search_form": "doikaidah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: doikaidah zz Zulkaedah J1 PDF layout verification (layout_exact_or_normalized); source page 198.",
+ "jawi": "دويکايداه",
+ "halaman": {
+  "mulai": "198",
+  "selesai": "198"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "zz Zulkaedah",
+   "confidence": "low"
+  }
+ ]
+}

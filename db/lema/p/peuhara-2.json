@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B194-0020",
+ "berkas": "p/peuhara-2.json",
+ "volume_id": "J2",
+ "section_id": "B194",
+ "headword_original": "peuhara",
+ "headword_verified": "peuhara",
+ "search_form": "peuhara",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 175, baris 27; unit 171-180; kutipan mentah: peuhara v memelihara, menjaga, Visual check PDF halaman 175: lema \"peuhara\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤيوهارا",
+ "halaman": {
+  "mulai": 175.0,
+  "selesai": 175.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "peuhara v memelihara, menjaga,",
+   "confidence": "low"
+  }
+ ]
+}

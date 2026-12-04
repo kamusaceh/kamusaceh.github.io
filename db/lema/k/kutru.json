@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B174-0107",
+ "berkas": "k/kutru.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "kutru",
+ "headword_verified": "kutru",
+ "search_form": "kutru",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 501, baris 14; kutipan mentah: kutru v mendekut, suara kukur (ump   kuyu y kuyut J1 PDF layout verification (layout_exact_or_normalized); source page 501.",
+ "jawi": "کوترو",
+ "halaman": {
+  "mulai": 501.0,
+  "selesai": 501.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kutru v mendekut, suara kukur (ump   kuyu y kuyut",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

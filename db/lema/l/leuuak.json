@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B175-0098",
+ "berkas": "l/leuuak.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "leuuak",
+ "headword_verified": "leuuak",
+ "search_form": "leuuak",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 546, baris 10; kutipan mentah: leuuak a musnah, binasa; gqmpbng ka          kanlah jalan (kpdnya). oaZc malam J1 PDF layout verification (layout_exact_or_normalized); source page 546.",
+ "jawi": "ليوواک",
+ "halaman": {
+  "mulai": 546.0,
+  "selesai": 546.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "leuuak a musnah, binasa; gqmpbng ka          kanlah jalan (kpdnya). oaZc malam",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

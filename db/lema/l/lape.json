@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B175-0021",
+ "berkas": "l/lape.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "lape",
+ "headword_verified": "lape",
+ "search_form": "lape",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 527, baris 15; kutipan mentah: lape a lumpuh, lasa: gobnyan - jaroe          baju berlapik; pew-, membubuhi J1 PDF layout verification (layout_exact_or_normalized); source page 527.",
+ "jawi": "لاڤي",
+ "halaman": {
+  "mulai": 527.0,
+  "selesai": 527.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lape a lumpuh, lasa: gobnyan - jaroe          baju berlapik; pew-, membubuhi",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

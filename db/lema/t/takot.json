@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B213-0028",
+ "berkas": "t/takot.json",
+ "volume_id": "J2",
+ "section_id": "B213",
+ "headword_original": "takot",
+ "headword_verified": "takot",
+ "search_form": "takot",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 368, baris 20; unit 361-370; kutipan mentah: takot n takut, ketakutan, khawatir: Visual check PDF halaman 368: lema \"takot\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تاکوت",
+ "halaman": {
+  "mulai": 368.0,
+  "selesai": 368.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "takot n takut, ketakutan, khawatir:",
+   "confidence": "low"
+  }
+ ]
+}

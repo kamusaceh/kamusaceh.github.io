@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B98-0001",
+ "berkas": "b/beungka-2.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "beungka",
+ "headword_verified": "beungka",
+ "search_form": "beungka",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: beungka v memperlonggar, mem- / perbesar lubang cuping tehnga J1 PDF layout verification (layout_exact_or_normalized); source page 98.",
+ "jawi": "بيوڠکا",
+ "halaman": {
+  "mulai": 98.0,
+  "selesai": 98.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "memperlonggar, memperbesar lubang cuping tehnga seorang gadis",
+   "confidence": "low"
+  }
+ ]
+}

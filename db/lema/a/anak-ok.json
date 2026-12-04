@@ -1,0 +1,43 @@
+{
+ "id": "J1-E-A-0224",
+ "berkas": "a/anak-ok.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "anak, ok",
+ "headword_verified": "anak, ok",
+ "search_form": "anak",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Definition spans two-column layout; visually grouped as printed. J1 PDF layout verification (layout_exact_or_normalized); source page 48.",
+ "jawi": "اناک, وک",
+ "halaman": {
+  "mulai": "48",
+  "selesai": "48"
+ },
+ "makna": [
+  {
+   "definition_raw": "rambut poni: boh ~ membubuhi rambut poni; boh ~ , memperdengarkan suara atau bunyi secara terus menerus; geundrang ~ genderang yg ditabuh terus-menerus; meu'-, memperdengarkan bunyi secara terus-menerus; dipubeude meu ~, Ia menembak sambung-menyambung. peu ~ membubuhi rambut poni;",
+   "confidence": "medium",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0106",
+     "example_raw": "dipubeude meu ~",
+     "translation_raw": "Ia menembak sambung-menyambung",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "true"
+    }
+   ]
+  }
+ ],
+ "varian": [
+  {
+   "variant_id": "J1-VAR-A-0028",
+   "variant_original": "ok",
+   "variant_type": "orthographic_variant",
+   "confidence": "medium"
+  }
+ ]
+}

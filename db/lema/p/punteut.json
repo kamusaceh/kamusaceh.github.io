@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B196-0033",
+ "berkas": "p/punteut.json",
+ "volume_id": "J2",
+ "section_id": "B196",
+ "headword_original": "punteut",
+ "headword_verified": "punteut",
+ "search_form": "punteut",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 198, baris 29; unit 191-200; kutipan mentah: punteut n putat, sj pohon yg tumbuh        pli lam eungkôt, Piriklah ^han- Visual check PDF halaman 198: lema \"punteut\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤونتيوت",
+ "halaman": {
+  "mulai": 198.0,
+  "selesai": 198.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "punteut n putat, sj pohon yg tumbuh        pli lam eungkôt, Piriklah ^han-",
+   "confidence": "low"
+  }
+ ]
+}

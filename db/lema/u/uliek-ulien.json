@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B225-0003",
+ "berkas": "u/uliek-ulien.json",
+ "volume_id": "J2",
+ "section_id": "B225",
+ "headword_original": "uliek-ulien",
+ "headword_verified": "uliek-ulien",
+ "search_form": "uliek-ulien",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 482, baris 27; unit 481-490; kutipan mentah: uliek-ulien -> ulien-ulien                 ya, ia mempunyai banyak harta Visual check PDF halaman 482: lema \"uliek-ulien\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ولييک-وليين",
+ "halaman": {
+  "mulai": 482.0,
+  "selesai": 482.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "uliek-ulien -> ulien-ulien                 ya, ia mempunyai banyak harta",
+   "confidence": "low"
+  }
+ ]
+}

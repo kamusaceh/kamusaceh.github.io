@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B212-0029",
+ "berkas": "s/suoe.json",
+ "volume_id": "J2",
+ "section_id": "B212",
+ "headword_original": "suoe",
+ "headword_verified": "suoe",
+ "search_form": "suoe",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 356, baris 5; unit 351-360; kutipan mentah: suoe a pendek dan gemuk, keretot,          peu -, menyuruh bersorak; seu- Visual check PDF halaman 356: lema \"suoe\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سووي",
+ "halaman": {
+  "mulai": 356.0,
+  "selesai": 356.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "suoe a pendek dan gemuk, keretot,          peu -, menyuruh bersorak; seu-",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B174-0002",
+ "berkas": "k/krabu-keurabu.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "krabu, keurabu",
+ "headword_verified": "krabu, keurabu",
+ "search_form": "krabu, keurabu",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 471, baris 13; kutipan mentah: krabu, keurabu zz kerabu, perhiasan J1 PDF layout verification (layout_exact_or_normalized); source page 471.",
+ "jawi": "کرابو, کيورابو",
+ "halaman": {
+  "mulai": 471.0,
+  "selesai": 471.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "krabu, keurabu zz kerabu, perhiasan",
+   "confidence": "low"
+  }
+ ]
+}

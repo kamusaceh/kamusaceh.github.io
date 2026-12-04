@@ -1,0 +1,33 @@
+{
+ "id": "J1-E-A-0361",
+ "berkas": "a/aseuli-aseuliah.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "aseuli, aseuliah",
+ "headword_verified": "aseuli, aseuliah",
+ "search_form": "aseuli aseuliah",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "boundary_uncertain: kelanjutan pada halaman 61. J1 PDF layout verification (layout_exact_or_normalized); source page 60.",
+ "jawi": "اسيولي, اسيولياه",
+ "halaman": {
+  "mulai": "60",
+  "selesai": "60"
+ },
+ "makna": [
+  {
+   "definition_raw": "asli, murni, nomor satu, asal, permulaan, terutama; gobnyan biek ureueng aseuli, ia adalah orang terutama. nyang aseuli duek di sinoe, nek geutanyoe, yang mula-mula berdiam di sini adalah nenek kita.",
+   "confidence": "medium"
+  }
+ ],
+ "varian": [
+  {
+   "variant_id": "J1-VAR-A-0037",
+   "variant_original": "aseuliah",
+   "variant_type": "orthographic_variant",
+   "confidence": "medium"
+  }
+ ]
+}

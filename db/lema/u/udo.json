@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B224-0013",
+ "berkas": "u/udo.json",
+ "volume_id": "J2",
+ "section_id": "B224",
+ "headword_original": "udo",
+ "headword_verified": "udo",
+ "search_form": "udo",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 474, baris 21; unit 471-480; kutipan mentah: udo n uda, udo, panggilan kpd              dapat di alur-alur air asin;pe« - , Visual check PDF halaman 474: lema \"udo\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ودو",
+ "halaman": {
+  "mulai": 474.0,
+  "selesai": 474.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "udo n uda, udo, panggilan kpd              dapat di alur-alur air asin;pe« - ,",
+   "confidence": "low"
+  }
+ ]
+}

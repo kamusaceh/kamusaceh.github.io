@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B179-0018",
+ "berkas": "m/manyoh.json",
+ "volume_id": "J2",
+ "section_id": "B179",
+ "headword_original": "manyoh",
+ "headword_verified": "manyoh",
+ "search_form": "manyoh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 23, baris 18; unit 21-30; kutipan mentah: manyoh v sangat menginginkan atau         tenggorok dan kerongkongan ti- Visual check PDF halaman 23: lema \"manyoh\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ماڽوه",
+ "halaman": {
+  "mulai": 23.0,
+  "selesai": 23.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "manyoh v sangat menginginkan atau         tenggorok dan kerongkongan ti-",
+   "confidence": "low"
+  }
+ ]
+}

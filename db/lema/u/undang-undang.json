@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B225-0011",
+ "berkas": "u/undang-undang.json",
+ "volume_id": "J2",
+ "section_id": "B225",
+ "headword_original": "undang-undang",
+ "headword_verified": "undang-undang",
+ "search_form": "undang-undang",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 486, baris 13; unit 481-490; kutipan mentah: undang-undang v undang-undang, Visual check PDF halaman 486: lema \"undang-undang\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ونداڠ-ونداڠ",
+ "halaman": {
+  "mulai": 486.0,
+  "selesai": 486.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "undang-undang v undang-undang,",
+   "confidence": "low"
+  }
+ ]
+}

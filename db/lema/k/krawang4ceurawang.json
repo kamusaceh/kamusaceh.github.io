@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B174-0016",
+ "berkas": "k/krawang4ceurawang.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "krawang4ceurawang",
+ "headword_verified": "krawang4ceurawang",
+ "search_form": "krawang4ceurawang",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 474, baris 18; kutipan mentah: krawang4ceurawang zz kerawang, uki-          makannya): mew - , memperde- J1 PDF layout verification (layout_exact_or_normalized); source page 474.",
+ "jawi": "کراواڠ4چيوراواڠ",
+ "halaman": {
+  "mulai": 474.0,
+  "selesai": 474.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "krawang4ceurawang zz kerawang, uki-          makannya): mew - , memperde-",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B98-0133",
+ "berkas": "b/biheue-2.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "biheue",
+ "headword_verified": "biheue",
+ "search_form": "biheue",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: biheue a nakal, jahat, tak dpt di- tegur, bandel J1 PDF layout verification (layout_exact_or_normalized); source page 106.",
+ "jawi": "بيهيوي",
+ "halaman": {
+  "mulai": 106.0,
+  "selesai": 106.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "nakal, jahat, tak dpt ditegur, bandel",
+   "confidence": "low"
+  }
+ ]
+}

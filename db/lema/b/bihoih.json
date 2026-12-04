@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B98-0134",
+ "berkas": "b/bihoih.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bihoih",
+ "headword_verified": "bihoih",
+ "search_form": "bihoih",
+ "part_of_speech": "Par n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bihoih Par n bius, pingsan, murca J1 PDF layout verification (layout_exact_or_normalized); source page 106.",
+ "jawi": "بيهويه",
+ "halaman": {
+  "mulai": 106.0,
+  "selesai": 106.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "bius, pingsan, murca",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B210-0053",
+ "berkas": "i/isom.json",
+ "volume_id": "J2",
+ "section_id": "B210",
+ "headword_original": "Isom",
+ "headword_verified": "Isom",
+ "search_form": "isom",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 339, baris 16; unit 331-340; kutipan mentah: Isom n sj obat Cina utk menjadi           -, = soseue, (kurang lazim diguna- Visual check PDF halaman 339: lema \"Isom\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "يسوم",
+ "halaman": {
+  "mulai": 339.0,
+  "selesai": 339.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "Isom n sj obat Cina utk menjadi           -, = soseue, (kurang lazim diguna-",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B223-0032",
+ "berkas": "t/tutong.json",
+ "volume_id": "J2",
+ "section_id": "B223",
+ "headword_original": "tutong",
+ "headword_verified": "tutong",
+ "search_form": "tutong",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 467, baris 47; unit 461-470; kutipan mentah: tutong a terbakar (ump oleh mataha-        sepanjang 4 hasta yg kemudian di- Visual check PDF halaman 467: lema \"tutong\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "توتوڠ",
+ "halaman": {
+  "mulai": 467.0,
+  "selesai": 467.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tutong a terbakar (ump oleh mataha-        sepanjang 4 hasta yg kemudian di-",
+   "confidence": "low"
+  }
+ ]
+}

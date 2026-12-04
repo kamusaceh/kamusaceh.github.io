@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B176-0002",
+ "berkas": "l/lino.json",
+ "volume_id": "J1",
+ "section_id": "B176",
+ "headword_original": "lino",
+ "headword_verified": "lino",
+ "search_form": "lino",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 571, baris 7; kutipan mentah: lino zz pendarahan hidung, berpe- J1 PDF layout verification (layout_exact_or_normalized); source page 571.",
+ "jawi": "لينو",
+ "halaman": {
+  "mulai": 571.0,
+  "selesai": 571.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lino zz pendarahan hidung, berpe-",
+   "confidence": "low"
+  }
+ ]
+}

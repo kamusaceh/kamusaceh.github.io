@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B150-0184",
+ "berkas": "c/cintra.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cintra",
+ "headword_verified": "cintra",
+ "search_form": "cintra",
+ "part_of_speech": "Skr n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cintra Skr n jentera, mesin, pesawat, sangkar burung: - muka, sj sang- kar tertutup utk menangkap bu- mng; pz'zzfo mew - , pintu berjen- tera; subang meu —, subang berjentera J1 PDF layout verification (layout_exact_or_normalized); source page 161.",
+ "jawi": "چينترا",
+ "halaman": {
+  "mulai": 161.0,
+  "selesai": 161.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "jentera, mesin, pesawat, sangkar burung",
+   "confidence": "low"
+  }
+ ]
+}

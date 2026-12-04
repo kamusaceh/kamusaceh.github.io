@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B169-0179",
+ "berkas": "g/gigeh.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "gigeh",
+ "headword_verified": "gigeh",
+ "search_form": "gigeh",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 264, baris 27; kutipan mentah: gigeh a rajin: - that bak jimita           besar.     kreueh -, -y kreueh; J1 PDF layout verification (layout_exact_or_normalized); source page 264.",
+ "jawi": "گيگيه",
+ "halaman": {
+  "mulai": 264.0,
+  "selesai": 264.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "gigeh a rajin: - that bak jimita           besar.     kreueh -, -y kreueh;",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

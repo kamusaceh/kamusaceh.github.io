@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B118-0053",
+ "berkas": "b/brangkat.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "brangkat",
+ "headword_verified": "brangkat",
+ "search_form": "brangkat",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; Evidence: brangkat v berangkat -> bungka J1 PDF layout verification (layout_exact_or_normalized); source page 120.",
+ "jawi": "براڠکات",
+ "halaman": {
+  "mulai": 120.0,
+  "selesai": 120.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "berangkat",
+   "confidence": "medium"
+  }
+ ]
+}

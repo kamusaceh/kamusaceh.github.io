@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B174-0001",
+ "berkas": "k/kr-a4cr-i.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "kr'a4cr'i",
+ "headword_verified": "kr'a4cr'i",
+ "search_form": "kr'a4cr'i",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 471, baris 6; kutipan mentah: kr'a4cr'i zz suara ump monyet-monyet       grab, keutab-keutub J1 PDF layout verification (layout_exact_or_normalized); source page 471.",
+ "jawi": "کرعا4چرعي",
+ "halaman": {
+  "mulai": 471.0,
+  "selesai": 471.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kr'a4cr'i zz suara ump monyet-monyet       grab, keutab-keutub",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B211-0040",
+ "berkas": "s/suda.json",
+ "volume_id": "J2",
+ "section_id": "B211",
+ "headword_original": "suda",
+ "headword_verified": "suda",
+ "search_form": "suda",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 347, baris 31; unit 341-350; kutipan mentah: suda n suda, sj ranjau; - kangkong,    sudok    n   sudu    atau   sodok   sj tembi- Visual check PDF halaman 347: lema \"suda\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سودا",
+ "halaman": {
+  "mulai": 347.0,
+  "selesai": 347.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "suda n suda, sj ranjau; - kangkong,    sudok    n   sudu    atau   sodok   sj tembi-",
+   "confidence": "low"
+  }
+ ]
+}

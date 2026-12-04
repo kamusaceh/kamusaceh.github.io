@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B150-0064",
+ "berkas": "c/ceup-om.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "ceup'om",
+ "headword_verified": "ceup'om",
+ "search_form": "ceup'om",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: ceup'om a pemt (hanya dikatakan utk perut yg berisi), bandela (tembakau) J1 PDF layout verification (layout_exact_or_normalized); source page 153.",
+ "jawi": "چيوڤعوم",
+ "halaman": {
+  "mulai": 153.0,
+  "selesai": 153.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "pemt (hanya dikatakan utk perut yg berisi), bandela (tembakau)",
+   "confidence": "low"
+  }
+ ]
+}

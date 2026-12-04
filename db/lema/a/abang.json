@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-A-0009",
+ "berkas": "a/abang.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "abang",
+ "headword_verified": "abang",
+ "search_form": "abang",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "jawi": "اباڠ",
+ "halaman": {
+  "mulai": "25",
+  "selesai": "25"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "abang, saudara laki-laki yang tertua",
+   "definition_verified": "abang, saudara laki-laki yang tertua",
+   "confidence": "high"
+  }
+ ]
+}

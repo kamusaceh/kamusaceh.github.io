@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B208-0030",
+ "berkas": "s/seupeueng.json",
+ "volume_id": "J2",
+ "section_id": "B208",
+ "headword_original": "seupeueng",
+ "headword_verified": "seupeueng",
+ "search_form": "seupeueng",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 315, baris 35; unit 311-320; kutipan mentah: seupeueng n sepang, sj pohon yang       seupui - v sapui Visual check PDF halaman 315: lema \"seupeueng\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيوڤيويڠ",
+ "halaman": {
+  "mulai": 315.0,
+  "selesai": 315.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "seupeueng n sepang, sj pohon yang       seupui - v sapui",
+   "confidence": "low"
+  }
+ ]
+}

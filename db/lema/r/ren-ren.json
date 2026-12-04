@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B200-0008",
+ "berkas": "r/ren-ren.json",
+ "volume_id": "J2",
+ "section_id": "B200",
+ "headword_original": "ren-ren",
+ "headword_verified": "ren-ren",
+ "search_form": "ren-ren",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 234, baris 7; unit 231-240; kutipan mentah: ren-ren v membelit banyak-banyak              pakon tapeu— pade Ion bunoe Visual check PDF halaman 234: lema \"ren-ren\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "رين-رين",
+ "halaman": {
+  "mulai": 234.0,
+  "selesai": 234.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ren-ren v membelit banyak-banyak              pakon tapeu— pade Ion bunoe",
+   "confidence": "low"
+  }
+ ]
+}

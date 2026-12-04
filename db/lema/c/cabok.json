@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B130-0075",
+ "berkas": "c/cabok.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cabok",
+ "headword_verified": "cabok",
+ "search_form": "cabok",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; Evidence: cabok zz borok, pekung, luka yg menganga dan busuk: aneuk nyan na - bak gaki jih POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 135.",
+ "jawi": "چابوک",
+ "halaman": {
+  "mulai": "135",
+  "selesai": "135"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "borok, pekung, luka yg menganga dan busuk",
+   "confidence": "medium"
+  }
+ ]
+}

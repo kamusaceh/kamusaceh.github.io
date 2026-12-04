@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B175-0067",
+ "berkas": "l/leubhak.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "leubhak",
+ "headword_verified": "leubhak",
+ "search_form": "leubhak",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 540, baris 36; kutipan mentah: leubhak -> leubak J1 PDF layout verification (layout_exact_or_normalized); source page 540.",
+ "jawi": "ليوبهاک",
+ "halaman": {
+  "mulai": 540.0,
+  "selesai": 540.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "leubhak -> leubak",
+   "confidence": "low"
+  }
+ ]
+}

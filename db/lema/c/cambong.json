@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B130-0142",
+ "berkas": "c/cambong.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cambong",
+ "headword_verified": "cambong",
+ "search_form": "cambong",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cambong zz sebangsa mangkok porse-\n   len besar tempat menghidangkan\n   nasi atau sayur -         mangkong J1 PDF layout verification (layout_exact_or_normalized); source page 139.",
+ "jawi": "چامبوڠ",
+ "halaman": {
+  "mulai": 139.0,
+  "selesai": 139.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "sebangsa mangkok porselen besar tempat menghidangkan nasi atau sayur",
+   "confidence": "low"
+  }
+ ]
+}

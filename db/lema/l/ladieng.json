@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B174-0120",
+ "berkas": "l/ladieng.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "ladieng",
+ "headword_verified": "ladieng",
+ "search_form": "ladieng",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 506, baris 7; kutipan mentah: ladieng zz lading, sj parang pendek yg       atau penyakit), tidak dapat diper- J1 PDF layout verification (layout_exact_or_normalized); source page 506.",
+ "jawi": "لادييڠ",
+ "halaman": {
+  "mulai": 506.0,
+  "selesai": 506.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ladieng zz lading, sj parang pendek yg       atau penyakit), tidak dapat diper-",
+   "confidence": "low"
+  }
+ ]
+}

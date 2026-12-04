@@ -1,0 +1,19 @@
+{
+ "id": "J2-RECON-N-0001",
+ "berkas": "n/na-2.json",
+ "volume_id": "J2",
+ "section_id": "N",
+ "headword_original": "na",
+ "headword_verified": "na",
+ "search_form": "na",
+ "part_of_speech": "adv",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Rekonsiliasi independen PDF J2, halaman 69; lema terbaca eksplisit pada layout PDF dan tidak ditemukan pada DB sebelum penambahan. Jawi transliterasi heuristik otomatis, bukan validasi ahli.",
+ "jawi": "نا",
+ "halaman": {
+  "mulai": "69",
+  "selesai": "69"
+ }
+}

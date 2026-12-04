@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B173-0172",
+ "berkas": "k/koi.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "koi",
+ "headword_verified": "koi",
+ "search_form": "koi",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 466, baris 37; kutipan mentah: koi zz kula, kaum, suku: si Pulan          ban -, berbuatlah atau berkatalah J1 PDF layout verification (layout_exact_or_normalized); source page 466.",
+ "jawi": "کوي",
+ "halaman": {
+  "mulai": 466.0,
+  "selesai": 466.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "koi zz kula, kaum, suku: si Pulan          ban -, berbuatlah atau berkatalah",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B150-0275",
+ "berkas": "c/crick.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "crick",
+ "headword_verified": "crick",
+ "search_form": "crick",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: crick v menyobek, mengoyakkan, mencarik: mew - , teu —, disobek, tersobek, sobek; ija ka teu —, kain telah robek -*• priek J1 PDF layout verification (layout_exact_or_normalized); source page 166.",
+ "jawi": "چريچک",
+ "halaman": {
+  "mulai": 166.0,
+  "selesai": 166.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "menyobek, mengoyakkan, mencarik: mew - , teu —, disobek, tersobek, sobek; ija ka teu —, kain telah robek",
+   "confidence": "low"
+  }
+ ]
+}

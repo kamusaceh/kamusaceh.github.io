@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-A-0040",
+ "berkas": "a/adam.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "adam",
+ "headword_verified": "adam",
+ "search_form": "adam",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 28.",
+ "jawi": "ادام",
+ "halaman": {
+  "mulai": "28",
+  "selesai": "28"
+ },
+ "makna": [
+  {
+   "definition_raw": "Adam, nama laki-laki: nyak —, si —",
+   "confidence": "high"
+  }
+ ]
+}

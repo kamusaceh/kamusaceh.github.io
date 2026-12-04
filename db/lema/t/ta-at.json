@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B212-0048",
+ "berkas": "t/ta-at.json",
+ "volume_id": "J2",
+ "section_id": "B212",
+ "headword_original": "ta'at",
+ "headword_verified": "ta'at",
+ "search_form": "ta'at",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 360, baris 10; unit 351-360; kutipan mentah: ta'at a taat, patuh (melakukan iba- Visual check PDF halaman 360: lema \"ta'at\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تاعات",
+ "halaman": {
+  "mulai": 360.0,
+  "selesai": 360.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ta'at a taat, patuh (melakukan iba-",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B173-0077",
+ "berkas": "k/keus-ieb.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "keus'ieb",
+ "headword_verified": "keus'ieb",
+ "search_form": "keus'ieb",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 439, baris 37; kutipan mentah: keus'ieb v mengempis (sesuatu yg J1 PDF layout verification (layout_exact_or_normalized); source page 439.",
+ "jawi": "کيوسعييب",
+ "halaman": {
+  "mulai": 439.0,
+  "selesai": 439.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "keus'ieb v mengempis (sesuatu yg",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

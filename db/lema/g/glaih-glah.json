@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B169-0188",
+ "berkas": "g/glaih-glah.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "glaih, glah",
+ "headword_verified": "glaih, glah",
+ "search_form": "glaih, glah",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 268, baris 4; kutipan mentah: glaih, glah n kelas: ~ Ihee, kelas         tar! bak - tak atau cang! Semoga J1 PDF layout verification (layout_exact_or_normalized); source page 268.",
+ "jawi": "گلايه, گلاه",
+ "halaman": {
+  "mulai": 268.0,
+  "selesai": 268.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "glaih, glah n kelas: ~ Ihee, kelas         tar! bak - tak atau cang! Semoga",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

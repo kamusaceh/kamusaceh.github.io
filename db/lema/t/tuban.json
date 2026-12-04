@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B221-0021",
+ "berkas": "t/tuban.json",
+ "volume_id": "J2",
+ "section_id": "B221",
+ "headword_original": "tuban",
+ "headword_verified": "tuban",
+ "search_form": "tuban",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 449, baris 22; unit 441-450; kutipan mentah: tuban -> ban, tu Visual check PDF halaman 449: lema \"tuban\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "توبان",
+ "halaman": {
+  "mulai": 449.0,
+  "selesai": 449.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tuban -> ban, tu",
+   "confidence": "low"
+  }
+ ]
+}

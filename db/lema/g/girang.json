@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B169-0184",
+ "berkas": "g/girang.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "girang",
+ "headword_verified": "girang",
+ "search_form": "girang",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 265, baris 39; kutipan mentah: girang a gila kpd laki-laki (utk              gata keunoe! hana tatupat ret J1 PDF layout verification (layout_exact_or_normalized); source page 265.",
+ "jawi": "گيراڠ",
+ "halaman": {
+  "mulai": 265.0,
+  "selesai": 265.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "girang a gila kpd laki-laki (utk              gata keunoe! hana tatupat ret",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B171-0159",
+ "berkas": "j/jho-jo.json",
+ "volume_id": "J1",
+ "section_id": "B171",
+ "headword_original": "jho, jo",
+ "headword_verified": "jho, jo",
+ "search_form": "jho, jo",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 367, baris 13; kutipan mentah: jho, jo v mendorong atau menolak J1 PDF layout verification (layout_exact_or_normalized); source page 367.",
+ "jawi": "جهو, جو",
+ "halaman": {
+  "mulai": 367.0,
+  "selesai": 367.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "jho, jo v mendorong atau menolak",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

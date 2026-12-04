@@ -1,0 +1,27 @@
+{
+ "id": "J2-E-B178-0053",
+ "berkas": "m/manceue-manceuh.json",
+ "volume_id": "J2",
+ "section_id": "B178",
+ "headword_original": "manceue, manceuh",
+ "headword_verified": "manceue, manceuh",
+ "search_form": "manceue, manceuh",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 18, baris 6; batch evaluasi 10 halaman; kutipan mentah: manceue, manceuh a nakal, buruk Visual check PDF halaman 18: lema \"manceue, manceuh\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "مانچيوي, مانچيوه",
+ "halaman": {
+  "mulai": 18.0,
+  "selesai": 18.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "manceue, manceuh a nakal, buruk",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

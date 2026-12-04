@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B211-0020",
+ "berkas": "s/sroe-bangoe.json",
+ "volume_id": "J2",
+ "section_id": "B211",
+ "headword_original": "sroe-bangoe",
+ "headword_verified": "sroe-bangoe",
+ "search_form": "sroe-bangoe",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 344, baris 5; unit 341-350; kutipan mentah: sroe-bangoe a kacau-balau: taeu          srok, v rhok; meusrok, ditenun se- Visual check PDF halaman 344: lema \"sroe-bangoe\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سروي-باڠوي",
+ "halaman": {
+  "mulai": 344.0,
+  "selesai": 344.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sroe-bangoe a kacau-balau: taeu          srok, v rhok; meusrok, ditenun se-",
+   "confidence": "low"
+  }
+ ]
+}

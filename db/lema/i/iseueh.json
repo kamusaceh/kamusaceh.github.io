@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B207-0008",
+ "berkas": "i/iseueh.json",
+ "volume_id": "J2",
+ "section_id": "B207",
+ "headword_original": "Iseueh",
+ "headword_verified": "Iseueh",
+ "search_form": "iseueh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 301, baris 36; unit 301-310; kutipan mentah: Iseueh n saf, barisan, banjar, terten- Visual check PDF halaman 301: lema \"Iseueh\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "يسيويه",
+ "halaman": {
+  "mulai": 301.0,
+  "selesai": 301.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "Iseueh n saf, barisan, banjar, terten-",
+   "confidence": "low"
+  }
+ ]
+}

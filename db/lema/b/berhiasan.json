@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B196-0001",
+ "berkas": "b/berhiasan.json",
+ "volume_id": "J2",
+ "section_id": "B196",
+ "headword_original": "berhiasan",
+ "headword_verified": "berhiasan",
+ "search_form": "berhiasan",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 191, baris 10; unit 191-200; kutipan mentah: berhiasan -> reubông Visual check PDF halaman 191: lema \"berhiasan\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "بيرهياسان",
+ "halaman": {
+  "mulai": 191.0,
+  "selesai": 191.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "berhiasan -> reubông",
+   "confidence": "low"
+  }
+ ]
+}

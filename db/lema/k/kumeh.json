@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B174-0077",
+ "berkas": "k/kumeh.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "kumeh",
+ "headword_verified": "kumeh",
+ "search_form": "kumeh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 491, baris 33; kutipan mentah: kumeh zz kumis; bulee—, bulu yg J1 PDF layout verification (layout_exact_or_normalized); source page 491.",
+ "jawi": "کوميه",
+ "halaman": {
+  "mulai": 491.0,
+  "selesai": 491.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kumeh zz kumis; bulee—, bulu yg",
+   "confidence": "low"
+  }
+ ]
+}

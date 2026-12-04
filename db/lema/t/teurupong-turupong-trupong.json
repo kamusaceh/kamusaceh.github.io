@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B218-0029",
+ "berkas": "t/teurupong-turupong-trupong.json",
+ "volume_id": "J2",
+ "section_id": "B218",
+ "headword_original": "teurupong, turupong, trupong",
+ "headword_verified": "teurupong, turupong, trupong",
+ "search_form": "teurupong, turupong, trupong",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 419, baris 26; unit 411-420; kutipan mentah: teurupong, turupong, trupong n              hamba minuman arak Visual check PDF halaman 419: lema \"teurupong, turupong, trupong\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تيوروڤوڠ, توروڤوڠ, تروڤوڠ",
+ "halaman": {
+  "mulai": 419.0,
+  "selesai": 419.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "teurupong, turupong, trupong n              hamba minuman arak",
+   "confidence": "low"
+  }
+ ]
+}

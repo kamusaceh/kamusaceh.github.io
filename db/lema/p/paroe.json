@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B189-0011",
+ "berkas": "p/paroe.json",
+ "volume_id": "J2",
+ "section_id": "B189",
+ "headword_original": "paroe",
+ "headword_verified": "paroe",
+ "search_form": "paroe",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 124, baris 29; unit 121-130; kutipan mentah: paroe n ikan pari: lipat iseueng         paruek n sj tudung, diperbuat dr Visual check PDF halaman 124: lema \"paroe\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤاروي",
+ "halaman": {
+  "mulai": 124.0,
+  "selesai": 124.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "paroe n ikan pari: lipat iseueng         paruek n sj tudung, diperbuat dr",
+   "confidence": "low"
+  }
+ ]
+}

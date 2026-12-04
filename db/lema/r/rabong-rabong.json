@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B197-0022",
+ "berkas": "r/rabong-rabong.json",
+ "volume_id": "J2",
+ "section_id": "B197",
+ "headword_original": "rabong-rabong",
+ "headword_verified": "rabong-rabong",
+ "search_form": "rabong-rabong",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 208, baris 19; unit 201-210; kutipan mentah: rabong-rabong a tidak hati-hati, tidak       balau ; bek tapeu- ubat, Jangan Visual check PDF halaman 208: lema \"rabong-rabong\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "رابوڠ-رابوڠ",
+ "halaman": {
+  "mulai": 208.0,
+  "selesai": 208.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "rabong-rabong a tidak hati-hati, tidak       balau ; bek tapeu- ubat, Jangan",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B196-0018",
+ "berkas": "p/pulan.json",
+ "volume_id": "J2",
+ "section_id": "B196",
+ "headword_original": "pulan",
+ "headword_verified": "pulan",
+ "search_form": "pulan",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 194, baris 31; unit 191-200; kutipan mentah: pulan n Polan, pernyataan utk sese-        cok -, meminta kembali sesuatu Visual check PDF halaman 194: lema \"pulan\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤولان",
+ "halaman": {
+  "mulai": 194.0,
+  "selesai": 194.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pulan n Polan, pernyataan utk sese-        cok -, meminta kembali sesuatu",
+   "confidence": "low"
+  }
+ ]
+}

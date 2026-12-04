@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B175-0176",
+ "berkas": "l/likok.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "likok",
+ "headword_verified": "likok",
+ "search_form": "likok",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 566, baris 31; kutipan mentah: likok v melenggok-lenggokkan: ratib      •y J1 PDF layout verification (layout_exact_or_normalized); source page 566.",
+ "jawi": "ليکوک",
+ "halaman": {
+  "mulai": 566.0,
+  "selesai": 566.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "likok v melenggok-lenggokkan: ratib      •y",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

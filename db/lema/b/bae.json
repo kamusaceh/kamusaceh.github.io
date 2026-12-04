@@ -1,0 +1,74 @@
+{
+ "id": "J1-E-B-0031",
+ "berkas": "b/bae.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bae",
+ "headword_verified": "bae",
+ "search_form": "bae",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Dua konstruksi mu — dan pu — dipisahkan sebagai contoh; entri berakhir pada baén. J1 PDF layout verification (layout_exact_or_normalized); source page 70.",
+ "jawi": "باي",
+ "halaman": {
+  "mulai": "70",
+  "selesai": "70"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "menyabak, mengaduh, merawan-rawan, menangis kuat-kuat",
+   "confidence": "high",
+   "contoh": [
+    {
+     "example_id": "J1-EX-B-0056",
+     "example_raw": "mu —",
+     "translation_raw": "dl keadaan merata",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0057",
+     "example_raw": "pu —",
+     "translation_raw": "menyuruh meratap",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    }
+   ]
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P070-011",
+   "target_text": "moe",
+   "relation": "see_also",
+   "resolution_status": "unresolved_target",
+   "notes": "Source reference preserved from scan; target not yet matched to a verified entry."
+  },
+  {
+   "reference_id": "J1-REF-P070-012",
+   "target_text": "nyabak",
+   "relation": "see_also",
+   "resolution_status": "unresolved_target",
+   "notes": "Source reference preserved from scan; target not yet matched to a verified entry."
+  },
+  {
+   "reference_id": "J1-REF-P070-013",
+   "target_text": "klik",
+   "relation": "see_also",
+   "resolution_status": "unresolved_target",
+   "notes": "Source reference preserved from scan; target not yet matched to a verified entry."
+  },
+  {
+   "reference_id": "J1-REF-P070-014",
+   "target_text": "pbô",
+   "relation": "see_also",
+   "resolution_status": "unresolved_target",
+   "notes": "Source reference preserved from scan; target not yet matched to a verified entry."
+  }
+ ]
+}

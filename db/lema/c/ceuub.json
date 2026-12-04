@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B150-0096",
+ "berkas": "c/ceuub.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "ceuub",
+ "headword_verified": "ceuub",
+ "search_form": "ceuub",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: ceuub n thuan bunyi pukulan atau bantingan yg tidak nyaring -»• ceuab -ceuub J1 PDF layout verification (layout_exact_or_normalized); source page 155.",
+ "jawi": "چيووب",
+ "halaman": {
+  "mulai": 155.0,
+  "selesai": 155.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "thuan bunyi pukulan atau bantingan yg tidak nyaring",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B224-0026",
+ "berkas": "u/uk.json",
+ "volume_id": "J2",
+ "section_id": "B224",
+ "headword_original": "uk",
+ "headword_verified": "uk",
+ "search_form": "uk",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 477, baris 43; unit 471-480; kutipan mentah: uk n seman utk memanggil seseorang           gang: meu -, berakar, (juga sbg Visual check PDF halaman 477: lema \"uk\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "وک",
+ "halaman": {
+  "mulai": 477.0,
+  "selesai": 477.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "uk n seman utk memanggil seseorang           gang: meu -, berakar, (juga sbg",
+   "confidence": "low"
+  }
+ ]
+}

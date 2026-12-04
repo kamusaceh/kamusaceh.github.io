@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B213-0022",
+ "berkas": "t/tajo.json",
+ "volume_id": "J2",
+ "section_id": "B213",
+ "headword_original": "tajo",
+ "headword_verified": "tajo",
+ "search_form": "tajo",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 365, baris 11; unit 361-370; kutipan mentah: tajo v berlari cepat menghadapi se-          rupai taji, menyabung, si meu -, Visual check PDF halaman 365: lema \"tajo\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تاجو",
+ "halaman": {
+  "mulai": 365.0,
+  "selesai": 365.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tajo v berlari cepat menghadapi se-          rupai taji, menyabung, si meu -,",
+   "confidence": "low"
+  }
+ ]
+}

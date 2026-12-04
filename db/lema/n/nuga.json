@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B185-0036",
+ "berkas": "n/nuga.json",
+ "volume_id": "J2",
+ "section_id": "B185",
+ "headword_original": "nuga",
+ "headword_verified": "nuga",
+ "search_form": "nuga",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 88, baris 10; unit 81-90; kutipan mentah: nuga n gandin, palu kecil dr kayu utk Visual check PDF halaman 88: lema \"nuga\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "نوگا",
+ "halaman": {
+  "mulai": 88.0,
+  "selesai": 88.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "nuga n gandin, palu kecil dr kayu utk",
+   "confidence": "low"
+  }
+ ]
+}

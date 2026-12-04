@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B224-0035",
+ "berkas": "u/ulaya.json",
+ "volume_id": "J2",
+ "section_id": "B224",
+ "headword_original": "ulaya",
+ "headword_verified": "ulaya",
+ "search_form": "ulaya",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 480, baris 43; unit 471-480; kutipan mentah: ulaya a banci; trieng -, ->. dare, kon- Visual check PDF halaman 480: lema \"ulaya\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ولايا",
+ "halaman": {
+  "mulai": 480.0,
+  "selesai": 480.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ulaya a banci; trieng -, ->. dare, kon-",
+   "confidence": "low"
+  }
+ ]
+}

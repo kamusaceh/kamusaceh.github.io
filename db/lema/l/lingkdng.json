@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B175-0191",
+ "berkas": "l/lingkdng.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "lingkdng",
+ "headword_verified": "lingkdng",
+ "search_form": "lingkdng",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 570, baris 30; kutipan mentah: lingkdng n kelok (jah\"1. sungai, J1 PDF layout verification (layout_exact_or_normalized); source page 570.",
+ "jawi": "ليڠکدڠ",
+ "halaman": {
+  "mulai": 570.0,
+  "selesai": 570.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lingkdng n kelok (jah\"1. sungai,",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

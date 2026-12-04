@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B174-0083",
+ "berkas": "k/kuno.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "kuno",
+ "headword_verified": "kuno",
+ "search_form": "kuno",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 494, baris 14; kutipan mentah: kuno v meromok, duduk terbung-               lambat-lambat, (terutama sesuatu J1 PDF layout verification (layout_exact_or_normalized); source page 494.",
+ "jawi": "کونو",
+ "halaman": {
+  "mulai": 494.0,
+  "selesai": 494.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kuno v meromok, duduk terbung-               lambat-lambat, (terutama sesuatu",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

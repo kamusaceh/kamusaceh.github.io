@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B170-0037",
+ "berkas": "g/gubra.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "gubra",
+ "headword_verified": "gubra",
+ "search_form": "gubra",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 282, baris 35; kutipan mentah: gubra -> gabra J1 PDF layout verification (layout_exact_or_normalized); source page 282.",
+ "jawi": "گوبرا",
+ "halaman": {
+  "mulai": 282.0,
+  "selesai": 282.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "gubra -> gabra",
+   "confidence": "low"
+  }
+ ]
+}

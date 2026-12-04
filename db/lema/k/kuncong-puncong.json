@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B174-0081",
+ "berkas": "k/kuncong-puncong.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "kuncong, puncong",
+ "headword_verified": "kuncong, puncong",
+ "search_form": "kuncong, puncong",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 493, baris 19; kutipan mentah: kuncong, puncong zz kantong yg dija-        hams digunting, membentuk atau J1 PDF layout verification (layout_exact_or_normalized); source page 493.",
+ "jawi": "کونچوڠ, ڤونچوڠ",
+ "halaman": {
+  "mulai": 493.0,
+  "selesai": 493.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kuncong, puncong zz kantong yg dija-        hams digunting, membentuk atau",
+   "confidence": "low"
+  }
+ ]
+}

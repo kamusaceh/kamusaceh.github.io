@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B200-0017",
+ "berkas": "r/reuda.json",
+ "volume_id": "J2",
+ "section_id": "B200",
+ "headword_original": "reuda",
+ "headword_verified": "reuda",
+ "search_form": "reuda",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 235, baris 20; unit 231-240; kutipan mentah: reuda a reda, berhenti, berkurang: Visual check PDF halaman 235: lema \"reuda\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ريودا",
+ "halaman": {
+  "mulai": 235.0,
+  "selesai": 235.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "reuda a reda, berhenti, berkurang:",
+   "confidence": "low"
+  }
+ ]
+}

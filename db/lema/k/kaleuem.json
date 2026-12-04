@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B172-0079",
+ "berkas": "k/kaleuem.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "kaleuem",
+ "headword_verified": "kaleuem",
+ "search_form": "kaleuem",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 391, baris 8; kutipan mentah: kaleuem zz kalam, perkataan, titah,        gerak); sakit ji ka treb meu - ba- J1 PDF layout verification (layout_exact_or_normalized); source page 391.",
+ "jawi": "کاليويم",
+ "halaman": {
+  "mulai": 391.0,
+  "selesai": 391.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kaleuem zz kalam, perkataan, titah,        gerak); sakit ji ka treb meu - ba-",
+   "confidence": "low"
+  }
+ ]
+}

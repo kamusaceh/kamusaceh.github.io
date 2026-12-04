@@ -1,0 +1,37 @@
+{
+ "id": "J1-E-A-0006",
+ "berkas": "a/abaih-1.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "abaih",
+ "headword_verified": "abaih",
+ "search_form": "abaih",
+ "homonym_no": 1,
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "homonim nomor 1",
+ "jawi": "ابايه",
+ "halaman": {
+  "mulai": "24",
+  "selesai": "24"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "nama laki-laki",
+   "definition_verified": "nama laki-laki",
+   "confidence": "high"
+  }
+ ],
+ "catatan_entri": [
+  {
+   "note_id": "J1-NOTE-A-0001",
+   "note_type": "homonym",
+   "note_text": "¹abaih dipisahkan dari ²abaih sesuai nomor tercetak.",
+   "author": "Manus",
+   "status": "verified"
+  }
+ ]
+}

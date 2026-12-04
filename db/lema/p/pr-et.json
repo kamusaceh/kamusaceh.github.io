@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B195-0022",
+ "berkas": "p/pr-et.json",
+ "volume_id": "J2",
+ "section_id": "B195",
+ "headword_original": "pr'èt",
+ "headword_verified": "pr'èt",
+ "search_form": "pr'èt",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 185, baris 21; unit 181-190; kutipan mentah: pr'èt n bunyi kentut. -> pr'èt-pr'ot.        sj penyakit cacing hewan; subu- Visual check PDF halaman 185: lema \"pr'èt\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤرعيت",
+ "halaman": {
+  "mulai": 185.0,
+  "selesai": 185.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pr'èt n bunyi kentut. -> pr'èt-pr'ot.        sj penyakit cacing hewan; subu-",
+   "confidence": "low"
+  }
+ ]
+}

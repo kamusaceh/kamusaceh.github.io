@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B174-0088",
+ "berkas": "k/kuphu-sikuphu.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "kuphu, sikuphu",
+ "headword_verified": "kuphu, sikuphu",
+ "search_form": "kuphu, sikuphu",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 495, baris 28; kutipan mentah: kuphu, sikuphu zz kufu, tara, tolok,        ngarkan bunyi kupr'ob; meu — J1 PDF layout verification (layout_exact_or_normalized); source page 495.",
+ "jawi": "کوفو, سيکوفو",
+ "halaman": {
+  "mulai": 495.0,
+  "selesai": 495.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kuphu, sikuphu zz kufu, tara, tolok,        ngarkan bunyi kupr'ob; meu —",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B174-0012",
+ "berkas": "k/krandam-keurandam.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "krandam, keurandam",
+ "headword_verified": "krandam, keurandam",
+ "search_form": "krandam, keurandam",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 473, baris 30; kutipan mentah: krandam, keurandam n kotak kecil             yg papa; lemah-lembut dan penu- J1 PDF layout verification (layout_exact_or_normalized); source page 473.",
+ "jawi": "کراندام, کيوراندام",
+ "halaman": {
+  "mulai": 473.0,
+  "selesai": 473.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "krandam, keurandam n kotak kecil             yg papa; lemah-lembut dan penu-",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

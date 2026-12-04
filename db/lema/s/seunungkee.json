@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B208-0022",
+ "berkas": "s/seunungkee.json",
+ "volume_id": "J2",
+ "section_id": "B208",
+ "headword_original": "seunungkee",
+ "headword_verified": "seunungkee",
+ "search_form": "seunungkee",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 314, baris 13; unit 311-320; kutipan mentah: seunungkee, n teunungkèe, seulung-          tengkar; teu -, disahut, dijawab; Visual check PDF halaman 314: lema \"seunungkee\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيونوڠکيي",
+ "halaman": {
+  "mulai": 314.0,
+  "selesai": 314.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "seunungkee, n teunungkèe, seulung-          tengkar; teu -, disahut, dijawab;",
+   "confidence": "low"
+  }
+ ]
+}

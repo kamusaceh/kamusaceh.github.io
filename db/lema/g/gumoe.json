@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B170-0056",
+ "berkas": "g/gumoe.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "gumoe",
+ "headword_verified": "gumoe",
+ "search_form": "gumoe",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 286, baris 10; kutipan mentah: gumoe v bergumul, memegang kuat-             untal; mew - , bergumpal-gumpal; J1 PDF layout verification (layout_exact_or_normalized); source page 286.",
+ "jawi": "گوموي",
+ "halaman": {
+  "mulai": 286.0,
+  "selesai": 286.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "gumoe v bergumul, memegang kuat-             untal; mew - , bergumpal-gumpal;",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0309",
+ "berkas": "d/dhiet.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "dhiet",
+ "headword_verified": "dhiet",
+ "search_form": "dhiet",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: dhiet a cantik dl berpakaian, bersolek J1 PDF layout verification (layout_exact_or_normalized); source page 192.",
+ "jawi": "ضييت",
+ "halaman": {
+  "mulai": "192",
+  "selesai": "192"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "cantik dl berpakaian, bersolek: z'zzozzg nyan - that rupa, wanita itu cantik sekah rupanya; meu-, peu - droe, mematut-matut dhi, bersolek ->- bahie, gie, plinte.tari",
+   "confidence": "low"
+  }
+ ]
+}

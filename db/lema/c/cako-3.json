@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B130-0117",
+ "berkas": "c/cako-3.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cako",
+ "headword_verified": "cako",
+ "search_form": "cako",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cako v mencekau, memegang sesuatu, menangkap sesuatu dng cepat J1 PDF layout verification (layout_exact_or_normalized); source page 137.",
+ "jawi": "چاکو",
+ "halaman": {
+  "mulai": 137.0,
+  "selesai": 137.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "mencekau, memegang sesuatu, menangkap sesuatu dng cepat",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B98-0239",
+ "berkas": "b/blek-1.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "blèk",
+ "headword_verified": "blèk",
+ "search_form": "blek",
+ "homonym_no": "1",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Visual scan PDF113 printed p90: terbaca “¹blèk → blèt”; OCR Iblek^blet dikoreksi, homonym_no=1, dan bentuk pencarian dinormalisasi menjadi blek. J1 PDF layout verification (layout_exact_or_normalized); source page 113.",
+ "jawi": "يبليک^بليت",
+ "halaman": {
+  "mulai": 113.0,
+  "selesai": 113.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "→ blèt",
+   "definition_verified": "→ blèt",
+   "confidence": "high"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B211-0055",
+ "berkas": "s/sui-2.json",
+ "volume_id": "J2",
+ "section_id": "B211",
+ "headword_original": "sui",
+ "headword_verified": "sui",
+ "search_form": "sui",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 349, baris 14; unit 341-350; kutipan mentah: sui v naik, kembang, (tt adonan,              meu-seunujoe,     dibubuhi sulaman Visual check PDF halaman 349: lema \"sui\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سوي",
+ "halaman": {
+  "mulai": 349.0,
+  "selesai": 349.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sui v naik, kembang, (tt adonan,              meu-seunujoe,     dibubuhi sulaman",
+   "confidence": "low"
+  }
+ ]
+}

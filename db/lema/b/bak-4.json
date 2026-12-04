@@ -1,0 +1,115 @@
+{
+ "id": "J1-E-B-0069",
+ "berkas": "b/bak-4.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "4bak",
+ "headword_verified": "4bak",
+ "search_form": "bak",
+ "homonym_no": "4",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Printed definition “pengharapan, perintah”. Entry begins in the lower-right column of PDF73 printed page50 and continues at the top of PDF74 printed page51 through “pukullah kuat-kuat”; the next bold headword is 1baka. Joined as one cross-page entry. Staging. J1 PDF layout verification (layout_exact_or_normalized); source page 73.",
+ "jawi": "4باک",
+ "halaman": {
+  "mulai": "73",
+  "selesai": "74"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pengharapan, perintah",
+   "confidence": "high",
+   "contoh": [
+    {
+     "example_id": "J1-EX-B-0180",
+     "example_raw": "— beu",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0181",
+     "example_raw": "— na (beuna)",
+     "translation_raw": "usahakan spy ada",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0182",
+     "example_raw": "— jilak leunoe",
+     "translation_raw": "spy dia pergi sekarang",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0183",
+     "example_raw": "— angèn puténg bliong ba lôn",
+     "translation_raw": "moga-moga saya diterbangkan angin topan",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0184",
+     "example_raw": "lôn lakèe du’a — seulamat droeneu bandum",
+     "translation_raw": "saya doakan, agar Anda semua berada dl keadaan selamat",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0185",
+     "example_raw": "Bumeutuah, — meutuah",
+     "translation_raw": "moga-moga Anda bertuah",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0186",
+     "example_raw": "— reujang",
+     "translation_raw": "dl beberapa kejadian menjadi bentuk yg diperlemah bah",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0187",
+     "example_raw": "— that (beuthat)",
+     "translation_raw": "biarlah, kendatipun, (that tidak berkenaan, jika bertekanan berarti: kuat, keras)",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0188",
+     "example_raw": "— sakét jih, tamèji cit",
+     "translation_raw": "kendatipun ia sakit, harap Anda membawanya juga",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0189",
+     "example_raw": "— that tapoh, jih jipubuet cit",
+     "translation_raw": "kendatipun Anda memukulnya, ia berbuat juga",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0190",
+     "example_raw": "— that tapoh (dng tekanan pd that), tapoh — that",
+     "translation_raw": "pukullah kuat-kuat",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    }
+   ]
+  }
+ ]
+}

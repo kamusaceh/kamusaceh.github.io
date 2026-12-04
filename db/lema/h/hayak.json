@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B170-0128",
+ "berkas": "h/hayak.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "hayak",
+ "headword_verified": "hayak",
+ "search_form": "hayak",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 309, baris 18; kutipan mentah: hayak -> ayak; men hayak (-hayak)            that taaydn, - jih, Janganlah An- J1 PDF layout verification (layout_exact_or_normalized); source page 309.",
+ "jawi": "هاياک",
+ "halaman": {
+  "mulai": 309.0,
+  "selesai": 309.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "hayak -> ayak; men hayak (-hayak)            that taaydn, - jih, Janganlah An-",
+   "confidence": "low"
+  }
+ ]
+}

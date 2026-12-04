@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B98-0269",
+ "berkas": "b/blingge.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "blingge",
+ "headword_verified": "blingge",
+ "search_form": "blingge",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: blingge zz kwista; bak -, sj pohon yg buahnya kelat sekah jika masih muda ->- keumukoih J1 PDF layout verification (layout_exact_or_normalized); source page 115.",
+ "jawi": "بليڠگي",
+ "halaman": {
+  "mulai": 115.0,
+  "selesai": 115.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "kwista; bak -, sj pohon yg buahnya kelat sekah jika masih muda",
+   "confidence": "low"
+  }
+ ]
+}

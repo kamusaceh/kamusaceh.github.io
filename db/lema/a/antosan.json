@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-A-0272",
+ "berkas": "a/antosan.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "Antosan",
+ "headword_verified": "Antosan",
+ "search_form": "antosan",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 53.",
+ "jawi": "انتوسان",
+ "halaman": {
+  "mulai": "53",
+  "selesai": "53"
+ },
+ "makna": [
+  {
+   "definition_raw": "utusan, wakil, suruhan: - soe nyang teuka bak gampong nyan baroe? utusan siapa yang datang kemarin di kampung itu?",
+   "confidence": "medium"
+  }
+ ]
+}

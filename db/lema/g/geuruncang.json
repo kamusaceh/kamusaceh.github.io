@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B169-0152",
+ "berkas": "g/geuruncang.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "geuruncang",
+ "headword_verified": "geuruncang",
+ "search_form": "geuruncang",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 259, baris 9; kutipan mentah: geuruncang v menggoncang, menggo-        geuso, geureuso, meugeuso, teugeuso, J1 PDF layout verification (layout_exact_or_normalized); source page 259.",
+ "jawi": "گيورونچاڠ",
+ "halaman": {
+  "mulai": 259.0,
+  "selesai": 259.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "geuruncang v menggoncang, menggo-        geuso, geureuso, meugeuso, teugeuso,",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

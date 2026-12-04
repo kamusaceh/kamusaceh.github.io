@@ -1,0 +1,34 @@
+{
+ "id": "J1-E-A-0381",
+ "berkas": "a/ato.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "ato",
+ "headword_verified": "ato",
+ "search_form": "ato",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 63.",
+ "jawi": "اتو",
+ "halaman": {
+  "mulai": "63",
+  "selesai": "63"
+ },
+ "makna": [
+  {
+   "definition_raw": "mengatur, menyusun, menertibkan, menempatkan: hana get ji, ia menyusunnya tidak bagus. meu —, beraturan; meu — that buet jih, pekerjaannya teratur sekali; peu —, mengaturkan, menjelaskan; meunyo gobnyan nyang peu — mudah that tapham, jika dia yg menjelaskan, mudah sekali dapat kita pahami",
+   "confidence": "high",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0141",
+     "example_raw": "hana get ji, ia menyusunnya tidak bagus",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    }
+   ]
+  }
+ ]
+}

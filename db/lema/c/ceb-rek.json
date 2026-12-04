@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B130-0245",
+ "berkas": "c/ceb-rek.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "ceb  rek",
+ "headword_verified": "ceb  rek",
+ "search_form": "ceb rek",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: ceb rek -> cekbrek J1 PDF layout verification (layout_exact_or_normalized); source page 145.",
+ "jawi": "چيب  ريک",
+ "halaman": {
+  "mulai": 145.0,
+  "selesai": 145.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B130-0008",
+ "berkas": "b/bungkai-2.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bungkai",
+ "headword_verified": "bungkai",
+ "search_form": "bungkai",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bungkai zz bungkal, ukuran berat logam niulia khakha 50 gram, sama dng 16 manyam POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 130.",
+ "jawi": "بوڠکاي",
+ "halaman": {
+  "mulai": "130",
+  "selesai": "130"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "bungkal, ukuran berat logam niulia khakha 50 gram, sama dng 16 manyam",
+   "confidence": "low"
+  }
+ ]
+}

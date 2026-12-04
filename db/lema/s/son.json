@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B210-0055",
+ "berkas": "s/son.json",
+ "volume_id": "J2",
+ "section_id": "B210",
+ "headword_original": "son",
+ "headword_verified": "son",
+ "search_form": "son",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 339, baris 33; unit 331-340; kutipan mentah: son n kep dr énsôn jelita, cantik,        ureueng nyan, Saya tidak per- Visual check PDF halaman 339: lema \"son\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سون",
+ "halaman": {
+  "mulai": 339.0,
+  "selesai": 339.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "son n kep dr énsôn jelita, cantik,        ureueng nyan, Saya tidak per-",
+   "confidence": "low"
+  }
+ ]
+}

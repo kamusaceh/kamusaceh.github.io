@@ -1,0 +1,35 @@
+{
+ "id": "J1-E-A-0031",
+ "berkas": "a/acok.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "acok",
+ "headword_verified": "acok",
+ "search_form": "acok",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 27.",
+ "jawi": "اچوک",
+ "halaman": {
+  "mulai": "27",
+  "selesai": "27"
+ },
+ "makna": [
+  {
+   "definition_raw": "mencoba, menguji (terutama ketika memancing dng menarik pancing sampai berkali-kali kalau umpannya dimakan ikan): Cuba ta - kawe gata, jikab atawa h'an! Coba Anda angkat gagang pancing; apakah umpannya dimakan ikan atau tidak! Hanya peue ta - jih, geuthee na na kha jih! Tidak usah Anda mencobanya; sudah dikenal keberaniannya",
+   "confidence": "medium",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0004",
+     "example_raw": "Cuba ta - kawe gata, jikab atawa h'an!; Hanya peue ta - jih, geuthee na na kha jih!",
+     "translation_raw": "Coba Anda angkat gagang pancing; apakah umpannya dimakan ikan atau tidak! Tidak usah Anda mencobanya; sudah dikenal keberaniannya",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "true"
+    }
+   ]
+  }
+ ]
+}

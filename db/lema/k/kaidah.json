@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B172-0068",
+ "berkas": "k/kaidah.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "kaidah",
+ "headword_verified": "kaidah",
+ "search_form": "kaidah",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 388, baris 34; kutipan mentah: kaidah n kaedah, dasar, peraturan,           bubuhi kaja, berkaja, peu -, mem- J1 PDF layout verification (layout_exact_or_normalized); source page 388.",
+ "jawi": "کايداه",
+ "halaman": {
+  "mulai": 388.0,
+  "selesai": 388.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kaidah n kaedah, dasar, peraturan,           bubuhi kaja, berkaja, peu -, mem-",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

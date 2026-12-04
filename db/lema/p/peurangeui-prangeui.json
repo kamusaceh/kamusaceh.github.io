@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B192-0014",
+ "berkas": "p/peurangeui-prangeui.json",
+ "volume_id": "J2",
+ "section_id": "B192",
+ "headword_original": "peurangeui, prangeui",
+ "headword_verified": "peurangeui, prangeui",
+ "search_form": "peurangeui, prangeui",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 152, baris 21; unit 151-160; kutipan mentah: peurangeui, prangeui, p(eu)rangoe n       baik sekali. Visual check PDF halaman 152: lema \"peurangeui, prangeui\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤيوراڠيوي, ڤراڠيوي",
+ "halaman": {
+  "mulai": 152.0,
+  "selesai": 152.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "peurangeui, prangeui, p(eu)rangoe n       baik sekali.",
+   "confidence": "low"
+  }
+ ]
+}

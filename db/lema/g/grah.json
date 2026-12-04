@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B170-0019",
+ "berkas": "g/grah.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "grah",
+ "headword_verified": "grah",
+ "search_form": "grah",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 277, baris 3; kutipan mentah: grah a haus, merasa haus: fin — that,           dore, Jangan Anda bergerak-gerak J1 PDF layout verification (layout_exact_or_normalized); source page 277.",
+ "jawi": "گراه",
+ "halaman": {
+  "mulai": 277.0,
+  "selesai": 277.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "grah a haus, merasa haus: fin — that,           dore, Jangan Anda bergerak-gerak",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B201-0033",
+ "berkas": "r/rhob.json",
+ "volume_id": "J2",
+ "section_id": "B201",
+ "headword_original": "rhob",
+ "headword_verified": "rhob",
+ "search_form": "rhob",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 249, baris 7; unit 241-250; kutipan mentah: rhob —> srob Visual check PDF halaman 249: lema \"rhob\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "رهوب",
+ "halaman": {
+  "mulai": 249.0,
+  "selesai": 249.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "rhob —> srob",
+   "confidence": "low"
+  }
+ ]
+}

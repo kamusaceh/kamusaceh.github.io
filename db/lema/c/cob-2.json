@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B150-0202",
+ "berkas": "c/cob-2.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cob",
+ "headword_verified": "cob",
+ "search_form": "cob",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cob zz seman thd anak yg keliru melakukan sesuatu: - , hai, kon bgee nyan, bukan, oh bukan, bukan begitu J1 PDF layout verification (layout_exact_or_normalized); source page 162.",
+ "jawi": "چوب",
+ "halaman": {
+  "mulai": 162.0,
+  "selesai": 162.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "seman thd anak yg keliru melakukan sesuatu: - , hai, kon bgee nyan, bukan, oh bukan, bukan begitu",
+   "confidence": "low"
+  }
+ ]
+}

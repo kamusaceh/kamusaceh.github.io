@@ -1,0 +1,35 @@
+{
+ "id": "J1-E-A-0052",
+ "berkas": "l/lade.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "lade",
+ "headword_verified": "lade",
+ "search_form": "lade",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 30.",
+ "jawi": "لادي",
+ "halaman": {
+  "mulai": "30",
+  "selesai": "30"
+ },
+ "makna": [
+  {
+   "definition_raw": "lumpur, lanau, endapan cairan: meu —, berlumpur: krueng nyan le that meu -, 'oh tabloh sp'ob'oh keuieng, sungai itu penuh dengan endapan lumpur, jika kita masuk dalamnya, kita akan tenggelam hingga pinggang. peu -, membuat berlumpur, melumpuri; bek tapeu - droeteuh, jangan Anda melumpuri diri Anda",
+   "confidence": "medium",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0014",
+     "example_raw": "krueng nyan le that meu -, 'oh tabloh sp'ob'oh keuieng",
+     "translation_raw": "sungai itu penuh dengan endapan lumpur, jika kita masuk dalamnya, kita akan tenggelam hingga pinggang",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "true"
+    }
+   ]
+  }
+ ]
+}

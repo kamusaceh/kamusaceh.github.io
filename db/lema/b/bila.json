@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B98-0143",
+ "berkas": "b/bila.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bila",
+ "headword_verified": "bila",
+ "search_form": "bila",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bila n hela, pembalasan, menuntut ajal lawan atau keluarganya J1 PDF layout verification (layout_exact_or_normalized); source page 106.",
+ "jawi": "بيلا",
+ "halaman": {
+  "mulai": 106.0,
+  "selesai": 106.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "hela, pembalasan, menuntut ajal lawan atau keluarganya",
+   "confidence": "low"
+  }
+ ]
+}

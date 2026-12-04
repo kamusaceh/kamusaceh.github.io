@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B218-0014",
+ "berkas": "t/teupin.json",
+ "volume_id": "J2",
+ "section_id": "B218",
+ "headword_original": "teupin",
+ "headword_verified": "teupin",
+ "search_form": "teupin",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 415, baris 24; unit 411-420; kutipan mentah: teupin n tepian sungi tempat orang           pung? peu -, menumbuk sehing- Visual check PDF halaman 415: lema \"teupin\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تيوڤين",
+ "halaman": {
+  "mulai": 415.0,
+  "selesai": 415.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "teupin n tepian sungi tempat orang           pung? peu -, menumbuk sehing-",
+   "confidence": "low"
+  }
+ ]
+}

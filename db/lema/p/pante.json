@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B188-0033",
+ "berkas": "p/pante.json",
+ "volume_id": "J2",
+ "section_id": "B188",
+ "headword_original": "panté",
+ "headword_verified": "panté",
+ "search_form": "panté",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 120, baris 10; unit 111-120; kutipan mentah: panté n pantai, pinggir sungai atau da  mah saleuem nibak nek peunganjo Visual check PDF halaman 120: lema \"panté\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤانتي",
+ "halaman": {
+  "mulai": 120.0,
+  "selesai": 120.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "panté n pantai, pinggir sungai atau da  mah saleuem nibak nek peunganjo",
+   "confidence": "low"
+  }
+ ]
+}

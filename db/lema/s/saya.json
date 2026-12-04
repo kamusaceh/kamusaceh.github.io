@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B206-0045",
+ "berkas": "s/saya.json",
+ "volume_id": "J2",
+ "section_id": "B206",
+ "headword_original": "saya",
+ "headword_verified": "saya",
+ "search_form": "saya",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 296, baris 13; unit 291-300; kutipan mentah: saya —> sahya Visual check PDF halaman 296: lema \"saya\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سايا",
+ "halaman": {
+  "mulai": 296.0,
+  "selesai": 296.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "saya —> sahya",
+   "confidence": "low"
+  }
+ ]
+}

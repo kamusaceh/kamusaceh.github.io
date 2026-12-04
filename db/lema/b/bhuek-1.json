@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B-0237",
+ "berkas": "b/bhuek-1.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bhuek",
+ "headword_verified": "bhuek",
+ "search_form": "bhuek",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Candidate otomatis dari raw OCR; belum dipisahkan sempurna dari kolom; perlu visual check; tidak final. J1 PDF layout verification (layout_exact_or_normalized); source page 103.",
+ "jawi": "بهويک",
+ "halaman": {
+  "mulai": "103",
+  "selesai": "103"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "bhuek a tenggelam, mati lemas                luarkan biaya: padit na meu-,",
+   "definition_verified": "bhuek a tenggelam, mati lemas                luarkan biaya: padit na meu-,",
+   "confidence": "low"
+  }
+ ]
+}

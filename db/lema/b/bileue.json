@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B98-0149",
+ "berkas": "b/bileue.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bileue",
+ "headword_verified": "bileue",
+ "search_form": "bileue",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bileue zz bilal (pegawai mesjid yg menyerukan azan). pw-, meng- angkat seseorang sbg bilal —• bang J1 PDF layout verification (layout_exact_or_normalized); source page 107.",
+ "jawi": "بيليوي",
+ "halaman": {
+  "mulai": 107.0,
+  "selesai": 107.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "zz bilal (pegawai mesjid yg menyerukan azan). pw-, mengangkat seseorang sbg bilal",
+   "confidence": "low"
+  }
+ ]
+}

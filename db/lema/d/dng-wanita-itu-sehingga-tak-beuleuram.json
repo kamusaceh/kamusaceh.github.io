@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B-0191",
+ "berkas": "d/dng-wanita-itu-sehingga-tak-beuleuram.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "dng wanita itu sehingga tak beuleuram",
+ "headword_verified": "dng wanita itu sehingga tak beuleuram",
+ "search_form": "dng wanita itu sehingga tak beuleuram",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Candidate otomatis dari raw OCR; belum dipisahkan sempurna dari kolom; perlu visual check; tidak final. J1 PDF layout verification (layout_exact_or_normalized); source page 96.",
+ "jawi": "دڠ وانيتا يتو سيهيڠگا تاک بيوليورام",
+ "halaman": {
+  "mulai": "96",
+  "selesai": "96"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "dng wanita itu sehingga tak beuleuram n dahak atau lendir yg",
+   "definition_verified": "dng wanita itu sehingga tak beuleuram n dahak atau lendir yg",
+   "confidence": "low"
+  }
+ ]
+}

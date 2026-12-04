@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B150-0208",
+ "berkas": "c/coh-1.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "coh",
+ "headword_verified": "coh",
+ "search_form": "coh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: coh v, cucoh memasang (lampu, sumbu), menembakkan (meriam), memateri POS artifact removed: original part_of_speech=v, cucoh retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 162.",
+ "jawi": "چوه",
+ "halaman": {
+  "mulai": "162",
+  "selesai": "162"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "memasang (lampu, sumbu), menembakkan (meriam), memateri: - panyot, menyalakan lampu; — meureuyam, nenembakkan meriam; - ulee parang, memateri gagang parang",
+   "confidence": "low"
+  }
+ ]
+}

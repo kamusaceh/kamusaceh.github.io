@@ -1,0 +1,34 @@
+{
+ "id": "J1-E-A-0204",
+ "berkas": "a/ame.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "amè",
+ "headword_verified": "amè",
+ "search_form": "amè",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 45.",
+ "jawi": "امي",
+ "halaman": {
+  "mulai": "45",
+  "selesai": "45"
+ },
+ "makna": [
+  {
+   "definition_raw": "amil, pemungut dan pembagi zakat",
+   "confidence": "high"
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P045-013",
+   "target_text": "awamè",
+   "relation": "see",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 45; target belum dicocokkan."
+  }
+ ]
+}

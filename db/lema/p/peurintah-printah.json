@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B192-0035",
+ "berkas": "p/peurintah-printah.json",
+ "volume_id": "J2",
+ "section_id": "B192",
+ "headword_original": "peurintah, printah",
+ "headword_verified": "peurintah, printah",
+ "search_form": "peurintah, printah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 156, baris 21; unit 151-160; kutipan mentah: peurintah, printah n perintah, keten-      kecil tempat melilit salah satu Visual check PDF halaman 156: lema \"peurintah, printah\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤيورينتاه, ڤرينتاه",
+ "halaman": {
+  "mulai": 156.0,
+  "selesai": 156.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "peurintah, printah n perintah, keten-      kecil tempat melilit salah satu",
+   "confidence": "low"
+  }
+ ]
+}

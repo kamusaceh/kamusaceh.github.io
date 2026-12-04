@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B191-0053",
+ "berkas": "d/dibelah.json",
+ "volume_id": "J2",
+ "section_id": "B191",
+ "headword_original": "dibelah",
+ "headword_verified": "dibelah",
+ "search_form": "dibelah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 149, baris 6; unit 141-150; kutipan mentah: dibelah -> bibeue. Visual check PDF halaman 149: lema \"dibelah\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ديبيلاه",
+ "halaman": {
+  "mulai": 149.0,
+  "selesai": 149.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "dibelah -> bibeue.",
+   "confidence": "low"
+  }
+ ]
+}

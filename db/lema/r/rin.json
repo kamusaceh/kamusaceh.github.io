@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B202-0017",
+ "berkas": "r/rin.json",
+ "volume_id": "J2",
+ "section_id": "B202",
+ "headword_original": "2rin",
+ "headword_verified": "2rin",
+ "search_form": "2rin",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 253, baris 15; unit 251-260; kutipan mentah: 2rin —> ghin Visual check PDF halaman 253: lema \"2rin\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "2رين",
+ "halaman": {
+  "mulai": 253.0,
+  "selesai": 253.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "2rin —> ghin",
+   "confidence": "low"
+  }
+ ]
+}

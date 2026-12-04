@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B201-0032",
+ "berkas": "r/rhiet.json",
+ "volume_id": "J2",
+ "section_id": "B201",
+ "headword_original": "rhiet",
+ "headword_verified": "rhiet",
+ "search_form": "rhiet",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 249, baris 6; unit 241-250; kutipan mentah: rhiet —> sriet Visual check PDF halaman 249: lema \"rhiet\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "رهييت",
+ "halaman": {
+  "mulai": 249.0,
+  "selesai": 249.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "rhiet —> sriet",
+   "confidence": "low"
+  }
+ ]
+}

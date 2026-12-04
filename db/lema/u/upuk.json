@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B173-0068",
+ "berkas": "u/upuk.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "upuk",
+ "headword_verified": "upuk",
+ "search_form": "upuk",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 437, baris 38; kutipan mentah: upuk v mengerpak, bunyi pukulan        ngadu sapi,        memperdengarkan J1 PDF layout verification (layout_exact_or_normalized); source page 437.",
+ "jawi": "وڤوک",
+ "halaman": {
+  "mulai": 437.0,
+  "selesai": 437.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "upuk v mengerpak, bunyi pukulan        ngadu sapi,        memperdengarkan",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

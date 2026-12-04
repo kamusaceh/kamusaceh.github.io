@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B176-0031",
+ "berkas": "l/lui.json",
+ "volume_id": "J1",
+ "section_id": "B176",
+ "headword_original": "lui",
+ "headword_verified": "lui",
+ "search_form": "lui",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 580, baris 17; kutipan mentah: lui v masuk ke dl sesuatu dng mem- lulum, lum4um n: boh -, telur J1 PDF layout verification (layout_exact_or_normalized); source page 580.",
+ "jawi": "لوي",
+ "halaman": {
+  "mulai": 580.0,
+  "selesai": 580.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lui v masuk ke dl sesuatu dng mem- lulum, lum4um n: boh -, telur",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

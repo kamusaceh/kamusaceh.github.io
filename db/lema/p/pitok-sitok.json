@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B194-0013",
+ "berkas": "p/pitok-sitok.json",
+ "volume_id": "J2",
+ "section_id": "B194",
+ "headword_original": "pitok, sitok",
+ "headword_verified": "pitok, sitok",
+ "search_form": "pitok, sitok",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 174, baris 12; unit 171-180; kutipan mentah: pitok, sitok n sj lalat kuda, yg di-         (=makanan) (pb); ka geu- ie lam Visual check PDF halaman 174: lema \"pitok, sitok\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤيتوک, سيتوک",
+ "halaman": {
+  "mulai": 174.0,
+  "selesai": 174.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pitok, sitok n sj lalat kuda, yg di-         (=makanan) (pb); ka geu- ie lam",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B186-0015",
+ "berkas": "o/ok-2.json",
+ "volume_id": "J2",
+ "section_id": "B186",
+ "headword_original": "'ok",
+ "headword_verified": "'ok",
+ "search_form": "'ok",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 96, baris 36; unit 91-100; kutipan mentah: 'ok v menyetujui (sangat kasar): Visual check PDF halaman 96: lema \"'ok\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "عوک",
+ "halaman": {
+  "mulai": 96.0,
+  "selesai": 96.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "'ok v menyetujui (sangat kasar):",
+   "confidence": "low"
+  }
+ ]
+}

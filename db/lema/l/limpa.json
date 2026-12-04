@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B175-0182",
+ "berkas": "l/limpa.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "limpa",
+ "headword_verified": "limpa",
+ "search_form": "limpa",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 568, baris 14; kutipan mentah: limpa zz limpa (utk orang dan he-         hnceuet v percik: fzeZc tapeuek ie, J1 PDF layout verification (layout_exact_or_normalized); source page 568.",
+ "jawi": "ليمڤا",
+ "halaman": {
+  "mulai": 568.0,
+  "selesai": 568.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "limpa zz limpa (utk orang dan he-         hnceuet v percik: fzeZc tapeuek ie,",
+   "confidence": "low"
+  }
+ ]
+}

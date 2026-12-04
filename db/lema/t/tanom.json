@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B215-0020",
+ "berkas": "t/tanom.json",
+ "volume_id": "J2",
+ "section_id": "B215",
+ "headword_original": "tanom",
+ "headword_verified": "tanom",
+ "search_form": "tanom",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 386, baris 13; unit 381-390; kutipan mentah: tanom v menanam, memasukkan Visual check PDF halaman 386: lema \"tanom\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تانوم",
+ "halaman": {
+  "mulai": 386.0,
+  "selesai": 386.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tanom v menanam, memasukkan",
+   "confidence": "low"
+  }
+ ]
+}

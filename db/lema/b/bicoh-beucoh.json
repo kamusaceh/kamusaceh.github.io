@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B98-0116",
+ "berkas": "b/bicoh-beucoh.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bicoh, beucoh",
+ "headword_verified": "bicoh, beucoh",
+ "search_form": "bicoh beucoh",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bicoh, beucoh n lepuh, bisul kecil J1 PDF layout verification (layout_exact_or_normalized); source page 104.",
+ "jawi": "بيچوه, بيوچوه",
+ "halaman": {
+  "mulai": 104.0,
+  "selesai": 104.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "lepuh, bisul kecil yg diakibatkan oleh gigitan se- rangga, berlepuh; jaroe lon - bak lon ceumangkoi, ka tre'b hana lon mat cangkoi, tangan saya",
+   "confidence": "low"
+  }
+ ]
+}

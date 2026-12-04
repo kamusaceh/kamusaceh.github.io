@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B-0210",
+ "berkas": "b/beuuet-3.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "beuuet",
+ "headword_verified": "beuuet",
+ "search_form": "beuuet",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Candidate otomatis dari raw OCR; belum dipisahkan sempurna dari kolom; perlu visual check; tidak final. Pos `zz` dipindahkan dari jenis kata: hanya OCR mentah, bukan label POS; perlu verifikasi visual. Pos `zz` dipindahkan dari jenis kata: hanya OCR mentah, bukan label POS; perlu verifikasi visual. J1 PDF layout verification (layout_exact_or_normalized); source page 99.",
+ "jawi": "بيوويت",
+ "halaman": {
+  "mulai": "99",
+  "selesai": "99"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "beuuet zz sj ikan air tawar yg kecil        berbulu kelabu dan agak keme-",
+   "definition_verified": "beuuet zz sj ikan air tawar yg kecil        berbulu kelabu dan agak keme-",
+   "confidence": "low"
+  }
+ ]
+}

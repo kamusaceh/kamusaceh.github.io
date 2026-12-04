@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B174-0090",
+ "berkas": "k/kuran.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "kuran",
+ "headword_verified": "kuran",
+ "search_form": "kuran",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 496, baris 6; kutipan mentah: kuran v (kasar utk) makan, pajuh, se-      meu -, Betisnya berkurai (tanda J1 PDF layout verification (layout_exact_or_normalized); source page 496.",
+ "jawi": "کوران",
+ "halaman": {
+  "mulai": 496.0,
+  "selesai": 496.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kuran v (kasar utk) makan, pajuh, se-      meu -, Betisnya berkurai (tanda",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B179-0032",
+ "berkas": "m/mayet.json",
+ "volume_id": "J2",
+ "section_id": "B179",
+ "headword_original": "mayét",
+ "headword_verified": "mayét",
+ "search_form": "mayét",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 28, baris 24; unit 21-30; kutipan mentah: mayét -> manyet Visual check PDF halaman 28: lema \"mayét\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ماييت",
+ "halaman": {
+  "mulai": 28.0,
+  "selesai": 28.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "mayét -> manyet",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "J2-E-B178-0056",
+ "berkas": "m/mampuih.json",
+ "volume_id": "J2",
+ "section_id": "B178",
+ "headword_original": "mampuih",
+ "headword_verified": "mampuih",
+ "search_form": "mampuih",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 18, baris 16; batch evaluasi 10 halaman; kutipan mentah: mampuih a mampus, mati: bak - jih        hidung yg mancung. Visual check PDF halaman 18: lema \"mampuih\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "مامڤويه",
+ "halaman": {
+  "mulai": 18.0,
+  "selesai": 18.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "mampuih a mampus, mati: bak - jih        hidung yg mancung.",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

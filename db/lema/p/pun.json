@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B196-0024",
+ "berkas": "p/pun.json",
+ "volume_id": "J2",
+ "section_id": "B196",
+ "headword_original": "pun",
+ "headword_verified": "pun",
+ "search_form": "pun",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 196, baris 21; unit 191-200; kutipan mentah: pun -> pon. Visual check PDF halaman 196: lema \"pun\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤون",
+ "halaman": {
+  "mulai": 196.0,
+  "selesai": 196.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pun -> pon.",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B218-0022",
+ "berkas": "t/teureubeh.json",
+ "volume_id": "J2",
+ "section_id": "B218",
+ "headword_original": "teureubeh",
+ "headword_verified": "teureubeh",
+ "search_form": "teureubeh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 418, baris 30; unit 411-420; kutipan mentah: teureubeh -> teureubeh); peu-,           pul-kumpul, ular segera menerpa Visual check PDF halaman 418: lema \"teureubeh\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تيوريوبيه",
+ "halaman": {
+  "mulai": 418.0,
+  "selesai": 418.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "teureubeh -> teureubeh); peu-,           pul-kumpul, ular segera menerpa",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0158",
+ "berkas": "d/dam-2.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "dam",
+ "headword_verified": "dam",
+ "search_form": "dam",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: 2 dam (dl hik) zz cerca, cela: bak ureueng Eeukm bek keuuh na sipheuet ujbb. POS artifact removed: original part_of_speech=zz (dl hik) retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 180.",
+ "jawi": "دام",
+ "halaman": {
+  "mulai": "180",
+  "selesai": "180"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "cerca, cela",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B171-0158",
+ "berkas": "u/un-jeureumeung.json",
+ "volume_id": "J1",
+ "section_id": "B171",
+ "headword_original": "un, jeureumeung",
+ "headword_verified": "un, jeureumeung",
+ "search_form": "un, jeureumeung",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 366, baris 37; kutipan mentah: un, jeureumeung zz jengger atau            lah Anda memasak encer sekah, J1 PDF layout verification (layout_exact_or_normalized); source page 366.",
+ "jawi": "ون, جيوريوميوڠ",
+ "halaman": {
+  "mulai": 366.0,
+  "selesai": 366.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "un, jeureumeung zz jengger atau            lah Anda memasak encer sekah,",
+   "confidence": "low"
+  }
+ ]
+}

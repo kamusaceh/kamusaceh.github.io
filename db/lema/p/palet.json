@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B187-0031",
+ "berkas": "p/palet.json",
+ "volume_id": "J2",
+ "section_id": "B187",
+ "headword_original": "palet",
+ "headword_verified": "palet",
+ "search_form": "palet",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 109, baris 25; unit 101-110; kutipan mentah: palet v lilit, belat, sengkarut, lilitan, Visual check PDF halaman 109: lema \"palet\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤاليت",
+ "halaman": {
+  "mulai": 109.0,
+  "selesai": 109.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "palet v lilit, belat, sengkarut, lilitan,",
+   "confidence": "low"
+  }
+ ]
+}

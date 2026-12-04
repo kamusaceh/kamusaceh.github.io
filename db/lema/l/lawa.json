@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B175-0034",
+ "berkas": "l/lawa.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "lawa",
+ "headword_verified": "lawa",
+ "search_form": "lawa",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 531, baris 4; kutipan mentah: lawa v memanjat, menjalar (ter-             nya; jroh that, hana -, indah seka- J1 PDF layout verification (layout_exact_or_normalized); source page 531.",
+ "jawi": "لاوا",
+ "halaman": {
+  "mulai": 531.0,
+  "selesai": 531.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lawa v memanjat, menjalar (ter-             nya; jroh that, hana -, indah seka-",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

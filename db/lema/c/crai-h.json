@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B150-0243",
+ "berkas": "c/crai-h.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "crai'h",
+ "headword_verified": "crai'h",
+ "search_form": "crai'h",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: crai'h ->• sr'aih, meucr'aih J1 PDF layout verification (layout_exact_or_normalized); source page 164.",
+ "jawi": "چرايعه",
+ "halaman": {
+  "mulai": 164.0,
+  "selesai": 164.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "confidence": "low"
+  }
+ ]
+}

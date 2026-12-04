@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B213-0021",
+ "berkas": "t/tahrem.json",
+ "volume_id": "J2",
+ "section_id": "B213",
+ "headword_original": "tahrem",
+ "headword_verified": "tahrem",
+ "search_form": "tahrem",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 364, baris 37; unit 361-370; kutipan mentah: tahrem n larangan; waktee -, waktu            telah digiling) merangsang sekali. Visual check PDF halaman 364: lema \"tahrem\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تاهريم",
+ "halaman": {
+  "mulai": 364.0,
+  "selesai": 364.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tahrem n larangan; waktee -, waktu            telah digiling) merangsang sekali.",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B207-0073",
+ "berkas": "s/seumilok.json",
+ "volume_id": "J2",
+ "section_id": "B207",
+ "headword_original": "seumilôk",
+ "headword_verified": "seumilôk",
+ "search_form": "seumilôk",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 309, baris 32; unit 301-310; kutipan mentah: seumilôk n cacing tiang: ka jikab             Anda sudah besar, tetapi belum Visual check PDF halaman 309: lema \"seumilôk\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيوميلوک",
+ "halaman": {
+  "mulai": 309.0,
+  "selesai": 309.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "seumilôk n cacing tiang: ka jikab             Anda sudah besar, tetapi belum",
+   "confidence": "low"
+  }
+ ]
+}

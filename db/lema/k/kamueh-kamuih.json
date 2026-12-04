@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B172-0098",
+ "berkas": "k/kamueh-kamuih.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "kamueh, kamuih",
+ "headword_verified": "kamueh, kamuih",
+ "search_form": "kamueh, kamuih",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 395, baris 25; kutipan mentah: kamueh, kamuih zz kamus: kitab -,              Anjbng, pusara teungku Anjdng; J1 PDF layout verification (layout_exact_or_normalized); source page 395.",
+ "jawi": "کامويه, کامويه",
+ "halaman": {
+  "mulai": 395.0,
+  "selesai": 395.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kamueh, kamuih zz kamus: kitab -,              Anjbng, pusara teungku Anjdng;",
+   "confidence": "low"
+  }
+ ]
+}

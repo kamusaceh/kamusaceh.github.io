@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B175-0081",
+ "berkas": "l/leuga-leugeu.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "leuga-leugeu",
+ "headword_verified": "leuga-leugeu",
+ "search_form": "leuga-leugeu",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 542, baris 37; kutipan mentah: leuga-leugeu v terangguk-anggud (krn           reunggut; mew-, melakukan Zew- J1 PDF layout verification (layout_exact_or_normalized); source page 542.",
+ "jawi": "ليوگا-ليوگيو",
+ "halaman": {
+  "mulai": 542.0,
+  "selesai": 542.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "leuga-leugeu v terangguk-anggud (krn           reunggut; mew-, melakukan Zew-",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

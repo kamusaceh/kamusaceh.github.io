@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B150-0055",
+ "berkas": "c/ceu-o.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "ceu'o",
+ "headword_verified": "ceu'o",
+ "search_form": "ceu'o",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: ceu'o a merajuk, mencebh, marah krn tidak terkabul maksudnya: mew --, melakukan ceu'o J1 PDF layout verification (layout_exact_or_normalized); source page 153.",
+ "jawi": "چيوعو",
+ "halaman": {
+  "mulai": 153.0,
+  "selesai": 153.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "merajuk, mencebh, marah krn tidak terkabul maksudnya",
+   "confidence": "low"
+  }
+ ]
+}

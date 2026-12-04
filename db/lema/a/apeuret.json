@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-A-0286",
+ "berkas": "a/apeuret.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "apeuret",
+ "headword_verified": "apeuret",
+ "search_form": "apeuret",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 54.",
+ "jawi": "اڤيوريت",
+ "halaman": {
+  "mulai": "54",
+  "selesai": "54"
+ },
+ "makna": [
+  {
+   "definition_raw": "buruk, jahat, nakal, bengal; jen- iblis yg jahat; meu-, menyerupai apeuret; meu — that akaijih, perangainya menyerupai apeuret, buruk sekali. peu — droe, berlaku nakal,jahat",
+   "confidence": "medium"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B98-0076",
+ "berkas": "b/beutoh.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "beutoh",
+ "headword_verified": "beutoh",
+ "search_form": "beutoh",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: beutoh a baru besar, baru mening-kat umur dewasa Visual PDF101 300dpi dikonfirmasi; operator Manus-lonaliakbar; POS zz tidak digunakan; tetap staging. J1 PDF layout verification (layout_exact_or_normalized); source page 101.",
+ "jawi": "بيوتوه",
+ "halaman": {
+  "mulai": "101",
+  "selesai": "101"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "baru besar, baru mening-kat umur dewasa",
+   "confidence": "low"
+  }
+ ]
+}

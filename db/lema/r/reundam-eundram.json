@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B201-0003",
+ "berkas": "r/reundam-eundram.json",
+ "volume_id": "J2",
+ "section_id": "B201",
+ "headword_original": "reundam, eundram",
+ "headword_verified": "reundam, eundram",
+ "search_form": "reundam, eundram",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 241, baris 35; unit 241-250; kutipan mentah: reundam, eundram v rendam: geu-        nimbulkan bintik-bintik lemak di Visual check PDF halaman 241: lema \"reundam, eundram\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ريوندام, يوندرام",
+ "halaman": {
+  "mulai": 241.0,
+  "selesai": 241.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "reundam, eundram v rendam: geu-        nimbulkan bintik-bintik lemak di",
+   "confidence": "low"
+  }
+ ]
+}

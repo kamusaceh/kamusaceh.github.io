@@ -1,0 +1,35 @@
+{
+ "id": "J1-E-A-0405",
+ "berkas": "a/ayat.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "ayat",
+ "headword_verified": "ayat",
+ "search_form": "ayat",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 66.",
+ "jawi": "ايات",
+ "halaman": {
+  "mulai": "66",
+  "selesai": "66"
+ },
+ "makna": [
+  {
+   "definition_raw": "- karu'an, kalimat di dl Alquran, baris dl puisi; gobnyan malem that, - kuru'an sabe di babah, ia sangat alim, ayat Alquran selalu dihafalnya; meu -, berayat, berisi ayat-ayat; hikayat nyoe hana meu - atau jibfih -, jeuet meutuka-take sanjak watee tabaca, hikayat ini tidak ada barisnya sehingga sanjaknya bertukar-tukar jika dibaca; pew -, membubuhi tanda-tanda pisah; hikayat nyoe ka geupeu - legobnya, hikayat ini sudah dibubuhi ayat olehnya",
+   "confidence": "low",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0161",
+     "example_raw": "gobnyan malem that, - kuru'an sabe di babah; hikayat nyoe hana meu - atau jibfih -, jeuet meutuka-take sanjak watee tabaca; hikayat nyoe ka geupeu - legobnya",
+     "translation_raw": "ia sangat alim, ayat Alquran selalu dihafalnya; hikayat ini tidak ada barisnya sehingga sanjaknya bertukar-tukar jika dibaca; hikayat ini sudah dibubuhi ayat olehnya",
+     "example_type": "dictionary_example",
+     "confidence": "low",
+     "needs_visual_check": "true"
+    }
+   ]
+  }
+ ]
+}

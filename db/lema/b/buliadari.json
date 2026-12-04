@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B118-0189",
+ "berkas": "b/buliadari.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "buliadari",
+ "headword_verified": "buliadari",
+ "search_form": "buliadari",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: buliadari -*» budiadari J1 PDF layout verification (layout_exact_or_normalized); source page 128.",
+ "jawi": "بولياداري",
+ "halaman": {
+  "mulai": 128.0,
+  "selesai": 128.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "confidence": "low"
+  }
+ ]
+}

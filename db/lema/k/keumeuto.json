@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B173-0034",
+ "berkas": "k/keumeuto.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "keumeuto",
+ "headword_verified": "keumeuto",
+ "search_form": "keumeuto",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 427, baris 3; kutipan mentah: keumeuto -> geumeuto J1 PDF layout verification (layout_exact_or_normalized); source page 427.",
+ "jawi": "کيوميوتو",
+ "halaman": {
+  "mulai": 427.0,
+  "selesai": 427.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "keumeuto -> geumeuto",
+   "confidence": "low"
+  }
+ ]
+}

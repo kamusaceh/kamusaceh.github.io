@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0455",
+ "berkas": "e/e.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "e",
+ "headword_verified": "e",
+ "search_form": "e",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: e hai, wahai: - da neuwoe dilee, na jamie,. Wahai kakak, pulanglah dahulu, ada tamu (di rumah) J1 PDF layout verification (layout_exact_or_normalized); source page 212.",
+ "jawi": "ي",
+ "halaman": {
+  "mulai": "212",
+  "selesai": "212"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "hai, wahai",
+   "confidence": "low"
+  }
+ ]
+}

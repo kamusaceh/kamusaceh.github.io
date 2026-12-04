@@ -1,0 +1,36 @@
+{
+ "id": "J1-E-A-0332",
+ "berkas": "a/areng-1.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "areng",
+ "headword_verified": "areng",
+ "search_form": "areng",
+ "homonym_no": "1",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 58.",
+ "jawi": "اريڠ",
+ "halaman": {
+  "mulai": "58",
+  "selesai": "58"
+ },
+ "makna": [
+  {
+   "definition_raw": "sj jaring atau jala utk menangkap rusa dll: areng, asee, lhee ngon ureueng let, jaring, anjing, yg ketiga orang mengejarnya (adalah tiga unsur orang berburu rusa). theun-, memasang jaring; meu-, menangkap dng jaring; ureueng nyan geujak meu-, orang itu berburu dng menggunakan jaring",
+   "confidence": "medium",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0129",
+     "example_raw": "areng, asee, lhee ngon ureueng let",
+     "translation_raw": "jaring, anjing, yg ketiga orang mengejarnya (adalah tiga unsur orang berburu rusa)",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "true"
+    }
+   ]
+  }
+ ]
+}

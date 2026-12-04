@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B219-0022",
+ "berkas": "t/timah.json",
+ "volume_id": "J2",
+ "section_id": "B219",
+ "headword_original": "timah",
+ "headword_verified": "timah",
+ "search_form": "timah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 429, baris 26; unit 421-430; kutipan mentah: timah n timah, timah sari: - itam,             sesuatu pekerjaan, terutama di Visual check PDF halaman 429: lema \"timah\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تيماه",
+ "halaman": {
+  "mulai": 429.0,
+  "selesai": 429.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "timah n timah, timah sari: - itam,             sesuatu pekerjaan, terutama di",
+   "confidence": "low"
+  }
+ ]
+}

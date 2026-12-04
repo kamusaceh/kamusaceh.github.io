@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B98-0274",
+ "berkas": "b/blita.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "blita",
+ "headword_verified": "blita",
+ "search_form": "blita",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: blita zz - tahm, sj juadah, terbuat dr tepung beras yg dimasak dng gula dan dil-pisi santan dan serikaya J1 PDF layout verification (layout_exact_or_normalized); source page 115.",
+ "jawi": "بليتا",
+ "halaman": {
+  "mulai": 115.0,
+  "selesai": 115.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "- tahm, sj juadah, terbuat dr tepung beras yg dimasak dng gula dan dil-pisi santan dan serikaya",
+   "confidence": "low"
+  }
+ ]
+}

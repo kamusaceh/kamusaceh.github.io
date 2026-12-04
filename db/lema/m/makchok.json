@@ -1,0 +1,27 @@
+{
+ "id": "J2-E-B178-0025",
+ "berkas": "m/makchok.json",
+ "volume_id": "J2",
+ "section_id": "B178",
+ "headword_original": "makchok",
+ "headword_verified": "makchok",
+ "search_form": "makchok",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 13, baris 35; batch evaluasi 10 halaman; kutipan mentah: makchok a maksyuk achek - sukaan         maklum? Ion hana -, neupu - Visual check PDF halaman 13: lema \"makchok\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ماکچوک",
+ "halaman": {
+  "mulai": 13.0,
+  "selesai": 13.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "makchok a maksyuk achek - sukaan         maklum? Ion hana -, neupu -",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

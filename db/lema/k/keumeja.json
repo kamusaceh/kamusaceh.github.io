@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B173-0032",
+ "berkas": "k/keumeja.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "keumeja",
+ "headword_verified": "keumeja",
+ "search_form": "keumeja",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 426, baris 39; kutipan mentah: keumeja -> kameja J1 PDF layout verification (layout_exact_or_normalized); source page 426.",
+ "jawi": "کيوميجا",
+ "halaman": {
+  "mulai": 426.0,
+  "selesai": 426.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "keumeja -> kameja",
+   "confidence": "low"
+  }
+ ]
+}

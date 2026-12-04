@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B174-0003",
+ "berkas": "k/krajtra.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "krajtra",
+ "headword_verified": "krajtra",
+ "search_form": "krajtra",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 471, baris 14; kutipan mentah: krajtra n bunyi pukulan yg berderak        telinga wanita: mew - , berkerabu, J1 PDF layout verification (layout_exact_or_normalized); source page 471.",
+ "jawi": "کراجترا",
+ "halaman": {
+  "mulai": 471.0,
+  "selesai": 471.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "krajtra n bunyi pukulan yg berderak        telinga wanita: mew - , berkerabu,",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

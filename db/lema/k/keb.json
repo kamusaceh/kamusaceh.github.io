@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B172-0148",
+ "berkas": "k/keb.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "keb",
+ "headword_verified": "keb",
+ "search_form": "keb",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 412, baris 35; kutipan mentah: keb zz piston, penggalak: Meu-,           selalu memberikan alasan yg ti- J1 PDF layout verification (layout_exact_or_normalized); source page 412.",
+ "jawi": "کيب",
+ "halaman": {
+  "mulai": 412.0,
+  "selesai": 412.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "keb zz piston, penggalak: Meu-,           selalu memberikan alasan yg ti-",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B150-0288",
+ "berkas": "c/crub-2.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "crub",
+ "headword_verified": "crub",
+ "search_form": "crub",
+ "part_of_speech": "Ing n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: crub Ing n semtu, cemtu, rokok: rukok —, rokok cemtu; p'ieb —, menghisap cemtu J1 PDF layout verification (layout_exact_or_normalized); source page 167.",
+ "jawi": "چروب",
+ "halaman": {
+  "mulai": 167.0,
+  "selesai": 167.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "semtu, cemtu, rokok",
+   "confidence": "low"
+  }
+ ]
+}

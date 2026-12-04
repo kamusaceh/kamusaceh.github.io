@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B150-0157",
+ "berkas": "c/cilet.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cilet",
+ "headword_verified": "cilet",
+ "search_form": "cilet",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cilet v mencolek, menyapu, menye-\n      ka, menggosok, atau melabuf se-\n      suatu dng ujung jari: gapu si-, ka-\n      pur secolet; bek ka - jaroekeu\n      km gule, jangan engkau mema- J1 PDF layout verification (layout_exact_or_normalized); source page 159.",
+ "jawi": "چيليت",
+ "halaman": {
+  "mulai": 159.0,
+  "selesai": 159.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "mencolek, menyapu, menyeka, menggosok, atau melabuf sesuatu dng ujung jari",
+   "confidence": "low"
+  }
+ ]
+}

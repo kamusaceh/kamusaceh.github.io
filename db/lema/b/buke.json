@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B118-0175",
+ "berkas": "b/buke.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "buke",
+ "headword_verified": "buke",
+ "search_form": "buke",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: buke a kercil, kate, cebol J1 PDF layout verification (layout_exact_or_normalized); source page 127.",
+ "jawi": "بوکي",
+ "halaman": {
+  "mulai": 127.0,
+  "selesai": 127.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "kercil, kate, cebol: azzewzc nyan — that, h'an ek rayek, Anak itu kerdil sekah, (ia) tak mau besar juga; pw - droe, bersikap kerdil",
+   "confidence": "low"
+  }
+ ]
+}

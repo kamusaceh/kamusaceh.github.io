@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B130-0175",
+ "berkas": "c/canteuen.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "canteuen",
+ "headword_verified": "canteuen",
+ "search_form": "canteuen",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: canteuen zz halangan, gendala, aral, gangguan: meungnyoe hana - sapeue, singoh fin jak, jika tidak ada halangan apa-apa, besok saya berangkat; mew - , terhalang; pew - , menghalangi ->• cantoi J1 PDF layout verification (layout_exact_or_normalized); source page 141.",
+ "jawi": "چانتيوين",
+ "halaman": {
+  "mulai": 141.0,
+  "selesai": 141.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "halangan, gendala, aral, gangguan",
+   "confidence": "low"
+  }
+ ]
+}

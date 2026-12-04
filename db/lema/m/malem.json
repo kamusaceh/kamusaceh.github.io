@@ -1,0 +1,27 @@
+{
+ "id": "J2-E-B178-0046",
+ "berkas": "m/malem.json",
+ "volume_id": "J2",
+ "section_id": "B178",
+ "headword_original": "malem",
+ "headword_verified": "malem",
+ "search_form": "malem",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 16, baris 26; batch evaluasi 10 halaman; kutipan mentah: malem a alim, agak berilmu pengeta-       Anas. Visual check PDF halaman 16: lema \"malem\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ماليم",
+ "halaman": {
+  "mulai": 16.0,
+  "selesai": 16.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "malem a alim, agak berilmu pengeta-       Anas.",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

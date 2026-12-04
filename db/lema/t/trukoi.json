@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B221-0012",
+ "berkas": "t/trukoi.json",
+ "volume_id": "J2",
+ "section_id": "B221",
+ "headword_original": "trukoi",
+ "headword_verified": "trukoi",
+ "search_form": "trukoi",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 446, baris 41; unit 441-450; kutipan mentah: trukoi -> teureukoi Visual check PDF halaman 446: lema \"trukoi\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تروکوي",
+ "halaman": {
+  "mulai": 446.0,
+  "selesai": 446.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "trukoi -> teureukoi",
+   "confidence": "low"
+  }
+ ]
+}

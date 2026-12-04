@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B169-0096",
+ "berkas": "g/gayam.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "gayam",
+ "headword_verified": "gayam",
+ "search_form": "gayam",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 246, baris 40; kutipan mentah: gayam zz gagang pengaruh: mat -,     gek -v ge J1 PDF layout verification (layout_exact_or_normalized); source page 246.",
+ "jawi": "گايام",
+ "halaman": {
+  "mulai": 246.0,
+  "selesai": 246.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "gayam zz gagang pengaruh: mat -,     gek -v ge",
+   "confidence": "low"
+  }
+ ]
+}

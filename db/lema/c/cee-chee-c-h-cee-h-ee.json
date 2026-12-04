@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B130-0246",
+ "berkas": "c/cee-chee-c-h-cee-h-ee.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cee, chee, c(h)cee<(h) ee",
+ "headword_verified": "cee, chee, c(h)cee<(h) ee",
+ "search_form": "cee chee c h cee h ee",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cee, chee, c(h)cee<(h) ee zz tiruan bunyi desing di udara, gerakan yg amat cepat; Bd hee POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 145.",
+ "jawi": "چيي, چيي, چ(ه)چيي<(ه) يي",
+ "halaman": {
+  "mulai": "145",
+  "selesai": "145"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "tiruan bunyi desing di udara, gerakan yg amat cepat",
+   "confidence": "low"
+  }
+ ]
+}

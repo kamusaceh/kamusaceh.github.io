@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B169-0098",
+ "berkas": "s/sineu.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "sineu",
+ "headword_verified": "sineu",
+ "search_form": "sineu",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 247, baris 26; kutipan mentah: sineu        zzew — (si — - ji), se-  Orang   lain pergi (bekerja) ke sa- J1 PDF layout verification (layout_exact_or_normalized); source page 247.",
+ "jawi": "سينيو",
+ "halaman": {
+  "mulai": 247.0,
+  "selesai": 247.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sineu        zzew — (si — - ji), se-  Orang   lain pergi (bekerja) ke sa-",
+   "confidence": "low"
+  }
+ ]
+}

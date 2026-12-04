@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0118",
+ "berkas": "d/dage-ng.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "dage'ng",
+ "headword_verified": "dage'ng",
+ "search_form": "dage'ng",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: dage'ng, meudageng a kosong, tak berpenghuni: rumohji meu -, J1 PDF layout verification (layout_exact_or_normalized); source page 176.",
+ "jawi": "داگيعڠ",
+ "halaman": {
+  "mulai": "176",
+  "selesai": "176"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kosong, tak berpenghuni: rumohji meu -, meung sidroe hana ureueng, manok jkk u rumoh, rumahnya kosong, tak seorang pun di dalam nya, ayam naik ke rumah; pew - , membiarkan mmah kosong",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B211-0054",
+ "berkas": "s/sugot.json",
+ "volume_id": "J2",
+ "section_id": "B211",
+ "headword_original": "sugôt",
+ "headword_verified": "sugôt",
+ "search_form": "sugôt",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 349, baris 7; unit 341-350; kutipan mentah: sugôt n sisir, sisir rambut: aneuk -,         tuk    pesak),  bagian   tengah   pesak Visual check PDF halaman 349: lema \"sugôt\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سوگوت",
+ "halaman": {
+  "mulai": 349.0,
+  "selesai": 349.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sugôt n sisir, sisir rambut: aneuk -,         tuk    pesak),  bagian   tengah   pesak",
+   "confidence": "low"
+  }
+ ]
+}

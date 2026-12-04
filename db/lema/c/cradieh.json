@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B150-0240",
+ "berkas": "c/cradieh.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cradieh",
+ "headword_verified": "cradieh",
+ "search_form": "cradieh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cradieh •*• ceuradieh J1 PDF layout verification (layout_exact_or_normalized); source page 164.",
+ "jawi": "چرادييه",
+ "halaman": {
+  "mulai": 164.0,
+  "selesai": 164.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0177",
+ "berkas": "d/dangdang-kanet-dangdang.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "dangdang, kanet dangdang",
+ "headword_verified": "dangdang, kanet dangdang",
+ "search_form": "dangdang, kanet dangdang",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: dangdang, kanet dangdang n sj pe- riuk besar tempat memasak nasi: me ~ , membawa nasi dng lauk- pauk kpd menantu yg hamil pertama J1 PDF layout verification (layout_exact_or_normalized); source page 182.",
+ "jawi": "داڠداڠ, کانيت داڠداڠ",
+ "halaman": {
+  "mulai": "182",
+  "selesai": "182"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sj periuk besar tempat memasak nasi",
+   "confidence": "low"
+  }
+ ]
+}

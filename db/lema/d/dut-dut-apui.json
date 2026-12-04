@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0452",
+ "berkas": "d/dut-dut-apui.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "dut-dut-apui",
+ "headword_verified": "dut-dut-apui",
+ "search_form": "dut-dut-apui",
+ "part_of_speech": "sj",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: dut-dut-apui zz sj permainan anak- anak: aneuk miet teungoh jimeu' en -, Anak-anak sedang ber- main dut-dut-apui. J1 PDF layout verification (layout_exact_or_normalized); source page 210.",
+ "jawi": "دوت-دوت-اڤوي",
+ "halaman": {
+  "mulai": "210",
+  "selesai": "210"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "permainan anak-anak",
+   "confidence": "low"
+  }
+ ]
+}

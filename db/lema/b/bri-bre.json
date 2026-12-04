@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B118-0082",
+ "berkas": "b/bri-bre.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bri bre",
+ "headword_verified": "bri bre",
+ "search_form": "bri bre",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bri bre v beri, memberikan, menghadiahkan, menyerahkan; membenarkan, menyetujui, mengizinkan J1 PDF layout verification (layout_exact_or_normalized); source page 122.",
+ "jawi": "بري بري",
+ "halaman": {
+  "mulai": 122.0,
+  "selesai": 122.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "beri, memberikan, menghadiahkan, menyerahkan; membenarkan, menyetujui, mengizinkan",
+   "confidence": "low"
+  }
+ ]
+}

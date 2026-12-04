@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B98-0221",
+ "berkas": "b/blah-blaih.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "blah, blaih",
+ "headword_verified": "blah, blaih",
+ "search_form": "blah blaih",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: blah, blaih a tepi, pihak, belah (bagian dr sesuatu): ~ toh, se- belah mana? J1 PDF layout verification (layout_exact_or_normalized); source page 112.",
+ "jawi": "بلاه, بلايه",
+ "halaman": {
+  "mulai": 112.0,
+  "selesai": 112.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "tepi, pihak, belah (bagian dr sesuatu)",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B169-0060",
+ "berkas": "g/ganda.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "ganda",
+ "headword_verified": "ganda",
+ "search_form": "ganda",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 238, baris 3; kutipan mentah: ganda zz gagang, tangkai: -dayong,       knget fin peu - cit. Walaupun J1 PDF layout verification (layout_exact_or_normalized); source page 238.",
+ "jawi": "گاندا",
+ "halaman": {
+  "mulai": 238.0,
+  "selesai": 238.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ganda zz gagang, tangkai: -dayong,       knget fin peu - cit. Walaupun",
+   "confidence": "low"
+  }
+ ]
+}

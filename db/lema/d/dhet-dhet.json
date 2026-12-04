@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0307",
+ "berkas": "d/dhet-dhet.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "dhet-dhet",
+ "headword_verified": "dhet-dhet",
+ "search_form": "dhet-dhet",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: dhet-dhet -*• dhot-dhot J1 PDF layout verification (layout_exact_or_normalized); source page 192.",
+ "jawi": "ضيت-ضيت",
+ "halaman": {
+  "mulai": "192",
+  "selesai": "192"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "-*• dhot-dhot",
+   "confidence": "low"
+  }
+ ]
+}

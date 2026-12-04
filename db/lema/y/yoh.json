@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B228-0023",
+ "berkas": "y/yoh.json",
+ "volume_id": "J2",
+ "section_id": "B228",
+ "headword_original": "yoh",
+ "headword_verified": "yoh",
+ "search_form": "yoh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 517, baris 34; unit 511-520; kutipan mentah: yoh adv waktu, masa, ketika; - nyan         atau biji-biji permainan, imp sim- Visual check PDF halaman 517: lema \"yoh\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "يوه",
+ "halaman": {
+  "mulai": 517.0,
+  "selesai": 517.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "yoh adv waktu, masa, ketika; - nyan         atau biji-biji permainan, imp sim-",
+   "confidence": "low"
+  }
+ ]
+}

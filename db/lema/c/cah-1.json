@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B130-0088",
+ "berkas": "c/cah-1.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cah",
+ "headword_verified": "cah",
+ "search_form": "cah",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cah v menebas (tanaman), memo- tong (rumput, tebu), merambas J1 PDF layout verification (layout_exact_or_normalized); source page 136.",
+ "jawi": "چاه",
+ "halaman": {
+  "mulai": 136.0,
+  "selesai": 136.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "menebas (tanaman), memotong (rumput, tebu), merambas, membersihkan (kebun, hutan utk ditanami, jalan)",
+   "confidence": "low"
+  }
+ ]
+}

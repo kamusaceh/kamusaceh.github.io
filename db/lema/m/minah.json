@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B182-0002",
+ "berkas": "m/minah.json",
+ "volume_id": "J2",
+ "section_id": "B182",
+ "headword_original": "minah",
+ "headword_verified": "minah",
+ "search_form": "minah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 51, baris 8; unit 51-60; kutipan mentah: minah v pindah, berubah, berpin- Visual check PDF halaman 51: lema \"minah\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ميناه",
+ "halaman": {
+  "mulai": 51.0,
+  "selesai": 51.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "minah v pindah, berubah, berpin-",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0148",
+ "berkas": "d/dalam-1.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "*dalam",
+ "headword_verified": "*dalam",
+ "search_form": "dalam",
+ "part_of_speech": "p",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: *dalam, lam p dalam, di dalam, ~ peutoe, dl peti; ~ nyan, dl pd itu J1 PDF layout verification (layout_exact_or_normalized); source page 179.",
+ "jawi": "*دالام",
+ "halaman": {
+  "mulai": "179",
+  "selesai": "179"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "dl peti; ~ nyan, dl pd itu; beuka Iheueh ~ Ihee uroe nyoe, dl tiga hari ini hendaknya sudah siap' ~ ton jak-jak nyan, selagi saya berjalan-jalan. di ~ , di dl; w ~ ke dl; teubiet ~ ewm- pung, keluar dr sarangnya; tamong — eumpung, masuk ke dl sarangnya; bu meuaneuk ~ , -*• aneuk",
+   "confidence": "low"
+  }
+ ]
+}

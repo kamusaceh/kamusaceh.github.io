@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B194-0024",
+ "berkas": "p/plangan.json",
+ "volume_id": "J2",
+ "section_id": "B194",
+ "headword_original": "plangan",
+ "headword_verified": "plangan",
+ "search_form": "plangan",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 175, baris 61; unit 171-180; kutipan mentah: plangan n papan-papan yg me-            plata, eungkôt plata n sj ikan laut. Visual check PDF halaman 175: lema \"plangan\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤلاڠان",
+ "halaman": {
+  "mulai": 175.0,
+  "selesai": 175.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "plangan n papan-papan yg me-            plata, eungkôt plata n sj ikan laut.",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-A-0117",
+ "berkas": "a/akeulaih.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "akeulaih",
+ "headword_verified": "akeulaih",
+ "search_form": "akeulaih",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 36.",
+ "jawi": "اکيولايه",
+ "halaman": {
+  "mulai": "36",
+  "selesai": "36"
+ },
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P036-001",
+   "target_text": "aklaih",
+   "relation": "see",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 36; target belum dicocokkan."
+  }
+ ]
+}

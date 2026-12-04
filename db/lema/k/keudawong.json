@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B172-0165",
+ "berkas": "k/keudawong.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "keudawong",
+ "headword_verified": "keudawong",
+ "search_form": "keudawong",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 418, baris 28; kutipan mentah: keudawong zz kedaung, sj pohon be-            wa atau ayam-ayaman yg selalu J1 PDF layout verification (layout_exact_or_normalized); source page 418.",
+ "jawi": "کيوداووڠ",
+ "halaman": {
+  "mulai": 418.0,
+  "selesai": 418.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "keudawong zz kedaung, sj pohon be-            wa atau ayam-ayaman yg selalu",
+   "confidence": "low"
+  }
+ ]
+}

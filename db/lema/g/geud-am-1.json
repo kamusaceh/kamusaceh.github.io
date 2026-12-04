@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B169-0102",
+ "berkas": "g/geud-am-1.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "geud'am",
+ "headword_verified": "geud'am",
+ "search_form": "geud'am",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 248, baris 19; kutipan mentah: geud'am a mengentakkan kaki: ji -          Orang itu mendiami mmah besar. J1 PDF layout verification (layout_exact_or_normalized); source page 248.",
+ "jawi": "گيودعام",
+ "halaman": {
+  "mulai": 248.0,
+  "selesai": 248.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "geud'am a mengentakkan kaki: ji -          Orang itu mendiami mmah besar.",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

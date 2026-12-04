@@ -1,0 +1,35 @@
+{
+ "id": "J1-E-A-0034",
+ "berkas": "a/acuan.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "acuan",
+ "headword_verified": "acuan",
+ "search_form": "acuan",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "boundary_uncertain: entry continues onto PDF page 28 J1 PDF layout verification (layout_exact_or_normalized); source page 27.",
+ "jawi": "اچوان",
+ "halaman": {
+  "mulai": "27",
+  "selesai": "27"
+ },
+ "makna": [
+  {
+   "definition_raw": "cetakan (untuk kue, peluru dan sebagainya), acuan contoh: - tampok bantai, contoh tampuk bantal; meu -, beracuan; meu -, beracuan; meung hana meu - h'an jeuet, jika tidak beracuan,",
+   "confidence": "medium",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0006",
+     "example_raw": "meung hana meu - h'an jeuet",
+     "translation_raw": "jika tidak beracuan,",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "true"
+    }
+   ]
+  }
+ ]
+}

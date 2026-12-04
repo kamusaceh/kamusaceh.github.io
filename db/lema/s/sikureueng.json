@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B209-0053",
+ "berkas": "s/sikureueng.json",
+ "volume_id": "J2",
+ "section_id": "B209",
+ "headword_original": "sikureueng",
+ "headword_verified": "sikureueng",
+ "search_form": "sikureueng",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 326, baris 28; unit 321-330; kutipan mentah: sikureueng n sembilan: binatang -, Visual check PDF halaman 326: lema \"sikureueng\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيکوريويڠ",
+ "halaman": {
+  "mulai": 326.0,
+  "selesai": 326.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sikureueng n sembilan: binatang -,",
+   "confidence": "low"
+  }
+ ]
+}

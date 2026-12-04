@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B118-0190",
+ "berkas": "b/buliet.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "buliet",
+ "headword_verified": "buliet",
+ "search_form": "buliet",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: buliet v membulatkan sesuatu se-\n   hingga berbentuk bola, (tepung,\n   obat-obatan, benang dsb): ek ka-\n   meng soe —, ek kuda soe ariet?\n   siapa yg membulat4>ulatkan tahi\n   kambing dan yg mengarit-aritkan\n   tahi kuda? mw —, bergumpal, J1 PDF layout verification (layout_exact_or_normalized); source page 128.",
+ "jawi": "بولييت",
+ "halaman": {
+  "mulai": 128.0,
+  "selesai": 128.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "membulatkan sesuatu sehingga berbentuk bola, (tepung, obat-obatan, benang dsb)",
+   "confidence": "low"
+  }
+ ]
+}

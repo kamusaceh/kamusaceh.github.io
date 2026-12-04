@@ -1,0 +1,27 @@
+{
+ "id": "J2-E-B178-0041",
+ "berkas": "m/maleh.json",
+ "volume_id": "J2",
+ "section_id": "B178",
+ "headword_original": "maleh",
+ "headword_verified": "maleh",
+ "search_form": "maleh",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 16, baris 20; batch evaluasi 10 halaman; kutipan mentah: maleh a cantik; rupa putroe nyan -       nya dan ia pun telah memukul Visual check PDF halaman 16: lema \"maleh\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ماليه",
+ "halaman": {
+  "mulai": 16.0,
+  "selesai": 16.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "maleh a cantik; rupa putroe nyan -       nya dan ia pun telah memukul",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

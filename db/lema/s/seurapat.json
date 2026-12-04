@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B208-0037",
+ "berkas": "s/seurapat.json",
+ "volume_id": "J2",
+ "section_id": "B208",
+ "headword_original": "seurapat",
+ "headword_verified": "seurapat",
+ "search_form": "seurapat",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 316, baris 36; unit 311-320; kutipan mentah: seurapat, n srapat, sj tanaman jalar, seureubat (Ar syarbah) n serbat, Visual check PDF halaman 316: lema \"seurapat\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيوراڤات",
+ "halaman": {
+  "mulai": 316.0,
+  "selesai": 316.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "seurapat, n srapat, sj tanaman jalar, seureubat (Ar syarbah) n serbat,",
+   "confidence": "low"
+  }
+ ]
+}

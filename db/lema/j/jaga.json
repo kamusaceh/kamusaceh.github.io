@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B171-0068",
+ "berkas": "j/jaga.json",
+ "volume_id": "J1",
+ "section_id": "B171",
+ "headword_original": "jaga",
+ "headword_verified": "jaga",
+ "search_form": "jaga",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 343, baris 24; kutipan mentah: jaga a tidak tidur, jaga menjaga -*•           that, Ia dapat berbahasa Aceh, J1 PDF layout verification (layout_exact_or_normalized); source page 343.",
+ "jawi": "جاگا",
+ "halaman": {
+  "mulai": 343.0,
+  "selesai": 343.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "jaga a tidak tidur, jaga menjaga -*•           that, Ia dapat berbahasa Aceh,",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

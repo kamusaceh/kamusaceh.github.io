@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B130-0145",
+ "berkas": "c/ca-mt-a-lira-syamtalira.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "ca mt a lira, Syamtalira",
+ "headword_verified": "ca mt a lira, Syamtalira",
+ "search_form": "ca mt a lira syamtalira",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: ca mt a lira, Syamtalira n nama lama\n   utk pulau Sumatra (yg dimaksud\n   adalah kerajaan tua Samudra Pase\n   di pantai utara Aceh) J1 PDF layout verification (layout_exact_or_normalized); source page 139.",
+ "jawi": "چا مت ا ليرا, شامتاليرا",
+ "halaman": {
+  "mulai": 139.0,
+  "selesai": 139.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "nama lama utk pulau Sumatra (yg dimaksud adalah kerajaan tua Samudra Pase di pantai utara Aceh)",
+   "confidence": "low"
+  }
+ ]
+}

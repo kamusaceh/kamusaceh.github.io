@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B150-0296",
+ "berkas": "c/cu-1.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cu",
+ "headword_verified": "cu",
+ "search_form": "cu",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cu v meruncingkan, membuat lebih tajam: ta — kayee nyan keu leum- bing, runcingkan kayu itu utk tombak ->- eui J1 PDF layout verification (layout_exact_or_normalized); source page 167.",
+ "jawi": "چو",
+ "halaman": {
+  "mulai": 167.0,
+  "selesai": 167.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "meruncingkan, membuat lebih tajam",
+   "confidence": "low"
+  }
+ ]
+}

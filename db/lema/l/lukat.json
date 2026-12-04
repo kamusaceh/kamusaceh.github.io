@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B176-0034",
+ "berkas": "l/lukat.json",
+ "volume_id": "J1",
+ "section_id": "B176",
+ "headword_original": "lukat",
+ "headword_verified": "lukat",
+ "search_form": "lukat",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 580, baris 33; kutipan mentah: lukat v terlepas, melepaskan, me-              pd waktu-waktu tertentu tumn J1 PDF layout verification (layout_exact_or_normalized); source page 580.",
+ "jawi": "لوکات",
+ "halaman": {
+  "mulai": 580.0,
+  "selesai": 580.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lukat v terlepas, melepaskan, me-              pd waktu-waktu tertentu tumn",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

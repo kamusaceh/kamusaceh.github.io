@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B174-0156",
+ "berkas": "l/lambeng.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "lambeng",
+ "headword_verified": "lambeng",
+ "search_form": "lambeng",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 517, baris 20; kutipan mentah: lambeng zz gelambh di leher sapi,        lambongan -> lambong J1 PDF layout verification (layout_exact_or_normalized); source page 517.",
+ "jawi": "لامبيڠ",
+ "halaman": {
+  "mulai": 517.0,
+  "selesai": 517.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lambeng zz gelambh di leher sapi,        lambongan -> lambong",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B174-0151",
+ "berkas": "l/lambat-lamat.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "lambat, lamat",
+ "headword_verified": "lambat, lamat",
+ "search_form": "lambat, lamat",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 516, baris 20; kutipan mentah: lambat, lamat a lambat, lamban, J1 PDF layout verification (layout_exact_or_normalized); source page 516.",
+ "jawi": "لامبات, لامات",
+ "halaman": {
+  "mulai": 516.0,
+  "selesai": 516.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lambat, lamat a lambat, lamban,",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B204-0047",
+ "berkas": "s/sahed.json",
+ "volume_id": "J2",
+ "section_id": "B204",
+ "headword_original": "sahed",
+ "headword_verified": "sahed",
+ "search_form": "sahed",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 279, baris 34; unit 271-280; kutipan mentah: sahed n kawan, teman, tuan, pemilik:         Dia mengurung diri di rumah Visual check PDF halaman 279: lema \"sahed\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ساهيد",
+ "halaman": {
+  "mulai": 279.0,
+  "selesai": 279.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sahed n kawan, teman, tuan, pemilik:         Dia mengurung diri di rumah",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B150-0160",
+ "berkas": "c/cinarot.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cinarot",
+ "headword_verified": "cinarot",
+ "search_form": "cinarot",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; Evidence: cinarot -*- carot J1 PDF layout verification (layout_exact_or_normalized); source page 160.",
+ "jawi": "چيناروت",
+ "halaman": {
+  "mulai": 160.0,
+  "selesai": 160.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "confidence": "medium"
+  }
+ ]
+}

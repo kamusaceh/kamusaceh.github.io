@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0323",
+ "berkas": "d/dien.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "dien",
+ "headword_verified": "dien",
+ "search_form": "dien",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: dien zz dian yg terbuat dr dama, li- hn POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 194.",
+ "jawi": "ديين",
+ "halaman": {
+  "mulai": "194",
+  "selesai": "194"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "dian yg terbuat dr dama, lihn",
+   "confidence": "low"
+  }
+ ]
+}

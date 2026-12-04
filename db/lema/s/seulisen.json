@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B207-0056",
+ "berkas": "s/seulisen.json",
+ "volume_id": "J2",
+ "section_id": "B207",
+ "headword_original": "seulisen",
+ "headword_verified": "seulisen",
+ "search_form": "seulisen",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 306, baris 37; unit 301-310; kutipan mentah: seulisen, n seuleuseh perselisihan;         seulumpuek, n slumpuek, peulum- Visual check PDF halaman 306: lema \"seulisen\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيوليسين",
+ "halaman": {
+  "mulai": 306.0,
+  "selesai": 306.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "seulisen, n seuleuseh perselisihan;         seulumpuek, n slumpuek, peulum-",
+   "confidence": "low"
+  }
+ ]
+}

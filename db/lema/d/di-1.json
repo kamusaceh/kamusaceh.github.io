@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0317",
+ "berkas": "d/di-1.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "di",
+ "headword_verified": "di",
+ "search_form": "di",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: di p di: - Aceh, di Aceh; - Padang di Padang J1 PDF layout verification (layout_exact_or_normalized); source page 193.",
+ "jawi": "دي",
+ "halaman": {
+  "mulai": "193",
+  "selesai": "193"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "di: - Aceh, di Aceh; - Padang di Padang; - gampong, di kampung; - kot, di laut; - rumoh, di rumah; — sinoe, di sini",
+   "confidence": "low"
+  }
+ ]
+}

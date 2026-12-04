@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B219-0015",
+ "berkas": "t/tib.json",
+ "volume_id": "J2",
+ "section_id": "B219",
+ "headword_original": "tib",
+ "headword_verified": "tib",
+ "search_form": "tib",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 425, baris 31; unit 421-430; kutipan mentah: tib n seruan pd waktu menyabung             dang dimasak spy tidak berbuih Visual check PDF halaman 425: lema \"tib\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تيب",
+ "halaman": {
+  "mulai": 425.0,
+  "selesai": 425.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tib n seruan pd waktu menyabung             dang dimasak spy tidak berbuih",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B185-0005",
+ "berkas": "n/ngeun-ngeun.json",
+ "volume_id": "J2",
+ "section_id": "B185",
+ "headword_original": "ngeun-ngeun",
+ "headword_verified": "ngeun-ngeun",
+ "search_form": "ngeun-ngeun",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 81, baris 37; unit 81-90; kutipan mentah: ngeun-ngeun v berbicara tidak te-          menipu diri sendiri; bèk tapeu — Visual check PDF halaman 81: lema \"ngeun-ngeun\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڠيون-ڠيون",
+ "halaman": {
+  "mulai": 81.0,
+  "selesai": 81.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ngeun-ngeun v berbicara tidak te-          menipu diri sendiri; bèk tapeu —",
+   "confidence": "low"
+  }
+ ]
+}

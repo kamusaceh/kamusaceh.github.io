@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0308",
+ "berkas": "d/dheuen.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "dheuen",
+ "headword_verified": "dheuen",
+ "search_form": "dheuen",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: dheuen zz dahan pohon yg lebih kech dr cabeueng J1 PDF layout verification (layout_exact_or_normalized); source page 192.",
+ "jawi": "ضيوين",
+ "halaman": {
+  "mulai": "192",
+  "selesai": "192"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "zz dahan pohon yg lebih kech dr cabeueng: mew-, berd-han. -> rante'ng",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-A-0226",
+ "berkas": "a/anal-an.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "anal an",
+ "headword_verified": "anal an",
+ "search_form": "anal an",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 48.",
+ "jawi": "انال ان",
+ "halaman": {
+  "mulai": "48",
+  "selesai": "48"
+ },
+ "makna": [
+  {
+   "definition_raw": "(dl hik) andalah, cantik",
+   "confidence": "medium"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B176-0029",
+ "berkas": "l/lueh.json",
+ "volume_id": "J1",
+ "section_id": "B176",
+ "headword_original": "lueh",
+ "headword_verified": "lueh",
+ "search_form": "lueh",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 579, baris 30; kutipan mentah: lueh v mencabut, membersihkan bulu          ung tamong, Berilah uang sedi- J1 PDF layout verification (layout_exact_or_normalized); source page 579.",
+ "jawi": "لويه",
+ "halaman": {
+  "mulai": 579.0,
+  "selesai": 579.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lueh v mencabut, membersihkan bulu          ung tamong, Berilah uang sedi-",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

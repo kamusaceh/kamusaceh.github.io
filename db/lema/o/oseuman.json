@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B186-0020",
+ "berkas": "o/oseuman.json",
+ "volume_id": "J2",
+ "section_id": "B186",
+ "headword_original": "ôseuman",
+ "headword_verified": "ôseuman",
+ "search_form": "ôseuman",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 97, baris 26; unit 91-100; kutipan mentah: ôseuman n Usman, nama laki-laki, Visual check PDF halaman 97: lema \"ôseuman\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "وسيومان",
+ "halaman": {
+  "mulai": 97.0,
+  "selesai": 97.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ôseuman n Usman, nama laki-laki,",
+   "confidence": "low"
+  }
+ ]
+}

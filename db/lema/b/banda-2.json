@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B-0105",
+ "berkas": "b/banda-2.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "banda",
+ "headword_verified": "banda",
+ "search_form": "banda",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Candidate otomatis dari raw OCR; belum dipisahkan sempurna dari kolom; perlu visual check; tidak final. J1 PDF layout verification (layout_exact_or_normalized); source page 79.",
+ "jawi": "باندا",
+ "halaman": {
+  "mulai": "79",
+  "selesai": "79"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "banda n bandar judi, orang yg         bareh,cata",
+   "definition_verified": "banda n bandar judi, orang yg         bareh,cata",
+   "confidence": "low"
+  }
+ ]
+}

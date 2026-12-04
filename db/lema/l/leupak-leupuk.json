@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B175-0130",
+ "berkas": "l/leupak-leupuk.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "leupak-leupuk",
+ "headword_verified": "leupak-leupuk",
+ "search_form": "leupak-leupuk",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 553, baris 26; kutipan mentah: leupak-leupuk a berkab-kali leupuk,          pd jahitan atau sulaman), lapisan J1 PDF layout verification (layout_exact_or_normalized); source page 553.",
+ "jawi": "ليوڤاک-ليوڤوک",
+ "halaman": {
+  "mulai": 553.0,
+  "selesai": 553.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "leupak-leupuk a berkab-kali leupuk,          pd jahitan atau sulaman), lapisan",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

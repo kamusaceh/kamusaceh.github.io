@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B201-0009",
+ "berkas": "r/reungkah-reungkah-reungkah.json",
+ "volume_id": "J2",
+ "section_id": "B201",
+ "headword_original": "reungkah, reungkah-reungkah",
+ "headword_verified": "reungkah, reungkah-reungkah",
+ "search_form": "reungkah, reungkah-reungkah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 243, baris 14; unit 241-250; kutipan mentah: reungkah, reungkah-reungkah n sj be-        nyak cakap, kukenakan galah ke Visual check PDF halaman 243: lema \"reungkah, reungkah-reungkah\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ريوڠکاه, ريوڠکاه-ريوڠکاه",
+ "halaman": {
+  "mulai": 243.0,
+  "selesai": 243.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "reungkah, reungkah-reungkah n sj be-        nyak cakap, kukenakan galah ke",
+   "confidence": "low"
+  }
+ ]
+}

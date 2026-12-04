@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-A-0064",
+ "berkas": "a/adi-2.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "'adi",
+ "headword_verified": "'adi",
+ "search_form": "adi",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 31.",
+ "jawi": "عادي",
+ "halaman": {
+  "mulai": "31",
+  "selesai": "31"
+ },
+ "makna": [
+  {
+   "definition_raw": "serdadu (dl hik)",
+   "confidence": "high"
+  }
+ ]
+}

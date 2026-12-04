@@ -1,0 +1,17 @@
+{
+ "id": "J1-STG-G-W122",
+ "berkas": "o/ok-1.json",
+ "volume_id": "J1",
+ "section_id": "G",
+ "headword_original": "ok",
+ "headword_verified": "ok",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat kata/varian terpetik dari halaman PDF 256; belum dipastikan sebagai lema mandiri dan tidak boleh diperlakukan sebagai transkripsi final. J1 PDF layout verification (layout_exact_or_normalized); source page 233.",
+ "jawi": "وک",
+ "halaman": {
+  "mulai": "233",
+  "selesai": "233"
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B192-0043",
+ "berkas": "p/peutah.json",
+ "volume_id": "J2",
+ "section_id": "B192",
+ "headword_original": "peutah",
+ "headword_verified": "peutah",
+ "search_form": "peutah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 158, baris 21; unit 151-160; kutipan mentah: peutah n perangkap (tikus dan bina-       ma umum utk alat-alat pegas pe- Visual check PDF halaman 158: lema \"peutah\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤيوتاه",
+ "halaman": {
+  "mulai": 158.0,
+  "selesai": 158.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "peutah n perangkap (tikus dan bina-       ma umum utk alat-alat pegas pe-",
+   "confidence": "low"
+  }
+ ]
+}

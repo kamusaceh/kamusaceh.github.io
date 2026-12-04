@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B182-0054",
+ "berkas": "m/muakhirin.json",
+ "volume_id": "J2",
+ "section_id": "B182",
+ "headword_original": "muakhirin",
+ "headword_verified": "muakhirin",
+ "search_form": "muakhirin",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 59, baris 9; unit 51-60; kutipan mentah: muakhirin a mutakhir, yg terakhir,        lakukan sesuatu secara berlebih- Visual check PDF halaman 59: lema \"muakhirin\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "مواخيرين",
+ "halaman": {
+  "mulai": 59.0,
+  "selesai": 59.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "muakhirin a mutakhir, yg terakhir,        lakukan sesuatu secara berlebih-",
+   "confidence": "low"
+  }
+ ]
+}

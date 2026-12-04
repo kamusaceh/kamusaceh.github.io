@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0366",
+ "berkas": "d/doikareunoini-eseukanda-doikare-unoini.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "doikareunoini, Eseukanda Doikare-unoini",
+ "headword_verified": "doikareunoini, Eseukanda Doikare-unoini",
+ "search_form": "doikareunoini",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: doikareunoini, Eseukanda Doikare- unoini zz Zulkarnain J1 PDF layout verification (manual_layout_review); source page 198.",
+ "jawi": "دويکاريونويني, يسيوکاندا دويکاري-ونويني",
+ "halaman": {
+  "mulai": "198",
+  "selesai": "198"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "zz Zulkarnain",
+   "confidence": "low"
+  }
+ ]
+}

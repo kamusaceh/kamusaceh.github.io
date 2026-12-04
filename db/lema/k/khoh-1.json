@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B173-0114",
+ "berkas": "k/khoh-1.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "khoh",
+ "headword_verified": "khoh",
+ "search_form": "khoh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 450, baris 12; kutipan mentah: khoh zz ketakutan kpd Allah,             khoseumat y koseumat J1 PDF layout verification (layout_exact_or_normalized); source page 450.",
+ "jawi": "خوه",
+ "halaman": {
+  "mulai": 450.0,
+  "selesai": 450.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "khoh zz ketakutan kpd Allah,             khoseumat y koseumat",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B188-0016",
+ "berkas": "p/p-ang.json",
+ "volume_id": "J2",
+ "section_id": "B188",
+ "headword_original": "p'ang",
+ "headword_verified": "p'ang",
+ "search_form": "p'ang",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 115, baris 17; unit 111-120; kutipan mentah: p'ang n tiruan bunyi pukulan atau         tinya, sesuai; lagee mie meuteu- Visual check PDF halaman 115: lema \"p'ang\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤعاڠ",
+ "halaman": {
+  "mulai": 115.0,
+  "selesai": 115.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "p'ang n tiruan bunyi pukulan atau         tinya, sesuai; lagee mie meuteu-",
+   "confidence": "low"
+  }
+ ]
+}

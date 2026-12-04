@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B130-0191",
+ "berkas": "c/capiek-2.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "capiek",
+ "headword_verified": "capiek",
+ "search_form": "capiek",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: capiek a pincang, timpang: ka ) geuh, dia sudah pincang; pew —, membuat jadi pincang J1 PDF layout verification (layout_exact_or_normalized); source page 142.",
+ "jawi": "چاڤييک",
+ "halaman": {
+  "mulai": 142.0,
+  "selesai": 142.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "pincang, timpang",
+   "confidence": "low"
+  }
+ ]
+}

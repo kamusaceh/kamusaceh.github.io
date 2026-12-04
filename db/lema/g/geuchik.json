@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B169-0101",
+ "berkas": "g/geuchik.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "geuchik",
+ "headword_verified": "geuchik",
+ "search_form": "geuchik",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 248, baris 18; kutipan mentah: geuchik -> geumeuciek J1 PDF layout verification (layout_exact_or_normalized); source page 248.",
+ "jawi": "گيوچيک",
+ "halaman": {
+  "mulai": 248.0,
+  "selesai": 248.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "geuchik -> geumeuciek",
+   "confidence": "low"
+  }
+ ]
+}

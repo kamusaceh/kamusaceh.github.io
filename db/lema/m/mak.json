@@ -1,0 +1,27 @@
+{
+ "id": "J2-E-B178-0011",
+ "berkas": "m/mak.json",
+ "volume_id": "J2",
+ "section_id": "B178",
+ "headword_original": "mak",
+ "headword_verified": "mak",
+ "search_form": "mak",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 12, baris 21; kutipan mentah: mak a mu - -, mumama, sangat. Visual check PDF halaman 12: lema mak, kelas kata a, dan bentuk makna terbaca jelas; batas entri tepat sebelum maja.",
+ "jawi": "ماک",
+ "halaman": {
+  "mulai": 12.0,
+  "selesai": 12.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "mak a mu - -, mumama, sangat",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

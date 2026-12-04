@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B170-0001",
+ "berkas": "g/glue-jlue.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "glue, jlue",
+ "headword_verified": "glue, jlue",
+ "search_form": "glue, jlue",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 271, baris 8; kutipan mentah: glue, jlue a licin krn bercampur dng J1 PDF layout verification (layout_exact_or_normalized); source page 271.",
+ "jawi": "گلوي, جلوي",
+ "halaman": {
+  "mulai": 271.0,
+  "selesai": 271.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "glue, jlue a licin krn bercampur dng",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B-0129",
+ "berkas": "b/baro.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "baro",
+ "headword_verified": "baro",
+ "search_form": "baro",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Candidate otomatis dari raw OCR; belum dipisahkan sempurna dari kolom; perlu visual check; tidak final. J1 PDF layout verification (layout_exact_or_normalized); source page 84.",
+ "jawi": "بارو",
+ "halaman": {
+  "mulai": "84",
+  "selesai": "84"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "baro a bam, muda, belia; ija -,",
+   "definition_verified": "baro a bam, muda, belia; ija -,",
+   "confidence": "low"
+  }
+ ]
+}

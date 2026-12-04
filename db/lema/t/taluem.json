@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B214-0005",
+ "berkas": "t/taluem.json",
+ "volume_id": "J2",
+ "section_id": "B214",
+ "headword_original": "taluem",
+ "headword_verified": "taluem",
+ "search_form": "taluem",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 372, baris 36; unit 371-380; kutipan mentah: taluem v memasukkan sesuatu ke di           saya tidak menambah lagi; meu Visual check PDF halaman 372: lema \"taluem\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تالويم",
+ "halaman": {
+  "mulai": 372.0,
+  "selesai": 372.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "taluem v memasukkan sesuatu ke di           saya tidak menambah lagi; meu",
+   "confidence": "low"
+  }
+ ]
+}

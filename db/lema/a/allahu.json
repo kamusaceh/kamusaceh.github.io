@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-A-0173",
+ "berkas": "a/allahu.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "Allahu",
+ "headword_verified": "Allahu",
+ "search_form": "Allahu",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 41.",
+ "jawi": "اللاهو",
+ "halaman": {
+  "mulai": "41",
+  "selesai": "41"
+ },
+ "makna": [
+  {
+   "definition_raw": "Allah, Tuhan Yang Maha Esa; - 'alam, Tuhan Yang Maha Mengetahui",
+   "confidence": "high"
+  }
+ ]
+}

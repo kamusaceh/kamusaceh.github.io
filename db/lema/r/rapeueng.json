@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B199-0015",
+ "berkas": "r/rapeueng.json",
+ "volume_id": "J2",
+ "section_id": "B199",
+ "headword_original": "rapeueng",
+ "headword_verified": "rapeueng",
+ "search_form": "rapeueng",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 226, baris 6; unit 221-230; kutipan mentah: rapeueng n rapang, sj ikan sungai           saket mangat ka lôn peu-, Susah Visual check PDF halaman 226: lema \"rapeueng\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "راڤيويڠ",
+ "halaman": {
+  "mulai": 226.0,
+  "selesai": 226.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "rapeueng n rapang, sj ikan sungai           saket mangat ka lôn peu-, Susah",
+   "confidence": "low"
+  }
+ ]
+}

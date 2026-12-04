@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B203-0004",
+ "berkas": "r/ru-1.json",
+ "volume_id": "J2",
+ "section_id": "B203",
+ "headword_original": "2ru",
+ "headword_verified": "2ru",
+ "search_form": "2ru",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 261, baris 33; unit 261-270; kutipan mentah: 2ru —> ret Visual check PDF halaman 261: lema \"2ru\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "2رو",
+ "halaman": {
+  "mulai": 261.0,
+  "selesai": 261.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "2ru —> ret",
+   "confidence": "low"
+  }
+ ]
+}

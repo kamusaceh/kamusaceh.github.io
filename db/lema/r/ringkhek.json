@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B202-0033",
+ "berkas": "r/ringkhek.json",
+ "volume_id": "J2",
+ "section_id": "B202",
+ "headword_original": "ringkhek",
+ "headword_verified": "ringkhek",
+ "search_form": "ringkhek",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 256, baris 42; unit 251-260; kutipan mentah: ringkhek v berjalan pincang (lebih             noe, Jika tidak ada halangan apa- Visual check PDF halaman 256: lema \"ringkhek\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ريڠخيک",
+ "halaman": {
+  "mulai": 256.0,
+  "selesai": 256.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ringkhek v berjalan pincang (lebih             noe, Jika tidak ada halangan apa-",
+   "confidence": "low"
+  }
+ ]
+}

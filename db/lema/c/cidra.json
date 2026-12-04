@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B150-0145",
+ "berkas": "c/cidra.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cidra",
+ "headword_verified": "cidra",
+ "search_form": "cidra",
+ "part_of_speech": "Skr a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cidra Skr a cedera, cacat, salah, ke-\n       mgian, malapetaka: bek meuluka\n      asoe, bajee pi h'an beukah, tu-\n       long Alhh hana -, jangankan\n       terluka daging, baju pun tidak\n       koyak, ia tidak cedera berkat\n       bantuan Allah; ureueng nyan -, \n       h'an jeuet tabbh keu peutua,\n       orang itu cedera (tubuhnya), ia\n       tidak dapat dijadikan ketua; mew\n       - = cidra; pew -, membuat cede-\n      ra J1 PDF layout verification (layout_exact_or_normalized); source page 159.",
+ "jawi": "چيدرا",
+ "halaman": {
+  "mulai": 159.0,
+  "selesai": 159.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "cedera, cacat, salah, ke-mgian, malapetaka",
+   "confidence": "low"
+  }
+ ]
+}

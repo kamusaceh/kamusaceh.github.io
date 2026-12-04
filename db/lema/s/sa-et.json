@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B204-0034",
+ "berkas": "s/sa-et.json",
+ "volume_id": "J2",
+ "section_id": "B204",
+ "headword_original": "sa'èt",
+ "headword_verified": "sa'èt",
+ "search_form": "sa'èt",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 278, baris 15; unit 271-280; kutipan mentah: sa'èt —> et, sa Visual check PDF halaman 278: lema \"sa'èt\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ساعيت",
+ "halaman": {
+  "mulai": 278.0,
+  "selesai": 278.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sa'èt —> et, sa",
+   "confidence": "low"
+  }
+ ]
+}

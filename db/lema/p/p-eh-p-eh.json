@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B190-0015",
+ "berkas": "p/p-eh-p-eh.json",
+ "volume_id": "J2",
+ "section_id": "B190",
+ "headword_original": "p'eh-p'eh",
+ "headword_verified": "p'eh-p'eh",
+ "search_form": "p'eh-p'eh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 135, baris 41; unit 131-140; kutipan mentah: p'eh-p'eh n bunyi tarikan nafas        p'eng-> peng. Visual check PDF halaman 135: lema \"p'eh-p'eh\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤعيه-ڤعيه",
+ "halaman": {
+  "mulai": 135.0,
+  "selesai": 135.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "p'eh-p'eh n bunyi tarikan nafas        p'eng-> peng.",
+   "confidence": "low"
+  }
+ ]
+}

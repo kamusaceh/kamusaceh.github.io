@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B174-0146",
+ "berkas": "l/lama.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "lama",
+ "headword_verified": "lama",
+ "search_form": "lama",
+ "part_of_speech": "adv",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 515, baris 9; kutipan mentah: lama adv lama, telah berlalu, tua: J1 PDF layout verification (layout_exact_or_normalized); source page 515.",
+ "jawi": "لاما",
+ "halaman": {
+  "mulai": 515.0,
+  "selesai": 515.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lama adv lama, telah berlalu, tua:",
+   "label": "adv",
+   "confidence": "low"
+  }
+ ]
+}

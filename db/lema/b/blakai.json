@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B98-0227",
+ "berkas": "b/blakai.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "blakai",
+ "headword_verified": "blakai",
+ "search_form": "blakai",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: blakai zz setengah kai, alat penakar isi — kai J1 PDF layout verification (layout_exact_or_normalized); source page 113.",
+ "jawi": "بلاکاي",
+ "halaman": {
+  "mulai": 113.0,
+  "selesai": 113.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "setengah kai, alat penakar isi — kai",
+   "confidence": "low"
+  }
+ ]
+}

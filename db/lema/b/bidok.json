@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B98-0125",
+ "berkas": "b/bidok.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bidok",
+ "headword_verified": "bidok",
+ "search_form": "bidok",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bidok n biduk, perahu bercadik dua: bintang -, gugusan bintang yg merupakan biduk J1 PDF layout verification (layout_exact_or_normalized); source page 105.",
+ "jawi": "بيدوک",
+ "halaman": {
+  "mulai": 105.0,
+  "selesai": 105.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "biduk, perahu bercadik dua",
+   "confidence": "low"
+  }
+ ]
+}

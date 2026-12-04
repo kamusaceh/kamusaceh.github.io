@@ -1,0 +1,45 @@
+{
+ "id": "J1-E-B-0012",
+ "berkas": "b/baci-1.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "1baci",
+ "headword_verified": "1baci",
+ "search_form": "baci",
+ "homonym_no": "1",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "The scan prints no explicit POS abbreviation after 1baci; no POS has been inferred. Arrow target galang is recorded separately. J1 PDF layout verification (manual_layout_review); source page 69.",
+ "jawi": "1باچي",
+ "halaman": {
+  "mulai": "69",
+  "selesai": "69"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kampak.",
+   "confidence": "high",
+   "contoh": [
+    {
+     "example_id": "J1-EX-B-0027",
+     "example_raw": "pu —",
+     "translation_raw": "mengampak dgn kampak",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    }
+   ]
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P069-004",
+   "target_text": "galang",
+   "relation": "see_also",
+   "resolution_status": "unresolved_target",
+   "notes": "Source arrow/list preserved from the visually checked scan; target has not yet been matched to a verified entry."
+  }
+ ]
+}

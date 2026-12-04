@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B130-0144",
+ "berkas": "c/campli-capli.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "campli, capli",
+ "headword_verified": "campli, capli",
+ "search_form": "campli capli",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: campli, capli zz lombok, cabai:\n    - awe, lombok rotan; - rayek,\n    lombok besar - gandeng, lombok\n   gading; - piet, lombok peluru;\n    - pwra, — buta, lombok lada;\n    - cz'zza, cabe rawit; - kleng(-thb)\n   lombok kering; - mew - , mempu-\n   nyai lombok; pew - , membubuhi\n   lombok J1 PDF layout verification (layout_exact_or_normalized); source page 139.",
+ "jawi": "چامڤلي, چاڤلي",
+ "halaman": {
+  "mulai": 139.0,
+  "selesai": 139.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "lombok, cabai",
+   "confidence": "low"
+  }
+ ]
+}

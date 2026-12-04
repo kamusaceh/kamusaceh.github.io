@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B174-0041",
+ "berkas": "k/kubah.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "kubah",
+ "headword_verified": "kubah",
+ "search_form": "kubah",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 481, baris 38; kutipan mentah: kubah n kubau, lengkung, kubah pu-        kubek. muda-muda ka tameu -. J1 PDF layout verification (layout_exact_or_normalized); source page 481.",
+ "jawi": "کوباه",
+ "halaman": {
+  "mulai": 481.0,
+  "selesai": 481.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kubah n kubau, lengkung, kubah pu-        kubek. muda-muda ka tameu -.",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

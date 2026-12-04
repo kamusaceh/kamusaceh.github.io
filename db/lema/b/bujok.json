@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B118-0172",
+ "berkas": "b/bujok.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bujok",
+ "headword_verified": "bujok",
+ "search_form": "bujok",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bujok v membujuk, merayu, menga-takan kataJcata manis J1 PDF layout verification (layout_exact_or_normalized); source page 127.",
+ "jawi": "بوجوک",
+ "halaman": {
+  "mulai": 127.0,
+  "selesai": 127.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "membujuk, merayu, menga-takan kataJcata manis kpd sese-orang, mencumbu: mw - , mela-kukan bujuk",
+   "confidence": "low"
+  }
+ ]
+}

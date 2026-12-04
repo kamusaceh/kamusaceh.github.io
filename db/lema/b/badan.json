@@ -1,0 +1,99 @@
+{
+ "id": "J1-E-B-0020",
+ "berkas": "b/badan.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "badan",
+ "headword_verified": "badan",
+ "search_form": "badan",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "PDF 70 kolom kiri. Entri berakhir pada rujukan angeeta, jasad, tubôh sebelum badawi; reupôk dipastikan dari crop scan. J1 PDF layout verification (layout_exact_or_normalized); source page 70.",
+ "jawi": "بادان",
+ "halaman": {
+  "mulai": "70",
+  "selesai": "70"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "badan, tubuh",
+   "confidence": "high",
+   "contoh": [
+    {
+     "example_id": "J1-EX-B-0044",
+     "example_raw": "— ureueng",
+     "translation_raw": "badan orang",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0045",
+     "example_raw": "— leumo",
+     "translation_raw": "badan sapi",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0046",
+     "example_raw": "aneuk —",
+     "translation_raw": "anak kandung",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0047",
+     "example_raw": "mu —",
+     "translation_raw": "berbadan, hamil",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0048",
+     "example_raw": "pu —",
+     "translation_raw": "membentuk badan",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0049",
+     "example_raw": "ho siuroe ho reupôk that jipu —",
+     "translation_raw": "dr sehari ke hari badannya bertambah nyata",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    }
+   ]
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P070-001",
+   "target_text": "angeeta",
+   "relation": "see_also",
+   "resolution_status": "unresolved_target",
+   "notes": "Source reference preserved from scan; target not yet matched to a verified entry."
+  },
+  {
+   "reference_id": "J1-REF-P070-002",
+   "target_text": "jasad",
+   "relation": "see_also",
+   "resolution_status": "unresolved_target",
+   "notes": "Source reference preserved from scan; target not yet matched to a verified entry."
+  },
+  {
+   "reference_id": "J1-REF-P070-003",
+   "target_text": "tubôh",
+   "relation": "see_also",
+   "resolution_status": "unresolved_target",
+   "notes": "Source reference preserved from scan; target not yet matched to a verified entry."
+  }
+ ]
+}

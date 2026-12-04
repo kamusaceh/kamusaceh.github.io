@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B201-0037",
+ "berkas": "r/riba-1.json",
+ "volume_id": "J2",
+ "section_id": "B201",
+ "headword_original": "riba",
+ "headword_verified": "riba",
+ "search_form": "riba",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 250, baris 18; unit 241-250; kutipan mentah: riba n riba, haribaan, pangkuan, me- Visual check PDF halaman 250: lema \"riba\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ريبا",
+ "halaman": {
+  "mulai": 250.0,
+  "selesai": 250.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "riba n riba, haribaan, pangkuan, me-",
+   "confidence": "low"
+  }
+ ]
+}

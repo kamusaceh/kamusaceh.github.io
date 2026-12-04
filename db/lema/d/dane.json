@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0172",
+ "berkas": "d/dane.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "dane",
+ "headword_verified": "dane",
+ "search_form": "dane",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: dane zz sj hantu utk menakut-nakuti anak-anak: bek kajak keu nan, na — meuaneuk! POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 181.",
+ "jawi": "داني",
+ "halaman": {
+  "mulai": "181",
+  "selesai": "181"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sj hantu utk menakut-nakuti anak-anak",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B189-0025",
+ "berkas": "p/patek.json",
+ "volume_id": "J2",
+ "section_id": "B189",
+ "headword_original": "paték",
+ "headword_verified": "paték",
+ "search_form": "paték",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 129, baris 25; unit 121-130; kutipan mentah: paték n batik, sesuatu yg terbuat Visual check PDF halaman 129: lema \"paték\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤاتيک",
+ "halaman": {
+  "mulai": 129.0,
+  "selesai": 129.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "paték n batik, sesuatu yg terbuat",
+   "confidence": "low"
+  }
+ ]
+}

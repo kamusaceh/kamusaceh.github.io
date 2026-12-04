@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B173-0021",
+ "berkas": "k/keulileng.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "keulileng",
+ "headword_verified": "keulileng",
+ "search_form": "keulileng",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 424, baris 6; kutipan mentah: keulileng n keliling, sekitar: meu—        alatannya belum siap dipasang;Zca J1 PDF layout verification (layout_exact_or_normalized); source page 424.",
+ "jawi": "کيوليليڠ",
+ "halaman": {
+  "mulai": 424.0,
+  "selesai": 424.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "keulileng n keliling, sekitar: meu—        alatannya belum siap dipasang;Zca",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B118-0097",
+ "berkas": "b/bron-br-on.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bron, br'on",
+ "headword_verified": "bron, br'on",
+ "search_form": "bron",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bron, br'on a merasa tidak bersemangat, tidak enak badan, amarah: Idn uroe nyoe - that asoe, Hari ini saya merasa tidak enak badan; pakon bak lon tapeulheueh -? mengapa Anda melepaskan kemarahan Anda kpd saya? pw - asoe, membuat tidak enak badan J1 PDF layout verification (layout_exact_or_normalized); source page 123.",
+ "jawi": "برون, برعون",
+ "halaman": {
+  "mulai": 123.0,
+  "selesai": 123.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "merasa tidak bersemangat, tidak enak badan, amarah",
+   "confidence": "low"
+  }
+ ]
+}

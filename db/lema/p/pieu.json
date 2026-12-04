@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B194-0029",
+ "berkas": "p/pieu.json",
+ "volume_id": "J2",
+ "section_id": "B194",
+ "headword_original": "pieu",
+ "headword_verified": "pieu",
+ "search_form": "pieu",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 176, baris 27; unit 171-180; kutipan mentah: pieu v menggosok, mencuci sam-           pliek > pi. Visual check PDF halaman 176: lema \"pieu\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤييو",
+ "halaman": {
+  "mulai": 176.0,
+  "selesai": 176.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pieu v menggosok, mencuci sam-           pliek > pi.",
+   "confidence": "low"
+  }
+ ]
+}

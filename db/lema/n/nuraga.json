@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B185-0038",
+ "berkas": "n/nuraga.json",
+ "volume_id": "J2",
+ "section_id": "B185",
+ "headword_original": "nuraga",
+ "headword_verified": "nuraga",
+ "search_form": "nuraga",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 88, baris 16; unit 81-90; kutipan mentah: nuraga n nekara, sj gendang besar Visual check PDF halaman 88: lema \"nuraga\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "نوراگا",
+ "halaman": {
+  "mulai": 88.0,
+  "selesai": 88.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "nuraga n nekara, sj gendang besar",
+   "confidence": "low"
+  }
+ ]
+}

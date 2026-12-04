@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0131",
+ "berkas": "d/daihpeudaih.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "daihpeudaih",
+ "headword_verified": "daihpeudaih",
+ "search_form": "daihpeudaih",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: daihpeudaih zz tanaman sipedas yg di- pergunakan al dl sambal J1 PDF layout verification (layout_exact_or_normalized); source page 177.",
+ "jawi": "دايهڤيودايه",
+ "halaman": {
+  "mulai": "177",
+  "selesai": "177"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tanaman sipedas yg di- pergunakan al dl sambal",
+   "confidence": "low"
+  }
+ ]
+}

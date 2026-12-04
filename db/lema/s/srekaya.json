@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B211-0011",
+ "berkas": "s/srekaya.json",
+ "volume_id": "J2",
+ "section_id": "B211",
+ "headword_original": "srèkaya",
+ "headword_verified": "srèkaya",
+ "search_form": "srèkaya",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 342, baris 33; unit 341-350; kutipan mentah: srèkaya, n sekaya, seekaya, sroe-            kan, membuang diri, melempar- Visual check PDF halaman 342: lema \"srèkaya\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سريکايا",
+ "halaman": {
+  "mulai": 342.0,
+  "selesai": 342.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "srèkaya, n sekaya, seekaya, sroe-            kan, membuang diri, melempar-",
+   "confidence": "low"
+  }
+ ]
+}

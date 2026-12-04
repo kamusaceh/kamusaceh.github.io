@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B98-0144",
+ "berkas": "b/bilad.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bilad",
+ "headword_verified": "bilad",
+ "search_form": "bilad",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bilad Ar zz kota, negeri —•beuludan POS artifact removed: original part_of_speech=Ar zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 106.",
+ "jawi": "بيلاد",
+ "halaman": {
+  "mulai": "106",
+  "selesai": "106"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "kota, negeri",
+   "confidence": "low"
+  }
+ ]
+}

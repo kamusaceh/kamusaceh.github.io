@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B98-0128",
+ "berkas": "b/bieng.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bieng",
+ "headword_verified": "bieng",
+ "search_form": "bieng",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bieng zz kepiting: - bangka, kepiting air tawar; - batee, kepiting batu J1 PDF layout verification (layout_exact_or_normalized); source page 105.",
+ "jawi": "بييڠ",
+ "halaman": {
+  "mulai": 105.0,
+  "selesai": 105.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "kepiting",
+   "confidence": "low"
+  }
+ ]
+}

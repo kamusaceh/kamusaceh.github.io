@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B172-0004",
+ "berkas": "j/jrambaih.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "jrambaih",
+ "headword_verified": "jrambaih",
+ "search_form": "jrambaih",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 372, baris 22; kutipan mentah: jrambaih zz sj geladak kecil di anta-    jreuen-*- jeueng,jr6n-jreun J1 PDF layout verification (layout_exact_or_normalized); source page 372.",
+ "jawi": "جرامبايه",
+ "halaman": {
+  "mulai": 372.0,
+  "selesai": 372.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "jrambaih zz sj geladak kecil di anta-    jreuen-*- jeueng,jr6n-jreun",
+   "confidence": "low"
+  }
+ ]
+}

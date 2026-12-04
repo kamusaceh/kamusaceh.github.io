@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B206-0002",
+ "berkas": "s/sangsoi.json",
+ "volume_id": "J2",
+ "section_id": "B206",
+ "headword_original": "sangsoi",
+ "headword_verified": "sangsoi",
+ "search_form": "sangsoi",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 291, baris 7; unit 291-300; kutipan mentah: sangsoi a, sangsui, kacau, kacau ba-    santap v santap, makan: Iheuehgeu- Visual check PDF halaman 291: lema \"sangsoi\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ساڠسوي",
+ "halaman": {
+  "mulai": 291.0,
+  "selesai": 291.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sangsoi a, sangsui, kacau, kacau ba-    santap v santap, makan: Iheuehgeu-",
+   "confidence": "low"
+  }
+ ]
+}

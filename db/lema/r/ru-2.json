@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B200-0012",
+ "berkas": "r/ru-2.json",
+ "volume_id": "J2",
+ "section_id": "B200",
+ "headword_original": "ru",
+ "headword_verified": "ru",
+ "search_form": "ru",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 234, baris 15; unit 231-240; kutipan mentah: ru, n jalan, jalan kecil, terusan,         —, — reuoh; peu—, melelehkan; Visual check PDF halaman 234: lema \"ru\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "رو",
+ "halaman": {
+  "mulai": 234.0,
+  "selesai": 234.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ru, n jalan, jalan kecil, terusan,         —, — reuoh; peu—, melelehkan;",
+   "confidence": "low"
+  }
+ ]
+}

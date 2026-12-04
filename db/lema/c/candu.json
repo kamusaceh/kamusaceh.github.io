@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B130-0154",
+ "berkas": "c/candu.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "candu",
+ "headword_verified": "candu",
+ "search_form": "candu",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: candu zz candu mentah yg belum\n   diolah: p'ieb -, mengisap can-\n   du; ek - , sisa-sisa candu yg ma-\n   sih tertinggal dl pipa; meu -, \n   bercandu, mengisap candu; si\n   meu - , pecandu -*• madat, api-\n   un J1 PDF layout verification (layout_exact_or_normalized); source page 139.",
+ "jawi": "چاندو",
+ "halaman": {
+  "mulai": 139.0,
+  "selesai": 139.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "candu mentah yg belum diolah",
+   "confidence": "low"
+  }
+ ]
+}

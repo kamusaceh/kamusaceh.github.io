@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B205-0050",
+ "berkas": "s/samsi.json",
+ "volume_id": "J2",
+ "section_id": "B205",
+ "headword_original": "samsi",
+ "headword_verified": "samsi",
+ "search_form": "samsi",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 287, baris 33; unit 281-290; kutipan mentah: 1 samsi n bulèe, tatoe tansi sj sabut         meminta dng mendesak-desak Visual check PDF halaman 287: lema \"samsi\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سامسي",
+ "halaman": {
+  "mulai": 287.0,
+  "selesai": 287.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "1 samsi n bulèe, tatoe tansi sj sabut         meminta dng mendesak-desak",
+   "confidence": "low"
+  }
+ ]
+}

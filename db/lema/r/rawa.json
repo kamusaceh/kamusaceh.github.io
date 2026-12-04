@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B199-0030",
+ "berkas": "r/rawa.json",
+ "volume_id": "J2",
+ "section_id": "B199",
+ "headword_original": "rawa",
+ "headword_verified": "rawa",
+ "search_form": "rawa",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 229, baris 32; unit 221-230; kutipan mentah: rawa n rawa, sj balam liar               rawe (dl hik spy bersajak kadang- Visual check PDF halaman 229: lema \"rawa\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "راوا",
+ "halaman": {
+  "mulai": 229.0,
+  "selesai": 229.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "rawa n rawa, sj balam liar               rawe (dl hik spy bersajak kadang-",
+   "confidence": "low"
+  }
+ ]
+}

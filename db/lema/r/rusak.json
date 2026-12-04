@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B204-0009",
+ "berkas": "r/rusak.json",
+ "volume_id": "J2",
+ "section_id": "B204",
+ "headword_original": "rusak",
+ "headword_verified": "rusak",
+ "search_form": "rusak",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 273, baris 25; unit 271-280; kutipan mentah: rusak a rusak, luka, kacau, gagal:          daun; - jithok ate, rusuk menu- Visual check PDF halaman 273: lema \"rusak\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "روساک",
+ "halaman": {
+  "mulai": 273.0,
+  "selesai": 273.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "rusak a rusak, luka, kacau, gagal:          daun; - jithok ate, rusuk menu-",
+   "confidence": "low"
+  }
+ ]
+}

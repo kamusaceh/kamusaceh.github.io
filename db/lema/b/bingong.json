@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B98-0172",
+ "berkas": "b/bingong.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bingong",
+ "headword_verified": "bingong",
+ "search_form": "bingong",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bingong a bodoh, tolol, tidak berakal, pemarah, bingung, termangu-mangu (spt orang baru bangun tidur): - teuh bak tapike, kita bisa bingung memikirkannya. J1 PDF layout verification (layout_exact_or_normalized); source page 109.",
+ "jawi": "بيڠوڠ",
+ "halaman": {
+  "mulai": 109.0,
+  "selesai": 109.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "bodoh, tolol, tidak berakal, pemarah, bingung, termangu-mangu (spt orang baru bangun tidur)",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "id": "J1-E-A-0407",
+ "berkas": "a/aye-2.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "aye",
+ "headword_verified": "aye",
+ "search_form": "aye",
+ "homonym_no": "2",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 66.",
+ "jawi": "ايي",
+ "halaman": {
+  "mulai": "66",
+  "selesai": "66"
+ },
+ "makna": [
+  {
+   "definition_raw": "on tali -, nama sj daun —• tali",
+   "confidence": "medium"
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P066-005",
+   "target_text": "tali",
+   "relation": "see_also",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 66; target belum dicocokkan."
+  }
+ ]
+}

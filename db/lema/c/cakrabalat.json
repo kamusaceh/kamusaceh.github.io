@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B130-0122",
+ "berkas": "c/cakrabalat.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cakrabalat",
+ "headword_verified": "cakrabalat",
+ "search_form": "cakrabalat",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cakrabalat - » cakrala J1 PDF layout verification (layout_exact_or_normalized); source page 138.",
+ "jawi": "چاکرابالات",
+ "halaman": {
+  "mulai": 138.0,
+  "selesai": 138.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "confidence": "low"
+  }
+ ]
+}

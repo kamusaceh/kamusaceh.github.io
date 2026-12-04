@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B98-0064",
+ "berkas": "m/mw.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "mw",
+ "headword_verified": "mw",
+ "search_form": "mw",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: mw—, memiliki atau mengamalkan ilmu sihir; pw-, menyihirkan —• meungab J1 PDF layout verification (layout_exact_or_normalized); source page 101.",
+ "jawi": "مو",
+ "halaman": {
+  "mulai": 101.0,
+  "selesai": 101.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "memiliki atau mengamalkan ilmu sihir",
+   "confidence": "low"
+  }
+ ]
+}

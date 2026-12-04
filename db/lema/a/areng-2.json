@@ -1,0 +1,36 @@
+{
+ "id": "J1-E-A-0333",
+ "berkas": "a/areng-2.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "areng",
+ "headword_verified": "areng",
+ "search_form": "areng",
+ "homonym_no": "2",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 58.",
+ "jawi": "اريڠ",
+ "halaman": {
+  "mulai": "58",
+  "selesai": "58"
+ },
+ "makna": [
+  {
+   "definition_raw": "bagian atas yg terlebar pd mata keris; tuah kreh nibak areng, tuah reuncong nibak duroe, keris yg bertuah tampak pd areng, rencong yg bertuah terlihat pd durinya",
+   "confidence": "high",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0130",
+     "example_raw": "tuah kreh nibak areng, tuah reuncong nibak duroe",
+     "translation_raw": "keris yg bertuah tampak pd areng, rencong yg bertuah terlihat pd durinya",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    }
+   ]
+  }
+ ]
+}

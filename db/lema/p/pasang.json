@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B189-0015",
+ "berkas": "p/pasang.json",
+ "volume_id": "J2",
+ "section_id": "B189",
+ "headword_original": "pasang",
+ "headword_verified": "pasang",
+ "search_form": "pasang",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 125, baris 31; unit 121-130; kutipan mentah: pasang v menaiki, menunggang, me-           shg pasih; Bd pasihat Visual check PDF halaman 125: lema \"pasang\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤاساڠ",
+ "halaman": {
+  "mulai": 125.0,
+  "selesai": 125.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pasang v menaiki, menunggang, me-           shg pasih; Bd pasihat",
+   "confidence": "low"
+  }
+ ]
+}

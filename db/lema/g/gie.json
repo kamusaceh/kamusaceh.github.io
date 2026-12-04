@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B169-0178",
+ "berkas": "g/gie.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "gie",
+ "headword_verified": "gie",
+ "search_form": "gie",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 264, baris 20; kutipan mentah: gie a rapi, apik (berpakaian atau        gigi; kab -, menggigit gigi, (ki) J1 PDF layout verification (layout_exact_or_normalized); source page 264.",
+ "jawi": "گيي",
+ "halaman": {
+  "mulai": 264.0,
+  "selesai": 264.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "gie a rapi, apik (berpakaian atau        gigi; kab -, menggigit gigi, (ki)",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

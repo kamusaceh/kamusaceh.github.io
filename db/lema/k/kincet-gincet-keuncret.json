@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B173-0140",
+ "berkas": "k/kincet-gincet-keuncret.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "kincet, gincet, keuncret",
+ "headword_verified": "kincet, gincet, keuncret",
+ "search_form": "kincet, gincet, keuncret",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 455, baris 8; kutipan mentah: kincet, gincet, keuncret zz (men- J1 PDF layout verification (layout_exact_or_normalized); source page 455.",
+ "jawi": "کينچيت, گينچيت, کيونچريت",
+ "halaman": {
+  "mulai": 455.0,
+  "selesai": 455.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kincet, gincet, keuncret zz (men-",
+   "confidence": "low"
+  }
+ ]
+}

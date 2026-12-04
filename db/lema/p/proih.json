@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B195-0039",
+ "berkas": "p/proih.json",
+ "volume_id": "J2",
+ "section_id": "B195",
+ "headword_original": "prôih",
+ "headword_verified": "prôih",
+ "search_form": "prôih",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 188, baris 30; unit 181-190; kutipan mentah: prôih v meniup: - sumpit, meniup           buatan, menangas (ump tembakau Visual check PDF halaman 188: lema \"prôih\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤرويه",
+ "halaman": {
+  "mulai": 188.0,
+  "selesai": 188.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "prôih v meniup: - sumpit, meniup           buatan, menangas (ump tembakau",
+   "confidence": "low"
+  }
+ ]
+}

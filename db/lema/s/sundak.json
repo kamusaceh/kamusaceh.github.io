@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B212-0018",
+ "berkas": "s/sundak.json",
+ "volume_id": "J2",
+ "section_id": "B212",
+ "headword_original": "sundak",
+ "headword_verified": "sundak",
+ "search_form": "sundak",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 354, baris 2; unit 351-360; kutipan mentah: sundak n batang besi yg pipih ujung-       sundusén, n sôndôsén sundus, de- Visual check PDF halaman 354: lema \"sundak\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سونداک",
+ "halaman": {
+  "mulai": 354.0,
+  "selesai": 354.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sundak n batang besi yg pipih ujung-       sundusén, n sôndôsén sundus, de-",
+   "confidence": "low"
+  }
+ ]
+}

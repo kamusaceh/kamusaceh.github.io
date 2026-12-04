@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B226-0004",
+ "berkas": "u/upat.json",
+ "volume_id": "J2",
+ "section_id": "B226",
+ "headword_original": "upat",
+ "headword_verified": "upat",
+ "search_form": "upat",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 492, baris 26; unit 491-500; kutipan mentah: upat v mengupat atau menumpat, Visual check PDF halaman 492: lema \"upat\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "وڤات",
+ "halaman": {
+  "mulai": 492.0,
+  "selesai": 492.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "upat v mengupat atau menumpat,",
+   "confidence": "low"
+  }
+ ]
+}

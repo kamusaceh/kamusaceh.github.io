@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B204-0018",
+ "berkas": "s/saba.json",
+ "volume_id": "J2",
+ "section_id": "B204",
+ "headword_original": "saba",
+ "headword_verified": "saba",
+ "search_form": "saba",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 276, baris 7; unit 271-280; kutipan mentah: saba a sabar, tahan menderita: gob-          meu -, bersabda, berkata atau Visual check PDF halaman 276: lema \"saba\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سابا",
+ "halaman": {
+  "mulai": 276.0,
+  "selesai": 276.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "saba a sabar, tahan menderita: gob-          meu -, bersabda, berkata atau",
+   "confidence": "low"
+  }
+ ]
+}

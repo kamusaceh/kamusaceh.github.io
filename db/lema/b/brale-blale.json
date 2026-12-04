@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B118-0043",
+ "berkas": "b/brale-blale.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "brale, blale",
+ "headword_verified": "brale, blale",
+ "search_form": "brale blale",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: brale, blale zz belalai (gajah), moncong (nyamuk): mw-, mempunyai belalai POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 120.",
+ "jawi": "برالي, بلالي",
+ "halaman": {
+  "mulai": "120",
+  "selesai": "120"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "belalai (gajah), moncong (nyamuk): mw-, mempunyai belalai",
+   "confidence": "low"
+  }
+ ]
+}

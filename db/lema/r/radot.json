@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B197-0025",
+ "berkas": "r/radot.json",
+ "volume_id": "J2",
+ "section_id": "B197",
+ "headword_original": "radot",
+ "headword_verified": "radot",
+ "search_form": "radot",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 209, baris 14; unit 201-210; kutipan mentah: radot v menambal (tt kain yg sudah           jang, juga kasar utk melontarkan, Visual check PDF halaman 209: lema \"radot\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "رادوت",
+ "halaman": {
+  "mulai": 209.0,
+  "selesai": 209.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "radot v menambal (tt kain yg sudah           jang, juga kasar utk melontarkan,",
+   "confidence": "low"
+  }
+ ]
+}

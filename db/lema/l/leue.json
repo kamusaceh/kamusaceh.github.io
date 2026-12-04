@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B175-0061",
+ "berkas": "l/leue.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "leue",
+ "headword_verified": "leue",
+ "search_form": "leue",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 538, baris 30; kutipan mentah: leue zz tumpukan, jumlah yg banyak,              ka - , h'an jeuet task le, Buah J1 PDF layout verification (layout_exact_or_normalized); source page 538.",
+ "jawi": "ليوي",
+ "halaman": {
+  "mulai": 538.0,
+  "selesai": 538.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "leue zz tumpukan, jumlah yg banyak,              ka - , h'an jeuet task le, Buah",
+   "confidence": "low"
+  }
+ ]
+}

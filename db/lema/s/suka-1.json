@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B211-0056",
+ "berkas": "s/suka-1.json",
+ "volume_id": "J2",
+ "section_id": "B211",
+ "headword_original": "2Suka",
+ "headword_verified": "2Suka",
+ "search_form": "2suka",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 349, baris 37; unit 341-350; kutipan mentah: 2Suka a sukar, payah, susah: buet Visual check PDF halaman 349: lema \"2Suka\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "2سوکا",
+ "halaman": {
+  "mulai": 349.0,
+  "selesai": 349.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "2Suka a sukar, payah, susah: buet",
+   "confidence": "low"
+  }
+ ]
+}

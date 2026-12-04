@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B188-0022",
+ "berkas": "p/pangkat.json",
+ "volume_id": "J2",
+ "section_id": "B188",
+ "headword_original": "pangkat",
+ "headword_verified": "pangkat",
+ "search_form": "pangkat",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 116, baris 30; unit 111-120; kutipan mentah: pangkat n pangkat, tingkat, jaba-         Ie nek, Ketika saya masih kecil, Visual check PDF halaman 116: lema \"pangkat\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤاڠکات",
+ "halaman": {
+  "mulai": 116.0,
+  "selesai": 116.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pangkat n pangkat, tingkat, jaba-         Ie nek, Ketika saya masih kecil,",
+   "confidence": "low"
+  }
+ ]
+}

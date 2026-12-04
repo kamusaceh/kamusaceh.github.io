@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B205-0001",
+ "berkas": "s/saket.json",
+ "volume_id": "J2",
+ "section_id": "B205",
+ "headword_original": "sakét",
+ "headword_verified": "sakét",
+ "search_form": "sakét",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 281, baris 5; unit 281-290; kutipan mentah: sakét a sakit; penyakit, penderitaan, sakri —*f kri, sa Visual check PDF halaman 281: lema \"sakét\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ساکيت",
+ "halaman": {
+  "mulai": 281.0,
+  "selesai": 281.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sakét a sakit; penyakit, penderitaan, sakri —*f kri, sa",
+   "confidence": "low"
+  }
+ ]
+}

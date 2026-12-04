@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B208-0065",
+ "berkas": "s/seutanggi.json",
+ "volume_id": "J2",
+ "section_id": "B208",
+ "headword_original": "seutanggi",
+ "headword_verified": "seutanggi",
+ "search_form": "seutanggi",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 320, baris 6; unit 311-320; kutipan mentah: seutanggi -> keutanggi Visual check PDF halaman 320: lema \"seutanggi\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيوتاڠگي",
+ "halaman": {
+  "mulai": 320.0,
+  "selesai": 320.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "seutanggi -> keutanggi",
+   "confidence": "low"
+  }
+ ]
+}

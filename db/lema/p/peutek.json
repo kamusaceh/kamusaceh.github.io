@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B192-0048",
+ "berkas": "p/peutek.json",
+ "volume_id": "J2",
+ "section_id": "B192",
+ "headword_original": "peuték",
+ "headword_verified": "peuték",
+ "search_form": "peuték",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 158, baris 40; unit 151-160; kutipan mentah: peuték v melenting, memegas, mem-       hari), terbit: buleuen ka (ji) -, Visual check PDF halaman 158: lema \"peuték\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤيوتيک",
+ "halaman": {
+  "mulai": 158.0,
+  "selesai": 158.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "peuték v melenting, memegas, mem-       hari), terbit: buleuen ka (ji) -,",
+   "confidence": "low"
+  }
+ ]
+}

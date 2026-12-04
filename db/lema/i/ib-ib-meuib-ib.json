@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B171-0007",
+ "berkas": "i/ib-ib-meuib-ib.json",
+ "volume_id": "J1",
+ "section_id": "B171",
+ "headword_original": "ib-ib, meuib-ib",
+ "headword_verified": "ib-ib, meuib-ib",
+ "search_form": "ib-ib, meuib-ib",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 325, baris 11; kutipan mentah: ib-ib, meuib-ib v menangis dng suara                rat. - cicim jikeumeung po, J1 PDF layout verification (layout_exact_or_normalized); source page 325.",
+ "jawi": "يب-يب, ميويب-يب",
+ "halaman": {
+  "mulai": 325.0,
+  "selesai": 325.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ib-ib, meuib-ib v menangis dng suara                rat. - cicim jikeumeung po,",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

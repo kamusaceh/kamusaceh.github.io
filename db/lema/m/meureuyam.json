@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B181-0027",
+ "berkas": "m/meureuyam.json",
+ "volume_id": "J2",
+ "section_id": "B181",
+ "headword_original": "meureuyam",
+ "headword_verified": "meureuyam",
+ "search_form": "meureuyam",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 47, baris 27; unit 41-50; kutipan mentah: meureuyam n nama wanita, Mar-            kali mereka memainkan alat-alat Visual check PDF halaman 47: lema \"meureuyam\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ميوريويام",
+ "halaman": {
+  "mulai": 47.0,
+  "selesai": 47.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "meureuyam n nama wanita, Mar-            kali mereka memainkan alat-alat",
+   "confidence": "low"
+  }
+ ]
+}

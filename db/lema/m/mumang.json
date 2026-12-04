@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B183-0016",
+ "berkas": "m/mumang.json",
+ "volume_id": "J2",
+ "section_id": "B183",
+ "headword_original": "mumang",
+ "headword_verified": "mumang",
+ "search_form": "mumang",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 63, baris 32; unit 61-70; kutipan mentah: mumang a pening, pusing, (ki) ti- Visual check PDF halaman 63: lema \"mumang\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "موماڠ",
+ "halaman": {
+  "mulai": 63.0,
+  "selesai": 63.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "mumang a pening, pusing, (ki) ti-",
+   "confidence": "low"
+  }
+ ]
+}

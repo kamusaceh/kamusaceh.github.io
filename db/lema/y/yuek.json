@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B228-0026",
+ "berkas": "y/yuek.json",
+ "volume_id": "J2",
+ "section_id": "B228",
+ "headword_original": "yuek",
+ "headword_verified": "yuek",
+ "search_form": "yuek",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 519, baris 3; unit 511-520; kutipan mentah: yuek a menurun, berkurang, menyu-        Km, sejenis ukuran jarak yg di- Visual check PDF halaman 519: lema \"yuek\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "يويک",
+ "halaman": {
+  "mulai": 519.0,
+  "selesai": 519.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "yuek a menurun, berkurang, menyu-        Km, sejenis ukuran jarak yg di-",
+   "confidence": "low"
+  }
+ ]
+}

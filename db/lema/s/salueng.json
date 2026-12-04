@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B205-0027",
+ "berkas": "s/salueng.json",
+ "volume_id": "J2",
+ "section_id": "B205",
+ "headword_original": "salueng",
+ "headword_verified": "salueng",
+ "search_form": "salueng",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 284, baris 28; unit 281-290; kutipan mentah: salueng n sj suling bambu Visual check PDF halaman 284: lema \"salueng\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سالويڠ",
+ "halaman": {
+  "mulai": 284.0,
+  "selesai": 284.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "salueng n sj suling bambu",
+   "confidence": "low"
+  }
+ ]
+}

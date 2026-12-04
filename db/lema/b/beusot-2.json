@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B98-0068",
+ "berkas": "b/beusot-2.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "beusot",
+ "headword_verified": "beusot",
+ "search_form": "beusot",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: beusot a tembus, berlubang, bocor, seluruhnya, sedih: praho ka — J1 PDF layout verification (layout_exact_or_normalized); source page 101.",
+ "jawi": "بيوسوت",
+ "halaman": {
+  "mulai": 101.0,
+  "selesai": 101.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "tembus, berlubang, bocor, seluruhnya, sedih",
+   "confidence": "low"
+  }
+ ]
+}

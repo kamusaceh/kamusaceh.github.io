@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B197-0006",
+ "berkas": "p/purumeun.json",
+ "volume_id": "J2",
+ "section_id": "B197",
+ "headword_original": "purumeun",
+ "headword_verified": "purumeun",
+ "search_form": "purumeun",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 202, baris 10; unit 201-210; kutipan mentah: purumeun -> peurumeun. Visual check PDF halaman 202: lema \"purumeun\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤوروميون",
+ "halaman": {
+  "mulai": 202.0,
+  "selesai": 202.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "purumeun -> peurumeun.",
+   "confidence": "low"
+  }
+ ]
+}

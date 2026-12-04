@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B181-0003",
+ "berkas": "l/lasah.json",
+ "volume_id": "J2",
+ "section_id": "B181",
+ "headword_original": "lasah",
+ "headword_verified": "lasah",
+ "search_form": "lasah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 41, baris 20; unit 41-50; kutipan mentah: lasah n rumah ibadat kampung, di-     an,  keungu-unguan— mirah, ke- Visual check PDF halaman 41: lema \"lasah\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "لاساه",
+ "halaman": {
+  "mulai": 41.0,
+  "selesai": 41.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lasah n rumah ibadat kampung, di-     an,  keungu-unguan— mirah, ke-",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B202-0001",
+ "berkas": "r/r-ieb.json",
+ "volume_id": "J2",
+ "section_id": "B202",
+ "headword_original": "r'ieb",
+ "headword_verified": "r'ieb",
+ "search_form": "r'ieb",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 251, baris 6; unit 251-260; kutipan mentah: r'ieb —> sr'ieb Visual check PDF halaman 251: lema \"r'ieb\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "رعييب",
+ "halaman": {
+  "mulai": 251.0,
+  "selesai": 251.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "r'ieb —> sr'ieb",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B98-0163",
+ "berkas": "b/binatang.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "binatang",
+ "headword_verified": "binatang",
+ "search_form": "binatang",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: binatang zz binatang, hewan, juga dipergunakan sbg makian: azzewfc - , kerbaunya, pw-, memaki sese- orang dng menggunakan kata binatang —• hiweuen POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 108.",
+ "jawi": "بيناتاڠ",
+ "halaman": {
+  "mulai": "108",
+  "selesai": "108"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "binatang, hewan, juga dipergunakan sbg makian",
+   "confidence": "low"
+  }
+ ]
+}

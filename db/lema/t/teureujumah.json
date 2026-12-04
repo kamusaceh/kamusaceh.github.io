@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B218-0023",
+ "berkas": "t/teureujumah.json",
+ "volume_id": "J2",
+ "section_id": "B218",
+ "headword_original": "teureujumah",
+ "headword_verified": "teureujumah",
+ "search_form": "teureujumah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 418, baris 38; unit 411-420; kutipan mentah: teureujumah -> teureujeumah             teureulak -> teuratak Visual check PDF halaman 418: lema \"teureujumah\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تيوريوجوماه",
+ "halaman": {
+  "mulai": 418.0,
+  "selesai": 418.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "teureujumah -> teureujeumah             teureulak -> teuratak",
+   "confidence": "low"
+  }
+ ]
+}

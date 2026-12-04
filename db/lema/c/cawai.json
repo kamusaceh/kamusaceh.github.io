@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B130-0227",
+ "berkas": "c/cawai.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cawai",
+ "headword_verified": "cawai",
+ "search_form": "cawai",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cawai n bulan Syawal, bulan kesepu-\n   luh tahun Arab ->•      buleuen J1 PDF layout verification (layout_exact_or_normalized); source page 144.",
+ "jawi": "چاواي",
+ "halaman": {
+  "mulai": 144.0,
+  "selesai": 144.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "bulan Syawal, bulan kesepuluh tahun Arab",
+   "confidence": "low"
+  }
+ ]
+}

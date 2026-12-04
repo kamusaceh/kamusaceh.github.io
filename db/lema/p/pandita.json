@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B188-0014",
+ "berkas": "p/pandita.json",
+ "volume_id": "J2",
+ "section_id": "B188",
+ "headword_original": "pandita",
+ "headword_verified": "pandita",
+ "search_form": "pandita",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 114, baris 41; unit 111-120; kutipan mentah: pandita -> panita Visual check PDF halaman 114: lema \"pandita\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤانديتا",
+ "halaman": {
+  "mulai": 114.0,
+  "selesai": 114.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pandita -> panita",
+   "confidence": "low"
+  }
+ ]
+}

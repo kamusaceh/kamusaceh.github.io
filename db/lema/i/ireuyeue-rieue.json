@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B201-0030",
+ "berkas": "i/ireuyeue-rieue.json",
+ "volume_id": "J2",
+ "section_id": "B201",
+ "headword_original": "Ireuyeue, rieue",
+ "headword_verified": "Ireuyeue, rieue",
+ "search_form": "ireuyeue, rieue",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 248, baris 36; unit 241-250; kutipan mentah: Ireuyeue, rieue n real atau rial Spa-   rhab    —> srab Visual check PDF halaman 248: lema \"Ireuyeue, rieue\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "يريوييوي, رييوي",
+ "halaman": {
+  "mulai": 248.0,
+  "selesai": 248.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "Ireuyeue, rieue n real atau rial Spa-   rhab    —> srab",
+   "confidence": "low"
+  }
+ ]
+}

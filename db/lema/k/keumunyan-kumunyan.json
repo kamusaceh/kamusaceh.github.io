@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B173-0043",
+ "berkas": "k/keumunyan-kumunyan.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "keumunyan, kumunyan",
+ "headword_verified": "keumunyan, kumunyan",
+ "search_form": "keumunyan, kumunyan",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 429, baris 14; kutipan mentah: keumunyan, kumunyan zz kemenyan: keunai v kenal (dl hik; dl cak biasa di J1 PDF layout verification (layout_exact_or_normalized); source page 429.",
+ "jawi": "کيوموڽان, کوموڽان",
+ "halaman": {
+  "mulai": 429.0,
+  "selesai": 429.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "keumunyan, kumunyan zz kemenyan: keunai v kenal (dl hik; dl cak biasa di",
+   "confidence": "low"
+  }
+ ]
+}

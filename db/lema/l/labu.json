@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B174-0116",
+ "berkas": "l/labu.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "labu",
+ "headword_verified": "labu",
+ "search_form": "labu",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 504, baris 7; kutipan mentah: labu zz labu: boh —, buah labu; —        cepat   sekah mengena; bam saja ja- J1 PDF layout verification (layout_exact_or_normalized); source page 504.",
+ "jawi": "لابو",
+ "halaman": {
+  "mulai": 504.0,
+  "selesai": 504.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "labu zz labu: boh —, buah labu; —        cepat   sekah mengena; bam saja ja-",
+   "confidence": "low"
+  }
+ ]
+}

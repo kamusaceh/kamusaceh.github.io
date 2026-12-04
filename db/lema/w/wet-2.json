@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B228-0009",
+ "berkas": "w/wet-2.json",
+ "volume_id": "J2",
+ "section_id": "B228",
+ "headword_original": "wet",
+ "headword_verified": "wet",
+ "search_form": "wet",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 512, baris 31; unit 511-520; kutipan mentah: wet v membelokkan, melipat (ump        — — that jieh! Ia tidur gelisah Visual check PDF halaman 512: lema \"wet\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ويت",
+ "halaman": {
+  "mulai": 512.0,
+  "selesai": 512.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "wet v membelokkan, melipat (ump        — — that jieh! Ia tidur gelisah",
+   "confidence": "low"
+  }
+ ]
+}

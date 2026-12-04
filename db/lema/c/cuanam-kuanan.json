@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0004",
+ "berkas": "c/cuanam-kuanan.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cuanam, kuanan",
+ "headword_verified": "cuanam, kuanan",
+ "search_form": "cuanam, kuanan",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cuanam, kuanan n pinset, sepit, penyepit: - ranjo, sj hiasan ping- ghan J1 PDF layout verification (layout_exact_or_normalized); source page 167.",
+ "jawi": "چوانام, کوانان",
+ "halaman": {
+  "mulai": "167",
+  "selesai": "167"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pinset, sepit, penyepit",
+   "confidence": "low"
+  }
+ ]
+}

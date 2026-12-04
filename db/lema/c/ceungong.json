@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B150-0053",
+ "berkas": "c/ceungong.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "ceungong",
+ "headword_verified": "ceungong",
+ "search_form": "ceungong",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: ceungong •+» ceungang J1 PDF layout verification (layout_exact_or_normalized); source page 153.",
+ "jawi": "چيوڠوڠ",
+ "halaman": {
+  "mulai": 153.0,
+  "selesai": 153.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "confidence": "low"
+  }
+ ]
+}

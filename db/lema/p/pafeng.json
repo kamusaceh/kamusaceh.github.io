@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B189-0027",
+ "berkas": "p/pafeng.json",
+ "volume_id": "J2",
+ "section_id": "B189",
+ "headword_original": "paféng",
+ "headword_verified": "paféng",
+ "search_form": "paféng",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 129, baris 38; unit 121-130; kutipan mentah: paféng n pating, pasak kayu utk             diketahui orang, pu-, = pathieb, Visual check PDF halaman 129: lema \"paféng\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤافيڠ",
+ "halaman": {
+  "mulai": 129.0,
+  "selesai": 129.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "paféng n pating, pasak kayu utk             diketahui orang, pu-, = pathieb,",
+   "confidence": "low"
+  }
+ ]
+}

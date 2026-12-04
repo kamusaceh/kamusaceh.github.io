@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B210-0002",
+ "berkas": "s/singgah.json",
+ "volume_id": "J2",
+ "section_id": "B210",
+ "headword_original": "singgah",
+ "headword_verified": "singgah",
+ "search_form": "singgah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 331, baris 10; unit 331-340; kutipan mentah: singgah v menyinggahi, bertempat            Jawa. bek - that naritteu keu Visual check PDF halaman 331: lema \"singgah\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيڠگاه",
+ "halaman": {
+  "mulai": 331.0,
+  "selesai": 331.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "singgah v menyinggahi, bertempat            Jawa. bek - that naritteu keu",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B226-0016",
+ "berkas": "u/ureueh.json",
+ "volume_id": "J2",
+ "section_id": "B226",
+ "headword_original": "ureueh",
+ "headword_verified": "ureueh",
+ "search_form": "ureueh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 495, baris 38; unit 491-500; kutipan mentah: ureueh v mencabut, menarik, me- Visual check PDF halaman 495: lema \"ureueh\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "وريويه",
+ "halaman": {
+  "mulai": 495.0,
+  "selesai": 495.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ureueh v mencabut, menarik, me-",
+   "confidence": "low"
+  }
+ ]
+}

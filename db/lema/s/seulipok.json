@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B207-0055",
+ "berkas": "s/seulipok.json",
+ "volume_id": "J2",
+ "section_id": "B207",
+ "headword_original": "seulipôk",
+ "headword_verified": "seulipôk",
+ "search_form": "seulipôk",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 306, baris 33; unit 301-310; kutipan mentah: seulipôk, n seuleupok, teuleupôk, te-       seul umat n kulit ari-ari pada pusat Visual check PDF halaman 306: lema \"seulipôk\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيوليڤوک",
+ "halaman": {
+  "mulai": 306.0,
+  "selesai": 306.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "seulipôk, n seuleupok, teuleupôk, te-       seul umat n kulit ari-ari pada pusat",
+   "confidence": "low"
+  }
+ ]
+}

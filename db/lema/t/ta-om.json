@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B215-0021",
+ "berkas": "t/ta-om.json",
+ "volume_id": "J2",
+ "section_id": "B215",
+ "headword_original": "ta'om",
+ "headword_verified": "ta'om",
+ "search_form": "ta'om",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 386, baris 38; unit 381-390; kutipan mentah: ta'om -> da'om Visual check PDF halaman 386: lema \"ta'om\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تاعوم",
+ "halaman": {
+  "mulai": 386.0,
+  "selesai": 386.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ta'om -> da'om",
+   "confidence": "low"
+  }
+ ]
+}

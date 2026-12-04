@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B188-0035",
+ "berkas": "p/panteue.json",
+ "volume_id": "J2",
+ "section_id": "B188",
+ "headword_original": "panteue",
+ "headword_verified": "panteue",
+ "search_form": "panteue",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 120, baris 23; unit 111-120; kutipan mentah: panteue n para-para, rak kayu atau      telah terbang ke Biang Pangoe, Visual check PDF halaman 120: lema \"panteue\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤانتيوي",
+ "halaman": {
+  "mulai": 120.0,
+  "selesai": 120.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "panteue n para-para, rak kayu atau      telah terbang ke Biang Pangoe,",
+   "confidence": "low"
+  }
+ ]
+}

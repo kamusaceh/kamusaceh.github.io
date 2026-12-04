@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B169-0082",
+ "berkas": "g/gasai.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "gasai",
+ "headword_verified": "gasai",
+ "search_form": "gasai",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 242, baris 5; kutipan mentah: gasai v gemal, berkas kecil (tt padi J1 PDF layout verification (layout_exact_or_normalized); source page 242.",
+ "jawi": "گاساي",
+ "halaman": {
+  "mulai": 242.0,
+  "selesai": 242.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "gasai v gemal, berkas kecil (tt padi",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

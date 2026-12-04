@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B170-0057",
+ "berkas": "g/gumpai.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "gumpai",
+ "headword_verified": "gumpai",
+ "search_form": "gumpai",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 286, baris 34; kutipan mentah: gumpai n gumpal: darah si -, ->• da-         rung kapal -y kurong J1 PDF layout verification (layout_exact_or_normalized); source page 286.",
+ "jawi": "گومڤاي",
+ "halaman": {
+  "mulai": 286.0,
+  "selesai": 286.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "gumpai n gumpal: darah si -, ->• da-         rung kapal -y kurong",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

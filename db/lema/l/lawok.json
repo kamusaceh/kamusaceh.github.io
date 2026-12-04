@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B175-0040",
+ "berkas": "l/lawok.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "lawok",
+ "headword_verified": "lawok",
+ "search_form": "lawok",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 532, baris 36; kutipan mentah: lawok v mengaduk dng tangan, J1 PDF layout verification (layout_exact_or_normalized); source page 532.",
+ "jawi": "لاووک",
+ "halaman": {
+  "mulai": 532.0,
+  "selesai": 532.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lawok v mengaduk dng tangan,",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

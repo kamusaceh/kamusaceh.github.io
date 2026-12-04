@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B98-0200",
+ "berkas": "b/biriek.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "biriek",
+ "headword_verified": "biriek",
+ "search_form": "biriek",
+ "part_of_speech": "Ar n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: biriek Ar n kendi ah orang Arab -> balang, durak, turak J1 PDF layout verification (layout_exact_or_normalized); source page 111.",
+ "jawi": "بيرييک",
+ "halaman": {
+  "mulai": 111.0,
+  "selesai": 111.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "kendi ah orang Arab",
+   "confidence": "low"
+  }
+ ]
+}

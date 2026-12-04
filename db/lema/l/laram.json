@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B175-0026",
+ "berkas": "l/laram.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "laram",
+ "headword_verified": "laram",
+ "search_form": "laram",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 528, baris 37; kutipan mentah: laram zz (Bid) langgam, cara ber-         larangan -y larang J1 PDF layout verification (layout_exact_or_normalized); source page 528.",
+ "jawi": "لارام",
+ "halaman": {
+  "mulai": 528.0,
+  "selesai": 528.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "laram zz (Bid) langgam, cara ber-         larangan -y larang",
+   "confidence": "low"
+  }
+ ]
+}

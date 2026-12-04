@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B222-0023",
+ "berkas": "t/tumpang-tampeng.json",
+ "volume_id": "J2",
+ "section_id": "B222",
+ "headword_original": "tumpang-tampeng",
+ "headword_verified": "tumpang-tampeng",
+ "search_form": "tumpang-tampeng",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 458, baris 14; unit 451-460; kutipan mentah: tumpang-tampeng -> cumpang-cam-             tumpoe; tumpoe nab n penyam- Visual check PDF halaman 458: lema \"tumpang-tampeng\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تومڤاڠ-تامڤيڠ",
+ "halaman": {
+  "mulai": 458.0,
+  "selesai": 458.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tumpang-tampeng -> cumpang-cam-             tumpoe; tumpoe nab n penyam-",
+   "confidence": "low"
+  }
+ ]
+}

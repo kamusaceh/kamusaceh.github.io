@@ -1,0 +1,45 @@
+{
+ "id": "J1-E-B-0028",
+ "berkas": "b/badu.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "badu",
+ "headword_verified": "badu",
+ "search_form": "badu",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Contoh Arab dan rujukan beudawi dicatat terpisah. J1 PDF layout verification (layout_exact_or_normalized); source page 70.",
+ "jawi": "بادو",
+ "halaman": {
+  "mulai": "70",
+  "selesai": "70"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "orang Badui",
+   "confidence": "high",
+   "contoh": [
+    {
+     "example_id": "J1-EX-B-0055",
+     "example_raw": "— Arab",
+     "translation_raw": "orang Badui Arab",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    }
+   ]
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P070-008",
+   "target_text": "beudawi",
+   "relation": "see_also",
+   "resolution_status": "unresolved_target",
+   "notes": "Source reference preserved from scan; target not yet matched to a verified entry."
+  }
+ ]
+}

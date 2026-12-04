@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B150-0232",
+ "berkas": "c/cot.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cot",
+ "headword_verified": "cot",
+ "search_form": "cot",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cot, cet a lums, lurus tegak, verti- J1 PDF layout verification (layout_exact_or_normalized); source page 163.",
+ "jawi": "چوت",
+ "halaman": {
+  "mulai": 163.0,
+  "selesai": 163.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "lums, lurus tegak, vertikal, curam sekah; terletak tinggi, (tuk bulan), ketinggian (utk mata- hari), bukit",
+   "confidence": "low"
+  }
+ ]
+}

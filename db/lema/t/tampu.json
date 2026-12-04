@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B214-0023",
+ "berkas": "t/tampu.json",
+ "volume_id": "J2",
+ "section_id": "B214",
+ "headword_original": "tampu",
+ "headword_verified": "tampu",
+ "search_form": "tampu",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 378, baris 38; unit 371-380; kutipan mentah: tampu n sj pohon kayu besar, kulit-       sungai tempat membawa hewan Visual check PDF halaman 378: lema \"tampu\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تامڤو",
+ "halaman": {
+  "mulai": 378.0,
+  "selesai": 378.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tampu n sj pohon kayu besar, kulit-       sungai tempat membawa hewan",
+   "confidence": "low"
+  }
+ ]
+}

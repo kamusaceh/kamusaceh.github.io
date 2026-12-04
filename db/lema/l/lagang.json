@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B174-0123",
+ "berkas": "l/lagang.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "lagang",
+ "headword_verified": "lagang",
+ "search_form": "lagang",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 507, baris 20; kutipan mentah: lagang a payau: ie -, air yg rasanya           dapat mengusahakannya! paZcz7 J1 PDF layout verification (layout_exact_or_normalized); source page 507.",
+ "jawi": "لاگاڠ",
+ "halaman": {
+  "mulai": 507.0,
+  "selesai": 507.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lagang a payau: ie -, air yg rasanya           dapat mengusahakannya! paZcz7",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

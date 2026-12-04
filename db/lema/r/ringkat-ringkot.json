@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B202-0031",
+ "berkas": "r/ringkat-ringkot.json",
+ "volume_id": "J2",
+ "section_id": "B202",
+ "headword_original": "ringkat, ringkÔt",
+ "headword_verified": "ringkat, ringkÔt",
+ "search_form": "ringkat, ringkôt",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 256, baris 28; unit 251-260; kutipan mentah: ringkat, ringkÔt v berjalan agak pin- Visual check PDF halaman 256: lema \"ringkat, ringkÔt\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ريڠکات, ريڠکوت",
+ "halaman": {
+  "mulai": 256.0,
+  "selesai": 256.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ringkat, ringkÔt v berjalan agak pin-",
+   "confidence": "low"
+  }
+ ]
+}

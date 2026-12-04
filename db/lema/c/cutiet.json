@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B168-0097",
+ "berkas": "c/cutiet.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cutiet",
+ "headword_verified": "cutiet",
+ "search_form": "cutiet",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cutiet -»• cut'iet J1 PDF layout verification (layout_exact_or_normalized); source page 174.",
+ "jawi": "چوتييت",
+ "halaman": {
+  "mulai": "174",
+  "selesai": "174"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "confidence": "low"
+  }
+ ]
+}

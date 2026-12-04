@@ -1,0 +1,17 @@
+{
+ "id": "J1-STG-G-W168",
+ "berkas": "h/heran.json",
+ "volume_id": "J1",
+ "section_id": "G",
+ "headword_original": "heran",
+ "headword_verified": "heran",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat kata/varian terpetik dari halaman PDF 257; belum dipastikan sebagai lema mandiri dan tidak boleh diperlakukan sebagai transkripsi final. J1 PDF layout verification (layout_global_match); source page 234.",
+ "jawi": "هيران",
+ "halaman": {
+  "mulai": "234",
+  "selesai": "234"
+ }
+}

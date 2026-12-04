@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B174-0136",
+ "berkas": "l/laklem.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "laklem",
+ "headword_verified": "laklem",
+ "search_form": "laklem",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 511, baris 27; kutipan mentah: laklem a lalim, tidak adh, bengis:      kalah wanita   yang bersuami. Cela- J1 PDF layout verification (layout_exact_or_normalized); source page 511.",
+ "jawi": "لاکليم",
+ "halaman": {
+  "mulai": 511.0,
+  "selesai": 511.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "laklem a lalim, tidak adh, bengis:      kalah wanita   yang bersuami. Cela-",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

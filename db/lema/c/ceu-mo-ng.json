@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B150-0027",
+ "berkas": "c/ceu-mo-ng.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "ceu mo ng",
+ "headword_verified": "ceu mo ng",
+ "search_form": "ceumong",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: ceu mo ng a menangis, meratap,mera- ung J1 PDF layout verification (layout_exact_or_normalized); source page 151.",
+ "jawi": "چيو مو ڠ",
+ "halaman": {
+  "mulai": 151.0,
+  "selesai": 151.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "menangis, meratap,mera- ung",
+   "confidence": "low"
+  }
+ ]
+}

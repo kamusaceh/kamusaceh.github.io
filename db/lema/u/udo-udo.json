@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B224-0015",
+ "berkas": "u/udo-udo.json",
+ "volume_id": "J2",
+ "section_id": "B224",
+ "headword_original": "udo, 'udo",
+ "headword_verified": "udo, 'udo",
+ "search_form": "udo, 'udo",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 474, baris 29; unit 471-480; kutipan mentah: udo, 'udo a uzur, halangan yg bera-        yg masih muda. ^ 'ek, pe. w'ek. Visual check PDF halaman 474: lema \"udo, 'udo\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ودو, عودو",
+ "halaman": {
+  "mulai": 474.0,
+  "selesai": 474.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "udo, 'udo a uzur, halangan yg bera-        yg masih muda. ^ 'ek, pe. w'ek.",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B180-0008",
+ "berkas": "r/rat-meuseewarat.json",
+ "volume_id": "J2",
+ "section_id": "B180",
+ "headword_original": "rat, meuseewarat",
+ "headword_verified": "rat, meuseewarat",
+ "search_form": "rat, meuseewarat",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 34, baris 8; unit 31-40; kutipan mentah: rat, meuseewarat n musyawarat,         wa di sesuatu perkara: soe nyang Visual check PDF halaman 34: lema \"rat, meuseewarat\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "رات, ميوسييوارات",
+ "halaman": {
+  "mulai": 34.0,
+  "selesai": 34.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "rat, meuseewarat n musyawarat,         wa di sesuatu perkara: soe nyang",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B213-0027",
+ "berkas": "t/taklem-t-aklem.json",
+ "volume_id": "J2",
+ "section_id": "B213",
+ "headword_original": "taklem, t'aklem",
+ "headword_verified": "taklem, t'aklem",
+ "search_form": "taklem, t'aklem",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 368, baris 7; unit 361-370; kutipan mentah: taklem, t'aklem n taklim, penghor-           takiknya, batang itu tidak dpt Visual check PDF halaman 368: lema \"taklem, t'aklem\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تاکليم, تعاکليم",
+ "halaman": {
+  "mulai": 368.0,
+  "selesai": 368.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "taklem, t'aklem n taklim, penghor-           takiknya, batang itu tidak dpt",
+   "confidence": "low"
+  }
+ ]
+}

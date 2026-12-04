@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0284",
+ "berkas": "d/deudam.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "deudam",
+ "headword_verified": "deudam",
+ "search_form": "deudam",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: deudam zz dendam (dl hik): rz'zzdw - , % POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 190.",
+ "jawi": "ديودام",
+ "halaman": {
+  "mulai": "190",
+  "selesai": "190"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "dendam (dl hik)",
+   "confidence": "low"
+  }
+ ]
+}

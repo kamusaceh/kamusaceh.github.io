@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B172-0053",
+ "berkas": "k/kacah.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "kacah",
+ "headword_verified": "kacah",
+ "search_form": "kacah",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 385, baris 15; kutipan mentah: kacah a dng khusyuk menyerahkan              pat segi; - parang, jenis liar, biji- J1 PDF layout verification (layout_exact_or_normalized); source page 385.",
+ "jawi": "کاچاه",
+ "halaman": {
+  "mulai": 385.0,
+  "selesai": 385.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kacah a dng khusyuk menyerahkan              pat segi; - parang, jenis liar, biji-",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

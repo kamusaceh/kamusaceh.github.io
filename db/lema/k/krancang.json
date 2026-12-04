@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B174-0011",
+ "berkas": "k/krancang.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "krancang",
+ "headword_verified": "krancang",
+ "search_form": "krancang",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 473, baris 21; kutipan mentah: krancang zz keranjang yg berbentuk           menyakiti hati orang (dng perka- J1 PDF layout verification (layout_exact_or_normalized); source page 473.",
+ "jawi": "کرانچاڠ",
+ "halaman": {
+  "mulai": 473.0,
+  "selesai": 473.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "krancang zz keranjang yg berbentuk           menyakiti hati orang (dng perka-",
+   "confidence": "low"
+  }
+ ]
+}

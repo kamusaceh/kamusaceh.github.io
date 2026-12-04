@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B202-0003",
+ "berkas": "r/rieue.json",
+ "volume_id": "J2",
+ "section_id": "B202",
+ "headword_original": "rieue",
+ "headword_verified": "rieue",
+ "search_form": "rieue",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 251, baris 24; unit 251-260; kutipan mentah: rieue —> reuyeue Visual check PDF halaman 251: lema \"rieue\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "رييوي",
+ "halaman": {
+  "mulai": 251.0,
+  "selesai": 251.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "rieue —> reuyeue",
+   "confidence": "low"
+  }
+ ]
+}

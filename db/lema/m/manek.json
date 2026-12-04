@@ -1,0 +1,27 @@
+{
+ "id": "J2-E-B178-0061",
+ "berkas": "m/manek.json",
+ "volume_id": "J2",
+ "section_id": "B178",
+ "headword_original": "manek",
+ "headword_verified": "manek",
+ "search_form": "manek",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 19, baris 12; batch evaluasi 10 halaman; kutipan mentah: manek n manik-manik: - keutumba,             atau 'kabar itu sangat menye- Visual check PDF halaman 19: lema \"manek\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "مانيک",
+ "halaman": {
+  "mulai": 19.0,
+  "selesai": 19.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "manek n manik-manik: - keutumba,             atau 'kabar itu sangat menye-",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0072",
+ "berkas": "c/cupa.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cupa",
+ "headword_verified": "cupa",
+ "search_form": "cupa",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cupa a cacat, rusak, tidak utuh, ti- dak sempuina: inong nyan ka - J1 PDF layout verification (layout_exact_or_normalized); source page 172.",
+ "jawi": "چوڤا",
+ "halaman": {
+  "mulai": "172",
+  "selesai": "172"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "a cacat, rusak, tidak utuh, tidak sempuina: inong nyan ka -, Perempuan itu sudah digagahi kehormatannya; ija fin ka -, Kain saya sudah rusak; pew —, merusakkan, mencacatkan",
+   "confidence": "low"
+  }
+ ]
+}

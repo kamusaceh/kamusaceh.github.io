@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B173-0079",
+ "berkas": "k/keutab-geutab-1.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "'keutab, geutab",
+ "headword_verified": "'keutab, geutab",
+ "search_form": "'keutab, geutab",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 439, baris 52; kutipan mentah: 'keutab, geutab n sj gelang tangan, J1 PDF layout verification (layout_exact_or_normalized); source page 439.",
+ "jawi": "عکيوتاب, گيوتاب",
+ "halaman": {
+  "mulai": 439.0,
+  "selesai": 439.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "'keutab, geutab n sj gelang tangan,",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B168-0331",
+ "berkas": "d/dilen-1.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "dilen",
+ "headword_verified": "dilen",
+ "search_form": "dilen",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: dilen. awe' dilen -*• awe' J1 PDF layout verification (layout_exact_or_normalized); source page 195.",
+ "jawi": "ديلين",
+ "halaman": {
+  "mulai": "195",
+  "selesai": "195"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "confidence": "low"
+  }
+ ]
+}

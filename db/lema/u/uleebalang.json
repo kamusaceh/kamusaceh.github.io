@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B225-0001",
+ "berkas": "u/uleebalang.json",
+ "volume_id": "J2",
+ "section_id": "B225",
+ "headword_original": "uleebalang",
+ "headword_verified": "uleebalang",
+ "search_form": "uleebalang",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 481, baris 33; unit 481-490; kutipan mentah: uleebalang n hulubalang, kepala ten-          beunteueng, hidup di pagar-pagar, Visual check PDF halaman 481: lema \"uleebalang\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ولييبالاڠ",
+ "halaman": {
+  "mulai": 481.0,
+  "selesai": 481.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "uleebalang n hulubalang, kepala ten-          beunteueng, hidup di pagar-pagar,",
+   "confidence": "low"
+  }
+ ]
+}

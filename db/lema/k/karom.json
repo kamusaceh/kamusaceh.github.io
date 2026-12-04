@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B172-0126",
+ "berkas": "k/karom.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "karom",
+ "headword_verified": "karom",
+ "search_form": "karom",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 404, baris 33; kutipan mentah: karom v mengeram:~zrzazzoZc zz.yazz J1 PDF layout verification (layout_exact_or_normalized); source page 404.",
+ "jawi": "کاروم",
+ "halaman": {
+  "mulai": 404.0,
+  "selesai": 404.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "karom v mengeram:~zrzazzoZc zz.yazz",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

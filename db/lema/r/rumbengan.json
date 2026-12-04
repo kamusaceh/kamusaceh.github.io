@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B203-0025",
+ "berkas": "r/rumbengan.json",
+ "volume_id": "J2",
+ "section_id": "B203",
+ "headword_original": "rumbengan",
+ "headword_verified": "rumbengan",
+ "search_form": "rumbengan",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 268, baris 9; unit 261-270; kutipan mentah: rumbengan n rombongan, loak: Ion          (apui), setasiun, tempat pem- Visual check PDF halaman 268: lema \"rumbengan\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "رومبيڠان",
+ "halaman": {
+  "mulai": 268.0,
+  "selesai": 268.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "rumbengan n rombongan, loak: Ion          (apui), setasiun, tempat pem-",
+   "confidence": "low"
+  }
+ ]
+}

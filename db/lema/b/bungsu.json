@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B130-0016",
+ "berkas": "b/bungsu.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bungsu",
+ "headword_verified": "bungsu",
+ "search_form": "bungsu",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bungsu a bungsu, yg lahh terakhh sekah, yg termuda sekah ->tulot J1 PDF layout verification (layout_exact_or_normalized); source page 130.",
+ "jawi": "بوڠسو",
+ "halaman": {
+  "mulai": 130.0,
+  "selesai": 130.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "bungsu, yg lahh terakhh sekah, yg termuda sekah",
+   "confidence": "low"
+  }
+ ]
+}

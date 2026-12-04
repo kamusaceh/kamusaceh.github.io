@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B173-0165",
+ "berkas": "k/kleng.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "kleng",
+ "headword_verified": "kleng",
+ "search_form": "kleng",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 462, baris 14; kutipan mentah: kleng n daerah pantai Koromandel           Keling J1 PDF layout verification (layout_exact_or_normalized); source page 462.",
+ "jawi": "کليڠ",
+ "halaman": {
+  "mulai": 462.0,
+  "selesai": 462.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kleng n daerah pantai Koromandel           Keling",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

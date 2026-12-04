@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B209-0028",
+ "berkas": "s/s-ie.json",
+ "volume_id": "J2",
+ "section_id": "B209",
+ "headword_original": "2s'ie",
+ "headword_verified": "2s'ie",
+ "search_form": "2s'ie",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 324, baris 26; unit 321-330; kutipan mentah: 2s'ie a meus'ie-s'ie merangsang, (di            -»sagai Visual check PDF halaman 324: lema \"2s'ie\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "2سعيي",
+ "halaman": {
+  "mulai": 324.0,
+  "selesai": 324.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "2s'ie a meus'ie-s'ie merangsang, (di            -»sagai",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B150-0282",
+ "berkas": "c/cron.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cron",
+ "headword_verified": "cron",
+ "search_form": "cron",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cron n menghanyutkan, menghalau, mendorong, terus-menerus: plu-eng u rambat dum meu        , mereka berduyun-duyun berlari ke lorong mmah; mew - zcew deh, meu - keu noe, leungo bumoe mise geumpa, terdorong ke sana dan kemari sehingga bergegar bumi gempa; pew - , menyumh menghanyutkan; Bd ron J1 PDF layout verification (layout_exact_or_normalized); source page 166.",
+ "jawi": "چرون",
+ "halaman": {
+  "mulai": 166.0,
+  "selesai": 166.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "menghanyutkan, menghalau, mendorong, terus-menerus: plu-eng u rambat dum meu        , mereka berduyun-duyun berlari ke lorong mmah; mew - zcew deh, meu - keu noe, leungo bumoe mise geumpa, terdorong ke sana dan kemari sehingga bergegar bumi gempa; pew - , menyumh menghanyutkan; Bd ron",
+   "confidence": "low"
+  }
+ ]
+}

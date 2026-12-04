@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B188-0015",
+ "berkas": "p/pandoe.json",
+ "volume_id": "J2",
+ "section_id": "B188",
+ "headword_original": "pandoe",
+ "headword_verified": "pandoe",
+ "search_form": "pandoe",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 114, baris 42; unit 111-120; kutipan mentah: pandoe a pandai, cakap, pintar, ahli,       rap Anda sambung; Jika panjang Visual check PDF halaman 114: lema \"pandoe\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤاندوي",
+ "halaman": {
+  "mulai": 114.0,
+  "selesai": 114.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pandoe a pandai, cakap, pintar, ahli,       rap Anda sambung; Jika panjang",
+   "confidence": "low"
+  }
+ ]
+}

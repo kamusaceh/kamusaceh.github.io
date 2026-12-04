@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0453",
+ "berkas": "d/duya.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "duya",
+ "headword_verified": "duya",
+ "search_form": "duya",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: duya zz saudara atau kemenakan ayah at-u ibu utk orang kedua dan ketiga, orang tua -*• du, kuya,poya POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 210.",
+ "jawi": "دويا",
+ "halaman": {
+  "mulai": "210",
+  "selesai": "210"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "saudara atau kemenakan ayah at-u ibu utk orang kedua dan ketiga, orang tua -*• du, kuya,poya",
+   "confidence": "low"
+  }
+ ]
+}

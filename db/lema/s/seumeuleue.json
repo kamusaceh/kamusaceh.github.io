@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B207-0069",
+ "berkas": "s/seumeuleue.json",
+ "volume_id": "J2",
+ "section_id": "B207",
+ "headword_original": "seumeuleue",
+ "headword_verified": "seumeuleue",
+ "search_form": "seumeuleue",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 309, baris 6; unit 301-310; kutipan mentah: seumeuleue a tersebar atau bertebar-         tak dapat melihat matahari, me- Visual check PDF halaman 309: lema \"seumeuleue\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيوميوليوي",
+ "halaman": {
+  "mulai": 309.0,
+  "selesai": 309.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "seumeuleue a tersebar atau bertebar-         tak dapat melihat matahari, me-",
+   "confidence": "low"
+  }
+ ]
+}

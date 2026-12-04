@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B170-0137",
+ "berkas": "b/bi-hi-hih4iih-hihih.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "bi-hi, hih4iih, hihih",
+ "headword_verified": "bi-hi, hih4iih, hihih",
+ "search_form": "bi-hi, hih4iih, hihih",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 312, baris 35; kutipan mentah: bi-hi, hih4iih, hihih v meringik (tt ku-    — le Poteu keu gobnyan,       Lalu J1 PDF layout verification (layout_exact_or_normalized); source page 312.",
+ "jawi": "بي-هي, هيه4ييه, هيهيه",
+ "halaman": {
+  "mulai": 312.0,
+  "selesai": 312.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "bi-hi, hih4iih, hihih v meringik (tt ku-    — le Poteu keu gobnyan,       Lalu",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

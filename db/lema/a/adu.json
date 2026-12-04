@@ -1,0 +1,35 @@
+{
+ "id": "J1-E-A-0068",
+ "berkas": "a/adu.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "adu",
+ "headword_verified": "adu",
+ "search_form": "adu",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 31.",
+ "jawi": "ادو",
+ "halaman": {
+  "mulai": "31",
+  "selesai": "31"
+ },
+ "makna": [
+  {
+   "definition_raw": "adu, mengadu melagakan (utk hewan), mempertengkarkan: gobnyan ka geu - bak peutua, ia sudah diadukan kpd peutua. bek tapeu - bubiri nyan! janganlah Anda melagakan biri-biri itu!",
+   "confidence": "high",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0021",
+     "example_raw": "gobnyan ka geu - bak peutua",
+     "translation_raw": "ia sudah diadukan kpd peutua",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    }
+   ]
+  }
+ ]
+}

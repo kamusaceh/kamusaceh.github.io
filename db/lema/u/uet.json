@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B224-0019",
+ "berkas": "u/uet.json",
+ "volume_id": "J2",
+ "section_id": "B224",
+ "headword_original": "uet",
+ "headword_verified": "uet",
+ "search_form": "uet",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 475, baris 29; unit 471-480; kutipan mentah: uet v gosok (dng sesuatu utk menghi- ugah a takut, gentar (dl hik): ate Ion Visual check PDF halaman 475: lema \"uet\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ويت",
+ "halaman": {
+  "mulai": 475.0,
+  "selesai": 475.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "uet v gosok (dng sesuatu utk menghi- ugah a takut, gentar (dl hik): ate Ion",
+   "confidence": "low"
+  }
+ ]
+}

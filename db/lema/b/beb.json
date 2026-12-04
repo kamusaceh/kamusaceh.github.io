@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B-0158",
+ "berkas": "b/beb.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "beb",
+ "headword_verified": "beb",
+ "search_form": "beb",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Candidate otomatis dari raw OCR; belum dipisahkan sempurna dari kolom; perlu visual check; tidak final. J1 PDF layout verification (layout_exact_or_normalized); source page 91.",
+ "jawi": "بيب",
+ "halaman": {
+  "mulai": "91",
+  "selesai": "91"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "beb v mencibir, mencuat, menjulur-              - jijak keunce! Anda katakan",
+   "definition_verified": "beb v mencibir, mencuat, menjulur-              - jijak keunce! Anda katakan",
+   "confidence": "low"
+  }
+ ]
+}

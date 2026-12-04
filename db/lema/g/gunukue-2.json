@@ -1,0 +1,17 @@
+{
+ "id": "J1-STG-G-W067",
+ "berkas": "g/gunukue-2.json",
+ "volume_id": "J1",
+ "section_id": "G",
+ "headword_original": "gunukue",
+ "headword_verified": "gunukue",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat kata/varian terpetik dari halaman PDF 255; belum dipastikan sebagai lema mandiri dan tidak boleh diperlakukan sebagai transkripsi final. J1 PDF layout verification (layout_global_match); source page 232.",
+ "jawi": "گونوکوي",
+ "halaman": {
+  "mulai": "232",
+  "selesai": "232"
+ }
+}

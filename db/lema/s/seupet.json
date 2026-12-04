@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B208-0028",
+ "berkas": "s/seupet.json",
+ "volume_id": "J2",
+ "section_id": "B208",
+ "headword_original": "seupét",
+ "headword_verified": "seupét",
+ "search_form": "seupét",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 315, baris 12; unit 311-320; kutipan mentah: seupét v sepit, jepitan: - bieng, se-      sekali Visual check PDF halaman 315: lema \"seupét\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيوڤيت",
+ "halaman": {
+  "mulai": 315.0,
+  "selesai": 315.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "seupét v sepit, jepitan: - bieng, se-      sekali",
+   "confidence": "low"
+  }
+ ]
+}

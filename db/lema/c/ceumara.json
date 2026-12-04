@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B150-0020",
+ "berkas": "c/ceumara.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "ceumara",
+ "headword_verified": "ceumara",
+ "search_form": "ceumara",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: ceumara zz cemara, secekak rambut palsu untuk memperbesar sang- gul POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 151.",
+ "jawi": "چيومارا",
+ "halaman": {
+  "mulai": "151",
+  "selesai": "151"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "cemara, secekak rambut palsu untuk memperbesar sang- gul",
+   "confidence": "low"
+  }
+ ]
+}

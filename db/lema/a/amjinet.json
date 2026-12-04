@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-A-0234",
+ "berkas": "a/amjinet.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "amjinet",
+ "headword_verified": "amjinet",
+ "search_form": "amjinet",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Entry typography resembles 'amjinet' in scan. J1 PDF layout verification (layout_exact_or_normalized); source page 49.",
+ "jawi": "امجينيت",
+ "halaman": {
+  "mulai": "49",
+  "selesai": "49"
+ },
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P049-003",
+   "target_text": "anjine",
+   "relation": "redirect",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 49; target belum dicocokkan."
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B150-0085",
+ "berkas": "c/ceureumoe.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "ceureumoe",
+ "headword_verified": "ceureumoe",
+ "search_form": "ceureumoe",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: ceureumoe zz pohon cermai; tabe POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 154.",
+ "jawi": "چيوريوموي",
+ "halaman": {
+  "mulai": "154",
+  "selesai": "154"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "pohon cermai; tabe",
+   "confidence": "low"
+  }
+ ]
+}

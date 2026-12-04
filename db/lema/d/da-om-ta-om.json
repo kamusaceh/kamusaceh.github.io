@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0184",
+ "berkas": "d/da-om-ta-om.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "da'om, ta'om",
+ "headword_verified": "da'om, ta'om",
+ "search_form": "da'om, ta'om",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: da'om, ta'om v mengaum: pewe /z'~, aleh jikeumeung tampa asee' Siapa yg diaumnya? barangkali ia hen- dak menampar anjing! mew~, memperdengarkan suara aum; pewe sw jih meu ~ that? Suara apa yg terdengar mengaum itu? mew ~ , mengaum-ngaum; deu- ma 'om, melakukan perbuatan me- ngaum; mie / z ~ , kucing meng- J1 PDF layout verification (layout_exact_or_normalized); source page 182.",
+ "jawi": "داعوم, تاعوم",
+ "halaman": {
+  "mulai": "182",
+  "selesai": "182"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "mengaum",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B171-0073",
+ "berkas": "j/jakeuen.json",
+ "volume_id": "J1",
+ "section_id": "B171",
+ "headword_original": "jakeuen",
+ "headword_verified": "jakeuen",
+ "search_form": "jakeuen",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 345, baris 5; kutipan mentah: jakeuen v memamah biak, mengu- J1 PDF layout verification (layout_exact_or_normalized); source page 345.",
+ "jawi": "جاکيوين",
+ "halaman": {
+  "mulai": 345.0,
+  "selesai": 345.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "jakeuen v memamah biak, mengu-",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

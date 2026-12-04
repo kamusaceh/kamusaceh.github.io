@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B169-0198",
+ "berkas": "g/gleuen.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "gleuen",
+ "headword_verified": "gleuen",
+ "search_form": "gleuen",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 269, baris 36; kutipan mentah: gleuen a keadaan hampir lemas               bak geutiek fin. -! Janganlah J1 PDF layout verification (layout_exact_or_normalized); source page 269.",
+ "jawi": "گليوين",
+ "halaman": {
+  "mulai": 269.0,
+  "selesai": 269.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "gleuen a keadaan hampir lemas               bak geutiek fin. -! Janganlah",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

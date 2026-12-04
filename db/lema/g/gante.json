@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B169-0072",
+ "berkas": "g/gante.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "gante",
+ "headword_verified": "gante",
+ "search_form": "gante",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 239, baris 22; kutipan mentah: gante a termangu-mangu, bingung,              —, Ringgit saya yg telah hilang su- J1 PDF layout verification (layout_exact_or_normalized); source page 239.",
+ "jawi": "گانتي",
+ "halaman": {
+  "mulai": 239.0,
+  "selesai": 239.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "gante a termangu-mangu, bingung,              —, Ringgit saya yg telah hilang su-",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

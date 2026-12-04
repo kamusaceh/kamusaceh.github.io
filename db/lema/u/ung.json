@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B225-0019",
+ "berkas": "u/ung.json",
+ "volume_id": "J2",
+ "section_id": "B225",
+ "headword_original": "ung",
+ "headword_verified": "ung",
+ "search_form": "ung",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 488, baris 11; unit 481-490; kutipan mentah: ung v membumbun, menimbun,              ke mari supaya longgar, menguit, Visual check PDF halaman 488: lema \"ung\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "وڠ",
+ "halaman": {
+  "mulai": 488.0,
+  "selesai": 488.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ung v membumbun, menimbun,              ke mari supaya longgar, menguit,",
+   "confidence": "low"
+  }
+ ]
+}

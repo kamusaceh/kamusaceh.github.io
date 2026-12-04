@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0420",
+ "berkas": "d/dudom.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "dudom",
+ "headword_verified": "dudom",
+ "search_form": "dudom",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: dudom, meu — v bermalam lama- lama pd suatu tempat: ek kajak meu - sabe bak rumoh gob, ha- na kamalee, engkau suka sekah bermalam lama-lama di rumah orang; tak malukah engkau? pew —, menyumh bermalam lama-lama -> dom J1 PDF layout verification (layout_exact_or_normalized); source page 205.",
+ "jawi": "دودوم",
+ "halaman": {
+  "mulai": "205",
+  "selesai": "205"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "bermalam lama-lama pd suatu tempat",
+   "confidence": "low"
+  }
+ ]
+}

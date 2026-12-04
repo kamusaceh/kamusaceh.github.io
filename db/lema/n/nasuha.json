@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B184-0030",
+ "berkas": "n/nasuha.json",
+ "volume_id": "J2",
+ "section_id": "B184",
+ "headword_original": "nasuha",
+ "headword_verified": "nasuha",
+ "search_form": "nasuha",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 76, baris 8; unit 71-80; kutipan mentah: nasuha a sungguh-sungguh, dng segala    ndie, eundie, undie, nie n sj takaran Visual check PDF halaman 76: lema \"nasuha\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ناسوها",
+ "halaman": {
+  "mulai": 76.0,
+  "selesai": 76.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "nasuha a sungguh-sungguh, dng segala    ndie, eundie, undie, nie n sj takaran",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B171-0038",
+ "berkas": "i/ingkhoe.json",
+ "volume_id": "J1",
+ "section_id": "B171",
+ "headword_original": "ingkhoe",
+ "headword_verified": "ingkhoe",
+ "search_form": "ingkhoe",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 336, baris 3; kutipan mentah: ingkhoe -> eungkhoe J1 PDF layout verification (layout_exact_or_normalized); source page 336.",
+ "jawi": "يڠخوي",
+ "halaman": {
+  "mulai": 336.0,
+  "selesai": 336.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ingkhoe -> eungkhoe",
+   "confidence": "low"
+  }
+ ]
+}

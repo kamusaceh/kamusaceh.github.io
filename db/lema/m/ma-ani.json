@@ -1,0 +1,27 @@
+{
+ "id": "J2-E-B177-0002",
+ "berkas": "m/ma-ani.json",
+ "volume_id": "J2",
+ "section_id": "B177",
+ "headword_original": "ma'ani",
+ "headword_verified": "ma'ani",
+ "search_form": "ma'ani",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat hasil evaluasi OCR dua kolom halaman 9, baris 23; kutipan mentah: buhkan menjadi - wang, ayah dan ma'ani n makna, arti: sipheuet -, ke- Visual check halaman PDF 9: lema ma'ani dan kelas kata n terbaca jelas pada kolom kanan; tidak ada koreksi ejaan.",
+ "jawi": "ماعاني",
+ "halaman": {
+  "mulai": "9",
+  "selesai": "9"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "buhkan menjadi - wang, ayah dan ma'ani n makna, arti: sipheuet -, ke-",
+   "label": "n",
+   "confidence": "medium"
+  }
+ ]
+}

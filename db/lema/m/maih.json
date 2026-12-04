@@ -1,0 +1,27 @@
+{
+ "id": "J2-E-B178-0009",
+ "berkas": "m/maih.json",
+ "volume_id": "J2",
+ "section_id": "B178",
+ "headword_original": "maih",
+ "headword_verified": "maih",
+ "search_form": "maih",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 11, baris 46; kutipan mentah: maih n sj mata uang emas Aceh yg bentuknya kecil, sumbangan. Visual check PDF halaman 11–12: lema maih dan kelas kata n terbaca jelas; definisi berlanjut dari bagian bawah halaman 11 ke bagian atas halaman 12, sehingga page_end diperbarui menjadi 12; batas entri terverifikasi sebelum ma'in.",
+ "jawi": "مايه",
+ "halaman": {
+  "mulai": 11.0,
+  "selesai": 12.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "maih   n sj mata uang emas Aceh",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

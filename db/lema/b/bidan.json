@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B98-0120",
+ "berkas": "b/bidan.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bidan",
+ "headword_verified": "bidan",
+ "search_form": "bidan",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Visual scan PDF105 200dpi; printed page 82; POS dikonfirmasi; operator Manus-lonaliakbar. J1 PDF layout verification (layout_exact_or_normalized); source page 105.",
+ "jawi": "بيدان",
+ "halaman": {
+  "mulai": "105",
+  "selesai": "105"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "bidan → ubat",
+   "definition_verified": "bidan → ubat",
+   "confidence": "high"
+  }
+ ]
+}

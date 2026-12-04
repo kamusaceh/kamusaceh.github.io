@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B218-0033",
+ "berkas": "t/teutaih-teutah.json",
+ "volume_id": "J2",
+ "section_id": "B218",
+ "headword_original": "teutaih, teutah",
+ "headword_verified": "teutaih, teutah",
+ "search_form": "teutaih, teutah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 420, baris 11; unit 411-420; kutipan mentah: teutaih, teutah v meretas, menetas,          semoga akan tetap adanya, jinoe Visual check PDF halaman 420: lema \"teutaih, teutah\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تيوتايه, تيوتاه",
+ "halaman": {
+  "mulai": 420.0,
+  "selesai": 420.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "teutaih, teutah v meretas, menetas,          semoga akan tetap adanya, jinoe",
+   "confidence": "low"
+  }
+ ]
+}

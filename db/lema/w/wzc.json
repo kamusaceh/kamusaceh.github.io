@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B175-0089",
+ "berkas": "w/wzc.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "wZc",
+ "headword_verified": "wZc",
+ "search_form": "wzc",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 544, baris 24; kutipan mentah: wZc Zz'azz jeuet - sagai, anak (nya        sayangnya; J1 PDF layout verification (layout_exact_or_normalized); source page 544.",
+ "jawi": "وزچ",
+ "halaman": {
+  "mulai": 544.0,
+  "selesai": 544.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "wZc Zz'azz jeuet - sagai, anak (nya        sayangnya;",
+   "confidence": "low"
+  }
+ ]
+}

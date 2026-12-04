@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-A-0140",
+ "berkas": "a/alak.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "alak",
+ "headword_verified": "alak",
+ "search_form": "alak",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 38.",
+ "jawi": "الاک",
+ "halaman": {
+  "mulai": "38",
+  "selesai": "38"
+ },
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P038-005",
+   "target_text": "halak",
+   "relation": "see",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 38; target belum dicocokkan."
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0397",
+ "berkas": "d/dring.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "dring",
+ "headword_verified": "dring",
+ "search_form": "dring",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: dring, drin v mendorong ke sam- ping dng bahu J1 PDF layout verification (layout_exact_or_normalized); source page 201.",
+ "jawi": "دريڠ",
+ "halaman": {
+  "mulai": "201",
+  "selesai": "201"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "mendorong ke samping dng bahu: bek ta - fin, Janganlah And- mendorong saya ke samping; mew - - , mendorong-dorong, mendesak-desak; jimeu - - ngon jimeusak-sak lam kawan rame, mereka mendorong-dorong dan mendesak-desak dl kemmunan orang banyak; pew-, menyumh dorong",
+   "confidence": "low"
+  }
+ ]
+}

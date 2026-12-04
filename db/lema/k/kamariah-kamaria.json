@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B172-0090",
+ "berkas": "k/kamariah-kamaria.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "kamariah, kamaria",
+ "headword_verified": "kamariah, kamaria",
+ "search_form": "kamariah, kamaria",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 393, baris 38; kutipan mentah: kamariah, kamaria zz pohon kapinis, kambeng zz kambing: biasanya diper- J1 PDF layout verification (layout_exact_or_normalized); source page 393.",
+ "jawi": "کامارياه, کاماريا",
+ "halaman": {
+  "mulai": 393.0,
+  "selesai": 393.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kamariah, kamaria zz pohon kapinis, kambeng zz kambing: biasanya diper-",
+   "confidence": "low"
+  }
+ ]
+}

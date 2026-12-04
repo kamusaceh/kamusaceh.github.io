@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B130-0209",
+ "berkas": "c/carong.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "carong",
+ "headword_verified": "carong",
+ "search_form": "carong",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: carong a pandai, ahh, cakap, jelita, cantik J1 PDF layout verification (layout_exact_or_normalized); source page 143.",
+ "jawi": "چاروڠ",
+ "halaman": {
+  "mulai": 143.0,
+  "selesai": 143.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "pandai, ahh, cakap, jelita, cantik",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B227-0025",
+ "berkas": "w/warang.json",
+ "volume_id": "J2",
+ "section_id": "B227",
+ "headword_original": "warang",
+ "headword_verified": "warang",
+ "search_form": "warang",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 509, baris 28; unit 501-510; kutipan mentah: warang n warangan atau barangan, Visual check PDF halaman 509: lema \"warang\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "واراڠ",
+ "halaman": {
+  "mulai": 509.0,
+  "selesai": 509.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "warang n warangan atau barangan,",
+   "confidence": "low"
+  }
+ ]
+}

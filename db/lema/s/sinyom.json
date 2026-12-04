@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B210-0013",
+ "berkas": "s/sinyom.json",
+ "volume_id": "J2",
+ "section_id": "B210",
+ "headword_original": "sinyom",
+ "headword_verified": "sinyom",
+ "search_form": "sinyom",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 333, baris 34; unit 331-340; kutipan mentah: sinyom n senyum: teu —, tersenyum Visual check PDF halaman 333: lema \"sinyom\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيڽوم",
+ "halaman": {
+  "mulai": 333.0,
+  "selesai": 333.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sinyom n senyum: teu —, tersenyum",
+   "confidence": "low"
+  }
+ ]
+}

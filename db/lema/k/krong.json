@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B174-0033",
+ "berkas": "k/krong.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "krong",
+ "headword_verified": "krong",
+ "search_form": "krong",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 479, baris 19; kutipan mentah: krong n bendela-bendela yg terbuat        orang al utk membedakan dr ku, J1 PDF layout verification (layout_exact_or_normalized); source page 479.",
+ "jawi": "کروڠ",
+ "halaman": {
+  "mulai": 479.0,
+  "selesai": 479.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "krong n bendela-bendela yg terbuat        orang al utk membedakan dr ku,",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B130-0160",
+ "berkas": "c/cangah.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cangah",
+ "headword_verified": "cangah",
+ "search_form": "cangah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; Evidence: cangah zz sj ikan laut berbadan bulat yg siripnya berwarna kemerah-me- rah an POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 140.",
+ "jawi": "چاڠاه",
+ "halaman": {
+  "mulai": "140",
+  "selesai": "140"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "sj ikan laut berbadan bulat yg siripnya berwarna kemerah-merahan",
+   "confidence": "low"
+  }
+ ]
+}

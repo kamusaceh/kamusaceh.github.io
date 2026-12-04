@@ -1,0 +1,44 @@
+{
+ "id": "J1-E-A-0309",
+ "berkas": "a/apuah-2.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "apuah",
+ "headword_verified": "apuah",
+ "search_form": "apuah",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Source visibly prints abbreviated forms such as Alhh and ulbn; preserved as seen. J1 PDF layout verification (layout_exact_or_normalized); source page 56.",
+ "jawi": "اڤواه",
+ "halaman": {
+  "mulai": "56",
+  "selesai": "56"
+ },
+ "makna": [
+  {
+   "definition_raw": "afuah, tuah, ampun, kerelaan, karunia, anugerah",
+   "confidence": "medium",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0121",
+     "example_raw": "ngon beu-reukat droeneuh, alhamdulillah Poteu Alhh bri seukmat; ngon — sababiah Teungku, ulbn meuteumee seuang",
+     "translation_raw": "berkat afuah Anda dan segala puji kepada-Nya, Allah telah memberikan keselamatan kepada saya; berkat tuah Teungku saya memperoleh kesenangan",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "true"
+    }
+   ]
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P056-004",
+   "target_text": "beu-reukat",
+   "relation": "see_also",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 56; target belum dicocokkan."
+  }
+ ]
+}

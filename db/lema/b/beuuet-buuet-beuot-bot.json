@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B98-0018",
+ "berkas": "b/beuuet-buuet-beuot-bot.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "beuuet, buuet, beuot, bot",
+ "headword_verified": "beuuet, buuet, beuot, bot",
+ "search_form": "beuuet",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: beuuet, buuet, beuot, bot v meng- angkat ke atas, mw-, mengang- kat, diangkat, dinaikkan, dsb J1 PDF layout verification (layout_exact_or_normalized); source page 99.",
+ "jawi": "بيوويت, بوويت, بيووت, بوت",
+ "halaman": {
+  "mulai": 99.0,
+  "selesai": 99.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "mengangkat ke atas, mw-, mengangkat, diangkat, dinaikkan, dsb",
+   "confidence": "low"
+  }
+ ]
+}

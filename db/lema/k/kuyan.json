@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B174-0105",
+ "berkas": "k/kuyan.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "kuyan",
+ "headword_verified": "kuyan",
+ "search_form": "kuyan",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 501, baris 10; kutipan mentah: kuyan n koyan, ukuran berat utk ba- J1 PDF layout verification (layout_exact_or_normalized); source page 501.",
+ "jawi": "کويان",
+ "halaman": {
+  "mulai": 501.0,
+  "selesai": 501.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kuyan n koyan, ukuran berat utk ba-",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

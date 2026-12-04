@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0222",
+ "berkas": "d/dawo-zz.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "dawo zz",
+ "headword_verified": "dawo zz",
+ "search_form": "dawo",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: dawo zz jala utk menangkap ikan yg ditahan dl ah lalu dikejar ikan4kan ke dalamnya POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 185.",
+ "jawi": "داوو زز",
+ "halaman": {
+  "mulai": "185",
+  "selesai": "185"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "jala utk menangkap ikan yg ditahan dl ah lalu dikejar ikan4kan ke dalamnya",
+   "confidence": "low"
+  }
+ ]
+}

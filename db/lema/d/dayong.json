@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0232",
+ "berkas": "d/dayong.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "dayong",
+ "headword_verified": "dayong",
+ "search_form": "dayong",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: dayong zz (pen)dayung, pengayuh,\n mendayung: — sampan, menda-\n yung sampan; kgee Niah ban geu\n   —, -> nieh; tuleueng - , tulang\n belikat; meu—, berdayung, mem- J1 PDF layout verification (layout_exact_or_normalized); source page 186.",
+ "jawi": "دايوڠ",
+ "halaman": {
+  "mulai": "186",
+  "selesai": "186"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "(pen)dayung, pengayuh, mendayung",
+   "confidence": "low"
+  }
+ ]
+}

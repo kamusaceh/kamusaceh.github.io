@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B220-0027",
+ "berkas": "t/tul-keutampi.json",
+ "volume_id": "J2",
+ "section_id": "B220",
+ "headword_original": "tul-keutampi",
+ "headword_verified": "tul-keutampi",
+ "search_form": "tul-keutampi",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 439, baris 38; unit 431-440; kutipan mentah: tul-keutampi, n burung hantu je- Visual check PDF halaman 439: lema \"tul-keutampi\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تول-کيوتامڤي",
+ "halaman": {
+  "mulai": 439.0,
+  "selesai": 439.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tul-keutampi, n burung hantu je-",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B185-0039",
+ "berkas": "n/nyab.json",
+ "volume_id": "J2",
+ "section_id": "B185",
+ "headword_original": "nyab",
+ "headword_verified": "nyab",
+ "search_form": "nyab",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 88, baris 23; unit 81-90; kutipan mentah: nyab a bergerak-gerak ke atas dan Visual check PDF halaman 88: lema \"nyab\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڽاب",
+ "halaman": {
+  "mulai": 88.0,
+  "selesai": 88.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "nyab a bergerak-gerak ke atas dan",
+   "confidence": "low"
+  }
+ ]
+}

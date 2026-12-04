@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B202-0026",
+ "berkas": "r/reuloih-reuloh.json",
+ "volume_id": "J2",
+ "section_id": "B202",
+ "headword_original": "reuloih, reuloh",
+ "headword_verified": "reuloih, reuloh",
+ "search_form": "reuloih, reuloh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 255, baris 27; unit 251-260; kutipan mentah: reuloih, reuloh a runtuh, rusak dsb,       tapeu- droeteu ngon gob, bek Visual check PDF halaman 255: lema \"reuloih, reuloh\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ريولويه, ريولوه",
+ "halaman": {
+  "mulai": 255.0,
+  "selesai": 255.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "reuloih, reuloh a runtuh, rusak dsb,       tapeu- droeteu ngon gob, bek",
+   "confidence": "low"
+  }
+ ]
+}

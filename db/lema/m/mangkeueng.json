@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B178-0067",
+ "berkas": "m/mangkeueng.json",
+ "volume_id": "J2",
+ "section_id": "B178",
+ "headword_original": "mangkeueng",
+ "headword_verified": "mangkeueng",
+ "search_form": "mangkeueng",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 20, baris 27; batch evaluasi 10 halaman; kutipan mentah: mangkeueng ->- cangkeng                sia; - ji hana get, Manikamnya ti- Visual check PDF halaman 20: lema \"mangkeueng\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ماڠکيويڠ",
+ "halaman": {
+  "mulai": 20.0,
+  "selesai": 20.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "mangkeueng ->- cangkeng                sia; - ji hana get, Manikamnya ti-",
+   "confidence": "low"
+  }
+ ]
+}

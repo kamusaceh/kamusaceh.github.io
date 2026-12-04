@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B197-0027",
+ "berkas": "r/raghoe.json",
+ "volume_id": "J2",
+ "section_id": "B197",
+ "headword_original": "raghoe",
+ "headword_verified": "raghoe",
+ "search_form": "raghoe",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 210, baris 26; unit 201-210; kutipan mentah: raghoe —> ragoe Visual check PDF halaman 210: lema \"raghoe\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "راغوي",
+ "halaman": {
+  "mulai": 210.0,
+  "selesai": 210.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "raghoe —> ragoe",
+   "confidence": "low"
+  }
+ ]
+}

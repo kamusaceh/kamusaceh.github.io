@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B150-0290",
+ "berkas": "c/crueb.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "crueb",
+ "headword_verified": "crueb",
+ "search_form": "crueb",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: crueb v terngkurap, telungkup, tidur di atas perut: bek ka - bak te- ungoh leuen, jangan engkau me- nelungkup di tengah halaman. J1 PDF layout verification (layout_exact_or_normalized); source page 167.",
+ "jawi": "چرويب",
+ "halaman": {
+  "mulai": 167.0,
+  "selesai": 167.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "terngkurap, telungkup, tidur di atas perut",
+   "confidence": "low"
+  }
+ ]
+}

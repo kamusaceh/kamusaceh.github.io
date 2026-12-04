@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B198-0009",
+ "berkas": "r/rajuna-ranjuna.json",
+ "volume_id": "J2",
+ "section_id": "B198",
+ "headword_original": "rajuna, ranjuna",
+ "headword_verified": "rajuna, ranjuna",
+ "search_form": "rajuna, ranjuna",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 213, baris 23; unit 211-220; kutipan mentah: rajuna, ranjuna n rajuna atau arjuna,         emas; meu-, direkam, ditulis, me- Visual check PDF halaman 213: lema \"rajuna, ranjuna\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "راجونا, رانجونا",
+ "halaman": {
+  "mulai": 213.0,
+  "selesai": 213.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "rajuna, ranjuna n rajuna atau arjuna,         emas; meu-, direkam, ditulis, me-",
+   "confidence": "low"
+  }
+ ]
+}

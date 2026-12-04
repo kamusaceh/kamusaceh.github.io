@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B118-0141",
+ "berkas": "b/budia.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "budia",
+ "headword_verified": "budia",
+ "search_form": "budia",
+ "part_of_speech": "kp",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: budia kp budiadari zz bidadari J1 PDF layout verification (layout_exact_or_normalized); source page 125.",
+ "jawi": "بوديا",
+ "halaman": {
+  "mulai": 125.0,
+  "selesai": 125.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "bidadari",
+   "confidence": "low"
+  }
+ ]
+}

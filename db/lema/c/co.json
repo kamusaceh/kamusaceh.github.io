@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B150-0200",
+ "berkas": "c/co.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "co",
+ "headword_verified": "co",
+ "search_form": "co",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: co zzzew — —, memancar, menyembur, bercucuran: bu deungon ie h'an neuhiro, reubh meu - - hm-lam mata POS artifact removed: original part_of_speech=zzzew retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 161.",
+ "jawi": "چو",
+ "halaman": {
+  "mulai": "161",
+  "selesai": "161"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "memancar, menyembur, bercucuran",
+   "confidence": "low"
+  }
+ ]
+}

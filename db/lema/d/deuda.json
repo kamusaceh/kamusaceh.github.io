@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0265",
+ "berkas": "d/deuda.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "deuda",
+ "headword_verified": "deuda",
+ "search_form": "deuda",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: deuda a perasaan tidak enak, panas\nyg tidak menyenangkan ketika\nhendak demam: fin - asoe, sa-\nleh keumeung deumam, Badan sa-\nya terasa panas, barangkah akan\ndemam J1 PDF layout verification (layout_exact_or_normalized); source page 188.",
+ "jawi": "ديودا",
+ "halaman": {
+  "mulai": "188",
+  "selesai": "188"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "perasaan tidak enak, panas yg tidak menyenangkan ketika hendak demam",
+   "confidence": "low"
+  }
+ ]
+}

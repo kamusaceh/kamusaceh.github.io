@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B172-0166",
+ "berkas": "k/keude.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "keude",
+ "headword_verified": "keude",
+ "search_form": "keude",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 418, baris 35; kutipan mentah: keude zz kedai, toko atau waning             seseorang yg bersikap hati-hati J1 PDF layout verification (layout_exact_or_normalized); source page 418.",
+ "jawi": "کيودي",
+ "halaman": {
+  "mulai": 418.0,
+  "selesai": 418.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "keude zz kedai, toko atau waning             seseorang yg bersikap hati-hati",
+   "confidence": "low"
+  }
+ ]
+}

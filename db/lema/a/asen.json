@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-A-0358",
+ "berkas": "a/asen.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "asen",
+ "headword_verified": "asen",
+ "search_form": "asen",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 60.",
+ "jawi": "اسين",
+ "halaman": {
+  "mulai": "60",
+  "selesai": "60"
+ },
+ "makna": [
+  {
+   "definition_raw": "Hasyim, nama laki-laki.",
+   "confidence": "high"
+  }
+ ]
+}

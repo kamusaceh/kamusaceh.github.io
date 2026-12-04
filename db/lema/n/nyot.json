@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B179-0025",
+ "berkas": "n/nyot.json",
+ "volume_id": "J2",
+ "section_id": "B179",
+ "headword_original": "nyot",
+ "headword_verified": "nyot",
+ "search_form": "nyot",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 26, baris 37; unit 21-30; kutipan mentah: nyot -> panyot; - seumungkee              angèn; - céng, tanda-tanda ukur- Visual check PDF halaman 26: lema \"nyot\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڽوت",
+ "halaman": {
+  "mulai": 26.0,
+  "selesai": 26.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "nyot -> panyot; - seumungkee              angèn; - céng, tanda-tanda ukur-",
+   "confidence": "low"
+  }
+ ]
+}

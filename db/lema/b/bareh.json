@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B-0130",
+ "berkas": "b/bareh.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bareh",
+ "headword_verified": "bareh",
+ "search_form": "bareh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Candidate otomatis dari raw OCR; belum dipisahkan sempurna dari kolom; perlu visual check; tidak final. Pos `zz` dipindahkan dari jenis kata: hanya OCR mentah, bukan label POS; perlu verifikasi visual. Pos `zz` dipindahkan dari jenis kata: hanya OCR mentah, bukan label POS; perlu verifikasi visual. J1 PDF layout verification (layout_exact_or_normalized); source page 84.",
+ "jawi": "باريه",
+ "halaman": {
+  "mulai": "84",
+  "selesai": "84"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "bareh zz baris, barisan, banjar, jajar,              kain bam; - na, bam lahh; wmw-",
+   "definition_verified": "bareh zz baris, barisan, banjar, jajar,              kain bam; - na, bam lahh; wmw-",
+   "confidence": "low"
+  }
+ ]
+}

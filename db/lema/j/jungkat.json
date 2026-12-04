@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B172-0035",
+ "berkas": "j/jungkat.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "jungkat",
+ "headword_verified": "jungkat",
+ "search_form": "jungkat",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 378, baris 43; kutipan mentah: jungkat v mengungkit, mengangkat:          at dl keadaan tidak suci -> hada- J1 PDF layout verification (layout_exact_or_normalized); source page 378.",
+ "jawi": "جوڠکات",
+ "halaman": {
+  "mulai": 378.0,
+  "selesai": 378.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "jungkat v mengungkit, mengangkat:          at dl keadaan tidak suci -> hada-",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

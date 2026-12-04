@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B198-0031",
+ "berkas": "r/rameulan-ramalan-ramulan.json",
+ "volume_id": "J2",
+ "section_id": "B198",
+ "headword_original": "rameulan, ramalan, ramulan",
+ "headword_verified": "rameulan, ramalan, ramulan",
+ "search_form": "rameulan, ramalan, ramulan",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 217, baris 20; unit 211-220; kutipan mentah: rameulan, ramalan, ramulan n Rama-           utk; meu-; soe tajak peusingoh? Visual check PDF halaman 217: lema \"rameulan, ramalan, ramulan\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "راميولان, رامالان, رامولان",
+ "halaman": {
+  "mulai": 217.0,
+  "selesai": 217.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "rameulan, ramalan, ramulan n Rama-           utk; meu-; soe tajak peusingoh?",
+   "confidence": "low"
+  }
+ ]
+}

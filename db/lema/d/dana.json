@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0169",
+ "berkas": "d/dana.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "dana",
+ "headword_verified": "dana",
+ "search_form": "dana",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: dana a miskin, papa, melarat, hina-dina: ulontuan ureueng -, Saya seorang yg papa; zzzafe - , tidak dpt terbakar krn lembab, tidak subur J1 PDF layout verification (layout_exact_or_normalized); source page 181.",
+ "jawi": "دانا",
+ "halaman": {
+  "mulai": "181",
+  "selesai": "181"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "miskin, papa, melarat, hina-dina; zzzafe - , tidak dpt terbakar krn lembab, tidak subur; kayee mate —, hana jitem hu, kayu basah yg tidak mau menyala apinya; tanoh mate —, tanah yg tidak subur utk ditanami; pew- droe, berlaku spt orang papa; Bd dama, la 'eh",
+   "confidence": "low"
+  }
+ ]
+}

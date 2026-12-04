@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B171-0049",
+ "berkas": "h/hang.json",
+ "volume_id": "J1",
+ "section_id": "B171",
+ "headword_original": "hang",
+ "headword_verified": "hang",
+ "search_form": "hang",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 337, baris 18; kutipan mentah: hang zz aib, hai yg memalukan: J1 PDF layout verification (layout_exact_or_normalized); source page 337.",
+ "jawi": "هاڠ",
+ "halaman": {
+  "mulai": 337.0,
+  "selesai": 337.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "hang zz aib, hai yg memalukan:",
+   "confidence": "low"
+  }
+ ]
+}

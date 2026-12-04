@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B212-0028",
+ "berkas": "s/sunte-ng.json",
+ "volume_id": "J2",
+ "section_id": "B212",
+ "headword_original": "sunte'ng",
+ "headword_verified": "sunte'ng",
+ "search_form": "sunte'ng",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 355, baris 38; unit 351-360; kutipan mentah: sunte'ng v menyuntingkan, meletak-          meu —, melakukan sunyu; peu Visual check PDF halaman 355: lema \"sunte'ng\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سونتيعڠ",
+ "halaman": {
+  "mulai": 355.0,
+  "selesai": 355.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sunte'ng v menyuntingkan, meletak-          meu —, melakukan sunyu; peu",
+   "confidence": "low"
+  }
+ ]
+}

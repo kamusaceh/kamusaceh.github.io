@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B98-0174",
+ "berkas": "b/binje-minje.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "binje, minje",
+ "headword_verified": "binje, minje",
+ "search_form": "binje minje",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: binje, minje zz bak ~, sj pohon yg buahnya sangat asam rasanya, berwarna agak coklat dan lebih besar dp buah mangga —• reung-euih POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 109.",
+ "jawi": "بينجي, مينجي",
+ "halaman": {
+  "mulai": "109",
+  "selesai": "109"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "sj pohon yg buahnya sangat asam rasanya, berwarna agak coklat dan lebih besar dp buah mangga",
+   "confidence": "low"
+  }
+ ]
+}

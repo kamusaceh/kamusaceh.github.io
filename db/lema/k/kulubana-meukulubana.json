@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B174-0070",
+ "berkas": "k/kulubana-meukulubana.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "kulubana, meukulubana",
+ "headword_verified": "kulubana, meukulubana",
+ "search_form": "kulubana, meukulubana",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 490, baris 16; kutipan mentah: kulubana, meukulubana a kotor (bi-          ayun-ayun: mew Zcew- (dl hik)= J1 PDF layout verification (layout_exact_or_normalized); source page 490.",
+ "jawi": "کولوبانا, ميوکولوبانا",
+ "halaman": {
+  "mulai": 490.0,
+  "selesai": 490.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kulubana, meukulubana a kotor (bi-          ayun-ayun: mew Zcew- (dl hik)=",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

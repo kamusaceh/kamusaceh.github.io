@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B169-0066",
+ "berkas": "g/gandeng.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "gandeng",
+ "headword_verified": "gandeng",
+ "search_form": "gandeng",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 238, baris 26; kutipan mentah: gandeng v mengganding, menyeret        ganggang v mengganggang, mengasa- J1 PDF layout verification (layout_exact_or_normalized); source page 238.",
+ "jawi": "گانديڠ",
+ "halaman": {
+  "mulai": 238.0,
+  "selesai": 238.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "gandeng v mengganding, menyeret        ganggang v mengganggang, mengasa-",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

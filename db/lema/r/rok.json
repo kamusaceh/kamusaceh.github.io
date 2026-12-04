@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B202-0042",
+ "berkas": "r/rok.json",
+ "volume_id": "J2",
+ "section_id": "B202",
+ "headword_original": "rok",
+ "headword_verified": "rok",
+ "search_form": "rok",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 260, baris 21; unit 251-260; kutipan mentah: rok v menyorong, mengancing, me-                peh weue —> weue Visual check PDF halaman 260: lema \"rok\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "روک",
+ "halaman": {
+  "mulai": 260.0,
+  "selesai": 260.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "rok v menyorong, mengancing, me-                peh weue —> weue",
+   "confidence": "low"
+  }
+ ]
+}

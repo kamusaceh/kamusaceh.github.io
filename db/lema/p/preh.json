@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B195-0013",
+ "berkas": "p/preh.json",
+ "volume_id": "J2",
+ "section_id": "B195",
+ "headword_original": "prèh",
+ "headword_verified": "prèh",
+ "search_form": "prèh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 184, baris 17; unit 181-190; kutipan mentah: prèh v menunggu, menanti: mu-, Visual check PDF halaman 184: lema \"prèh\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤريه",
+ "halaman": {
+  "mulai": 184.0,
+  "selesai": 184.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "prèh v menunggu, menanti: mu-,",
+   "confidence": "low"
+  }
+ ]
+}

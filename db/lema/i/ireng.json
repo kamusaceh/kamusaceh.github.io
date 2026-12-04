@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B171-0051",
+ "berkas": "i/ireng.json",
+ "volume_id": "J1",
+ "section_id": "B171",
+ "headword_original": "ireng",
+ "headword_verified": "ireng",
+ "search_form": "ireng",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 338, baris 3; kutipan mentah: ireng v hing, giring, berjalan di        hop ->-hir6p J1 PDF layout verification (layout_exact_or_normalized); source page 338.",
+ "jawi": "يريڠ",
+ "halaman": {
+  "mulai": 338.0,
+  "selesai": 338.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ireng v hing, giring, berjalan di        hop ->-hir6p",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

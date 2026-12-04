@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B171-0047",
+ "berkas": "h/hadat-2.json",
+ "volume_id": "J1",
+ "section_id": "B171",
+ "headword_original": "hadat",
+ "headword_verified": "hadat",
+ "search_form": "hadat",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 337, baris 12; kutipan mentah: hadat zz hadat, kehendak Tuhan,             rambut moncong seluas pedang) J1 PDF layout verification (layout_exact_or_normalized); source page 337.",
+ "jawi": "هادات",
+ "halaman": {
+  "mulai": 337.0,
+  "selesai": 337.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "hadat zz hadat, kehendak Tuhan,             rambut moncong seluas pedang)",
+   "confidence": "low"
+  }
+ ]
+}

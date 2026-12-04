@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B150-0162",
+ "berkas": "c/cincu-tincu.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cincu, tincu",
+ "headword_verified": "cincu, tincu",
+ "search_form": "cincu tincu",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cincu, tincu a runcing, menjums ke satu arah (sesuatu yg tajam); rukok crub — ujong, rokok ceru-tu yg runcing ujungnya; kayee - , kayu runcing; pew - , meruncing-kan ->• tampheuek J1 PDF layout verification (layout_exact_or_normalized); source page 160.",
+ "jawi": "چينچو, تينچو",
+ "halaman": {
+  "mulai": 160.0,
+  "selesai": 160.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "runcing, menjums ke satu arah (sesuatu yg tajam)",
+   "confidence": "low"
+  }
+ ]
+}

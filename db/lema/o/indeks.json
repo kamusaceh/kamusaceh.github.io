@@ -1,0 +1,68 @@
+[
+ {
+  "id": "J2-E-B186-0009",
+  "kata": "o",
+  "berkas": "o-1.json",
+  "homonim": 1
+ },
+ {
+  "id": "J2-E-B186-0010",
+  "kata": "'o",
+  "berkas": "o-2.json",
+  "homonim": 2
+ },
+ {
+  "id": "J2-E-B186-0012",
+  "kata": "'oh",
+  "berkas": "oh.json"
+ },
+ {
+  "id": "J1-STG-G-W122",
+  "kata": "ok",
+  "berkas": "ok-1.json",
+  "homonim": 1
+ },
+ {
+  "id": "J2-E-B186-0015",
+  "kata": "'ok",
+  "berkas": "ok-2.json",
+  "homonim": 2
+ },
+ {
+  "id": "J2-E-B186-0014",
+  "kata": "ok-ok",
+  "berkas": "ok-ok.json"
+ },
+ {
+  "id": "J2-E-B186-0013",
+  "kata": "oli-ôli",
+  "berkas": "oli-oli.json"
+ },
+ {
+  "id": "J2-E-B186-0021",
+  "kata": "ong",
+  "berkas": "ong.json"
+ },
+ {
+  "id": "J2-E-B186-0017",
+  "kata": "ong, ong-ong",
+  "berkas": "ong-ong-ong-1.json",
+  "homonim": 1
+ },
+ {
+  "id": "J2-E-B186-0018",
+  "kata": "ông, ông-ông",
+  "berkas": "ong-ong-ong-2.json",
+  "homonim": 2
+ },
+ {
+  "id": "J2-E-B186-0019",
+  "kata": "oseubah",
+  "berkas": "oseubah.json"
+ },
+ {
+  "id": "J2-E-B186-0020",
+  "kata": "ôseuman",
+  "berkas": "oseuman.json"
+ }
+]

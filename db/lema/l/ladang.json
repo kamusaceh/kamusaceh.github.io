@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B174-0119",
+ "berkas": "l/ladang.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "ladang",
+ "headword_verified": "ladang",
+ "search_form": "ladang",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 505, baris 31; kutipan mentah: ladang zz ladang: lampoih -, kebun J1 PDF layout verification (layout_exact_or_normalized); source page 505.",
+ "jawi": "لاداڠ",
+ "halaman": {
+  "mulai": 505.0,
+  "selesai": 505.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ladang zz ladang: lampoih -, kebun",
+   "confidence": "low"
+  }
+ ]
+}

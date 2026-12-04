@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B150-0297",
+ "berkas": "c/cu-2.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cu",
+ "headword_verified": "cu",
+ "search_form": "cu",
+ "part_of_speech": "sj",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cu sj pohon kayunya digunakan utk samng senjata tajam J1 PDF layout verification (layout_exact_or_normalized); source page 167.",
+ "jawi": "چو",
+ "halaman": {
+  "mulai": 167.0,
+  "selesai": 167.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "pohon kayunya digunakan utk samng senjata tajam",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B169-0024",
+ "berkas": "e/eungkong-ngkong.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "eungkong, ngkong",
+ "headword_verified": "eungkong, ngkong",
+ "search_form": "eungkong, ngkong",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 224, baris 21; kutipan mentah: eungkong, ngkong zz beruk yg bere-          memukul kuatkuat: ta — sigo bak J1 PDF layout verification (layout_exact_or_normalized); source page 224.",
+ "jawi": "يوڠکوڠ, ڠکوڠ",
+ "halaman": {
+  "mulai": 224.0,
+  "selesai": 224.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "eungkong, ngkong zz beruk yg bere-          memukul kuatkuat: ta — sigo bak",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "id": "J1-E-B-0013",
+ "berkas": "b/baci-2.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "2baci",
+ "headword_verified": "2baci",
+ "search_form": "baci",
+ "homonym_no": "2",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Complete on PDF 69 with two examples. J1 PDF layout verification (layout_exact_or_normalized); source page 69.",
+ "jawi": "2باچي",
+ "halaman": {
+  "mulai": "69",
+  "selesai": "69"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "mencoba;",
+   "confidence": "high",
+   "contoh": [
+    {
+     "example_id": "J1-EX-B-0028",
+     "example_raw": "— tapeuget nyan",
+     "translation_raw": "coba Anda perbuat itu",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0029",
+     "example_raw": "— sigol.",
+     "translation_raw": "coba sekali!",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    }
+   ]
+  }
+ ]
+}

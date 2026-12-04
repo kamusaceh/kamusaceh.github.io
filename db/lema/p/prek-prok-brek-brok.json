@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B195-0020",
+ "berkas": "p/prek-prok-brek-brok.json",
+ "volume_id": "J2",
+ "section_id": "B195",
+ "headword_original": "prèk-prok, brèk-brok",
+ "headword_verified": "prèk-prok, brèk-brok",
+ "search_form": "prèk-prok, brèk-brok",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 185, baris 4; unit 181-190; kutipan mentah: prèk-prok, brèk-brok n bunyi benda-           kah, meruahkan, mencecerkan, Visual check PDF halaman 185: lema \"prèk-prok, brèk-brok\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤريک-ڤروک, بريک-بروک",
+ "halaman": {
+  "mulai": 185.0,
+  "selesai": 185.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "prèk-prok, brèk-brok n bunyi benda-           kah, meruahkan, mencecerkan,",
+   "confidence": "low"
+  }
+ ]
+}

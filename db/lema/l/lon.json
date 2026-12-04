@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B176-0017",
+ "berkas": "l/lon.json",
+ "volume_id": "J1",
+ "section_id": "B176",
+ "headword_original": "lon",
+ "headword_verified": "lon",
+ "search_form": "lon",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 577, baris 9; kutipan mentah: lon zz lumpur, lanau, kotoran yg diba- J1 PDF layout verification (layout_exact_or_normalized); source page 577.",
+ "jawi": "لون",
+ "halaman": {
+  "mulai": 577.0,
+  "selesai": 577.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lon zz lumpur, lanau, kotoran yg diba-",
+   "confidence": "low"
+  }
+ ]
+}

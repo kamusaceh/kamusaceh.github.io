@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B192-0025",
+ "berkas": "p/peureulok-peureuloih.json",
+ "volume_id": "J2",
+ "section_id": "B192",
+ "headword_original": "peureulok, peureuloih",
+ "headword_verified": "peureulok, peureuloih",
+ "search_form": "peureulok, peureuloih",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 154, baris 19; unit 151-160; kutipan mentah: peureulok, peureuloih n lubang y g        man, berkata dsb (oleh Allah atau Visual check PDF halaman 154: lema \"peureulok, peureuloih\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤيوريولوک, ڤيوريولويه",
+ "halaman": {
+  "mulai": 154.0,
+  "selesai": 154.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "peureulok, peureuloih n lubang y g        man, berkata dsb (oleh Allah atau",
+   "confidence": "low"
+  }
+ ]
+}

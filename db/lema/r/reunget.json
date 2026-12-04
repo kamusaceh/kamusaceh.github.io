@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B201-0005",
+ "berkas": "r/reunget.json",
+ "volume_id": "J2",
+ "section_id": "B201",
+ "headword_original": "reunget",
+ "headword_verified": "reunget",
+ "search_form": "reunget",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 242, baris 16; unit 241-250; kutipan mentah: reunget n rengit, agas, sj nyamuk ke-            yen Jepang; meu-, memiliki ring- Visual check PDF halaman 242: lema \"reunget\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ريوڠيت",
+ "halaman": {
+  "mulai": 242.0,
+  "selesai": 242.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "reunget n rengit, agas, sj nyamuk ke-            yen Jepang; meu-, memiliki ring-",
+   "confidence": "low"
+  }
+ ]
+}

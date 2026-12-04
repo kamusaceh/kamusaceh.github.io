@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B184-0026",
+ "berkas": "n/napoh-lapoh.json",
+ "volume_id": "J2",
+ "section_id": "B184",
+ "headword_original": "napoh, lapôh",
+ "headword_verified": "napoh, lapôh",
+ "search_form": "napoh, lapôh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 75, baris 37; unit 71-80; kutipan mentah: napoh, lapôh n napuh, sj pelanduk          naseucaya —> nécaya. Visual check PDF halaman 75: lema \"napoh, lapôh\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ناڤوه, لاڤوه",
+ "halaman": {
+  "mulai": 75.0,
+  "selesai": 75.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "napoh, lapôh n napuh, sj pelanduk          naseucaya —> nécaya.",
+   "confidence": "low"
+  }
+ ]
+}

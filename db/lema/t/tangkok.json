@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B215-0012",
+ "berkas": "t/tangkok.json",
+ "volume_id": "J2",
+ "section_id": "B215",
+ "headword_original": "tangkok",
+ "headword_verified": "tangkok",
+ "search_form": "tangkok",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 384, baris 29; unit 381-390; kutipan mentah: tangkok v memperdaya, menipu: ka           ceungeuk atau cingeuk mon, (dng Visual check PDF halaman 384: lema \"tangkok\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تاڠکوک",
+ "halaman": {
+  "mulai": 384.0,
+  "selesai": 384.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tangkok v memperdaya, menipu: ka           ceungeuk atau cingeuk mon, (dng",
+   "confidence": "low"
+  }
+ ]
+}

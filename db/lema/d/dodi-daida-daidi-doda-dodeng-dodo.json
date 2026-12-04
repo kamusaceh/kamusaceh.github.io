@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0357",
+ "berkas": "d/dodi-daida-daidi-doda-dodeng-dodo.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "dodi, daida, daidi, doda, dodeng, dodo",
+ "headword_verified": "dodi, daida, daidi, doda, dodeng, dodo",
+ "search_form": "dodi",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: dodi, daida, daidi, doda, dodeng, dodo ketika menyanyikan lagu-lagu kidung J1 PDF layout verification (manual_layout_review); source page 197.",
+ "jawi": "دودي, دايدا, دايدي, دودا, دوديڠ, دودو",
+ "halaman": {
+  "mulai": "197",
+  "selesai": "197"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ketika menyanyikan lagu-lagu kidung",
+   "confidence": "low"
+  }
+ ]
+}

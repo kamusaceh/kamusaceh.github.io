@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B172-0106",
+ "berkas": "k/kandoe.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "kandoe",
+ "headword_verified": "kandoe",
+ "search_form": "kandoe",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 396, baris 38; kutipan mentah: kandoe v membawa sesuatu di lipat-         atau di dl kandreuen, mengen- J1 PDF layout verification (layout_exact_or_normalized); source page 396.",
+ "jawi": "کاندوي",
+ "halaman": {
+  "mulai": 396.0,
+  "selesai": 396.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kandoe v membawa sesuatu di lipat-         atau di dl kandreuen, mengen-",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

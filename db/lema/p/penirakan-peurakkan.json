@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B192-0010",
+ "berkas": "p/penirakan-peurakkan.json",
+ "volume_id": "J2",
+ "section_id": "B192",
+ "headword_original": "penirakan, peurakkan",
+ "headword_verified": "penirakan, peurakkan",
+ "search_form": "penirakan, peurakkan",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 152, baris 2; unit 151-160; kutipan mentah: penirakan, peurakkan n perarakan,          ilmu firasat; le that -, banyak Visual check PDF halaman 152: lema \"penirakan, peurakkan\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤينيراکان, ڤيوراککان",
+ "halaman": {
+  "mulai": 152.0,
+  "selesai": 152.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "penirakan, peurakkan n perarakan,          ilmu firasat; le that -, banyak",
+   "confidence": "low"
+  }
+ ]
+}

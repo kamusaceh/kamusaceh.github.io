@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0473",
+ "berkas": "e/ejeumak.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "ejeumak",
+ "headword_verified": "ejeumak",
+ "search_form": "ejeumak",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: ejeumak zz ijmak, persepakatan para ulama, persetujuan, keputusan bersama J1 PDF layout verification (layout_exact_or_normalized); source page 214.",
+ "jawi": "يجيوماک",
+ "halaman": {
+  "mulai": "214",
+  "selesai": "214"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "persepakatan para ulama, persetujuan, keputusan bersama; mew —, berijmak, mengambil keputusan bersama; pew —, berusaha memperoleh keputusan bersama",
+   "confidence": "low"
+  }
+ ]
+}

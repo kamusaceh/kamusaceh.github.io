@@ -1,0 +1,36 @@
+{
+ "id": "J1-E-B-0216",
+ "berkas": "b/beureutaih-1.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "beureutaih",
+ "headword_verified": "beureutaih",
+ "search_form": "beureutaih",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Candidate otomatis dari raw OCR; belum dipisahkan sempurna dari kolom; perlu visual check; tidak final. Visual PDF100 300dpi dikonfirmasi; operator Manus-lonaliakbar; POS zz tidak digunakan; tetap staging. J1 PDF layout verification (layout_exact_or_normalized); source page 100.",
+ "jawi": "بيوريوتايه",
+ "halaman": {
+  "mulai": "100",
+  "selesai": "100"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "beureutaih a terbuka jahitan, ter-",
+   "definition_verified": "beureutaih a terbuka jahitan, ter-",
+   "confidence": "low"
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-B40-001",
+   "target_text": "teutaih",
+   "relation": "see",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan silang tercetak; target belum dicocokkan."
+  }
+ ]
+}

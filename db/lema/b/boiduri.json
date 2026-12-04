@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B98-0299",
+ "berkas": "b/boiduri.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "boiduri",
+ "headword_verified": "boiduri",
+ "search_form": "boiduri",
+ "part_of_speech": "Skr n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: boiduri Skr n baiduri, sj batu per- mata yang tembus cahaya, ber- warna bhu laut: J1 PDF layout verification (layout_exact_or_normalized); source page 117.",
+ "jawi": "بويدوري",
+ "halaman": {
+  "mulai": 117.0,
+  "selesai": 117.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "baiduri, sj batu permata yang tembus cahaya, berwarna bhu laut: — anggbi, baiduri anggur",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "id": "J1-E-A-0056",
+ "berkas": "a/adek-dek.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "adek, dek",
+ "headword_verified": "adek, dek",
+ "search_form": "adek",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 30.",
+ "jawi": "اديک, ديک",
+ "halaman": {
+  "mulai": "30",
+  "selesai": "30"
+ },
+ "makna": [
+  {
+   "definition_raw": "adik (lebih sopan dr adoe; meu ~, beradik)",
+   "confidence": "high"
+  }
+ ],
+ "varian": [
+  {
+   "variant_id": "J1-VAR-A-0005",
+   "variant_original": "dek",
+   "variant_type": "orthographic_variant",
+   "confidence": "high"
+  }
+ ]
+}

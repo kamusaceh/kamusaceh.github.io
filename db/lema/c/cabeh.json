@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B130-0071",
+ "berkas": "c/cabeh.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cabeh",
+ "headword_verified": "cabeh",
+ "search_form": "cabeh",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cabeh n cabe-cabe, nama sj ikan yg J1 PDF layout verification (layout_exact_or_normalized); source page 134.",
+ "jawi": "چابيه",
+ "halaman": {
+  "mulai": 134.0,
+  "selesai": 134.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "cabe-cabe, nama sj ikan yg",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B192-0020",
+ "berkas": "p/peureugi.json",
+ "volume_id": "J2",
+ "section_id": "B192",
+ "headword_original": "peureugi",
+ "headword_verified": "peureugi",
+ "search_form": "peureugi",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 153, baris 32; unit 151-160; kutipan mentah: peureugi v pergi, berangkat, ber-            terus menerus, kewajiban yg tetap Visual check PDF halaman 153: lema \"peureugi\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤيوريوگي",
+ "halaman": {
+  "mulai": 153.0,
+  "selesai": 153.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "peureugi v pergi, berangkat, ber-            terus menerus, kewajiban yg tetap",
+   "confidence": "low"
+  }
+ ]
+}

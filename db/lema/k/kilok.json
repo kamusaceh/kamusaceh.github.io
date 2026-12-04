@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B173-0139",
+ "berkas": "k/kilok.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "kilok",
+ "headword_verified": "kilok",
+ "search_form": "kilok",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 454, baris 42; kutipan mentah: kilok v mengelok, membelok, me-           (tetapi) tidak bertemu (dengan- J1 PDF layout verification (layout_exact_or_normalized); source page 454.",
+ "jawi": "کيلوک",
+ "halaman": {
+  "mulai": 454.0,
+  "selesai": 454.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kilok v mengelok, membelok, me-           (tetapi) tidak bertemu (dengan-",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

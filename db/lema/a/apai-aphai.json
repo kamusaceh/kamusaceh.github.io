@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-A-0278",
+ "berkas": "a/apai-aphai.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "apai, aphai",
+ "headword_verified": "apai, aphai",
+ "search_form": "apai",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 53.",
+ "jawi": "اڤاي, افاي",
+ "halaman": {
+  "mulai": "53",
+  "selesai": "53"
+ },
+ "makna": [
+  {
+   "definition_raw": "hafal, belajar di luar kepala: teungku nyan ka kuruan ban IheepTohjih; teungku itu telah dapat menghafal Alquran 30 jus. meu—, menghafalkan; peu-, menyuruh hafal.",
+   "confidence": "low"
+  }
+ ]
+}

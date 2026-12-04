@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B173-0167",
+ "berkas": "k/kleumbu-keuleumbu.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "kleumbu, keuleumbu",
+ "headword_verified": "kleumbu, keuleumbu",
+ "search_form": "kleumbu, keuleumbu",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 463, baris 27; kutipan mentah: kleumbu, keuleumbu n kelambu:           klih y glih J1 PDF layout verification (layout_exact_or_normalized); source page 463.",
+ "jawi": "کليومبو, کيوليومبو",
+ "halaman": {
+  "mulai": 463.0,
+  "selesai": 463.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kleumbu, keuleumbu n kelambu:           klih y glih",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

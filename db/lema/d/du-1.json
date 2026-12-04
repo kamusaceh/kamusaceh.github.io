@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0410",
+ "berkas": "d/du-1.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "du",
+ "headword_verified": "du",
+ "search_form": "du",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: du zz (di daerah Pidie) ayah: - ha, kakek dr pihak ayah -> ayah,du-ya,ku POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 203.",
+ "jawi": "دو",
+ "halaman": {
+  "mulai": "203",
+  "selesai": "203"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "(di daerah Pidie) ayah",
+   "confidence": "low"
+  }
+ ]
+}

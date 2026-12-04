@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B174-0115",
+ "berkas": "l/labot.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "labot",
+ "headword_verified": "labot",
+ "search_form": "labot",
+ "part_of_speech": "adv",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 504, baris 4; kutipan mentah: labot adv tentu saja, pasti, lon sangka  ini, orang berbelanja di kedai si- J1 PDF layout verification (layout_exact_or_normalized); source page 504.",
+ "jawi": "لابوت",
+ "halaman": {
+  "mulai": 504.0,
+  "selesai": 504.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "labot adv tentu saja, pasti, lon sangka  ini, orang berbelanja di kedai si-",
+   "label": "adv",
+   "confidence": "low"
+  }
+ ]
+}

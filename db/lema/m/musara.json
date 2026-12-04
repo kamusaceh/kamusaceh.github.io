@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B183-0039",
+ "berkas": "m/musara.json",
+ "volume_id": "J2",
+ "section_id": "B183",
+ "headword_original": "musara",
+ "headword_verified": "musara",
+ "search_form": "musara",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 67, baris 26; unit 61-70; kutipan mentah: musara n pajak yg dikutip'dr hasil-         Ia bermusuhan dng saya; pu-, Visual check PDF halaman 67: lema \"musara\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "موسارا",
+ "halaman": {
+  "mulai": 67.0,
+  "selesai": 67.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "musara n pajak yg dikutip'dr hasil-         Ia bermusuhan dng saya; pu-,",
+   "confidence": "low"
+  }
+ ]
+}

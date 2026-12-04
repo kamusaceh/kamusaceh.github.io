@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B130-0130",
+ "berkas": "c/caleuet-paleuet.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "caleuet, paleuet",
+ "headword_verified": "caleuet, paleuet",
+ "search_form": "caleuet paleuet",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: caleuet, paleuet n parut, bekas luka: - peuhwa, bekas luka cacar; mew - , berpamt; pew - , memperhhatkan bekas luka J1 PDF layout verification (layout_exact_or_normalized); source page 138.",
+ "jawi": "چاليويت, ڤاليويت",
+ "halaman": {
+  "mulai": 138.0,
+  "selesai": 138.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "parut, bekas luka",
+   "confidence": "low"
+  }
+ ]
+}

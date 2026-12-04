@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B213-0026",
+ "berkas": "t/takkid-teekid-tokid.json",
+ "volume_id": "J2",
+ "section_id": "B213",
+ "headword_original": "takkid, teekid, tokid",
+ "headword_verified": "takkid, teekid, tokid",
+ "search_form": "takkid, teekid, tokid",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 368, baris 5; unit 361-370; kutipan mentah: takkid, teekid, tokid n penguat, (is-        cerita); meungnyo hana - , h 'an Visual check PDF halaman 368: lema \"takkid, teekid, tokid\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تاککيد, تييکيد, توکيد",
+ "halaman": {
+  "mulai": 368.0,
+  "selesai": 368.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "takkid, teekid, tokid n penguat, (is-        cerita); meungnyo hana - , h 'an",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B171-0035",
+ "berkas": "i/indra.json",
+ "volume_id": "J1",
+ "section_id": "B171",
+ "headword_original": "indra",
+ "headword_verified": "indra",
+ "search_form": "indra",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 334, baris 34; kutipan mentah: indra zz sj makhluk langit (dl hik): J1 PDF layout verification (layout_exact_or_normalized); source page 334.",
+ "jawi": "يندرا",
+ "halaman": {
+  "mulai": 334.0,
+  "selesai": 334.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "indra zz sj makhluk langit (dl hik):",
+   "confidence": "low"
+  }
+ ]
+}

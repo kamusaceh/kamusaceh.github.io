@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B224-0024",
+ "berkas": "u/ujud-wujud.json",
+ "volume_id": "J2",
+ "section_id": "B224",
+ "headword_original": "ujud, wujud",
+ "headword_verified": "ujud, wujud",
+ "search_form": "ujud, wujud",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 477, baris 31; unit 471-480; kutipan mentah: ujud, wujud n wujud, ada: Ion tuan- Visual check PDF halaman 477: lema \"ujud, wujud\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "وجود, ووجود",
+ "halaman": {
+  "mulai": 477.0,
+  "selesai": 477.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ujud, wujud n wujud, ada: Ion tuan-",
+   "confidence": "low"
+  }
+ ]
+}

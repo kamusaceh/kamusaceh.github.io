@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B203-0001",
+ "berkas": "i/irom.json",
+ "volume_id": "J2",
+ "section_id": "B203",
+ "headword_original": "Irom",
+ "headword_verified": "Irom",
+ "search_form": "irom",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 261, baris 17; unit 261-270; kutipan mentah: Irom n Turki: nanggroe -, negeri Visual check PDF halaman 261: lema \"Irom\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "يروم",
+ "halaman": {
+  "mulai": 261.0,
+  "selesai": 261.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "Irom n Turki: nanggroe -, negeri",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0161",
+ "berkas": "d/damak.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "damak",
+ "headword_verified": "damak",
+ "search_form": "damak",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: damak zz damak, panah yg ditiup dng sumpitan utk menembak burung ->• sumpit POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 180.",
+ "jawi": "داماک",
+ "halaman": {
+  "mulai": "180",
+  "selesai": "180"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "damak, panah yg ditiup dng sumpitan utk menembak burung",
+   "confidence": "low"
+  }
+ ]
+}

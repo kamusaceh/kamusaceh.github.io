@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B-0003",
+ "berkas": "b/ba-3.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "3ba",
+ "headword_verified": "3ba",
+ "search_form": "ba",
+ "homonym_no": "3",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Headword 3ba and gloss visually read on PDF 68; source line omits an explicit POS abbreviation. J1 PDF layout verification (layout_exact_or_normalized); source page 68.",
+ "jawi": "3با",
+ "halaman": {
+  "mulai": "68",
+  "selesai": "68"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ayah, hamba sahaya (terutama disebut oleh anak-anak)",
+   "confidence": "medium"
+  }
+ ]
+}

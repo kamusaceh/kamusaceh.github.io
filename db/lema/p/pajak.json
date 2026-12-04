@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B187-0016",
+ "berkas": "p/pajak.json",
+ "volume_id": "J2",
+ "section_id": "B187",
+ "headword_original": "pajak",
+ "headword_verified": "pajak",
+ "search_form": "pajak",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 105, baris 32; unit 101-110; kutipan mentah: pajak n pajak, bentuk tambahan da- Visual check PDF halaman 105: lema \"pajak\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤاجاک",
+ "halaman": {
+  "mulai": 105.0,
+  "selesai": 105.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pajak n pajak, bentuk tambahan da-",
+   "confidence": "low"
+  }
+ ]
+}

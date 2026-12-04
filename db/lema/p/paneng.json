@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B216-0018",
+ "berkas": "p/paneng.json",
+ "volume_id": "J2",
+ "section_id": "B216",
+ "headword_original": "paneng",
+ "headword_verified": "paneng",
+ "search_form": "paneng",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 398, baris 36; unit 391-400; kutipan mentah: paneng v berjalan kesana kemari, t'et-t'ot n sibuk, kacau-balau, kalang Visual check PDF halaman 398: lema \"paneng\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤانيڠ",
+ "halaman": {
+  "mulai": 398.0,
+  "selesai": 398.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "paneng v berjalan kesana kemari, t'et-t'ot n sibuk, kacau-balau, kalang",
+   "confidence": "low"
+  }
+ ]
+}

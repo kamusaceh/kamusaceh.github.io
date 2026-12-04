@@ -1,0 +1,34 @@
+{
+ "id": "J1-E-A-0328",
+ "berkas": "a/are-2.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "are",
+ "headword_verified": "are",
+ "search_form": "are",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Homonym marker tampak superskrip 2 di scan. J1 PDF layout verification (layout_exact_or_normalized); source page 57.",
+ "jawi": "اري",
+ "halaman": {
+  "mulai": "57",
+  "selesai": "57"
+ },
+ "makna": [
+  {
+   "definition_raw": "ukuran isi, takaran (utk beras dll), 2 liter: are breueh, takaran beras; are nyang sabe, raja nyang ade, banda nyan rame, ukuran yg besar, raja yg adil, bandar yg ramai atau makmur.",
+   "confidence": "medium"
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P057-005",
+   "target_text": "lhee",
+   "relation": "redirect",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 57; target belum dicocokkan."
+  }
+ ]
+}

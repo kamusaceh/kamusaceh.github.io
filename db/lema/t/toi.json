@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B220-0028",
+ "berkas": "t/toi.json",
+ "volume_id": "J2",
+ "section_id": "B220",
+ "headword_original": "toi",
+ "headword_verified": "toi",
+ "search_form": "toi",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 439, baris 40; unit 431-440; kutipan mentah: toi n balok-balok melintang yg me-            rong     keututok, burong hantu -> Visual check PDF halaman 439: lema \"toi\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "توي",
+ "halaman": {
+  "mulai": 439.0,
+  "selesai": 439.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "toi n balok-balok melintang yg me-            rong     keututok, burong hantu ->",
+   "confidence": "low"
+  }
+ ]
+}

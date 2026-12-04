@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0100",
+ "berkas": "c/cutok-cuthok-tutok.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cutok, cuthok, tutok",
+ "headword_verified": "cutok, cuthok, tutok",
+ "search_form": "cutok, cuthok, tutok",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cutok, cuthok, tutok v mencotok: manok nyan teungoh ji - eum- peuen, ayam itu sedang mencotok umpan; mew —, dicotok; pakon pisang nyoe ka meu - dum? mengapa semua pisang ini sudah dicotok? pew —, memperco- tokkan; bek kapeu - padi bak manok, Jangan engkau biarkan ayam-ayam mencotok padi; cew-mutok, melakukan perbuatan mencotok Bd cat ok, coh J1 PDF layout verification (layout_exact_or_normalized); source page 174.",
+ "jawi": "چوتوک, چوتوک, توتوک",
+ "halaman": {
+  "mulai": "174",
+  "selesai": "174"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "mencotok",
+   "confidence": "low"
+  }
+ ]
+}

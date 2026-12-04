@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B192-0001",
+ "berkas": "p/peunyie.json",
+ "volume_id": "J2",
+ "section_id": "B192",
+ "headword_original": "peunyie",
+ "headword_verified": "peunyie",
+ "search_form": "peunyie",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 151, baris 4; unit 151-160; kutipan mentah: peunyie -> pinyie. Visual check PDF halaman 151: lema \"peunyie\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤيوڽيي",
+ "halaman": {
+  "mulai": 151.0,
+  "selesai": 151.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "peunyie -> pinyie.",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B215-0022",
+ "berkas": "t/tapi.json",
+ "volume_id": "J2",
+ "section_id": "B215",
+ "headword_original": "tapi",
+ "headword_verified": "tapi",
+ "search_form": "tapi",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 388, baris 11; unit 381-390; kutipan mentah: tapi -> teutapi Visual check PDF halaman 388: lema \"tapi\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تاڤي",
+ "halaman": {
+  "mulai": 388.0,
+  "selesai": 388.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tapi -> teutapi",
+   "confidence": "low"
+  }
+ ]
+}

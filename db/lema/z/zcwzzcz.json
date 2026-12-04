@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B171-0125",
+ "berkas": "z/zcwzzcz.json",
+ "volume_id": "J1",
+ "section_id": "B171",
+ "headword_original": "Zcwzzcz",
+ "headword_verified": "Zcwzzcz",
+ "search_form": "zcwzzcz",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 360, baris 13; kutipan mentah: Zcwzzcz zzgozz azzewZc kunci, jam ta-    tanaman padi yg tidak menjadi. J1 PDF layout verification (layout_exact_or_normalized); source page 360.",
+ "jawi": "زچوززچز",
+ "halaman": {
+  "mulai": 360.0,
+  "selesai": 360.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "Zcwzzcz zzgozz azzewZc kunci, jam ta-    tanaman padi yg tidak menjadi.",
+   "confidence": "low"
+  }
+ ]
+}

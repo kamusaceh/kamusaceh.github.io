@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B201-0024",
+ "berkas": "r/reusam.json",
+ "volume_id": "J2",
+ "section_id": "B201",
+ "headword_original": "reusam",
+ "headword_verified": "reusam",
+ "search_form": "reusam",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 246, baris 39; unit 241-250; kutipan mentah: reusam n kebiasaan, adat istiadat su-       membuat      sbg  kebiasaan Visual check PDF halaman 246: lema \"reusam\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ريوسام",
+ "halaman": {
+  "mulai": 246.0,
+  "selesai": 246.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "reusam n kebiasaan, adat istiadat su-       membuat      sbg  kebiasaan",
+   "confidence": "low"
+  }
+ ]
+}

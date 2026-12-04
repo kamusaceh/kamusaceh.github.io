@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B171-0044",
+ "berkas": "i/ipok.json",
+ "volume_id": "J1",
+ "section_id": "B171",
+ "headword_original": "ipok",
+ "headword_verified": "ipok",
+ "search_form": "ipok",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 337, baris 6; kutipan mentah: ipok zz kantong (dr kain): - bajee,         keuntunpannya (pb) = Walaupun J1 PDF layout verification (layout_exact_or_normalized); source page 337.",
+ "jawi": "يڤوک",
+ "halaman": {
+  "mulai": 337.0,
+  "selesai": 337.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ipok zz kantong (dr kain): - bajee,         keuntunpannya (pb) = Walaupun",
+   "confidence": "low"
+  }
+ ]
+}

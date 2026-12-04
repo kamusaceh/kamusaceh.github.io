@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B170-0119",
+ "berkas": "h/haroih-baroh.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "haroih, baroh",
+ "headword_verified": "haroih, baroh",
+ "search_form": "haroih, baroh",
+ "part_of_speech": "adv",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 307, baris 3; kutipan mentah: haroih, baroh adv hams, wajar, dibe-        ngat tertarik kpd dara itu, rupa- J1 PDF layout verification (layout_exact_or_normalized); source page 307.",
+ "jawi": "هارويه, باروه",
+ "halaman": {
+  "mulai": 307.0,
+  "selesai": 307.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "haroih, baroh adv hams, wajar, dibe-        ngat tertarik kpd dara itu, rupa-",
+   "label": "adv",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B175-0031",
+ "berkas": "l/lari.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "lari",
+ "headword_verified": "lari",
+ "search_form": "lari",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 529, baris 30; kutipan mentah: lari zz kotak-kotak tempat meletak-           tajam pd sebelah sisi; teubee J1 PDF layout verification (layout_exact_or_normalized); source page 529.",
+ "jawi": "لاري",
+ "halaman": {
+  "mulai": 529.0,
+  "selesai": 529.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lari zz kotak-kotak tempat meletak-           tajam pd sebelah sisi; teubee",
+   "confidence": "low"
+  }
+ ]
+}

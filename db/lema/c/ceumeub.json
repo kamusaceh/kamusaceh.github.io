@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B150-0023",
+ "berkas": "c/ceumeub.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "ceumeub",
+ "headword_verified": "ceumeub",
+ "search_form": "ceumeub",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: ceumeub a sebentar timbul dng mulut ke atas (tt ikan yg hendak J1 PDF layout verification (layout_exact_or_normalized); source page 151.",
+ "jawi": "چيوميوب",
+ "halaman": {
+  "mulai": 151.0,
+  "selesai": 151.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "sebentar timbul dng mulut ke atas (tt ikan yg hendak menghhup udara)",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B172-0115",
+ "berkas": "k/kapak-2.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "kapak",
+ "headword_verified": "kapak",
+ "search_form": "kapak",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 400, baris 34; kutipan mentah: kapak n lembing, pendahan (dng            kasih); tajak u gli tajak koh pa- J1 PDF layout verification (layout_exact_or_normalized); source page 400.",
+ "jawi": "کاڤاک",
+ "halaman": {
+  "mulai": 400.0,
+  "selesai": 400.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kapak n lembing, pendahan (dng            kasih); tajak u gli tajak koh pa-",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

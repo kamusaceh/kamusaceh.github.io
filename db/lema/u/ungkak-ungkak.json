@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B225-0022",
+ "berkas": "u/ungkak-ungkak.json",
+ "volume_id": "J2",
+ "section_id": "B225",
+ "headword_original": "ungkak-ungkak",
+ "headword_verified": "ungkak-ungkak",
+ "search_form": "ungkak-ungkak",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 489, baris 7; unit 481-490; kutipan mentah: ungkak-ungkak -> eungkak Visual check PDF halaman 489: lema \"ungkak-ungkak\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "وڠکاک-وڠکاک",
+ "halaman": {
+  "mulai": 489.0,
+  "selesai": 489.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ungkak-ungkak -> eungkak",
+   "confidence": "low"
+  }
+ ]
+}

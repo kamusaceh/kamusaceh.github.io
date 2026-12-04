@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0116",
+ "berkas": "d/dadu.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "dadu",
+ "headword_verified": "dadu",
+ "search_form": "dadu",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: dadu, boh dadu zz batu dadu: bruek -, batok penutup dadu yg se- J1 PDF layout verification (layout_exact_or_normalized); source page 176.",
+ "jawi": "دادو",
+ "halaman": {
+  "mulai": "176",
+  "selesai": "176"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "boh dadu zz batu dadu: bruek -, batok penutup dadu yg sedang diputar; tika -, lapak dadu; dpi —, phing tempat memutar dadu; tob —, bertamh dadu; mew - , = mew 'en -, bermain dadu, bertamh dadu -*• judi",
+   "confidence": "low"
+  }
+ ]
+}

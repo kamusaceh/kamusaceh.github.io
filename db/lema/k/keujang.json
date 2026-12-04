@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B173-0002",
+ "berkas": "k/keujang.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "keujang",
+ "headword_verified": "keujang",
+ "search_form": "keujang",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 421, baris 24; kutipan mentah: keujang v terengah-engah (ump krn         keujruen zz gelar para kepala di dl J1 PDF layout verification (layout_exact_or_normalized); source page 421.",
+ "jawi": "کيوجاڠ",
+ "halaman": {
+  "mulai": 421.0,
+  "selesai": 421.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "keujang v terengah-engah (ump krn         keujruen zz gelar para kepala di dl",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

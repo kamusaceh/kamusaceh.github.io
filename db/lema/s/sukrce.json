@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B212-0002",
+ "berkas": "s/sukrce.json",
+ "volume_id": "J2",
+ "section_id": "B212",
+ "headword_original": "sukrce",
+ "headword_verified": "sukrce",
+ "search_form": "sukrce",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 351, baris 7; unit 351-360; kutipan mentah: sukrce v menerpa, menyerbu: sitrle           sesama      pahlawan,    maka berlaga- Visual check PDF halaman 351: lema \"sukrce\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سوکرچي",
+ "halaman": {
+  "mulai": 351.0,
+  "selesai": 351.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sukrce v menerpa, menyerbu: sitrle           sesama      pahlawan,    maka berlaga-",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B213-0033",
+ "berkas": "t/takua-1.json",
+ "volume_id": "J2",
+ "section_id": "B213",
+ "headword_original": "2takua",
+ "headword_verified": "2takua",
+ "search_form": "2takua",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 369, baris 9; unit 361-370; kutipan mentah: 2takua n tekua: bajee - , baju berle-    nya tersembunyi sekali maknanya. Visual check PDF halaman 369: lema \"2takua\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "2تاکوا",
+ "halaman": {
+  "mulai": 369.0,
+  "selesai": 369.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "2takua n tekua: bajee - , baju berle-    nya tersembunyi sekali maknanya.",
+   "confidence": "low"
+  }
+ ]
+}

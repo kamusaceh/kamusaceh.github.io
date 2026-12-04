@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B187-0024",
+ "berkas": "p/paksi.json",
+ "volume_id": "J2",
+ "section_id": "B187",
+ "headword_original": "paksi",
+ "headword_verified": "paksi",
+ "search_form": "paksi",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 108, baris 37; unit 101-110; kutipan mentah: paksi n burung (dl hik): bek antara          tancap shg paku itu keluar), Visual check PDF halaman 108: lema \"paksi\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤاکسي",
+ "halaman": {
+  "mulai": 108.0,
+  "selesai": 108.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "paksi n burung (dl hik): bek antara          tancap shg paku itu keluar),",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B179-0011",
+ "berkas": "m/mantroih.json",
+ "volume_id": "J2",
+ "section_id": "B179",
+ "headword_original": "mantroih",
+ "headword_verified": "mantroih",
+ "search_form": "mantroih",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 22, baris 38; unit 21-30; kutipan mentah: mantroih n mantros, kelasi: sikin manyang a tinggi, ketinggian, di atas: Visual check PDF halaman 22: lema \"mantroih\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "مانترويه",
+ "halaman": {
+  "mulai": 22.0,
+  "selesai": 22.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "mantroih n mantros, kelasi: sikin manyang a tinggi, ketinggian, di atas:",
+   "confidence": "low"
+  }
+ ]
+}

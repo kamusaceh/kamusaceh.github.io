@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B175-0008",
+ "berkas": "l/langga.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "langga",
+ "headword_verified": "langga",
+ "search_form": "langga",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 522, baris 14; kutipan mentah: langga v melanggar, menubmk, mele-              berapa luas tanah Anda J1 PDF layout verification (layout_exact_or_normalized); source page 522.",
+ "jawi": "لاڠگا",
+ "halaman": {
+  "mulai": 522.0,
+  "selesai": 522.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "langga v melanggar, menubmk, mele-              berapa luas tanah Anda",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

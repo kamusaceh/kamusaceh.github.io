@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B173-0062",
+ "berkas": "k/keureuja.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "keureuja",
+ "headword_verified": "keureuja",
+ "search_form": "keureuja",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 435, baris 32; kutipan mentah: keureuja zz upacara yg telah diten-       gemertak nyaring; memperdengar- J1 PDF layout verification (layout_exact_or_normalized); source page 435.",
+ "jawi": "کيوريوجا",
+ "halaman": {
+  "mulai": 435.0,
+  "selesai": 435.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "keureuja zz upacara yg telah diten-       gemertak nyaring; memperdengar-",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B169-0012",
+ "berkas": "e/eumpung.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "eumpung",
+ "headword_verified": "eumpung",
+ "search_form": "eumpung",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 222, baris 23; kutipan mentah: eumpung n sarang,kandang, sangkar, J1 PDF layout verification (layout_exact_or_normalized); source page 222.",
+ "jawi": "يومڤوڠ",
+ "halaman": {
+  "mulai": 222.0,
+  "selesai": 222.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "eumpung n sarang,kandang, sangkar,",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

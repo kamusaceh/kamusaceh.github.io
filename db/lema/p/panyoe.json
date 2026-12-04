@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B189-0001",
+ "berkas": "p/panyoe.json",
+ "volume_id": "J2",
+ "section_id": "B189",
+ "headword_original": "panyoe",
+ "headword_verified": "panyoe",
+ "search_form": "panyoe",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 121, baris 27; unit 121-130; kutipan mentah: panyoe -> panjoe Visual check PDF halaman 121: lema \"panyoe\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤاڽوي",
+ "halaman": {
+  "mulai": 121.0,
+  "selesai": 121.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "panyoe -> panjoe",
+   "confidence": "low"
+  }
+ ]
+}

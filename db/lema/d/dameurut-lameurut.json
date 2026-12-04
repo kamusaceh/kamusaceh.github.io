@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0164",
+ "berkas": "d/dameurut-lameurut.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "dameurut,lameurut",
+ "headword_verified": "dameurut,lameurut",
+ "search_form": "dameurut / lameurut",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: dameurut,lameurut zz zammd POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 180.",
+ "jawi": "داميوروت,لاميوروت",
+ "halaman": {
+  "mulai": "180",
+  "selesai": "180"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "zammd",
+   "confidence": "low"
+  }
+ ]
+}

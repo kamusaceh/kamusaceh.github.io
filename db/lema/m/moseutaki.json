@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B182-0043",
+ "berkas": "m/moseutaki.json",
+ "volume_id": "J2",
+ "section_id": "B182",
+ "headword_original": "moseutaki",
+ "headword_verified": "moseutaki",
+ "search_form": "moseutaki",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 58, baris 17; unit 51-60; kutipan mentah: moseutaki -> moseutaka. Visual check PDF halaman 58: lema \"moseutaki\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "موسيوتاکي",
+ "halaman": {
+  "mulai": 58.0,
+  "selesai": 58.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "moseutaki -> moseutaka.",
+   "confidence": "low"
+  }
+ ]
+}

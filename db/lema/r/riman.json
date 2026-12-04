@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B202-0011",
+ "berkas": "r/riman.json",
+ "volume_id": "J2",
+ "section_id": "B202",
+ "headword_original": "riman",
+ "headword_verified": "riman",
+ "search_form": "riman",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 252, baris 19; unit 251-260; kutipan mentah: riman n sj tanaman palma yg berserat Visual check PDF halaman 252: lema \"riman\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ريمان",
+ "halaman": {
+  "mulai": 252.0,
+  "selesai": 252.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "riman n sj tanaman palma yg berserat",
+   "confidence": "low"
+  }
+ ]
+}

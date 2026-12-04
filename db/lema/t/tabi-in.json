@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B213-0008",
+ "berkas": "t/tabi-in.json",
+ "volume_id": "J2",
+ "section_id": "B213",
+ "headword_original": "tabi'in",
+ "headword_verified": "tabi'in",
+ "search_form": "tabi'in",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 362, baris 20; unit 361-370; kutipan mentah: tabi'in n pengikut: tab'ek -, turun         narik layar sehingga dpt menang- Visual check PDF halaman 362: lema \"tabi'in\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تابيعين",
+ "halaman": {
+  "mulai": 362.0,
+  "selesai": 362.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tabi'in n pengikut: tab'ek -, turun         narik layar sehingga dpt menang-",
+   "confidence": "low"
+  }
+ ]
+}

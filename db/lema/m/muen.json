@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B183-0002",
+ "berkas": "m/muen.json",
+ "volume_id": "J2",
+ "section_id": "B183",
+ "headword_original": "muen",
+ "headword_verified": "muen",
+ "search_form": "muen",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 61, baris 17; unit 61-70; kutipan mentah: muen n jerawat, bisul di muka: -sira,        ciptaan, makhluk: roh - bukon Visual check PDF halaman 61: lema \"muen\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "موين",
+ "halaman": {
+  "mulai": 61.0,
+  "selesai": 61.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "muen n jerawat, bisul di muka: -sira,        ciptaan, makhluk: roh - bukon",
+   "confidence": "low"
+  }
+ ]
+}

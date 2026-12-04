@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B175-0170",
+ "berkas": "l/lihe.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "lihe",
+ "headword_verified": "lihe",
+ "search_form": "lihe",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 565, baris 35; kutipan mentah: lihe zz leher (hik): keunong peudeu-          dinyanyikan secara Aceh, Mela- J1 PDF layout verification (layout_exact_or_normalized); source page 565.",
+ "jawi": "ليهي",
+ "halaman": {
+  "mulai": 565.0,
+  "selesai": 565.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lihe zz leher (hik): keunong peudeu-          dinyanyikan secara Aceh, Mela-",
+   "confidence": "low"
+  }
+ ]
+}

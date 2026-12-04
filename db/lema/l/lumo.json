@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B176-0044",
+ "berkas": "l/lumo.json",
+ "volume_id": "J1",
+ "section_id": "B176",
+ "headword_original": "lumo",
+ "headword_verified": "lumo",
+ "search_form": "lumo",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 582, baris 40; kutipan mentah: lumo v melumur, menyapu: ta - J1 PDF layout verification (layout_exact_or_normalized); source page 582.",
+ "jawi": "لومو",
+ "halaman": {
+  "mulai": 582.0,
+  "selesai": 582.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lumo v melumur, menyapu: ta -",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

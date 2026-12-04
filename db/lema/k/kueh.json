@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B174-0054",
+ "berkas": "k/kueh.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "1kueh",
+ "headword_verified": "1kueh",
+ "search_form": "1kueh",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 485, baris 13; kutipan mentah: 1kueh v menggali, menggorek: -              siat! Hujan hendak turun, raup- J1 PDF layout verification (layout_exact_or_normalized); source page 485.",
+ "jawi": "1کويه",
+ "halaman": {
+  "mulai": 485.0,
+  "selesai": 485.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "1kueh v menggali, menggorek: -              siat! Hujan hendak turun, raup-",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

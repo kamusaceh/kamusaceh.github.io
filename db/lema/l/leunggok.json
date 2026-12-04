@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B175-0117",
+ "berkas": "l/leunggok.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "leunggok",
+ "headword_verified": "leunggok",
+ "search_form": "leunggok",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 549, baris 28; kutipan mentah: leunggok v membengkokkan ke ba-                 gata, dum peue na, Pakaian Anda J1 PDF layout verification (layout_exact_or_normalized); source page 549.",
+ "jawi": "ليوڠگوک",
+ "halaman": {
+  "mulai": 549.0,
+  "selesai": 549.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "leunggok v membengkokkan ke ba-                 gata, dum peue na, Pakaian Anda",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

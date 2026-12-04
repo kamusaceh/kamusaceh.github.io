@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B-0157",
+ "berkas": "b/bak-be.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bak be",
+ "headword_verified": "bak be",
+ "search_form": "bak be",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Candidate otomatis dari raw OCR; belum dipisahkan sempurna dari kolom; perlu visual check; tidak final. Pos `zz` dipindahkan dari jenis kata: hanya OCR mentah, bukan label POS; perlu verifikasi visual. Pos `zz` dipindahkan dari jenis kata: hanya OCR mentah, bukan label POS; perlu verifikasi visual. J1 PDF layout verification (layout_exact_or_normalized); source page 91.",
+ "jawi": "باک بي",
+ "halaman": {
+  "mulai": "91",
+  "selesai": "91"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "bak be zz pohon sukaduduk,                bertiang tiga",
+   "definition_verified": "bak be zz pohon sukaduduk,                bertiang tiga",
+   "confidence": "low"
+  }
+ ]
+}

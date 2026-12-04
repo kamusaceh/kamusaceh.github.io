@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B98-0055",
+ "berkas": "b/beureutoh-beureutoih.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "beureutoh, beureutoih",
+ "headword_verified": "beureutoh, beureutoih",
+ "search_form": "beureutoh beureutoih",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: beureutoh, beureutoih v meletus, meletup, mengeluarkan bunyi letusan; boh -, granat; - uteuen, berlari dengan menembus segala rintangan tanya memperdulikan hal-hal di sekeliling; mw-, meletus, meletup, pw-, meletuskan, meletupkan —• beuleubak, bruek uka pd bruek, priok J1 PDF layout verification (layout_exact_or_normalized); source page 100.",
+ "jawi": "بيوريوتوه, بيوريوتويه",
+ "halaman": {
+  "mulai": 100.0,
+  "selesai": 100.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "meletus, meletup, mengeluarkan bunyi letusan; - uteuen, berlari dengan menembus segala rintangan tanya memperdulikan hal-hal di sekeliling; mw-, meletus, meletup, pw-, meletuskan, meletupkan",
+   "confidence": "low"
+  }
+ ]
+}

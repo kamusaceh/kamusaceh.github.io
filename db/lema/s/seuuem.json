@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B209-0001",
+ "berkas": "s/seuuem.json",
+ "volume_id": "J2",
+ "section_id": "B209",
+ "headword_original": "seuuem",
+ "headword_verified": "seuuem",
+ "search_form": "seuuem",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 321, baris 4; unit 321-330; kutipan mentah: seuuem a panas, terbakar, pedas 2sia, sia-sia sia-sia, tak ada gunanya, Visual check PDF halaman 321: lema \"seuuem\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيوويم",
+ "halaman": {
+  "mulai": 321.0,
+  "selesai": 321.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "seuuem a panas, terbakar, pedas 2sia, sia-sia sia-sia, tak ada gunanya,",
+   "confidence": "low"
+  }
+ ]
+}

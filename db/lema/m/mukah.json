@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B183-0012",
+ "berkas": "m/mukah.json",
+ "volume_id": "J2",
+ "section_id": "B183",
+ "headword_original": "mukah",
+ "headword_verified": "mukah",
+ "search_form": "mukah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 62, baris 34; unit 61-70; kutipan mentah: mukah n mukah, gendak: peue ka-           dng mulut dan serentak berniat Visual check PDF halaman 62: lema \"mukah\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "موکاه",
+ "halaman": {
+  "mulai": 62.0,
+  "selesai": 62.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "mukah n mukah, gendak: peue ka-           dng mulut dan serentak berniat",
+   "confidence": "low"
+  }
+ ]
+}

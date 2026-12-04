@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B200-0040",
+ "berkas": "r/reumon.json",
+ "volume_id": "J2",
+ "section_id": "B200",
+ "headword_original": "reumon",
+ "headword_verified": "reumon",
+ "search_form": "reumon",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 240, baris 36; unit 231-240; kutipan mentah: reumon a babak-belur, terasa sakit:           luka; pakon tapeu- ija gob lé Visual check PDF halaman 240: lema \"reumon\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ريومون",
+ "halaman": {
+  "mulai": 240.0,
+  "selesai": 240.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "reumon a babak-belur, terasa sakit:           luka; pakon tapeu- ija gob lé",
+   "confidence": "low"
+  }
+ ]
+}

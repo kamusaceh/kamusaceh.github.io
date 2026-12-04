@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B202-0038",
+ "berkas": "i/iroe.json",
+ "volume_id": "J2",
+ "section_id": "B202",
+ "headword_original": "ïroe",
+ "headword_verified": "ïroe",
+ "search_form": "ïroe",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 259, baris 2; unit 251-260; kutipan mentah: ïroe —> doe. Visual check PDF halaman 259: lema \"ïroe\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "يروي",
+ "halaman": {
+  "mulai": 259.0,
+  "selesai": 259.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ïroe —> doe.",
+   "confidence": "low"
+  }
+ ]
+}

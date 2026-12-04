@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0178",
+ "berkas": "d/dangdhot.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "dangdhot",
+ "headword_verified": "dangdhot",
+ "search_form": "dangdhot",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: dangdhot a sibuk: pakon - that gata? Mengapa Anda sibuk se- kali? pew - droe, menyibuk- nyibukkan dhi -*- dehdoh J1 PDF layout verification (layout_exact_or_normalized); source page 182.",
+ "jawi": "داڠضوت",
+ "halaman": {
+  "mulai": "182",
+  "selesai": "182"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sibuk",
+   "confidence": "low"
+  }
+ ]
+}

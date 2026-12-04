@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B169-0027",
+ "berkas": "e/euntok.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "euntok",
+ "headword_verified": "euntok",
+ "search_form": "euntok",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 225, baris 20; kutipan mentah: euntok zz aneuk -, palang penutup J1 PDF layout verification (layout_exact_or_normalized); source page 225.",
+ "jawi": "يونتوک",
+ "halaman": {
+  "mulai": 225.0,
+  "selesai": 225.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "euntok zz aneuk -, palang penutup",
+   "confidence": "low"
+  }
+ ]
+}

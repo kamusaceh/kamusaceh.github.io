@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B175-0025",
+ "berkas": "i/iaraih.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "Iaraih",
+ "headword_verified": "Iaraih",
+ "search_form": "iaraih",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 528, baris 35; kutipan mentah: Iaraih n laras (senapan): meu—,               dak dibenarkan orang memotong J1 PDF layout verification (layout_exact_or_normalized); source page 528.",
+ "jawi": "يارايه",
+ "halaman": {
+  "mulai": 528.0,
+  "selesai": 528.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "Iaraih n laras (senapan): meu—,               dak dibenarkan orang memotong",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

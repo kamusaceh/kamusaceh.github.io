@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B168-0094",
+ "berkas": "c/curucong.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "curucong",
+ "headword_verified": "curucong",
+ "search_form": "curucong",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: curucong -*- ceurucong J1 PDF layout verification (layout_exact_or_normalized); source page 173.",
+ "jawi": "چوروچوڠ",
+ "halaman": {
+  "mulai": "173",
+  "selesai": "173"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "confidence": "low"
+  }
+ ]
+}

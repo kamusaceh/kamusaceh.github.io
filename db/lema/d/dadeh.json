@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0112",
+ "berkas": "d/dadeh.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "dadeh",
+ "headword_verified": "dadeh",
+ "search_form": "dadeh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: dadeh zz dadih, susu kerbau yg di- kentalkan J1 PDF layout verification (layout_exact_or_normalized); source page 176.",
+ "jawi": "داديه",
+ "halaman": {
+  "mulai": "176",
+  "selesai": "176"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "zz dadih, susu kerbau yg dikentalkan: ulee -, kepala dadih; peh -, mencapurkan dadih dng gula dan pisang; w - , kepala lilin",
+   "confidence": "low"
+  }
+ ]
+}

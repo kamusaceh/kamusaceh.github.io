@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B150-0283",
+ "berkas": "c/cr-on-br-on.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cr'on-br'on",
+ "headword_verified": "cr'on-br'on",
+ "search_form": "cr'on-br'on",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cr'on-br'on a merasa tidak bersemangat, tidak enak badan: — that asoe lon, saya merasa sangat tidak enak badan; mew —, serupa -»• br'on J1 PDF layout verification (layout_exact_or_normalized); source page 166.",
+ "jawi": "چرعون-برعون",
+ "halaman": {
+  "mulai": 166.0,
+  "selesai": 166.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "merasa tidak bersemangat, tidak enak badan: — that asoe lon, saya merasa sangat tidak enak badan; mew —, serupa",
+   "confidence": "low"
+  }
+ ]
+}

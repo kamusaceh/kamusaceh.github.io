@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B130-0169",
+ "berkas": "c/cangkeng-mangkeueng.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cangkeng-mangkeueng",
+ "headword_verified": "cangkeng-mangkeueng",
+ "search_form": "cangkeng-mangkeueng",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cangkeng-mangkeueng -*- cangkeng J1 PDF layout verification (layout_exact_or_normalized); source page 141.",
+ "jawi": "چاڠکيڠ-ماڠکيويڠ",
+ "halaman": {
+  "mulai": 141.0,
+  "selesai": 141.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "confidence": "low"
+  }
+ ]
+}

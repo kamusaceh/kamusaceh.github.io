@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B174-0052",
+ "berkas": "k/ku-e.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "ku'e",
+ "headword_verified": "ku'e",
+ "search_form": "ku'e",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 484, baris 34; kutipan mentah: ku'e v menyumpal (ump mulut se-           —, menyuruh raba, menyumh J1 PDF layout verification (layout_exact_or_normalized); source page 484.",
+ "jawi": "کوعي",
+ "halaman": {
+  "mulai": 484.0,
+  "selesai": 484.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ku'e v menyumpal (ump mulut se-           —, menyuruh raba, menyumh",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B174-0158",
+ "berkas": "l/lambideuen.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "lambideuen",
+ "headword_verified": "lambideuen",
+ "search_form": "lambideuen",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 517, baris 33; kutipan mentah: lambideuen -> ramideuen J1 PDF layout verification (layout_exact_or_normalized); source page 517.",
+ "jawi": "لامبيديوين",
+ "halaman": {
+  "mulai": 517.0,
+  "selesai": 517.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lambideuen -> ramideuen",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B174-0036",
+ "berkas": "k/ku-a.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "ku'a",
+ "headword_verified": "ku'a",
+ "search_form": "ku'a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 480, baris 13; kutipan mentah: ku'a zz teriakan anak yg bam lahir,        (orang atau semak-semak). J1 PDF layout verification (layout_exact_or_normalized); source page 480.",
+ "jawi": "کوعا",
+ "halaman": {
+  "mulai": 480.0,
+  "selesai": 480.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ku'a zz teriakan anak yg bam lahir,        (orang atau semak-semak).",
+   "confidence": "low"
+  }
+ ]
+}

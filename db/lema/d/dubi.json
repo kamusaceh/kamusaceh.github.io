@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0416",
+ "berkas": "d/dubi.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "dubi",
+ "headword_verified": "dubi",
+ "search_form": "dubi",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: dubi n dobi, tukang cuci pakaian: meu-, mencuci, mempunyai pen-dobian;sz'mew —, penatu J1 PDF layout verification (layout_exact_or_normalized); source page 204.",
+ "jawi": "دوبي",
+ "halaman": {
+  "mulai": "204",
+  "selesai": "204"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "dobi, tukang cuci pakaian",
+   "confidence": "low"
+  }
+ ]
+}

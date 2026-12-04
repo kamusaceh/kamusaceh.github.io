@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B207-0057",
+ "berkas": "s/seulusoh.json",
+ "volume_id": "J2",
+ "section_id": "B207",
+ "headword_original": "seulusôh",
+ "headword_verified": "seulusôh",
+ "search_form": "seulusôh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 307, baris 11; unit 301-310; kutipan mentah: seulusôh, v sulusôh selusuh, mantera        nyong taduek tapeusôsah gob, Visual check PDF halaman 307: lema \"seulusôh\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيولوسوه",
+ "halaman": {
+  "mulai": 307.0,
+  "selesai": 307.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "seulusôh, v sulusôh selusuh, mantera        nyong taduek tapeusôsah gob,",
+   "confidence": "low"
+  }
+ ]
+}

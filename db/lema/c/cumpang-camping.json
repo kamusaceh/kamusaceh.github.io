@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0067",
+ "berkas": "c/cumpang-camping.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cumpang-camping",
+ "headword_verified": "cumpang-camping",
+ "search_form": "cumpang-camping",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cumpang-camping, tumpang-tampeng a compang-camping, koyak koyak akh; ija nyoe ~ , hana ngon peue fin bloe J1 PDF layout verification (layout_exact_or_normalized); source page 172.",
+ "jawi": "چومڤاڠ-چامڤيڠ",
+ "halaman": {
+  "mulai": "172",
+  "selesai": "172"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tumpang-tampeng a compang-camping, koyak koyak akh; ija nyoe ~ , hana ngon peue fin bloe, aduhai, kain ini compang-camping, saya tak ada uang utk pembeh yg baru",
+   "confidence": "low"
+  }
+ ]
+}

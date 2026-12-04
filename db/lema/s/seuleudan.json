@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B207-0038",
+ "berkas": "s/seuleudan.json",
+ "volume_id": "J2",
+ "section_id": "B207",
+ "headword_original": "seuleudan",
+ "headword_verified": "seuleudan",
+ "search_form": "seuleudan",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 305, baris 6; unit 301-310; kutipan mentah: seuleudan n seuludan, keuludan me-           tumbuh di tanaman tumpuan ba- Visual check PDF halaman 305: lema \"seuleudan\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيوليودان",
+ "halaman": {
+  "mulai": 305.0,
+  "selesai": 305.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "seuleudan n seuludan, keuludan me-           tumbuh di tanaman tumpuan ba-",
+   "confidence": "low"
+  }
+ ]
+}

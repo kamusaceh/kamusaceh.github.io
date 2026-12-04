@@ -1,0 +1,87 @@
+{
+ "id": "J1-E-A-0032",
+ "berkas": "a/acu-1.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "acu",
+ "headword_verified": "acu",
+ "search_form": "acu",
+ "homonym_no": "1",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 27.",
+ "jawi": "اچو",
+ "halaman": {
+  "mulai": "27",
+  "selesai": "27"
+ },
+ "makna": [
+  {
+   "definition_raw": "acu, acung, coba, uji: bek ta - beude lag'ee nyan! jangan Anda mengacungkan senjata spt itu. Ion keumeung — eleumee gobnyan, saya hendak menguji ilmunya atau kepandaiannya; banji — banji, - jemeutampa Ion, laju ton takji! Baru saja ia mengacungkan tangannya hendak menampar saya dengan segera saya menetak-kannya; galak that geu - eleumeegeuh bak gob laen, ia suka sekali mencoba ilmu (sihir)nya pada orang lain, meu -, diacu; peu -, mengacukan",
+   "confidence": "medium",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0005",
+     "example_raw": "bek ta - beude lag'ee nyan!; Ion keumeung — eleumee gobnyan",
+     "translation_raw": "jangan Anda mengacungkan senjata spt itu; saya hendak menguji ilmunya atau kepandaiannya",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "true"
+    }
+   ]
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P027-004",
+   "target_text": "agak",
+   "relation": "synonym",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 27; target belum dicocokkan."
+  },
+  {
+   "reference_id": "J1-REF-P027-005",
+   "target_text": "araili",
+   "relation": "synonym",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 27; target belum dicocokkan."
+  },
+  {
+   "reference_id": "J1-REF-P027-006",
+   "target_text": "ci",
+   "relation": "synonym",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 27; target belum dicocokkan."
+  },
+  {
+   "reference_id": "J1-REF-P027-007",
+   "target_text": "cubak",
+   "relation": "synonym",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 27; target belum dicocokkan."
+  },
+  {
+   "reference_id": "J1-REF-P027-008",
+   "target_text": "gamak",
+   "relation": "synonym",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 27; target belum dicocokkan."
+  },
+  {
+   "reference_id": "J1-REF-P027-009",
+   "target_text": "kacak",
+   "relation": "synonym",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 27; target belum dicocokkan."
+  },
+  {
+   "reference_id": "J1-REF-P027-010",
+   "target_text": "suba",
+   "relation": "synonym",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 27; target belum dicocokkan."
+  }
+ ]
+}

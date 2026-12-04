@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0196",
+ "berkas": "d/dareh.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "dareh",
+ "headword_verified": "dareh",
+ "search_form": "dareh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: dareh zz sj belukar berduri utk pagar: uleue —, -*- uleue POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 183.",
+ "jawi": "داريه",
+ "halaman": {
+  "mulai": "183",
+  "selesai": "183"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sj belukar berduri utk pagar",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B197-0020",
+ "berkas": "r/rabet.json",
+ "volume_id": "J2",
+ "section_id": "B197",
+ "headword_original": "rabet",
+ "headword_verified": "rabet",
+ "search_form": "rabet",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 207, baris 25; unit 201-210; kutipan mentah: rabet v terkait sesuatu (tt kain), me-    dak-tidak,      katakanlah yg se- Visual check PDF halaman 207: lema \"rabet\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "رابيت",
+ "halaman": {
+  "mulai": 207.0,
+  "selesai": 207.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "rabet v terkait sesuatu (tt kain), me-    dak-tidak,      katakanlah yg se-",
+   "confidence": "low"
+  }
+ ]
+}

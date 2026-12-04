@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B98-0016",
+ "berkas": "b/beuo.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "beuo",
+ "headword_verified": "beuo",
+ "search_form": "beuo",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: beuo a malas, segan, enggan, ti- / dak berbuat atau mengerjakan / sesuatu, lamban. Visual scan dikonfirmasi; POS zz tidak dipakai; tetap staging. J1 PDF layout verification (layout_exact_or_normalized); source page 98.",
+ "jawi": "بيوو",
+ "halaman": {
+  "mulai": "98",
+  "selesai": "98"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "malas, segan, enggan, tidak berbuat atau mengerjakan sesuatu, lamban.",
+   "confidence": "low"
+  }
+ ]
+}

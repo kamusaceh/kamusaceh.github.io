@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B210-0057",
+ "berkas": "s/srahi.json",
+ "volume_id": "J2",
+ "section_id": "B210",
+ "headword_original": "srahi",
+ "headword_verified": "srahi",
+ "search_form": "srahi",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 340, baris 10; unit 331-340; kutipan mentah: srahi, n seurahi, (Par surah!) botol Visual check PDF halaman 340: lema \"srahi\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سراهي",
+ "halaman": {
+  "mulai": 340.0,
+  "selesai": 340.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "srahi, n seurahi, (Par surah!) botol",
+   "confidence": "low"
+  }
+ ]
+}

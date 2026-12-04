@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B118-0065",
+ "berkas": "b/bre-bro.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bre-bro",
+ "headword_verified": "bre-bro",
+ "search_form": "bre-bro",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; Evidence: bre-bro -*- pre-pro POS artifact removed: original part_of_speech={\"entries_visual_processed\": 10, \"existing_updated\": 10, \"new_added\": 0, \"senses_added\": 0, \"provenance_added\": 11, \"references_added\": 4, \"corrections_added\": 15, \"examples_added\": 0, \"status\": \"staging\", \"operator\": \"Manus-lonaliakbar\", \"zz_used_as_pos\": false, \"homonym_beusee_split\": true, \"duplicates_created\": false} retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 121.",
+ "jawi": "بري-برو",
+ "halaman": {
+  "mulai": "121",
+  "selesai": "121"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "confidence": "medium"
+  }
+ ]
+}

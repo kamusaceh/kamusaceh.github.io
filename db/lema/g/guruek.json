@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B170-0072",
+ "berkas": "g/guruek.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "guruek",
+ "headword_verified": "guruek",
+ "search_form": "guruek",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 290, baris 34; kutipan mentah: guruek a longgar: kuphh nyoe - bak J1 PDF layout verification (layout_exact_or_normalized); source page 290.",
+ "jawi": "گورويک",
+ "halaman": {
+  "mulai": 290.0,
+  "selesai": 290.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "guruek a longgar: kuphh nyoe - bak",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

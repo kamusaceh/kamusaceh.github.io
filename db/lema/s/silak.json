@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B209-0061",
+ "berkas": "s/silak.json",
+ "volume_id": "J2",
+ "section_id": "B209",
+ "headword_original": "silak",
+ "headword_verified": "silak",
+ "search_form": "silak",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 327, baris 26; unit 321-330; kutipan mentah: silak v menyingsing, menggulung (tt Visual check PDF halaman 327: lema \"silak\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيلاک",
+ "halaman": {
+  "mulai": 327.0,
+  "selesai": 327.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "silak v menyingsing, menggulung (tt",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0117",
+ "berkas": "d/dagang.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "dagang",
+ "headword_verified": "dagang",
+ "search_form": "dagang",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: dagang, aneuk, ureueng —, orang asing, orang Keling J1 PDF layout verification (layout_exact_or_normalized); source page 176.",
+ "jawi": "داگاڠ",
+ "halaman": {
+  "mulai": "176",
+  "selesai": "176"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "aneuk, ureueng —, orang asing, orang Keling: mew - , bepergian ke luar kampung utk belajar ilmu agama; ureueng -, seseorang yg pergi ke daerah lain utk belajar ilmu agama, orang asing, pelajar",
+   "confidence": "low"
+  }
+ ]
+}

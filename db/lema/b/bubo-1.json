@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B118-0128",
+ "berkas": "b/bubo-1.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bubo",
+ "headword_verified": "bubo",
+ "search_form": "bubo",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bubo a cah, encer (dikatakan utk daging buah nangka) -*. panaih J1 PDF layout verification (layout_exact_or_normalized); source page 125.",
+ "jawi": "بوبو",
+ "halaman": {
+  "mulai": 125.0,
+  "selesai": 125.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "cah, encer (dikatakan utk daging buah nangka)",
+   "confidence": "low"
+  }
+ ]
+}

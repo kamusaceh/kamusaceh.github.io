@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B211-0057",
+ "berkas": "s/suja.json",
+ "volume_id": "J2",
+ "section_id": "B211",
+ "headword_original": "suja",
+ "headword_verified": "suja",
+ "search_form": "suja",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 349, baris 38; unit 341-350; kutipan mentah: suja n bagian tengah celana Aceh Visual check PDF halaman 349: lema \"suja\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سوجا",
+ "halaman": {
+  "mulai": 349.0,
+  "selesai": 349.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "suja n bagian tengah celana Aceh",
+   "confidence": "low"
+  }
+ ]
+}

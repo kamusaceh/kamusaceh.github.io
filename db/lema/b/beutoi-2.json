@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B98-0077",
+ "berkas": "b/beutoi-2.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "beutoi",
+ "headword_verified": "beutoi",
+ "search_form": "beutoi",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Visual scan dikonfirmasi; record kanonik; operator Manus-lonaliakbar. J1 PDF layout verification (layout_exact_or_normalized); source page 101.",
+ "jawi": "بيوتوي",
+ "halaman": {
+  "mulai": "101",
+  "selesai": "101"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "betul, benar, tepat, sebenarnya, jujur, sewajarnya, baik",
+   "confidence": "low"
+  }
+ ]
+}

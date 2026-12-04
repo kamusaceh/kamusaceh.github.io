@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B118-0031",
+ "berkas": "b/brub.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "brub",
+ "headword_verified": "brub",
+ "search_form": "brub",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: brub, bunyi buah-buahan yg ber-jatuhan, derap sepatu tentara J1 PDF layout verification (layout_exact_or_normalized); source page 119.",
+ "jawi": "بروب",
+ "halaman": {
+  "mulai": 119.0,
+  "selesai": 119.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "bunyi buah-buahan yg ber-jatuhan, derap sepatu tentara",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B173-0093",
+ "berkas": "k/keutupong.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "keutupong",
+ "headword_verified": "keutupong",
+ "search_form": "keutupong",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 444, baris 13; kutipan mentah: keutupong zz ketopong penutup ke-         bek tapubuet le! Anda jangan J1 PDF layout verification (layout_exact_or_normalized); source page 444.",
+ "jawi": "کيوتوڤوڠ",
+ "halaman": {
+  "mulai": 444.0,
+  "selesai": 444.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "keutupong zz ketopong penutup ke-         bek tapubuet le! Anda jangan",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B189-0009",
+ "berkas": "p/paro.json",
+ "volume_id": "J2",
+ "section_id": "B189",
+ "headword_original": "paro",
+ "headword_verified": "paro",
+ "search_form": "paro",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 124, baris 21; unit 121-130; kutipan mentah: paro a parau, serak: pu-, membuat          dr pukoe) Visual check PDF halaman 124: lema \"paro\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤارو",
+ "halaman": {
+  "mulai": 124.0,
+  "selesai": 124.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "paro a parau, serak: pu-, membuat          dr pukoe)",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B216-0010",
+ "berkas": "t/tawo.json",
+ "volume_id": "J2",
+ "section_id": "B216",
+ "headword_original": "tawo",
+ "headword_verified": "tawo",
+ "search_form": "tawo",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 394, baris 28; unit 391-400; kutipan mentah: tawo n sandaran, pohon atau tiang          sumur guna diisikan ke di guci Visual check PDF halaman 394: lema \"tawo\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تاوو",
+ "halaman": {
+  "mulai": 394.0,
+  "selesai": 394.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tawo n sandaran, pohon atau tiang          sumur guna diisikan ke di guci",
+   "confidence": "low"
+  }
+ ]
+}

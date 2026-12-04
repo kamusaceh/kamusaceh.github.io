@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B175-0110",
+ "berkas": "l/leumiek.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "leumiek",
+ "headword_verified": "leumiek",
+ "search_form": "leumiek",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 547, baris 34; kutipan mentah: leumiek a lembek, lembut, lunak, be-      persendian lemah; — ati, lembut J1 PDF layout verification (layout_exact_or_normalized); source page 547.",
+ "jawi": "ليومييک",
+ "halaman": {
+  "mulai": 547.0,
+  "selesai": 547.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "leumiek a lembek, lembut, lunak, be-      persendian lemah; — ati, lembut",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

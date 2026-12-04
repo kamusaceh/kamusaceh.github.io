@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B169-0170",
+ "berkas": "g/geuteu.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "geuteu",
+ "headword_verified": "geuteu",
+ "search_form": "geuteu",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 262, baris 14; kutipan mentah: geuteu n tumbuhan yg berduri besar             ha; jipajbhle bacut-bacut, ji - bu- J1 PDF layout verification (layout_exact_or_normalized); source page 262.",
+ "jawi": "گيوتيو",
+ "halaman": {
+  "mulai": 262.0,
+  "selesai": 262.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "geuteu n tumbuhan yg berduri besar             ha; jipajbhle bacut-bacut, ji - bu-",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

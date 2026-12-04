@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B180-0006",
+ "berkas": "m/met-mot.json",
+ "volume_id": "J2",
+ "section_id": "B180",
+ "headword_original": "mèt-mot",
+ "headword_verified": "mèt-mot",
+ "search_form": "mèt-mot",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 31, baris 35; unit 31-40; kutipan mentah: mèt-mot a berkerumun, menyemut,            lembing atau bersenjatakan lem- Visual check PDF halaman 31: lema \"mèt-mot\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ميت-موت",
+ "halaman": {
+  "mulai": 31.0,
+  "selesai": 31.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "mèt-mot a berkerumun, menyemut,            lembing atau bersenjatakan lem-",
+   "confidence": "low"
+  }
+ ]
+}

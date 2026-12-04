@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-A-0341",
+ "berkas": "a/aripin.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "aripin",
+ "headword_verified": "aripin",
+ "search_form": "aripin",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 58.",
+ "jawi": "اريڤين",
+ "halaman": {
+  "mulai": "58",
+  "selesai": "58"
+ },
+ "makna": [
+  {
+   "definition_raw": "arif, ahli, pandai, nama laki-laki",
+   "confidence": "high"
+  }
+ ]
+}

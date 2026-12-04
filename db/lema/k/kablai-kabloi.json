@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B172-0047",
+ "berkas": "k/kablai-kabloi.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "kablai-kabloi",
+ "headword_verified": "kablai-kabloi",
+ "search_form": "kablai-kabloi",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 384, baris 17; kutipan mentah: kablai-kabloi a bercahaya terus-mene-       ngemam, sedang menahan atau J1 PDF layout verification (layout_exact_or_normalized); source page 384.",
+ "jawi": "کابلاي-کابلوي",
+ "halaman": {
+  "mulai": 384.0,
+  "selesai": 384.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kablai-kabloi a bercahaya terus-mene-       ngemam, sedang menahan atau",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

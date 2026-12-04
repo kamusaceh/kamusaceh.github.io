@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B214-0021",
+ "berkas": "t/tampoe.json",
+ "volume_id": "J2",
+ "section_id": "B214",
+ "headword_original": "tampoe",
+ "headword_verified": "tampoe",
+ "search_form": "tampoe",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 377, baris 32; unit 371-380; kutipan mentah: tampoe v menampi, menggerak-ge-        rupai  tampuk, sj binatang laut ; - Visual check PDF halaman 377: lema \"tampoe\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تامڤوي",
+ "halaman": {
+  "mulai": 377.0,
+  "selesai": 377.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tampoe v menampi, menggerak-ge-        rupai  tampuk, sj binatang laut ; -",
+   "confidence": "low"
+  }
+ ]
+}

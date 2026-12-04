@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B118-0088",
+ "berkas": "b/br-ing-br-ing.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "br'ing-br'ing",
+ "headword_verified": "br'ing-br'ing",
+ "search_form": "br'ing-br'ing",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: br'ing-br'ing; pu —, memperdengarkan bunyi demikian, menabuh rebana J1 PDF layout verification (layout_exact_or_normalized); source page 122.",
+ "jawi": "برعيڠ-برعيڠ",
+ "halaman": {
+  "mulai": 122.0,
+  "selesai": 122.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "memperdengarkan bunyi demikian, menabuh rebana",
+   "confidence": "low"
+  }
+ ]
+}

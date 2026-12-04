@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B173-0096",
+ "berkas": "k/khaleh.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "khaleh",
+ "headword_verified": "khaleh",
+ "search_form": "khaleh",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 445, baris 25; kutipan mentah: khaleh a khalis, tidak bercampur              hingga berdentum! y         kh'am- J1 PDF layout verification (layout_exact_or_normalized); source page 445.",
+ "jawi": "خاليه",
+ "halaman": {
+  "mulai": 445.0,
+  "selesai": 445.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "khaleh a khalis, tidak bercampur              hingga berdentum! y         kh'am-",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

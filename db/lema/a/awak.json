@@ -1,0 +1,34 @@
+{
+ "id": "J1-E-A-0387",
+ "berkas": "a/awak.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "awak",
+ "headword_verified": "awak",
+ "search_form": "awak",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 64.",
+ "jawi": "اواک",
+ "halaman": {
+  "mulai": "64",
+  "selesai": "64"
+ },
+ "makna": [
+  {
+   "definition_raw": "sahabat, kawan, pengikut, seseorang, mereka, badan (utk perahu), anak, tempat, daerah: — praho gata padum droe? berapa orangkah awak perahu Anda? — pukat, anggota kelompok yg turut berpukat; — uleebakng, pengikut hulubalang; praho nyoe Ihok that —, perahu ini dl sekali badarinya. aneuk beude nyan jeueh that — ji-pajoh, peluru itu, jauh sekali jarak capainya; teurupong nyoe jeuoh that —, teropong ini, jauh sekali jarak capainya. — toh tapeuduek barang nyan? di mana Anda meletakkan barang itu? — toh geuduek? di daerah mana mereka berdiam? meu —, berkawan, berpengikut; peu —, mengikutsertakan; padum droe seb tapeu — praho raya nyan? berapa orang dapat dimuat dl perahu itu? —• aneuk, ngon, rakan",
+   "confidence": "medium",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0146",
+     "example_raw": "— praho gata padum droe?",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "true"
+    }
+   ]
+  }
+ ]
+}

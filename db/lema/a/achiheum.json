@@ -1,0 +1,35 @@
+{
+ "id": "J1-E-A-0030",
+ "berkas": "a/achiheum.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "achiheum",
+ "headword_verified": "achiheum",
+ "search_form": "achiheum",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 27.",
+ "jawi": "اچيهيوم",
+ "halaman": {
+  "mulai": "27",
+  "selesai": "27"
+ },
+ "makna": [
+  {
+   "definition_raw": "tiruan bunyi orang bersin; meu -, memperdengarkan suara bersin; soe meu - nyan raya that su? siapa yang bersin itu? suara sekali",
+   "confidence": "medium",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0003",
+     "example_raw": "soe meu - nyan raya that su?",
+     "translation_raw": "siapa yang bersin itu? suara sekali",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "true"
+    }
+   ]
+  }
+ ]
+}

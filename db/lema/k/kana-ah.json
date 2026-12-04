@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B172-0099",
+ "berkas": "k/kana-ah.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "kana'ah",
+ "headword_verified": "kana'ah",
+ "search_form": "kana'ah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 395, baris 28; kutipan mentah: kana'ah zz kesenangan (dl hik) J1 PDF layout verification (layout_exact_or_normalized); source page 395.",
+ "jawi": "کاناعاه",
+ "halaman": {
+  "mulai": 395.0,
+  "selesai": 395.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kana'ah zz kesenangan (dl hik)",
+   "confidence": "low"
+  }
+ ]
+}

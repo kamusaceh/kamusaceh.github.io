@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B179-0010",
+ "berkas": "m/mantong.json",
+ "volume_id": "J2",
+ "section_id": "B179",
+ "headword_original": "mantong",
+ "headword_verified": "mantong",
+ "search_form": "mantong",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 22, baris 18; unit 21-30; kutipan mentah: mantong adv masih, hanya, saja: - Visual check PDF halaman 22: lema \"mantong\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "مانتوڠ",
+ "halaman": {
+  "mulai": 22.0,
+  "selesai": 22.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "mantong adv masih, hanya, saja: -",
+   "confidence": "low"
+  }
+ ]
+}

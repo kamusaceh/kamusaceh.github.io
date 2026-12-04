@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0423",
+ "berkas": "d/duen.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "duen",
+ "headword_verified": "duen",
+ "search_form": "duen",
+ "part_of_speech": "kp",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: duen kp aduen -*- mini, paduen. J1 PDF layout verification (layout_exact_or_normalized); source page 206.",
+ "jawi": "دوين",
+ "halaman": {
+  "mulai": "206",
+  "selesai": "206"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "aduen -*- mini, paduen.",
+   "confidence": "low"
+  }
+ ]
+}

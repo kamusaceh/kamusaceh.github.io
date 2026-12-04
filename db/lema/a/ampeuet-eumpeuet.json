@@ -1,0 +1,43 @@
+{
+ "id": "J1-E-A-0216",
+ "berkas": "a/ampeuet-eumpeuet.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "ampeuet, eumpeuet",
+ "headword_verified": "ampeuet, eumpeuet",
+ "search_form": "ampeuet",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 47.",
+ "jawi": "امڤيويت, يومڤيويت",
+ "halaman": {
+  "mulai": "47",
+  "selesai": "47"
+ },
+ "makna": [
+  {
+   "definition_raw": "ambang: ~ reunyeum, ambang tangga; ~ pinto, ambang pintu; bek taduek bak — pinto! janganlah duduk di ambang pintu",
+   "confidence": "high",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0099",
+     "example_raw": "bek taduek bak — pinto!",
+     "translation_raw": "janganlah duduk di ambang pintu",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    }
+   ]
+  }
+ ],
+ "varian": [
+  {
+   "variant_id": "J1-VAR-A-0026",
+   "variant_original": "eumpeuet",
+   "variant_type": "orthographic_variant",
+   "confidence": "high"
+  }
+ ]
+}

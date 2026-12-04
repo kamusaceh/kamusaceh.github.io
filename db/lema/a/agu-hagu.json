@@ -1,0 +1,35 @@
+{
+ "id": "J1-E-A-0081",
+ "berkas": "a/agu-hagu.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "agu, hagu",
+ "headword_verified": "agu, hagu",
+ "search_form": "agu",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 33.",
+ "jawi": "اگو, هاگو",
+ "halaman": {
+  "mulai": "33",
+  "selesai": "33"
+ },
+ "makna": [
+  {
+   "definition_raw": "sj pohon besar yang berdaun lebat dan kesat yang sangat disukai oleh kambing dan biri-biri serta dahan-dahannya berjatuhan ke bawah",
+   "confidence": "medium",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0030",
+     "example_raw": "meugeudrang, memperdengarkan geundrang",
+     "translation_raw": "sj pohon besar yang dihuni oleh jin",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "true"
+    }
+   ]
+  }
+ ]
+}

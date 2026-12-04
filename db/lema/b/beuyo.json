@@ -1,0 +1,33 @@
+{
+ "id": "J1-E-B98-0081",
+ "berkas": "b/beuyo.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "beuyo",
+ "headword_verified": "beuyo",
+ "search_form": "beuyo",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: beuyo —• buyo Visual PDF102 300dpi dikonfirmasi; operator Manus-lonaliakbar; POS zz tidak digunakan; tetap staging. J1 PDF layout verification (layout_exact_or_normalized); source page 102.",
+ "jawi": "بيويو",
+ "halaman": {
+  "mulai": "102",
+  "selesai": "102"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "confidence": "low"
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-B42-003",
+   "target_text": "buyo",
+   "relation": "see",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan silang tercetak; target belum dicocokkan."
+  }
+ ]
+}

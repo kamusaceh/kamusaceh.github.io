@@ -1,0 +1,35 @@
+{
+ "id": "J1-E-A-0075",
+ "berkas": "a/agai.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "agai",
+ "headword_verified": "agai",
+ "search_form": "agai",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 32.",
+ "jawi": "اگاي",
+ "halaman": {
+  "mulai": "32",
+  "selesai": "32"
+ },
+ "makna": [
+  {
+   "definition_raw": "menganggap diri sendiri melebihi orang lain",
+   "confidence": "high",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0026",
+     "example_raw": "ji - droe jagee ureueng kha that",
+     "translation_raw": "ia menganggap dirinya sebagai orang yang sangat berani",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    }
+   ]
+  }
+ ]
+}

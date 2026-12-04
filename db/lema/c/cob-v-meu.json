@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B150-0203",
+ "berkas": "c/cob-v-meu.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cob *» v meu",
+ "headword_verified": "cob *» v meu",
+ "search_form": "cob",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: 3 cob *» v meu , menggerak-gerakkan badan ke atas dan ke bawah (se-waktu berjalan cepat) J1 PDF layout verification (layout_exact_or_normalized); source page 162.",
+ "jawi": "چوب *» ۏ ميو",
+ "halaman": {
+  "mulai": 162.0,
+  "selesai": 162.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "menggerak-gerakkan badan ke atas dan ke bawah (se-waktu berjalan cepat)",
+   "confidence": "low"
+  }
+ ]
+}

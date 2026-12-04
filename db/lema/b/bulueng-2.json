@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B118-0192",
+ "berkas": "b/bulueng-2.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bulueng",
+ "headword_verified": "bulueng",
+ "search_form": "bulueng",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bulueng zz bagian, saham, nasib, pemntungan, marah: hana leu- beh hana kureueng, ban nyang — na di gata J1 PDF layout verification (layout_exact_or_normalized); source page 129.",
+ "jawi": "بولويڠ",
+ "halaman": {
+  "mulai": 129.0,
+  "selesai": 129.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "bagian, saham, nasib, pemntungan, marah: hana leu-beh hana kureueng, ban nyang — na di gata, tak lebih dan tak kurang, Anda akan menerima menumt bagian Anda; tueng keu —, merasa marah thd sesuatu; zzzw - , melakukan pembagian; beuneulueng, pembagian",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B209-0083",
+ "berkas": "s/simplaih.json",
+ "volume_id": "J2",
+ "section_id": "B209",
+ "headword_original": "simplaih",
+ "headword_verified": "simplaih",
+ "search_form": "simplaih",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 330, baris 31; unit 321-330; kutipan mentah: simplaih -> simplah Visual check PDF halaman 330: lema \"simplaih\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيمڤلايه",
+ "halaman": {
+  "mulai": 330.0,
+  "selesai": 330.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "simplaih -> simplah",
+   "confidence": "low"
+  }
+ ]
+}

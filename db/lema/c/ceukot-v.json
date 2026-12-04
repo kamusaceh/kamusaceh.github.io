@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B150-0009",
+ "berkas": "c/ceukot-v.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "ceukot v",
+ "headword_verified": "ceukot v",
+ "search_form": "ceukot",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: ceukot v memutar, membengkokkan, mematahkan, memutuskan, me- metik kangkung dng memutar ba- tangnya; zzzata — mise juleng, ma- tanya berputar spt orang juling J1 PDF layout verification (layout_exact_or_normalized); source page 150.",
+ "jawi": "چيوکوت ۏ",
+ "halaman": {
+  "mulai": 150.0,
+  "selesai": 150.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "memutar, membengkokkan, mematahkan, memutuskan, memetik kangkung dng memutar batangnya",
+   "confidence": "low"
+  }
+ ]
+}

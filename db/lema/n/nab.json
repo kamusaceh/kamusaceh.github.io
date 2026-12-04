@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B183-0050",
+ "berkas": "n/nab.json",
+ "volume_id": "J2",
+ "section_id": "B183",
+ "headword_original": "nab",
+ "headword_verified": "nab",
+ "search_form": "nab",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 70, baris 34; unit 61-70; kutipan mentah: nab a depan, di hadapan, bahagian           batec, gula batu, nama wanita Visual check PDF halaman 70: lema \"nab\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ناب",
+ "halaman": {
+  "mulai": 70.0,
+  "selesai": 70.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "nab a depan, di hadapan, bahagian           batec, gula batu, nama wanita",
+   "confidence": "low"
+  }
+ ]
+}

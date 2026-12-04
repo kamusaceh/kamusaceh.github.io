@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B175-0050",
+ "berkas": "l/le.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "le",
+ "headword_verified": "le",
+ "search_form": "le",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 535, baris 35; kutipan mentah: le a banyak: - that, banyak sekah;       le (sbg tekanan dl arti kata) penun- J1 PDF layout verification (layout_exact_or_normalized); source page 535.",
+ "jawi": "لي",
+ "halaman": {
+  "mulai": 535.0,
+  "selesai": 535.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "le a banyak: - that, banyak sekah;       le (sbg tekanan dl arti kata) penun-",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

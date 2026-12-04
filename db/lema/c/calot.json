@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B130-0136",
+ "berkas": "c/calot.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "calot",
+ "headword_verified": "calot",
+ "search_form": "calot",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: calot v cabut: - naleueng, menca- but mmput; - \"ok putih, menca- but rambut putih; mew - , terca- J1 PDF layout verification (layout_exact_or_normalized); source page 138.",
+ "jawi": "چالوت",
+ "halaman": {
+  "mulai": 138.0,
+  "selesai": 138.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "cabut",
+   "confidence": "low"
+  }
+ ]
+}

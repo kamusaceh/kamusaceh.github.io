@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B185-0028",
+ "berkas": "n/n-oh.json",
+ "volume_id": "J2",
+ "section_id": "B185",
+ "headword_original": "n'oh",
+ "headword_verified": "n'oh",
+ "search_form": "n'oh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 87, baris 3; unit 81-90; kutipan mentah: n'oh n nabi Nuh. Visual check PDF halaman 87: lema \"n'oh\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "نعوه",
+ "halaman": {
+  "mulai": 87.0,
+  "selesai": 87.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "n'oh n nabi Nuh.",
+   "confidence": "low"
+  }
+ ]
+}

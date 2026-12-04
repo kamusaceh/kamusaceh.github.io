@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B213-0003",
+ "berkas": "t/tabai.json",
+ "volume_id": "J2",
+ "section_id": "B213",
+ "headword_original": "tabai",
+ "headword_verified": "tabai",
+ "search_form": "tabai",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 361, baris 24; unit 361-370; kutipan mentah: tabai n menabal, melantik, meresmi-           ranub - , sirih yg tawar rasa- Visual check PDF halaman 361: lema \"tabai\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تاباي",
+ "halaman": {
+  "mulai": 361.0,
+  "selesai": 361.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tabai n menabal, melantik, meresmi-           ranub - , sirih yg tawar rasa-",
+   "confidence": "low"
+  }
+ ]
+}

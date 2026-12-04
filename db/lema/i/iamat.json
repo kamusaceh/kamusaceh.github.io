@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B174-0152",
+ "berkas": "i/iamat.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "Iamat",
+ "headword_verified": "Iamat",
+ "search_form": "iamat",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 516, baris 22; kutipan mentah: Iamat -> lambat J1 PDF layout verification (layout_exact_or_normalized); source page 516.",
+ "jawi": "يامات",
+ "halaman": {
+  "mulai": 516.0,
+  "selesai": 516.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "Iamat -> lambat",
+   "confidence": "low"
+  }
+ ]
+}

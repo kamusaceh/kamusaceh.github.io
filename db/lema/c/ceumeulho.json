@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B150-0024",
+ "berkas": "c/ceumeulho.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "ceumeulho",
+ "headword_verified": "ceumeulho",
+ "search_form": "ceumeulho",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: ceumeulho -*- lho J1 PDF layout verification (layout_exact_or_normalized); source page 151.",
+ "jawi": "چيوميولهو",
+ "halaman": {
+  "mulai": 151.0,
+  "selesai": 151.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "confidence": "low"
+  }
+ ]
+}

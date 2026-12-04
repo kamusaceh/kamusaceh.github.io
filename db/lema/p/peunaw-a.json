@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B191-0030",
+ "berkas": "p/peunaw-a.json",
+ "volume_id": "J2",
+ "section_id": "B191",
+ "headword_original": "peunaw'a",
+ "headword_verified": "peunaw'a",
+ "search_form": "peunaw'a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 145, baris 34; unit 141-150; kutipan mentah: peunaw'a n penawar, cara utk meng-       mupaké di peukan, Menurut pen- Visual check PDF halaman 145: lema \"peunaw'a\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤيوناوعا",
+ "halaman": {
+  "mulai": 145.0,
+  "selesai": 145.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "peunaw'a n penawar, cara utk meng-       mupaké di peukan, Menurut pen-",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B172-0065",
+ "berkas": "k/kadot.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "kadot",
+ "headword_verified": "kadot",
+ "search_form": "kadot",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 387, baris 39; kutipan mentah: kadot zz kantong, pundi-pundi, bung-          seseorang; pakon tapeu - fin? J1 PDF layout verification (layout_exact_or_normalized); source page 387.",
+ "jawi": "کادوت",
+ "halaman": {
+  "mulai": 387.0,
+  "selesai": 387.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kadot zz kantong, pundi-pundi, bung-          seseorang; pakon tapeu - fin?",
+   "confidence": "low"
+  }
+ ]
+}

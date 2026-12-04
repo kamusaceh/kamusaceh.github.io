@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B169-0123",
+ "berkas": "g/geuma-1.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "geuma",
+ "headword_verified": "geuma",
+ "search_form": "geuma",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 251, baris 10; kutipan mentah: geuma a senang hati, gembira, me-        geumbot, meugeumbot-geumbot a J1 PDF layout verification (layout_exact_or_normalized); source page 251.",
+ "jawi": "گيوما",
+ "halaman": {
+  "mulai": 251.0,
+  "selesai": 251.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "geuma a senang hati, gembira, me-        geumbot, meugeumbot-geumbot a",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

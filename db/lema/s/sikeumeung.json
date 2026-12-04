@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B209-0055",
+ "berkas": "s/sikeumeung.json",
+ "volume_id": "J2",
+ "section_id": "B209",
+ "headword_original": "sikeumeung",
+ "headword_verified": "sikeumeung",
+ "search_form": "sikeumeung",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 326, baris 31; unit 321-330; kutipan mentah: sikeumeung -> keumeung Visual check PDF halaman 326: lema \"sikeumeung\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيکيوميوڠ",
+ "halaman": {
+  "mulai": 326.0,
+  "selesai": 326.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sikeumeung -> keumeung",
+   "confidence": "low"
+  }
+ ]
+}

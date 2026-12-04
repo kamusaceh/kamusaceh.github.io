@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B223-0015",
+ "berkas": "t/tu-ob.json",
+ "volume_id": "J2",
+ "section_id": "B223",
+ "headword_original": "tu'ob",
+ "headword_verified": "tu'ob",
+ "search_form": "tu'ob",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 465, baris 9; unit 461-470; kutipan mentah: tu'ob a bulat (ump muka, juga ba- tupheuen, topheun, (Ar tufan) n to- Visual check PDF halaman 465: lema \"tu'ob\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "توعوب",
+ "halaman": {
+  "mulai": 465.0,
+  "selesai": 465.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tu'ob a bulat (ump muka, juga ba- tupheuen, topheun, (Ar tufan) n to-",
+   "confidence": "low"
+  }
+ ]
+}

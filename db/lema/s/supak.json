@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B212-0030",
+ "berkas": "s/supak.json",
+ "volume_id": "J2",
+ "section_id": "B212",
+ "headword_original": "supak",
+ "headword_verified": "supak",
+ "search_form": "supak",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 356, baris 11; unit 351-360; kutipan mentah: supak a sopak, belang putih di               nya, berlawanan dr kebiasaannya, Visual check PDF halaman 356: lema \"supak\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سوڤاک",
+ "halaman": {
+  "mulai": 356.0,
+  "selesai": 356.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "supak a sopak, belang putih di               nya, berlawanan dr kebiasaannya,",
+   "confidence": "low"
+  }
+ ]
+}

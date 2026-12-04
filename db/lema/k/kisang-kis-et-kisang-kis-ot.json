@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B173-0149",
+ "berkas": "k/kisang-kis-et-kisang-kis-ot.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "kisang-kis'et, kisang-kis'ot",
+ "headword_verified": "kisang-kis'et, kisang-kis'ot",
+ "search_form": "kisang-kis'et, kisang-kis'ot",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 457, baris 37; kutipan mentah: kisang-kis'et, kisang-kis'ot v menyo- J1 PDF layout verification (layout_exact_or_normalized); source page 457.",
+ "jawi": "کيساڠ-کيسعيت, کيساڠ-کيسعوت",
+ "halaman": {
+  "mulai": 457.0,
+  "selesai": 457.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kisang-kis'et, kisang-kis'ot v menyo-",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

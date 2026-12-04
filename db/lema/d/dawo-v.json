@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0221",
+ "berkas": "d/dawo-v.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "dawo v",
+ "headword_verified": "dawo v",
+ "search_form": "dawo",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: dawo v mengambil dan meletakkan pd tempatnya: meu-, teu —, diambil dan diletakkan pd tempat-nya; ka meu - daybng? sudahkah J1 PDF layout verification (layout_exact_or_normalized); source page 185.",
+ "jawi": "داوو ۏ",
+ "halaman": {
+  "mulai": "185",
+  "selesai": "185"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "mengambil dan meletakkan pd tempatnya",
+   "confidence": "low"
+  }
+ ]
+}

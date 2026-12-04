@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B169-0063",
+ "berkas": "g/gandra-geudra.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "gandra, geudra",
+ "headword_verified": "gandra, geudra",
+ "search_form": "gandra, geudra",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 238, baris 11; kutipan mentah: gandra, geudra v mendorong, mene- J1 PDF layout verification (layout_exact_or_normalized); source page 238.",
+ "jawi": "گاندرا, گيودرا",
+ "halaman": {
+  "mulai": 238.0,
+  "selesai": 238.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "gandra, geudra v mendorong, mene-",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

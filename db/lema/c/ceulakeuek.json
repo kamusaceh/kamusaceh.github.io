@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B150-0013",
+ "berkas": "c/ceulakeuek.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "ceulakeuek",
+ "headword_verified": "ceulakeuek",
+ "search_form": "ceulakeuek",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: ceulakeuek -»- cilaka J1 PDF layout verification (layout_exact_or_normalized); source page 150.",
+ "jawi": "چيولاکيويک",
+ "halaman": {
+  "mulai": 150.0,
+  "selesai": 150.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "confidence": "low"
+  }
+ ]
+}

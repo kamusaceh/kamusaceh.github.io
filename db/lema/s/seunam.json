@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B207-0079",
+ "berkas": "s/seunam.json",
+ "volume_id": "J2",
+ "section_id": "B207",
+ "headword_original": "seunam",
+ "headword_verified": "seunam",
+ "search_form": "seunam",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 310, baris 25; unit 301-310; kutipan mentah: seunam n senam, tarum; berwarna            seunasoe -> tasoe Visual check PDF halaman 310: lema \"seunam\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيونام",
+ "halaman": {
+  "mulai": 310.0,
+  "selesai": 310.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "seunam n senam, tarum; berwarna            seunasoe -> tasoe",
+   "confidence": "low"
+  }
+ ]
+}

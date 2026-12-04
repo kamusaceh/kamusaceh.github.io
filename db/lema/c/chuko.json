@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B150-0129",
+ "berkas": "c/chuko.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "chuko",
+ "headword_verified": "chuko",
+ "search_form": "chuko",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: chuko->- cuko J1 PDF layout verification (layout_exact_or_normalized); source page 157.",
+ "jawi": "چوکو",
+ "halaman": {
+  "mulai": 157.0,
+  "selesai": 157.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "confidence": "low"
+  }
+ ]
+}

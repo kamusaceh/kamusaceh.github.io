@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B198-0042",
+ "berkas": "r/rampot.json",
+ "volume_id": "J2",
+ "section_id": "B198",
+ "headword_original": "rampot",
+ "headword_verified": "rampot",
+ "search_form": "rampot",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 219, baris 22; unit 211-220; kutipan mentah: rampot v mengebut atau mengebas            deng, kuning paruhnya; - dawon, Visual check PDF halaman 219: lema \"rampot\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "رامڤوت",
+ "halaman": {
+  "mulai": 219.0,
+  "selesai": 219.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "rampot v mengebut atau mengebas            deng, kuning paruhnya; - dawon,",
+   "confidence": "low"
+  }
+ ]
+}

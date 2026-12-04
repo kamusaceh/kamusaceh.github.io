@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B205-0003",
+ "berkas": "s/sakeue.json",
+ "volume_id": "J2",
+ "section_id": "B205",
+ "headword_original": "sakeue",
+ "headword_verified": "sakeue",
+ "search_form": "sakeue",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 281, baris 30; unit 281-290; kutipan mentah: sakeue v sengaja melakukan sesuatu Visual check PDF halaman 281: lema \"sakeue\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ساکيوي",
+ "halaman": {
+  "mulai": 281.0,
+  "selesai": 281.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sakeue v sengaja melakukan sesuatu",
+   "confidence": "low"
+  }
+ ]
+}

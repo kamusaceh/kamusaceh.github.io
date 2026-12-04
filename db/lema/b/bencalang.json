@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B-0164",
+ "berkas": "b/bencalang.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bencalang",
+ "headword_verified": "bencalang",
+ "search_form": "bencalang",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Candidate otomatis dari raw OCR; belum dipisahkan sempurna dari kolom; perlu visual check; tidak final. J1 PDF layout verification (layout_exact_or_normalized); source page 92.",
+ "jawi": "بينچالاڠ",
+ "halaman": {
+  "mulai": "92",
+  "selesai": "92"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "bencalang n pencalang (sj perahu betra zz —• bebtra",
+   "definition_verified": "bencalang n pencalang (sj perahu betra zz —• bebtra",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B226-0003",
+ "berkas": "u/upahan.json",
+ "volume_id": "J2",
+ "section_id": "B226",
+ "headword_original": "upahan",
+ "headword_verified": "upahan",
+ "search_form": "upahan",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 492, baris 26; unit 491-500; kutipan mentah: upahan -> upah Visual check PDF halaman 492: lema \"upahan\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "وڤاهان",
+ "halaman": {
+  "mulai": 492.0,
+  "selesai": 492.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "upahan -> upah",
+   "confidence": "low"
+  }
+ ]
+}

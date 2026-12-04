@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B200-0031",
+ "berkas": "r/reujan-rijan.json",
+ "volume_id": "J2",
+ "section_id": "B200",
+ "headword_original": "reujan, rijan",
+ "headword_verified": "reujan, rijan",
+ "search_form": "reujan, rijan",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 239, baris 3; unit 231-240; kutipan mentah: reujan, rijan a rejan, sebentar-ben-     pruet, merasa sangat sakit di kaki, Visual check PDF halaman 239: lema \"reujan, rijan\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ريوجان, ريجان",
+ "halaman": {
+  "mulai": 239.0,
+  "selesai": 239.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "reujan, rijan a rejan, sebentar-ben-     pruet, merasa sangat sakit di kaki,",
+   "confidence": "low"
+  }
+ ]
+}

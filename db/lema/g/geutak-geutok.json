@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B169-0158",
+ "berkas": "g/geutak-geutok.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "geutak-geutok",
+ "headword_verified": "geutak-geutok",
+ "search_form": "geutak-geutok",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 260, baris 33; kutipan mentah: geutak-geutok ->.     keutak4<eutok       marilah kita pergi, bak -, pd kita; J1 PDF layout verification (layout_exact_or_normalized); source page 260.",
+ "jawi": "گيوتاک-گيوتوک",
+ "halaman": {
+  "mulai": 260.0,
+  "selesai": 260.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "geutak-geutok ->.     keutak4<eutok       marilah kita pergi, bak -, pd kita;",
+   "confidence": "low"
+  }
+ ]
+}

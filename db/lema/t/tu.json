@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B221-0017",
+ "berkas": "t/tu.json",
+ "volume_id": "J2",
+ "section_id": "B221",
+ "headword_original": "tu",
+ "headword_verified": "tu",
+ "search_form": "tu",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 447, baris 18; unit 441-450; kutipan mentah: tu n satuan takaran utk goncel be-           harapan): jak aneuk meu -, jak, Visual check PDF halaman 447: lema \"tu\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تو",
+ "halaman": {
+  "mulai": 447.0,
+  "selesai": 447.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tu n satuan takaran utk goncel be-           harapan): jak aneuk meu -, jak,",
+   "confidence": "low"
+  }
+ ]
+}

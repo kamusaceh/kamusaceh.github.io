@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B98-0193",
+ "berkas": "b/bhang-1.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bhang",
+ "headword_verified": "bhang",
+ "search_form": "bhang",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bhang, uleue -, n ular berang, ular gerang (sj ular yg sangat ber- bisa dan buas): Muka mirah meuse -, mukanya merah spt ular be- rang (krn marah) -»- biram J1 PDF layout verification (layout_exact_or_normalized); source page 110.",
+ "jawi": "بهاڠ",
+ "halaman": {
+  "mulai": 110.0,
+  "selesai": 110.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "ular berang, ular gerang (sj ular yg sangat berbisa dan buas)",
+   "confidence": "low"
+  }
+ ]
+}

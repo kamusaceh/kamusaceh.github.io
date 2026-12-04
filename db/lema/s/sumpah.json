@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B212-0016",
+ "berkas": "s/sumpah.json",
+ "volume_id": "J2",
+ "section_id": "B212",
+ "headword_original": "sumpah",
+ "headword_verified": "sumpah",
+ "search_form": "sumpah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 353, baris 22; unit 351-360; kutipan mentah: sumpah n sumpah, kutukan: keu-             sumpit Visual check PDF halaman 353: lema \"sumpah\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سومڤاه",
+ "halaman": {
+  "mulai": 353.0,
+  "selesai": 353.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sumpah n sumpah, kutukan: keu-             sumpit",
+   "confidence": "low"
+  }
+ ]
+}

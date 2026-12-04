@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B174-0034",
+ "berkas": "k/krot.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "krot",
+ "headword_verified": "krot",
+ "search_form": "krot",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 479, baris 34; kutipan mentah: krot a kemt, kedut, berkerut (ump       ku v mengukur : w bunoe ka Iheueh J1 PDF layout verification (layout_exact_or_normalized); source page 479.",
+ "jawi": "کروت",
+ "halaman": {
+  "mulai": 479.0,
+  "selesai": 479.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "krot a kemt, kedut, berkerut (ump       ku v mengukur : w bunoe ka Iheueh",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B202-0032",
+ "berkas": "r/rintang.json",
+ "volume_id": "J2",
+ "section_id": "B202",
+ "headword_original": "rintang",
+ "headword_verified": "rintang",
+ "search_form": "rintang",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 256, baris 37; unit 251-260; kutipan mentah: rintang n rintangan, alangan, ganggu- Visual check PDF halaman 256: lema \"rintang\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "رينتاڠ",
+ "halaman": {
+  "mulai": 256.0,
+  "selesai": 256.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "rintang n rintangan, alangan, ganggu-",
+   "confidence": "low"
+  }
+ ]
+}

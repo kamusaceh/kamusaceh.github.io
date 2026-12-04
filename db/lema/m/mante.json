@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B179-0006",
+ "berkas": "m/mante.json",
+ "volume_id": "J2",
+ "section_id": "B179",
+ "headword_original": "mante",
+ "headword_verified": "mante",
+ "search_form": "mante",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 22, baris 6; unit 21-30; kutipan mentah: mante n sj orang hutan: pakon gâta Visual check PDF halaman 22: lema \"mante\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "مانتي",
+ "halaman": {
+  "mulai": 22.0,
+  "selesai": 22.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "mante n sj orang hutan: pakon gâta",
+   "confidence": "low"
+  }
+ ]
+}

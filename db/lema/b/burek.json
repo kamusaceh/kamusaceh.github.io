@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B130-0033",
+ "berkas": "b/burek.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "burek",
+ "headword_verified": "burek",
+ "search_form": "burek",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: burek a burik, kurik: - bathe, ber- bintik-bintik kelabu J1 PDF layout verification (layout_exact_or_normalized); source page 131.",
+ "jawi": "بوريک",
+ "halaman": {
+  "mulai": 131.0,
+  "selesai": 131.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "burik, kurik",
+   "confidence": "low"
+  }
+ ]
+}

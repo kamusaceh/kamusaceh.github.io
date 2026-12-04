@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B173-0117",
+ "berkas": "k/khok-khob-teukhok.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "khok, khob, teukhok",
+ "headword_verified": "khok, khob, teukhok",
+ "search_form": "khok, khob, teukhok",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 450, baris 21; kutipan mentah: khok, khob, teukhok a merasa he-             jak pumanoe mie, cuaca sangat ke- J1 PDF layout verification (layout_exact_or_normalized); source page 450.",
+ "jawi": "خوک, خوب, تيوخوک",
+ "halaman": {
+  "mulai": 450.0,
+  "selesai": 450.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "khok, khob, teukhok a merasa he-             jak pumanoe mie, cuaca sangat ke-",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

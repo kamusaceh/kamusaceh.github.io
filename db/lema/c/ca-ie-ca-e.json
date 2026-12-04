@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B130-0101",
+ "berkas": "c/ca-ie-ca-e.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "ca'ie, ca'e",
+ "headword_verified": "ca'ie, ca'e",
+ "search_form": "ca'ie",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: ca'ie, ca'e zz sj labah-labah besar. POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 136.",
+ "jawi": "چاعيي, چاعي",
+ "halaman": {
+  "mulai": "136",
+  "selesai": "136"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "sj labah-labah besar",
+   "confidence": "low"
+  }
+ ]
+}

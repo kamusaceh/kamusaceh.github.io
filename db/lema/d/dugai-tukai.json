@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0426",
+ "berkas": "d/dugai-tukai.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "dugai, tukai",
+ "headword_verified": "dugai, tukai",
+ "search_form": "dugai, tukai",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: dugai, tukai v menugal, membuat lubang dng kayu runcing utk menanam padi atau palawija di ladang; J1 PDF layout verification (layout_exact_or_normalized); source page 206.",
+ "jawi": "دوگاي, توکاي",
+ "halaman": {
+  "mulai": "206",
+  "selesai": "206"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "menugal, membuat lubang dng kayu runcing utk menanam padi atau palawija di ladang; // - tanoh, Ia menugal; Ia membuat lubang di tanah utk menanami suatu tanaman di ladang, (kayee) -, kayu utk menugal -> tajok",
+   "confidence": "low"
+  }
+ ]
+}

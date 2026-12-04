@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B175-0135",
+ "berkas": "l/leupok.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "leupok",
+ "headword_verified": "leupok",
+ "search_form": "leupok",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 555, baris 7; kutipan mentah: leupok zz bunyi benda ringan yg ja-           leupak-leupuk, puk J1 PDF layout verification (layout_exact_or_normalized); source page 555.",
+ "jawi": "ليوڤوک",
+ "halaman": {
+  "mulai": 555.0,
+  "selesai": 555.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "leupok zz bunyi benda ringan yg ja-           leupak-leupuk, puk",
+   "confidence": "low"
+  }
+ ]
+}

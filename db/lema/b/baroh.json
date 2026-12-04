@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B-0131",
+ "berkas": "b/baroh.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "baroh",
+ "headword_verified": "baroh",
+ "search_form": "baroh",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Candidate otomatis dari raw OCR; belum dipisahkan sempurna dari kolom; perlu visual check; tidak final. J1 PDF layout verification (layout_exact_or_normalized); source page 84.",
+ "jawi": "باروه",
+ "halaman": {
+  "mulai": "84",
+  "selesai": "84"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "baroh a bawah, di bawah, di bagian",
+   "definition_verified": "baroh a bawah, di bawah, di bagian",
+   "confidence": "low"
+  }
+ ]
+}

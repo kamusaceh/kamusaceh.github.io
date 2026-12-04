@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B170-0030",
+ "berkas": "g/grunggong-geurunggong.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "grunggong, geurunggong",
+ "headword_verified": "grunggong, geurunggong",
+ "search_form": "grunggong, geurunggong",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 282, baris 6; kutipan mentah: grunggong, geurunggong n gerong-              rik nyan na —, Dl parit itu ada J1 PDF layout verification (layout_exact_or_normalized); source page 282.",
+ "jawi": "گروڠگوڠ, گيوروڠگوڠ",
+ "halaman": {
+  "mulai": 282.0,
+  "selesai": 282.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "grunggong, geurunggong n gerong-              rik nyan na —, Dl parit itu ada",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

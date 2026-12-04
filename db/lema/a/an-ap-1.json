@@ -1,0 +1,43 @@
+{
+ "id": "J1-E-A-0222",
+ "berkas": "a/an-ap-1.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "'an, 'ap 1",
+ "headword_verified": "'an, 'ap 1",
+ "search_form": "an",
+ "homonym_no": "1",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "The printed entry has two numbered senses, second introduced in-line. J1 PDF layout verification (layout_exact_or_normalized); source page 48.",
+ "jawi": "عان, عاڤ 1",
+ "halaman": {
+  "mulai": "48",
+  "selesai": "48"
+ },
+ "makna": [
+  {
+   "definition_raw": "sehingga (dl arti mengejek), spt, jangankan, menganggap rendah, (dl kalimat tanya selalu didahului kata an); ~ ruman kah kameung peuget kee? (orang) spt engkau hendak menipu aku? (bek) an ... adak (meung), jangankan ... (juga) bahkan ...; bek ~ po nyan keumeung poh kee, adak meung Teuku ni kuhwan cit, jangankan dia hendak memukul aku, bahkan Teuku pun akan kulawan juga; tok ~ (troih an), sampai kpd (nama tempat atau waktu); dike kon troih - jinoe, sejak dahulu sampai sekarang; 2 peu ~ merendahkan; bahle jipeu ~ kee, meung goh lorn jirasa jaroe kee, gob lorn jithee keu droeji, biarlah ia menganggap aku rendah, jika ia belum merasakan tanganku, belumlah ia tahu akan dirinya",
+   "confidence": "medium",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0104",
+     "example_raw": "~ ruman kah kameung peuget kee?",
+     "translation_raw": "(orang) spt engkau hendak menipu aku?",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "true"
+    }
+   ]
+  }
+ ],
+ "varian": [
+  {
+   "variant_id": "J1-VAR-A-0027",
+   "variant_original": "'ap",
+   "variant_type": "orthographic_variant",
+   "confidence": "medium"
+  }
+ ]
+}

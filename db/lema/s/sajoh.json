@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B204-0052",
+ "berkas": "s/sajoh.json",
+ "volume_id": "J2",
+ "section_id": "B204",
+ "headword_original": "sajoh",
+ "headword_verified": "sajoh",
+ "search_form": "sajoh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 280, baris 11; unit 271-280; kutipan mentah: sajoh n tetap, pasti, tentu: Ion ka -       téh, gula pasir; meu -, mengan- Visual check PDF halaman 280: lema \"sajoh\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ساجوه",
+ "halaman": {
+  "mulai": 280.0,
+  "selesai": 280.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sajoh n tetap, pasti, tentu: Ion ka -       téh, gula pasir; meu -, mengan-",
+   "confidence": "low"
+  }
+ ]
+}

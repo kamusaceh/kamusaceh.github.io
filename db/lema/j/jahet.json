@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B171-0070",
+ "berkas": "j/jahet.json",
+ "volume_id": "J1",
+ "section_id": "B171",
+ "headword_original": "jahet",
+ "headword_verified": "jahet",
+ "search_form": "jahet",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 344, baris 20; kutipan mentah: jahet v bertambah, (dl hik) keindah-           bat sudah terang-benderang (krn J1 PDF layout verification (layout_exact_or_normalized); source page 344.",
+ "jawi": "جاهيت",
+ "halaman": {
+  "mulai": 344.0,
+  "selesai": 344.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "jahet v bertambah, (dl hik) keindah-           bat sudah terang-benderang (krn",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

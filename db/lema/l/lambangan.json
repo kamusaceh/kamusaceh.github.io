@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B174-0150",
+ "berkas": "l/lambangan.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "lambangan",
+ "headword_verified": "lambangan",
+ "search_form": "lambangan",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 516, baris 12; kutipan mentah: lambangan a setengah membusuk, J1 PDF layout verification (layout_exact_or_normalized); source page 516.",
+ "jawi": "لامباڠان",
+ "halaman": {
+  "mulai": 516.0,
+  "selesai": 516.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lambangan a setengah membusuk,",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

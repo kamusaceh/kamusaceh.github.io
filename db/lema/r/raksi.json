@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B198-0019",
+ "berkas": "r/raksi.json",
+ "volume_id": "J2",
+ "section_id": "B198",
+ "headword_original": "raksi",
+ "headword_verified": "raksi",
+ "search_form": "raksi",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 214, baris 49; unit 211-220; kutipan mentah: raksi v raksi, mengharumkan atau             sj sumpit  permainan  anak-anak dr Visual check PDF halaman 214: lema \"raksi\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "راکسي",
+ "halaman": {
+  "mulai": 214.0,
+  "selesai": 214.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "raksi v raksi, mengharumkan atau             sj sumpit  permainan  anak-anak dr",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B98-0218",
+ "berkas": "b/blacu.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "blacu",
+ "headword_verified": "blacu",
+ "search_form": "blacu",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; Evidence: blacu n ija -, kain belacu (sj kain kasar mentah yg tidak diputihkan) J1 PDF layout verification (layout_exact_or_normalized); source page 112.",
+ "jawi": "بلاچو",
+ "halaman": {
+  "mulai": 112.0,
+  "selesai": 112.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "ija -, kain belacu (sj kain kasar mentah yg tidak diputihkan)",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B207-0021",
+ "berkas": "s/seuk-meuk.json",
+ "volume_id": "J2",
+ "section_id": "B207",
+ "headword_original": "seuk-meuk",
+ "headword_verified": "seuk-meuk",
+ "search_form": "seuk-meuk",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 303, baris 17; unit 301-310; kutipan mentah: seuk-meuk, a seumeuk berkunang-              kok Visual check PDF halaman 303: lema \"seuk-meuk\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيوک-ميوک",
+ "halaman": {
+  "mulai": 303.0,
+  "selesai": 303.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "seuk-meuk, a seumeuk berkunang-              kok",
+   "confidence": "low"
+  }
+ ]
+}

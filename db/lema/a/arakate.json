@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-A-0323",
+ "berkas": "a/arakate.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "arakate",
+ "headword_verified": "arakate",
+ "search_form": "arakate",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 57.",
+ "jawi": "اراکاتي",
+ "halaman": {
+  "mulai": "57",
+  "selesai": "57"
+ },
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P057-002",
+   "target_text": "arekate",
+   "relation": "redirect",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 57; target belum dicocokkan."
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "id": "J1-E-B-0065",
+ "berkas": "b/bajoe.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bajoe",
+ "headword_verified": "bajoe",
+ "search_form": "bajoe",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Complete cross-page body entry: begins at the bottom of PDF72 page49 and continues on PDF73 page50; retained as one entry. Arrow target menyeuk brok remains unresolved. Staging. J1 PDF layout verification (layout_exact_or_normalized); source page 72.",
+ "jawi": "باجوي",
+ "halaman": {
+  "mulai": "72",
+  "selesai": "73"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "baji, pasak",
+   "confidence": "high",
+   "contoh": [
+    {
+     "example_id": "J1-EX-B-0135",
+     "example_raw": "— rumoh",
+     "translation_raw": "baji yg dipasakkan pd tiang-tiang rumah",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0136",
+     "example_raw": "— peuneurah",
+     "translation_raw": "baji pengapit utk memeras minyak daging kelapa yg diperam",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0137",
+     "example_raw": "tanah —",
+     "translation_raw": "sj kelewang yg jarang dijumpai",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    }
+   ]
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P073-001",
+   "target_text": "menyeuk brok",
+   "relation": "see_also",
+   "resolution_status": "unresolved_target",
+   "notes": "Printed arrow reference retained; target not yet matched to a verified entry."
+  }
+ ]
+}

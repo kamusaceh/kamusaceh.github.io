@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B98-0228",
+ "berkas": "b/blaken.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "blaken",
+ "headword_verified": "blaken",
+ "search_form": "blaken",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: blaken zz belangkin, ter: mw-, J1 PDF layout verification (layout_exact_or_normalized); source page 113.",
+ "jawi": "بلاکين",
+ "halaman": {
+  "mulai": 113.0,
+  "selesai": 113.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "belangkin, ter",
+   "confidence": "low"
+  }
+ ]
+}

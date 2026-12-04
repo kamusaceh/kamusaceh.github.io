@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B182-0005",
+ "berkas": "m/milon.json",
+ "volume_id": "J2",
+ "section_id": "B182",
+ "headword_original": "milon",
+ "headword_verified": "milon",
+ "search_form": "milon",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 51, baris 32; unit 51-60; kutipan mentah: milon n sj makhluk angkasa, kadang-          pun segera pergi -> pinah. Visual check PDF halaman 51: lema \"milon\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ميلون",
+ "halaman": {
+  "mulai": 51.0,
+  "selesai": 51.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "milon n sj makhluk angkasa, kadang-          pun segera pergi -> pinah.",
+   "confidence": "low"
+  }
+ ]
+}

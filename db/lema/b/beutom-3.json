@@ -1,0 +1,23 @@
+{
+ "id": "J1-E-B98-0079",
+ "berkas": "b/beutom-3.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "beutom",
+ "search_form": "beutom",
+ "confidence": "low",
+ "status": "duplicate",
+ "needs_visual_check": "TRUE",
+ "notes": "Kandidat OCR duplikat; kanonik J1-E-B98-0078.",
+ "jawi": "بيوتوم",
+ "halaman": {
+  "mulai": 102.0,
+  "selesai": 102.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B196-0029",
+ "berkas": "p/punggeng-mupunggeng.json",
+ "volume_id": "J2",
+ "section_id": "B196",
+ "headword_original": "punggéng, mupunggéng",
+ "headword_verified": "punggéng, mupunggéng",
+ "search_form": "punggéng, mupunggéng",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 197, baris 15; unit 191-200; kutipan mentah: punggéng, mupunggéng a terbalik             hantu: gata ban buleuen, Ion Visual check PDF halaman 197: lema \"punggéng, mupunggéng\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤوڠگيڠ, موڤوڠگيڠ",
+ "halaman": {
+  "mulai": 197.0,
+  "selesai": 197.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "punggéng, mupunggéng a terbalik             hantu: gata ban buleuen, Ion",
+   "confidence": "low"
+  }
+ ]
+}

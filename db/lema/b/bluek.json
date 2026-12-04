@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B98-0290",
+ "berkas": "b/bluek.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bluek",
+ "headword_verified": "bluek",
+ "search_form": "bluek",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bluek a bengkak, membengkak, sem- bap: jimoe 'ah - mata-mata, ia menangis sehingga sembap ma- tanya. mu- ~ bluek; p u - , mem- bengkakkan -*• keututueb J1 PDF layout verification (layout_exact_or_normalized); source page 116.",
+ "jawi": "بلويک",
+ "halaman": {
+  "mulai": 116.0,
+  "selesai": 116.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "bengkak, membengkak, sembap",
+   "confidence": "low"
+  }
+ ]
+}

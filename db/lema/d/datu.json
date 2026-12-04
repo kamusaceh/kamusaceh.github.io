@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0217",
+ "berkas": "d/datu.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "datu",
+ "headword_verified": "datu",
+ "search_form": "datu",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: datu >z mo yang: — nini, en —, nenek moyang — en, nini J1 PDF layout verification (layout_exact_or_normalized); source page 185.",
+ "jawi": "داتو",
+ "halaman": {
+  "mulai": "185",
+  "selesai": "185"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "mo yang",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B172-0119",
+ "berkas": "k/karam.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "karam",
+ "headword_verified": "karam",
+ "search_form": "karam",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 402, baris 19; kutipan mentah: karam a karam, binasa, terbalik,            Soe - kitab nyoe? Kitab nyoe J1 PDF layout verification (layout_exact_or_normalized); source page 402.",
+ "jawi": "کارام",
+ "halaman": {
+  "mulai": 402.0,
+  "selesai": 402.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "karam a karam, binasa, terbalik,            Soe - kitab nyoe? Kitab nyoe",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

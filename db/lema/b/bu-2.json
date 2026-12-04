@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B118-0107",
+ "berkas": "b/bu-2.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bu",
+ "headword_verified": "bu",
+ "search_form": "bu",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bu                                                                       bubiri,\n\n     perekat terbuat dr tepung beras; J1 PDF layout verification (layout_exact_or_normalized); source page 124.",
+ "jawi": "بو",
+ "halaman": {
+  "mulai": 124.0,
+  "selesai": 124.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "perekat terbuat dr tepung beras; - teublie (-khong), nasi kering tanpa lauk pauk; teumon -, lauk pauk, kawan nasi; mzYa - , mencari makan, mencari nafkah; pajoh —, makan nasi; waktee -, waktu makan; masak - sikai, sicupak, sigantang, sinaleh breueh, waktu utk menanak nasi (se kai, se cupak, se gantang, se naleh, yi kha4cha H, 1, Itt, , 3 jam); mw —, mempunyai nasi; pw —, memberi makan",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "id": "J1-E-A-0190",
+ "berkas": "a/amanah.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "amanah",
+ "headword_verified": "amanah",
+ "search_form": "amanah",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "boundary_uncertain J1 PDF layout verification (layout_exact_or_normalized); source page 43.",
+ "jawi": "اماناه",
+ "halaman": {
+  "mulai": "43",
+  "selesai": "43"
+ },
+ "makna": [
+  {
+   "definition_raw": "amanah, sesuatu yang dipercayakan, nasihat, perintah: nyoe — gob h'an jeuet lôn publoe, ini adalah amanah orang, saya tidak boleh menjualnya; meu —, menyimpan amanah; peu —, menyerahkan; peue nyang geupeu — bak jih habeh jipeuteuboih, apa yg dipercayakan kepadanya telah dirusakkannya.",
+   "confidence": "medium"
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P043-004",
+   "target_text": "amanat",
+   "relation": "see",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 43; target belum dicocokkan."
+  }
+ ]
+}

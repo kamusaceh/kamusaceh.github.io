@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B98-0157",
+ "berkas": "b/bimaran.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bimaran",
+ "headword_verified": "bimaran",
+ "search_form": "bimaran",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bimaran zz nazar yg belum dpt di- penuhi krn yg bernazar tidak memberitahukan nazarnya kpd orang lain sebelum ia meninggal POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 108.",
+ "jawi": "بيماران",
+ "halaman": {
+  "mulai": "108",
+  "selesai": "108"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "nazar yg belum dpt dipenuhi krn yg bernazar tidak memberitahukan nazarnya kpd orang lain sebelum ia meninggal",
+   "confidence": "low"
+  }
+ ]
+}

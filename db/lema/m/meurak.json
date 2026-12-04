@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B181-0018",
+ "berkas": "m/meurak.json",
+ "volume_id": "J2",
+ "section_id": "B181",
+ "headword_original": "meurak",
+ "headword_verified": "meurak",
+ "search_form": "meurak",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 44, baris 33; unit 41-50; kutipan mentah: meurak n merak, nama wanita:              meureubok n merbuk, ketiriran, per- Visual check PDF halaman 44: lema \"meurak\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ميوراک",
+ "halaman": {
+  "mulai": 44.0,
+  "selesai": 44.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "meurak n merak, nama wanita:              meureubok n merbuk, ketiriran, per-",
+   "confidence": "low"
+  }
+ ]
+}

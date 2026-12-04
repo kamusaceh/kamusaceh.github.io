@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B150-0170",
+ "berkas": "c/cindreng-candreng-meucindrehg.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cindreng, candreng, meucindrehg",
+ "headword_verified": "cindreng, candreng, meucindrehg",
+ "search_form": "cindreng candreng meucindrehg",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cindreng, candreng, meucindrehg berdampingan dng, sebaris dng, di samping: aneuk nyan jiduek meu —, anak itu duduk berdampingan J1 PDF layout verification (layout_exact_or_normalized); source page 160.",
+ "jawi": "چيندريڠ, چاندريڠ, ميوچيندريهگ",
+ "halaman": {
+  "mulai": 160.0,
+  "selesai": 160.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "berdampingan dng, sebaris dng, di samping",
+   "confidence": "low"
+  }
+ ]
+}

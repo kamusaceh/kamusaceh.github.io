@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B172-0142",
+ "berkas": "k/kawe.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "kawe",
+ "headword_verified": "kawe",
+ "search_form": "kawe",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 408, baris 38; kutipan mentah: kawe zz kah, pancing, mengail, me-        setubuhan (dl bahasa sopan juga J1 PDF layout verification (layout_exact_or_normalized); source page 408.",
+ "jawi": "کاوي",
+ "halaman": {
+  "mulai": 408.0,
+  "selesai": 408.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kawe zz kah, pancing, mengail, me-        setubuhan (dl bahasa sopan juga",
+   "confidence": "low"
+  }
+ ]
+}

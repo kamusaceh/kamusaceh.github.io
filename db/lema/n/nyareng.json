@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B185-0046",
+ "berkas": "n/nyareng.json",
+ "volume_id": "J2",
+ "section_id": "B185",
+ "headword_original": "nyaréng",
+ "headword_verified": "nyaréng",
+ "search_form": "nyaréng",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 90, baris 6; unit 81-90; kutipan mentah: nyaréng n jaring, perkakas pe- Visual check PDF halaman 90: lema \"nyaréng\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڽاريڠ",
+ "halaman": {
+  "mulai": 90.0,
+  "selesai": 90.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "nyaréng n jaring, perkakas pe-",
+   "confidence": "low"
+  }
+ ]
+}

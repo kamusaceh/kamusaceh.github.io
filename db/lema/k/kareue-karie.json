@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B172-0123",
+ "berkas": "k/kareue-karie.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "kareue, karie",
+ "headword_verified": "kareue, karie",
+ "search_form": "kareue, karie",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 404, baris 4; kutipan mentah: kareue, karie v menarik, menggu-            karang di laut, bukit batu — cu- J1 PDF layout verification (layout_exact_or_normalized); source page 404.",
+ "jawi": "کاريوي, کاريي",
+ "halaman": {
+  "mulai": 404.0,
+  "selesai": 404.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kareue, karie v menarik, menggu-            karang di laut, bukit batu — cu-",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

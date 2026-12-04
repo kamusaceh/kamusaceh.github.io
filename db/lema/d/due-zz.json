@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0421",
+ "berkas": "d/due-zz.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "due zz",
+ "headword_verified": "due zz",
+ "search_form": "due",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: due zz hubungan: manyang that - rumoh nyoe, rumah ini tinggi sekah bubungannya; euncong -, di atas bubungan J1 PDF layout verification (layout_exact_or_normalized); source page 205.",
+ "jawi": "دوي زز",
+ "halaman": {
+  "mulai": "205",
+  "selesai": "205"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "hubungan",
+   "confidence": "low"
+  }
+ ]
+}

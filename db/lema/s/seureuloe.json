@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B208-0044",
+ "berkas": "s/seureuloe.json",
+ "volume_id": "J2",
+ "section_id": "B208",
+ "headword_original": "seureuloe",
+ "headword_verified": "seureuloe",
+ "search_form": "seureuloe",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 317, baris 37; unit 311-320; kutipan mentah: seureuloe a cakap, kuat, bagus sekali          melintang, mengempang, meng- Visual check PDF halaman 317: lema \"seureuloe\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيوريولوي",
+ "halaman": {
+  "mulai": 317.0,
+  "selesai": 317.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "seureuloe a cakap, kuat, bagus sekali          melintang, mengempang, meng-",
+   "confidence": "low"
+  }
+ ]
+}

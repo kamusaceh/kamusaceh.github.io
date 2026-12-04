@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B171-0086",
+ "berkas": "j/jambo.json",
+ "volume_id": "J1",
+ "section_id": "B171",
+ "headword_original": "jambo",
+ "headword_verified": "jambo",
+ "search_form": "jambo",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 348, baris 28; kutipan mentah: jambo zz dangau, pondok yg paling          mu; fin geupeu — li gobnyan, Sa- J1 PDF layout verification (layout_exact_or_normalized); source page 348.",
+ "jawi": "جامبو",
+ "halaman": {
+  "mulai": 348.0,
+  "selesai": 348.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "jambo zz dangau, pondok yg paling          mu; fin geupeu — li gobnyan, Sa-",
+   "confidence": "low"
+  }
+ ]
+}

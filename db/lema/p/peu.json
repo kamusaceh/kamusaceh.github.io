@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B170-0147",
+ "berkas": "p/peu.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "peu",
+ "headword_verified": "peu",
+ "search_form": "peu",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 315, baris 36; kutipan mentah: peu -> gob, tamarit baranggapeue,        - . y isib J1 PDF layout verification (layout_exact_or_normalized); source page 315.",
+ "jawi": "ڤيو",
+ "halaman": {
+  "mulai": 315.0,
+  "selesai": 315.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "peu -> gob, tamarit baranggapeue,        - . y isib",
+   "confidence": "low"
+  }
+ ]
+}

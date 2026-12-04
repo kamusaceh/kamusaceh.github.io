@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B175-0007",
+ "berkas": "l/langet.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "langet",
+ "headword_verified": "langet",
+ "search_form": "langet",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 522, baris 5; kutipan mentah: langet zz langit, lengkung yg kelihat-         orang pun yg mengetahui luas se- J1 PDF layout verification (layout_exact_or_normalized); source page 522.",
+ "jawi": "لاڠيت",
+ "halaman": {
+  "mulai": 522.0,
+  "selesai": 522.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "langet zz langit, lengkung yg kelihat-         orang pun yg mengetahui luas se-",
+   "confidence": "low"
+  }
+ ]
+}

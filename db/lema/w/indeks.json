@@ -1,0 +1,262 @@
+[
+ {
+  "id": "J2-E-B227-0010",
+  "kata": "w'ak-w'ak",
+  "berkas": "w-ak-w-ak.json"
+ },
+ {
+  "id": "J2-E-B227-0011",
+  "kata": "w'ak-w'ek",
+  "berkas": "w-ak-w-ek.json"
+ },
+ {
+  "id": "J2-E-B227-0001",
+  "kata": "wa",
+  "berkas": "wa.json"
+ },
+ {
+  "id": "J2-E-B227-0003",
+  "kata": "waba",
+  "berkas": "waba.json"
+ },
+ {
+  "id": "J2-E-B227-0004",
+  "kata": "wadan",
+  "berkas": "wadan.json"
+ },
+ {
+  "id": "J2-E-B227-0002",
+  "kata": "wadi",
+  "berkas": "wadi.json"
+ },
+ {
+  "id": "J2-E-B185-0010",
+  "kata": "wah",
+  "berkas": "wah-1.json",
+  "homonim": 1
+ },
+ {
+  "id": "J2-E-B227-0018",
+  "kata": "waH",
+  "berkas": "wah-2.json",
+  "homonim": 2
+ },
+ {
+  "id": "J2-E-B227-0005",
+  "kata": "wahed",
+  "berkas": "wahed.json"
+ },
+ {
+  "id": "J2-E-B227-0006",
+  "kata": "wahi",
+  "berkas": "wahi.json"
+ },
+ {
+  "id": "J2-E-B227-0007",
+  "kata": "wahwoe, wawo",
+  "berkas": "wahwoe-wawo.json"
+ },
+ {
+  "id": "J2-E-B227-0008",
+  "kata": "wajeb",
+  "berkas": "wajeb.json"
+ },
+ {
+  "id": "J2-E-B227-0009",
+  "kata": "wak-wak, uak-uak",
+  "berkas": "wak-wak-uak-uak.json"
+ },
+ {
+  "id": "J2-E-B227-0012",
+  "kata": "wakeb",
+  "berkas": "wakeb.json"
+ },
+ {
+  "id": "J2-E-B227-0013",
+  "kata": "wakeueh",
+  "berkas": "wakeueh.json"
+ },
+ {
+  "id": "J2-E-B227-0014",
+  "kata": "wal'ak",
+  "berkas": "wal-ak.json"
+ },
+ {
+  "id": "J2-E-B227-0015",
+  "kata": "walèe",
+  "berkas": "walee.json"
+ },
+ {
+  "id": "J2-E-B227-0017",
+  "kata": "wali",
+  "berkas": "wali.json"
+ },
+ {
+  "id": "J2-E-B227-0019",
+  "kata": "waliolah",
+  "berkas": "waliolah.json"
+ },
+ {
+  "id": "J2-E-B227-0020",
+  "kata": "wallah",
+  "berkas": "wallah.json"
+ },
+ {
+  "id": "J2-E-B227-0016",
+  "kata": "wan-wan",
+  "berkas": "wan-wan.json"
+ },
+ {
+  "id": "J2-E-B227-0022",
+  "kata": "wang",
+  "berkas": "wang.json"
+ },
+ {
+  "id": "J2-E-B227-0021",
+  "kata": "wang, uang",
+  "berkas": "wang-uang.json"
+ },
+ {
+  "id": "J2-E-B227-0023",
+  "kata": "wangkang",
+  "berkas": "wangkang.json"
+ },
+ {
+  "id": "J2-E-B227-0026",
+  "kata": "wap",
+  "berkas": "wap.json"
+ },
+ {
+  "id": "J2-E-B227-0024",
+  "kata": "war'a, wareu'a, war'ak",
+  "berkas": "war-a-wareu-a-war-ak.json"
+ },
+ {
+  "id": "J2-E-B227-0025",
+  "kata": "warang",
+  "berkas": "warang.json"
+ },
+ {
+  "id": "J2-E-B227-0027",
+  "kata": "wareuna, warna",
+  "berkas": "wareuna-warna.json"
+ },
+ {
+  "id": "J2-E-B227-0028",
+  "kata": "wareuta, warta",
+  "berkas": "wareuta-warta.json"
+ },
+ {
+  "id": "J2-E-B227-0029",
+  "kata": "warna",
+  "berkas": "warna.json"
+ },
+ {
+  "id": "J2-E-B227-0030",
+  "kata": "warong",
+  "berkas": "warong.json"
+ },
+ {
+  "id": "J2-E-B227-0031",
+  "kata": "warta",
+  "berkas": "warta.json"
+ },
+ {
+  "id": "J2-E-B228-0001",
+  "kata": "watèe, waktèe",
+  "berkas": "watee-waktee.json"
+ },
+ {
+  "id": "J2-E-B228-0002",
+  "kata": "wati",
+  "berkas": "wati.json"
+ },
+ {
+  "id": "J2-E-B228-0003",
+  "kata": "wawoe",
+  "berkas": "wawoe.json"
+ },
+ {
+  "id": "J1-E-B175-0060",
+  "kata": "we",
+  "berkas": "we.json"
+ },
+ {
+  "id": "J2-E-B228-0004",
+  "kata": "wek-wek",
+  "berkas": "wek-wek.json"
+ },
+ {
+  "id": "J2-E-B228-0005",
+  "kata": "weleudah",
+  "berkas": "weleudah.json"
+ },
+ {
+  "id": "J2-E-B228-0006",
+  "kata": "weleuman",
+  "berkas": "weleuman.json"
+ },
+ {
+  "id": "J2-E-B228-0007",
+  "kata": "wen-wen",
+  "berkas": "wen-wen.json"
+ },
+ {
+  "id": "J2-E-B228-0008",
+  "kata": "weng",
+  "berkas": "weng.json"
+ },
+ {
+  "id": "J1-E-B175-0178",
+  "kata": "Wet",
+  "berkas": "wet-1.json",
+  "jenis": "v",
+  "homonim": 1
+ },
+ {
+  "id": "J2-E-B228-0009",
+  "kata": "wet",
+  "berkas": "wet-2.json",
+  "homonim": 2
+ },
+ {
+  "id": "J2-E-B216-0009",
+  "kata": "weue",
+  "berkas": "weue.json"
+ },
+ {
+  "id": "J2-E-B228-0010",
+  "kata": "weueh",
+  "berkas": "weueh.json"
+ },
+ {
+  "id": "J2-E-B228-0012",
+  "kata": "weuk",
+  "berkas": "weuk.json"
+ },
+ {
+  "id": "J2-E-B228-0011",
+  "kata": "wexek",
+  "berkas": "wexek.json"
+ },
+ {
+  "id": "J2-E-B228-0014",
+  "kata": "won-won, wen-wen, wan-wan",
+  "berkas": "won-won-wen-wen-wan-wan.json"
+ },
+ {
+  "id": "J2-E-B228-0013",
+  "kata": "wot",
+  "berkas": "wot.json"
+ },
+ {
+  "id": "J1-E-B172-0110",
+  "kata": "wuri",
+  "berkas": "wuri.json"
+ },
+ {
+  "id": "J1-E-B175-0089",
+  "kata": "wZc",
+  "berkas": "wzc.json"
+ }
+]

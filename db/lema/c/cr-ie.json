@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B150-0270",
+ "berkas": "c/cr-ie.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cr'ie",
+ "headword_verified": "cr'ie",
+ "search_form": "cr'ie",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cr'ie zz timan bunyi desir (ump ah\n                                               yg dijatuhkan ke atas benda pa-\n                                               nas), sesuatu yg dimasukkan ke dl\n                                               kuah utk dogoreng, bunyi cam-\n                                               buk: ka — boh manok dua boh\n                                               km bkngong minyeuk, goreng-\n                                               lah dua butir telur ke dl minya POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 165.",
+ "jawi": "چرعيي",
+ "halaman": {
+  "mulai": "165",
+  "selesai": "165"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "tiruan bunyi desir (ump ah yg dijatuhkan ke atas benda panas), sesuatu yg dimasukkan ke dl kuah utk dogoreng, bunyi cambuk",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B219-0021",
+ "berkas": "t/tima.json",
+ "volume_id": "J2",
+ "section_id": "B219",
+ "headword_original": "tima",
+ "headword_verified": "tima",
+ "search_form": "tima",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 429, baris 19; unit 421-430; kutipan mentah: tima n timba: h'an tom mon jak                 sekali, tepat di tengah-tengahnya; Visual check PDF halaman 429: lema \"tima\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تيما",
+ "halaman": {
+  "mulai": 429.0,
+  "selesai": 429.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tima n timba: h'an tom mon jak                 sekali, tepat di tengah-tengahnya;",
+   "confidence": "low"
+  }
+ ]
+}

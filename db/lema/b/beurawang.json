@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B98-0030",
+ "berkas": "b/beurawang.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "beurawang",
+ "headword_verified": "beurawang",
+ "search_form": "beurawang",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; Evidence: beurawang —• brawang J1 PDF layout verification (layout_exact_or_normalized); source page 99.",
+ "jawi": "بيوراواڠ",
+ "halaman": {
+  "mulai": 99.0,
+  "selesai": 99.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "confidence": "medium"
+  }
+ ]
+}

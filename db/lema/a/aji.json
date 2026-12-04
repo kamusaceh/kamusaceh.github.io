@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-A-0101",
+ "berkas": "a/aji.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "aji",
+ "headword_verified": "aji",
+ "search_form": "aji",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 35.",
+ "jawi": "اجي",
+ "halaman": {
+  "mulai": "35",
+  "selesai": "35"
+ },
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P035-001",
+   "target_text": "haji",
+   "relation": "see",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 35; target belum dicocokkan."
+  }
+ ]
+}

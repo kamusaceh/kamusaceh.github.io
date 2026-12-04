@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B-0186",
+ "berkas": "b/beukai.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "beukai",
+ "headword_verified": "beukai",
+ "search_form": "beukai",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Candidate otomatis dari raw OCR; belum dipisahkan sempurna dari kolom; perlu visual check; tidak final. Pos `zz` dipindahkan dari jenis kata: hanya OCR mentah, bukan label POS; perlu verifikasi visual. Pos `zz` dipindahkan dari jenis kata: hanya OCR mentah, bukan label POS; perlu verifikasi visual. J1 PDF layout verification (layout_exact_or_normalized); source page 95.",
+ "jawi": "بيوکاي",
+ "halaman": {
+  "mulai": "95",
+  "selesai": "95"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "beukai zz bekal, persediaan hidup,            laut dng kelenjar beracun dl",
+   "definition_verified": "beukai zz bekal, persediaan hidup,            laut dng kelenjar beracun dl",
+   "confidence": "low"
+  }
+ ]
+}

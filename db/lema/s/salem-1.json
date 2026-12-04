@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B205-0010",
+ "berkas": "s/salem-1.json",
+ "volume_id": "J2",
+ "section_id": "B205",
+ "headword_original": "'salem",
+ "headword_verified": "'salem",
+ "search_form": "'salem",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 282, baris 28; unit 281-290; kutipan mentah: 'salem —>. salé-ala Visual check PDF halaman 282: lema \"'salem\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "عساليم",
+ "halaman": {
+  "mulai": 282.0,
+  "selesai": 282.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "'salem —>. salé-ala",
+   "confidence": "low"
+  }
+ ]
+}

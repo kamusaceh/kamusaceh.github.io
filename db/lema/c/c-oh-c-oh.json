@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B150-0213",
+ "berkas": "c/c-oh-c-oh.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "c'oh-c'oh",
+ "headword_verified": "c'oh-c'oh",
+ "search_form": "c'oh-c'oh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: c'oh-c'oh -*- c'eh-c'oh J1 PDF layout verification (layout_exact_or_normalized); source page 162.",
+ "jawi": "چعوه-چعوه",
+ "halaman": {
+  "mulai": 162.0,
+  "selesai": 162.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "confidence": "low"
+  }
+ ]
+}

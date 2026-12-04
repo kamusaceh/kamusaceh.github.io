@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B180-0015",
+ "berkas": "m/meu-en.json",
+ "volume_id": "J2",
+ "section_id": "B180",
+ "headword_original": "meu'èn",
+ "headword_verified": "meu'èn",
+ "search_form": "meu'èn",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 35, baris 12; unit 31-40; kutipan mentah: meu'èn v bermaim, bersenang-senang,             orang yg melihatnya. Visual check PDF halaman 35: lema \"meu'èn\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ميوعين",
+ "halaman": {
+  "mulai": 35.0,
+  "selesai": 35.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "meu'èn v bermaim, bersenang-senang,             orang yg melihatnya.",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B174-0017",
+ "berkas": "k/krawat-keurawat.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "krawat, keurawat",
+ "headword_verified": "krawat, keurawat",
+ "search_form": "krawat, keurawat",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 474, baris 24; kutipan mentah: krawat, keurawat zz perasaan sakit-       krebkrob (berkali-kali bunyi kreb) zz, J1 PDF layout verification (layout_exact_or_normalized); source page 474.",
+ "jawi": "کراوات, کيوراوات",
+ "halaman": {
+  "mulai": 474.0,
+  "selesai": 474.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "krawat, keurawat zz perasaan sakit-       krebkrob (berkali-kali bunyi kreb) zz,",
+   "confidence": "low"
+  }
+ ]
+}

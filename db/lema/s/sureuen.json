@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B212-0036",
+ "berkas": "s/sureuen.json",
+ "volume_id": "J2",
+ "section_id": "B212",
+ "headword_original": "sureuen",
+ "headword_verified": "sureuen",
+ "search_form": "sureuen",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 357, baris 24; unit 351-360; kutipan mentah: sureuen a garis atau lajur, ('terutama        reujang trbih keu noe taba, Apa Visual check PDF halaman 357: lema \"sureuen\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سوريوين",
+ "halaman": {
+  "mulai": 357.0,
+  "selesai": 357.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sureuen a garis atau lajur, ('terutama        reujang trbih keu noe taba, Apa",
+   "confidence": "low"
+  }
+ ]
+}

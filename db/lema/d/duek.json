@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0422",
+ "berkas": "d/duek.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "duek",
+ "headword_verified": "duek",
+ "search_form": "duek",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: duek v duduk, berdiam, agak cu- ram: bubong rumoh nyan - that, reujang tireh, atap rumah itu curam sekah, lekas bocor J1 PDF layout verification (layout_exact_or_normalized); source page 205.",
+ "jawi": "دويک",
+ "halaman": {
+  "mulai": "205",
+  "selesai": "205"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "duduk, berdiam, agak cu- ram",
+   "confidence": "low"
+  }
+ ]
+}

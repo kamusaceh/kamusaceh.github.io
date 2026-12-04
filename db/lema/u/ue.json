@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B224-0014",
+ "berkas": "u/ue.json",
+ "volume_id": "J2",
+ "section_id": "B224",
+ "headword_original": "ue",
+ "headword_verified": "ue",
+ "search_form": "ue",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 474, baris 28; unit 471-480; kutipan mentah: ue n aneuk 'ue anak kerbau, kerbau Visual check PDF halaman 474: lema \"ue\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "وي",
+ "halaman": {
+  "mulai": 474.0,
+  "selesai": 474.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ue n aneuk 'ue anak kerbau, kerbau",
+   "confidence": "low"
+  }
+ ]
+}

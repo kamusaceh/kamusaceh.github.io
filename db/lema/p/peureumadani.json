@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B192-0027",
+ "berkas": "p/peureumadani.json",
+ "volume_id": "J2",
+ "section_id": "B192",
+ "headword_original": "peureumadani",
+ "headword_verified": "peureumadani",
+ "search_form": "peureumadani",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 154, baris 37; unit 151-160; kutipan mentah: peureumadani, p(eu)lumadani n per-       kep dr peureumoesuri, (dl hik): Visual check PDF halaman 154: lema \"peureumadani\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤيوريوماداني",
+ "halaman": {
+  "mulai": 154.0,
+  "selesai": 154.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "peureumadani, p(eu)lumadani n per-       kep dr peureumoesuri, (dl hik):",
+   "confidence": "low"
+  }
+ ]
+}

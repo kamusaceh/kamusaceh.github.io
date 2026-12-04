@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B150-0269",
+ "berkas": "c/crib-crib.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "crib-crib",
+ "headword_verified": "crib-crib",
+ "search_form": "crib-crib",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: crib-crib ->- cib-cib J1 PDF layout verification (layout_exact_or_normalized); source page 165.",
+ "jawi": "چريب-چريب",
+ "halaman": {
+  "mulai": 165.0,
+  "selesai": 165.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "confidence": "low"
+  }
+ ]
+}

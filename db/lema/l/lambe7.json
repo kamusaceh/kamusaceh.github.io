@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B174-0155",
+ "berkas": "l/lambe7.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "lambe7",
+ "headword_verified": "lambe7",
+ "search_form": "lambe7",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 517, baris 9; kutipan mentah: lambe7 v melambai, menggerak-gerak-           gelombang-gelombang kech meng- J1 PDF layout verification (layout_exact_or_normalized); source page 517.",
+ "jawi": "لامبي7",
+ "halaman": {
+  "mulai": 517.0,
+  "selesai": 517.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lambe7 v melambai, menggerak-gerak-           gelombang-gelombang kech meng-",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

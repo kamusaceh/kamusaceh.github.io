@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B200-0021",
+ "berkas": "r/reudok.json",
+ "volume_id": "J2",
+ "section_id": "B200",
+ "headword_original": "reudok",
+ "headword_verified": "reudok",
+ "search_form": "reudok",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 236, baris 17; unit 231-240; kutipan mentah: reudok a berawan, mendung, muram, reue,rheue —> sreue Visual check PDF halaman 236: lema \"reudok\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ريودوک",
+ "halaman": {
+  "mulai": 236.0,
+  "selesai": 236.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "reudok a berawan, mendung, muram, reue,rheue —> sreue",
+   "confidence": "low"
+  }
+ ]
+}

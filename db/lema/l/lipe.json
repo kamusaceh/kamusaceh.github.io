@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B176-0006",
+ "berkas": "l/lipe.json",
+ "volume_id": "J1",
+ "section_id": "B176",
+ "headword_original": "lipe",
+ "headword_verified": "lipe",
+ "search_form": "lipe",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 573, baris 15; kutipan mentah: lipe a rendah (ump kopiah), tidak dl       lheue v menganginkan, menjemur di J1 PDF layout verification (layout_exact_or_normalized); source page 573.",
+ "jawi": "ليڤي",
+ "halaman": {
+  "mulai": 573.0,
+  "selesai": 573.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lipe a rendah (ump kopiah), tidak dl       lheue v menganginkan, menjemur di",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B175-0012",
+ "berkas": "l/langkah.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "langkah",
+ "headword_verified": "langkah",
+ "search_form": "langkah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 523, baris 19; kutipan mentah: langkah zz langkah, gerak kaki jika             cara melangkah ketika menari J1 PDF layout verification (layout_exact_or_normalized); source page 523.",
+ "jawi": "لاڠکاه",
+ "halaman": {
+  "mulai": 523.0,
+  "selesai": 523.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "langkah zz langkah, gerak kaki jika             cara melangkah ketika menari",
+   "confidence": "low"
+  }
+ ]
+}

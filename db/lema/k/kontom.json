@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B173-0181",
+ "berkas": "k/kontom.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "kontom",
+ "headword_verified": "kontom",
+ "search_form": "kontom",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 470, baris 15; kutipan mentah: kontom zz kuntum (dl hik): — idong,        - jeumeu'ah, khotbah sembah- J1 PDF layout verification (layout_exact_or_normalized); source page 470.",
+ "jawi": "کونتوم",
+ "halaman": {
+  "mulai": 470.0,
+  "selesai": 470.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kontom zz kuntum (dl hik): — idong,        - jeumeu'ah, khotbah sembah-",
+   "confidence": "low"
+  }
+ ]
+}

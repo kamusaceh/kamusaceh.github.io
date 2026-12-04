@@ -1,0 +1,43 @@
+{
+ "id": "J1-E-A-0119",
+ "berkas": "a/akeumak-hakeumak.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "akeumak (=hakeumak)",
+ "headword_verified": "akeumak (=hakeumak)",
+ "search_form": "akeumak",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "boundary_uncertain J1 PDF layout verification (layout_exact_or_normalized); source page 36.",
+ "jawi": "اکيوماک (=هاکيوماک)",
+ "halaman": {
+  "mulai": "36",
+  "selesai": "36"
+ },
+ "makna": [
+  {
+   "definition_raw": "kelupaan, sombong, menyesal, buruk, tanggung",
+   "confidence": "medium",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0054",
+     "example_raw": "Allah, lon - that hana lon tawbk gobnyan; peulheueh -; peu -, menyebut; peu - droe, bersikap sombong",
+     "translation_raw": "Allah, saya menyesal sekali karena terlupa tidak mengundangnya menghadiri kenduri; melepaskan diri dari akeumak; menyebut/menuduh sombong; bersikap sombong",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "true"
+    }
+   ]
+  }
+ ],
+ "varian": [
+  {
+   "variant_id": "J1-VAR-A-0014",
+   "variant_original": "hakeumak",
+   "variant_type": "orthographic_variant",
+   "confidence": "medium"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B182-0034",
+ "berkas": "m/mongken-momken.json",
+ "volume_id": "J2",
+ "section_id": "B182",
+ "headword_original": "mongken, momkén",
+ "headword_verified": "mongken, momkén",
+ "search_form": "mongken, momkén",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 57, baris 5; unit 51-60; kutipan mentah: mongken, momkén adv mungkin,               pejuang-pejuang di peperangan Visual check PDF halaman 57: lema \"mongken, momkén\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "موڠکين, مومکين",
+ "halaman": {
+  "mulai": 57.0,
+  "selesai": 57.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "mongken, momkén adv mungkin,               pejuang-pejuang di peperangan",
+   "confidence": "low"
+  }
+ ]
+}

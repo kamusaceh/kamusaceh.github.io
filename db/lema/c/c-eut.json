@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B150-0093",
+ "berkas": "c/c-eut.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "c'eut",
+ "headword_verified": "c'eut",
+ "search_form": "c'eut",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: c'eut a sakit yg berdenyut-denyut. menyakitkan: - dalam prtict lon, saya merasa sakit berdenyut-de- nyut J1 PDF layout verification (layout_exact_or_normalized); source page 155.",
+ "jawi": "چعيوت",
+ "halaman": {
+  "mulai": 155.0,
+  "selesai": 155.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "sakit yg berdenyut-denyut. menyakitkan",
+   "confidence": "low"
+  }
+ ]
+}

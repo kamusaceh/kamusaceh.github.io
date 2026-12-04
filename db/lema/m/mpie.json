@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B182-0047",
+ "berkas": "m/mpie.json",
+ "volume_id": "J2",
+ "section_id": "B182",
+ "headword_original": "mpie",
+ "headword_verified": "mpie",
+ "search_form": "mpie",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 58, baris 24; unit 51-60; kutipan mentah: mpie -> eumpie, Visual check PDF halaman 58: lema \"mpie\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "مڤيي",
+ "halaman": {
+  "mulai": 58.0,
+  "selesai": 58.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "mpie -> eumpie,",
+   "confidence": "low"
+  }
+ ]
+}

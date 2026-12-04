@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B173-0160",
+ "berkas": "k/klayi-samaklayi-samalayi.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "klayi, samaklayi, samalayi",
+ "headword_verified": "klayi, samaklayi, samalayi",
+ "search_form": "klayi, samaklayi, samalayi",
+ "part_of_speech": "adv",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 461, baris 15; kutipan mentah: klayi, samaklayi, samalayi adv sekali J1 PDF layout verification (layout_exact_or_normalized); source page 461.",
+ "jawi": "کلايي, ساماکلايي, سامالايي",
+ "halaman": {
+  "mulai": 461.0,
+  "selesai": 461.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "klayi, samaklayi, samalayi adv sekali",
+   "label": "adv",
+   "confidence": "low"
+  }
+ ]
+}

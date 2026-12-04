@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B180-0019",
+ "berkas": "m/meuhakamah-muhakamah.json",
+ "volume_id": "J2",
+ "section_id": "B180",
+ "headword_original": "meuhakamah, muhakamah",
+ "headword_verified": "meuhakamah, muhakamah",
+ "search_form": "meuhakamah, muhakamah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 36, baris 14; unit 31-40; kutipan mentah: meuhakamah, muhakamah n mah-            lajur pukat bermata 600 dan 500 Visual check PDF halaman 36: lema \"meuhakamah, muhakamah\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ميوهاکاماه, موهاکاماه",
+ "halaman": {
+  "mulai": 36.0,
+  "selesai": 36.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "meuhakamah, muhakamah n mah-            lajur pukat bermata 600 dan 500",
+   "confidence": "low"
+  }
+ ]
+}

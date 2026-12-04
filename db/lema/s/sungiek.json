@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B212-0019",
+ "berkas": "s/sungiek.json",
+ "volume_id": "J2",
+ "section_id": "B212",
+ "headword_original": "sungiek",
+ "headword_verified": "sungiek",
+ "search_form": "sungiek",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 354, baris 18; unit 351-360; kutipan mentah: sungiek n jenis ikan lele kecil yg Visual check PDF halaman 354: lema \"sungiek\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سوڠييک",
+ "halaman": {
+  "mulai": 354.0,
+  "selesai": 354.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sungiek n jenis ikan lele kecil yg",
+   "confidence": "low"
+  }
+ ]
+}

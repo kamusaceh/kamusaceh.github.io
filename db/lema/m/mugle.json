@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B183-0007",
+ "berkas": "m/mugle.json",
+ "volume_id": "J2",
+ "section_id": "B183",
+ "headword_original": "mugle",
+ "headword_verified": "mugle",
+ "search_form": "mugle",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 61, baris 38; unit 61-70; kutipan mentah: mugle n bunglai (Jw), sj tumbuh-             durn^- gata! Saya tidak takut kpd Visual check PDF halaman 61: lema \"mugle\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "موگلي",
+ "halaman": {
+  "mulai": 61.0,
+  "selesai": 61.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "mugle n bunglai (Jw), sj tumbuh-             durn^- gata! Saya tidak takut kpd",
+   "confidence": "low"
+  }
+ ]
+}

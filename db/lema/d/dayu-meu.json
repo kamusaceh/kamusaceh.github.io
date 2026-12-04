@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0233",
+ "berkas": "d/dayu-meu.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "dayu, meu",
+ "headword_verified": "dayu, meu",
+ "search_form": "dayu",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: dayu, meu        a lemah, tidak ber-\n daya krn sakit: pakon gata meu- J1 PDF layout verification (layout_exact_or_normalized); source page 186.",
+ "jawi": "دايو, ميو",
+ "halaman": {
+  "mulai": "186",
+  "selesai": "186"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lemah, tidak ber- daya krn sakit",
+   "confidence": "low"
+  }
+ ]
+}

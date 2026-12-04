@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B174-0075",
+ "berkas": "k/kumbang.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "kumbang",
+ "headword_verified": "kumbang",
+ "search_form": "kumbang",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 491, baris 24; kutipan mentah: kumbang zz sj tanaman, rasa buah-        alur lurus pd sebuah bingkai; J1 PDF layout verification (layout_exact_or_normalized); source page 491.",
+ "jawi": "کومباڠ",
+ "halaman": {
+  "mulai": 491.0,
+  "selesai": 491.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kumbang zz sj tanaman, rasa buah-        alur lurus pd sebuah bingkai;",
+   "confidence": "low"
+  }
+ ]
+}

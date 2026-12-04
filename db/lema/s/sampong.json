@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B205-0047",
+ "berkas": "s/sampong.json",
+ "volume_id": "J2",
+ "section_id": "B205",
+ "headword_original": "sampong",
+ "headword_verified": "sampong",
+ "search_form": "sampong",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 287, baris 24; unit 281-290; kutipan mentah: sampong n sj penyakit pertumbuhan;             di pinggir jalan, digunakan sbg Visual check PDF halaman 287: lema \"sampong\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سامڤوڠ",
+ "halaman": {
+  "mulai": 287.0,
+  "selesai": 287.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sampong n sj penyakit pertumbuhan;             di pinggir jalan, digunakan sbg",
+   "confidence": "low"
+  }
+ ]
+}

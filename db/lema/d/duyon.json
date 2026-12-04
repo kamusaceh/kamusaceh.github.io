@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0454",
+ "berkas": "d/duyon.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "duyon",
+ "headword_verified": "duyon",
+ "search_form": "duyon",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: duyon zz ikan duyung: ie mata —, air mata duyung; meu—, meu — - , berduyun-(duyun), sangat banyak; jitrbh rakyat meu , rakyat tumn berduyun-duyun POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 210.",
+ "jawi": "دويون",
+ "halaman": {
+  "mulai": "210",
+  "selesai": "210"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ikan duyung: ie mata —, air mata duyung; meu—, meu — - , berduyun-(duyun), sangat banyak; jitrbh rakyat meu , rakyat tumn berduyun-duyun",
+   "confidence": "low"
+  }
+ ]
+}

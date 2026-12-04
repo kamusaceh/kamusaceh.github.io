@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B195-0029",
+ "berkas": "p/pr-ing-pruk.json",
+ "volume_id": "J2",
+ "section_id": "B195",
+ "headword_original": "pr'ing-pruk",
+ "headword_verified": "pr'ing-pruk",
+ "search_form": "pr'ing-pruk",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 186, baris 29; unit 181-190; kutipan mentah: pr'ing-pruk n bunyi pukulan ter- Visual check PDF halaman 186: lema \"pr'ing-pruk\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤرعيڠ-ڤروک",
+ "halaman": {
+  "mulai": 186.0,
+  "selesai": 186.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pr'ing-pruk n bunyi pukulan ter-",
+   "confidence": "low"
+  }
+ ]
+}

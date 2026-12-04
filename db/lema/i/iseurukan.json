@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B208-0054",
+ "berkas": "i/iseurukan.json",
+ "volume_id": "J2",
+ "section_id": "B208",
+ "headword_original": "Iseurukan",
+ "headword_verified": "Iseurukan",
+ "search_form": "iseurukan",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 319, baris 14; unit 311-320; kutipan mentah: Iseurukan n, srukan sj ikan yang Visual check PDF halaman 319: lema \"Iseurukan\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "يسيوروکان",
+ "halaman": {
+  "mulai": 319.0,
+  "selesai": 319.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "Iseurukan n, srukan sj ikan yang",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B98-0222",
+ "berkas": "b/bhi.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bhi",
+ "headword_verified": "bhi",
+ "search_form": "bhi",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bhi zz luapan api, kilau cahaya: J1 PDF layout verification (layout_exact_or_normalized); source page 113.",
+ "jawi": "بهي",
+ "halaman": {
+  "mulai": 113.0,
+  "selesai": 113.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "luapan api, kilau cahaya",
+   "confidence": "low"
+  }
+ ]
+}

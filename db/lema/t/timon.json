@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B219-0027",
+ "berkas": "t/timon.json",
+ "volume_id": "J2",
+ "section_id": "B219",
+ "headword_original": "timon",
+ "headword_verified": "timon",
+ "search_form": "timon",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 430, baris 36; unit 421-430; kutipan mentah: timon n mentimun: - bateueng,             utk naik ke atas atau terus ke ba- Visual check PDF halaman 430: lema \"timon\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تيمون",
+ "halaman": {
+  "mulai": 430.0,
+  "selesai": 430.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "timon n mentimun: - bateueng,             utk naik ke atas atau terus ke ba-",
+   "confidence": "low"
+  }
+ ]
+}

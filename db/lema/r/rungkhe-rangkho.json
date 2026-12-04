@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B203-0040",
+ "berkas": "r/rungkhe-rangkho.json",
+ "volume_id": "J2",
+ "section_id": "B203",
+ "headword_original": "rungkhe, rangkho",
+ "headword_verified": "rungkhe, rangkho",
+ "search_form": "rungkhe, rangkho",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 270, baris 39; unit 261-270; kutipan mentah: rungkhe, rangkho v mengikat, me- Visual check PDF halaman 270: lema \"rungkhe, rangkho\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "روڠخي, راڠخو",
+ "halaman": {
+  "mulai": 270.0,
+  "selesai": 270.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "rungkhe, rangkho v mengikat, me-",
+   "confidence": "low"
+  }
+ ]
+}

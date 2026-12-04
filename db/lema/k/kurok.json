@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B174-0095",
+ "berkas": "k/kurok.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "kurok",
+ "headword_verified": "kurok",
+ "search_form": "kurok",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 497, baris 24; kutipan mentah: kurok zz alur, parit, lubang perlindu-       mng yg terkumng, kandang, pen- J1 PDF layout verification (layout_exact_or_normalized); source page 497.",
+ "jawi": "کوروک",
+ "halaman": {
+  "mulai": 497.0,
+  "selesai": 497.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kurok zz alur, parit, lubang perlindu-       mng yg terkumng, kandang, pen-",
+   "confidence": "low"
+  }
+ ]
+}

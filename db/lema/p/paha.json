@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B187-0013",
+ "berkas": "p/paha.json",
+ "volume_id": "J2",
+ "section_id": "B187",
+ "headword_original": "paha",
+ "headword_verified": "paha",
+ "search_form": "paha",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 105, baris 20; unit 101-110; kutipan mentah: paha —> pana Visual check PDF halaman 105: lema \"paha\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤاها",
+ "halaman": {
+  "mulai": 105.0,
+  "selesai": 105.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "paha —> pana",
+   "confidence": "low"
+  }
+ ]
+}

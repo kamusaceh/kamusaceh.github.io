@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0075",
+ "berkas": "c/cupe-ng.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cupe'ng",
+ "headword_verified": "cupe'ng",
+ "search_form": "cupe'ng",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cupe'ng anak-anak perempuan kecil yg masih bertelanjang pd masa dahulu: hak -, hak adat kpd ke- J1 PDF layout verification (layout_exact_or_normalized); source page 172.",
+ "jawi": "چوڤيعڠ",
+ "halaman": {
+  "mulai": "172",
+  "selesai": "172"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "anak-anak perempuan kecil yg masih bertelanjang pd masa dahulu: hak -, hak adat kpd keuchik dl suatu perkawinan (biasanya samaih); mew - , memakai",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B203-0005",
+ "berkas": "r/ron.json",
+ "volume_id": "J2",
+ "section_id": "B203",
+ "headword_original": "ron",
+ "headword_verified": "ron",
+ "search_form": "ron",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 261, baris 34; unit 261-270; kutipan mentah: ron v menyapu dgn tangan atau me-        ruah v mencurahkan (tt padi, lada, Visual check PDF halaman 261: lema \"ron\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "رون",
+ "halaman": {
+  "mulai": 261.0,
+  "selesai": 261.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ron v menyapu dgn tangan atau me-        ruah v mencurahkan (tt padi, lada,",
+   "confidence": "low"
+  }
+ ]
+}

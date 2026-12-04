@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B200-0005",
+ "berkas": "r/re.json",
+ "volume_id": "J2",
+ "section_id": "B200",
+ "headword_original": "re",
+ "headword_verified": "re",
+ "search_form": "re",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 233, baris 7; unit 231-240; kutipan mentah: re —> ri Visual check PDF halaman 233: lema \"re\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ري",
+ "halaman": {
+  "mulai": 233.0,
+  "selesai": 233.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "re —> ri",
+   "confidence": "low"
+  }
+ ]
+}

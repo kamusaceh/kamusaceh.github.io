@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B207-0022",
+ "berkas": "s/seukan.json",
+ "volume_id": "J2",
+ "section_id": "B207",
+ "headword_original": "seukan",
+ "headword_verified": "seukan",
+ "search_form": "seukan",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 303, baris 23; unit 301-310; kutipan mentah: seukan, n sakan kerekot atau keretot        kaut; seumeukuet, melakukan seu- Visual check PDF halaman 303: lema \"seukan\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيوکان",
+ "halaman": {
+  "mulai": 303.0,
+  "selesai": 303.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "seukan, n sakan kerekot atau keretot        kaut; seumeukuet, melakukan seu-",
+   "confidence": "low"
+  }
+ ]
+}

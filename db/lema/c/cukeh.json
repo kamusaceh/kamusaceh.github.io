@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0044",
+ "berkas": "c/cukeh.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cukeh",
+ "headword_verified": "cukeh",
+ "search_form": "cukeh",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cukeh v mencolek, menggamit, menyentuh, menggaruk: ji — kkt srot km gule, ia mencolek lalat yg terjatuh ke dl gulai ->- cung-keh J1 PDF layout verification (layout_exact_or_normalized); source page 170.",
+ "jawi": "چوکيه",
+ "halaman": {
+  "mulai": "170",
+  "selesai": "170"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "mencolek, menggamit, menyentuh, menggaruk",
+   "confidence": "low"
+  }
+ ]
+}

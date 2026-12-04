@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B184-0002",
+ "berkas": "n/nagataru.json",
+ "volume_id": "J2",
+ "section_id": "B184",
+ "headword_original": "nagataru",
+ "headword_verified": "nagataru",
+ "search_form": "nagataru",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 71, baris 27; unit 71-80; kutipan mentah: nagataru n naga taru, sj tempat sirih Visual check PDF halaman 71: lema \"nagataru\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ناگاتارو",
+ "halaman": {
+  "mulai": 71.0,
+  "selesai": 71.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "nagataru n naga taru, sj tempat sirih",
+   "confidence": "low"
+  }
+ ]
+}

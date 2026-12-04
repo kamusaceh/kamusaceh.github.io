@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0089",
+ "berkas": "c/cur-ien.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cur'ien",
+ "headword_verified": "cur'ien",
+ "search_form": "cur'ien",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cur'ien a pemarah, bengis, tidak ramah: J1 PDF layout verification (layout_exact_or_normalized); source page 173.",
+ "jawi": "چورعيين",
+ "halaman": {
+  "mulai": "173",
+  "selesai": "173"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pemarah, bengis, tidak ramah",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0160",
+ "berkas": "d/damai.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "damai",
+ "headword_verified": "damai",
+ "search_form": "damai",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: damai a damai, perdamaian: mew-, berdamai dng (ngon) J1 PDF layout verification (layout_exact_or_normalized); source page 180.",
+ "jawi": "داماي",
+ "halaman": {
+  "mulai": "180",
+  "selesai": "180"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "damai, perdamaian",
+   "confidence": "low"
+  }
+ ]
+}

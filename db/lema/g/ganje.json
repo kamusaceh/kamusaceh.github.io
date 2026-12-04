@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B169-0068",
+ "berkas": "g/ganje.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "ganje",
+ "headword_verified": "ganje",
+ "search_form": "ganje",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 239, baris 5; kutipan mentah: ganje a ganjil, aneh: sa —, satu ganjil;     tikannya (dng yg lain); — jaroe, J1 PDF layout verification (layout_exact_or_normalized); source page 239.",
+ "jawi": "گانجي",
+ "halaman": {
+  "mulai": 239.0,
+  "selesai": 239.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ganje a ganjil, aneh: sa —, satu ganjil;     tikannya (dng yg lain); — jaroe,",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

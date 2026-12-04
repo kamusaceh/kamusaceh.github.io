@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B169-0122",
+ "berkas": "l/lunya.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "lunya",
+ "headword_verified": "lunya",
+ "search_form": "lunya",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 251, baris 8; kutipan mentah: lunya ->-pacok J1 PDF layout verification (layout_exact_or_normalized); source page 251.",
+ "jawi": "لوڽا",
+ "halaman": {
+  "mulai": 251.0,
+  "selesai": 251.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lunya ->-pacok",
+   "confidence": "low"
+  }
+ ]
+}

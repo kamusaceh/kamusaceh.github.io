@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B171-0100",
+ "berkas": "j/jangket-nyangket.json",
+ "volume_id": "J1",
+ "section_id": "B171",
+ "headword_original": "jangket, nyangket",
+ "headword_verified": "jangket, nyangket",
+ "search_form": "jangket, nyangket",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 353, baris 17; kutipan mentah: jangket, nyangket v menular, turun-         ka Neu - Neukheun Neubalaih J1 PDF layout verification (layout_exact_or_normalized); source page 353.",
+ "jawi": "جاڠکيت, ڽاڠکيت",
+ "halaman": {
+  "mulai": 353.0,
+  "selesai": 353.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "jangket, nyangket v menular, turun-         ka Neu - Neukheun Neubalaih",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B130-0168",
+ "berkas": "c/cangkeng-jangkeng-cangkeng-nieng-keueng-cangkeng-la-he-a.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cangkeng, jangkeng, cangkeng-nieng-keueng, cangkeng la he'a",
+ "headword_verified": "cangkeng, jangkeng, cangkeng-nieng-keueng, cangkeng la he'a",
+ "search_form": "cangkeng jangkeng cangkeng-nieng-keueng cangkeng la he'a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cangkeng, jangkeng, cangkeng-nieng-keueng, cangkeng la he'a mengge- lepar-gelepar, pontang panting J1 PDF layout verification (manual_layout_review); source page 140.",
+ "jawi": "چاڠکيڠ, جاڠکيڠ, چاڠکيڠ-نييڠ-کيويڠ, چاڠکيڠ لا هيعا",
+ "halaman": {
+  "mulai": 140.0,
+  "selesai": 140.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "menggelepar-gelepar, pontang panting, jatuh bangun, berkialkiakkalang kabut, kacau balau",
+   "confidence": "low"
+  }
+ ]
+}

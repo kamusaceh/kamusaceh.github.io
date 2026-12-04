@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B185-0002",
+ "berkas": "n/ngeu.json",
+ "volume_id": "J2",
+ "section_id": "B185",
+ "headword_original": "ngeu",
+ "headword_verified": "ngeu",
+ "search_form": "ngeu",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 81, baris 25; unit 81-90; kutipan mentah: ngeu n arang (kayu, batok) yg se-       ngeuri a ngeri, gentar km ketakutan, Visual check PDF halaman 81: lema \"ngeu\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڠيو",
+ "halaman": {
+  "mulai": 81.0,
+  "selesai": 81.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ngeu n arang (kayu, batok) yg se-       ngeuri a ngeri, gentar km ketakutan,",
+   "confidence": "low"
+  }
+ ]
+}

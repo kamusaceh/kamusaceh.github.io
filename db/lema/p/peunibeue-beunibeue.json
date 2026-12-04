@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B191-0052",
+ "berkas": "p/peunibeue-beunibeue.json",
+ "volume_id": "J2",
+ "section_id": "B191",
+ "headword_original": "peunibeue, beunibeue",
+ "headword_verified": "peunibeue, beunibeue",
+ "search_form": "peunibeue, beunibeue",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 149, baris 3; unit 141-150; kutipan mentah: peunibeue, beunibeue n sebuah alat          hi rumah orang? pu -, mengisi, Visual check PDF halaman 149: lema \"peunibeue, beunibeue\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤيونيبيوي, بيونيبيوي",
+ "halaman": {
+  "mulai": 149.0,
+  "selesai": 149.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "peunibeue, beunibeue n sebuah alat          hi rumah orang? pu -, mengisi,",
+   "confidence": "low"
+  }
+ ]
+}

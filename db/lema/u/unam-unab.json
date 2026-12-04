@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B225-0012",
+ "berkas": "u/unam-unab.json",
+ "volume_id": "J2",
+ "section_id": "B225",
+ "headword_original": "unam, unab",
+ "headword_verified": "unam, unab",
+ "search_form": "unam, unab",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 486, baris 26; unit 481-490; kutipan mentah: unam, unab n sj kerang yg berben-           lum keluar tahi ialah kentut, (pb Visual check PDF halaman 486: lema \"unam, unab\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ونام, وناب",
+ "halaman": {
+  "mulai": 486.0,
+  "selesai": 486.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "unam, unab n sj kerang yg berben-           lum keluar tahi ialah kentut, (pb",
+   "confidence": "low"
+  }
+ ]
+}

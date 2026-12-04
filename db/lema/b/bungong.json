@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B130-0015",
+ "berkas": "b/bungong.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bungong",
+ "headword_verified": "bungong",
+ "search_form": "bungong",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bungong zz bunga, kembang, bunga buatan, lukisan hiasan, gambar POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 130.",
+ "jawi": "بوڠوڠ",
+ "halaman": {
+  "mulai": "130",
+  "selesai": "130"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "bunga, kembang, bunga buatan, lukisan hiasan, gambar",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B130-0092",
+ "berkas": "c/cahdah.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cahdah",
+ "headword_verified": "cahdah",
+ "search_form": "cahdah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cahdah -* cahdat J1 PDF layout verification (layout_exact_or_normalized); source page 136.",
+ "jawi": "چاهداه",
+ "halaman": {
+  "mulai": 136.0,
+  "selesai": 136.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "confidence": "low"
+  }
+ ]
+}

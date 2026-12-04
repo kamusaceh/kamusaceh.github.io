@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B175-0125",
+ "berkas": "l/leunye.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "leunye",
+ "headword_verified": "leunye",
+ "search_form": "leunye",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 552, baris 13; kutipan mentah: leunye a sangat lembut, lunak, lecak,   gobnya, Saya sudah terlanjur ber- J1 PDF layout verification (layout_exact_or_normalized); source page 552.",
+ "jawi": "ليوڽي",
+ "halaman": {
+  "mulai": 552.0,
+  "selesai": 552.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "leunye a sangat lembut, lunak, lecak,   gobnya, Saya sudah terlanjur ber-",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

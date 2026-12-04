@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B173-0168",
+ "berkas": "k/kleunde.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "kleunde",
+ "headword_verified": "kleunde",
+ "search_form": "kleunde",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 463, baris 32; kutipan mentah: kleunde -> kacang J1 PDF layout verification (layout_exact_or_normalized); source page 463.",
+ "jawi": "کليوندي",
+ "halaman": {
+  "mulai": 463.0,
+  "selesai": 463.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kleunde -> kacang",
+   "confidence": "low"
+  }
+ ]
+}

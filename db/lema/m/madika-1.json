@@ -1,0 +1,27 @@
+{
+ "id": "J2-E-B178-0003",
+ "berkas": "m/madika-1.json",
+ "volume_id": "J2",
+ "section_id": "B178",
+ "headword_original": "madika",
+ "headword_verified": "madika",
+ "search_form": "madika",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 11, baris 13; kutipan mentah: madika n phfin, merdeka pertama; tapilêh pawang nyong that -, na. Visual check PDF halaman 11: lema madika, kelas kata n, dan definisi terbaca jelas; batas entri tepat sebelum madinah.",
+ "jawi": "ماديکا",
+ "halaman": {
+  "mulai": 11.0,
+  "selesai": 11.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "madika n      phfin, merdeka pertama;     tapilêh pawang nyong that -, na",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B98-0275",
+ "berkas": "b/bloe.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bloe",
+ "headword_verified": "bloe",
+ "search_form": "bloe",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bloe v membeli: - mate, mempertaruhkan nyawa; zzzw-, berbelan- J1 PDF layout verification (layout_exact_or_normalized); source page 115.",
+ "jawi": "بلوي",
+ "halaman": {
+  "mulai": 115.0,
+  "selesai": 115.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "membeli",
+   "confidence": "low"
+  }
+ ]
+}

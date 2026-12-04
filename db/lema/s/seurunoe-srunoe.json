@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B208-0061",
+ "berkas": "s/seurunoe-srunoe.json",
+ "volume_id": "J2",
+ "section_id": "B208",
+ "headword_original": "seurunoe, srunoe",
+ "headword_verified": "seurunoe, srunoe",
+ "search_form": "seurunoe, srunoe",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 319, baris 50; unit 311-320; kutipan mentah: seurunoe, srunoe n sj tanaman jalar Visual check PDF halaman 319: lema \"seurunoe, srunoe\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيورونوي, سرونوي",
+ "halaman": {
+  "mulai": 319.0,
+  "selesai": 319.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "seurunoe, srunoe n sj tanaman jalar",
+   "confidence": "low"
+  }
+ ]
+}

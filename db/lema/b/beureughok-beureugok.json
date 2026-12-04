@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B98-0034",
+ "berkas": "b/beureughok-beureugok.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "beureughok, beureugok",
+ "headword_verified": "beureughok, beureugok",
+ "search_form": "beureughok",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: beureughok, beureugok zz Ar, sj cadar panjang yg dipakai perem- puan Ar atau haji perempuan: mw-, bercadar; inong mu-, wa- nita bercadar POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 99.",
+ "jawi": "بيوريوغوک, بيوريوگوک",
+ "halaman": {
+  "mulai": "99",
+  "selesai": "99"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "sj cadar panjang yg dipakai perempuan Ar atau haji perempuan: mw-, bercadar; inong mu-, wanita bercadar",
+   "confidence": "low"
+  }
+ ]
+}

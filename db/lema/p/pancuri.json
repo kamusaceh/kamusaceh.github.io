@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B188-0011",
+ "berkas": "p/pancuri.json",
+ "volume_id": "J2",
+ "section_id": "B188",
+ "headword_original": "pancuri",
+ "headword_verified": "pancuri",
+ "search_form": "pancuri",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 113, baris 24; unit 111-120; kutipan mentah: pancuri n pencuri, bajingan, bang-       ue ta - bak kamoe? Apa yg Anda Visual check PDF halaman 113: lema \"pancuri\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤانچوري",
+ "halaman": {
+  "mulai": 113.0,
+  "selesai": 113.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pancuri n pencuri, bajingan, bang-       ue ta - bak kamoe? Apa yg Anda",
+   "confidence": "low"
+  }
+ ]
+}

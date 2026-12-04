@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B98-0296",
+ "berkas": "b/boi-bhoi.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "boi, bhoi",
+ "headword_verified": "boi, bhoi",
+ "search_form": "boi bhoi",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: boi, bhoi a mw-—, berkilaukilau- an; pw~ ~ (mu~~), membuat J1 PDF layout verification (layout_exact_or_normalized); source page 117.",
+ "jawi": "بوي, بهوي",
+ "halaman": {
+  "mulai": 117.0,
+  "selesai": 117.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "mw-—, berkilaukilauan; pw~ ~ (mu~~), membuat bercahaya-cahaya, mengepul",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B217-0001",
+ "berkas": "t/teuboih.json",
+ "volume_id": "J2",
+ "section_id": "B217",
+ "headword_original": "teuboih",
+ "headword_verified": "teuboih",
+ "search_form": "teuboih",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 401, baris 10; unit 401-410; kutipan mentah: teuboih v menebus (ump hutang,             barangan! gâta bek ta -x- gob, Visual check PDF halaman 401: lema \"teuboih\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تيوبويه",
+ "halaman": {
+  "mulai": 401.0,
+  "selesai": 401.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "teuboih v menebus (ump hutang,             barangan! gâta bek ta -x- gob,",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B213-0036",
+ "berkas": "t/takwi.json",
+ "volume_id": "J2",
+ "section_id": "B213",
+ "headword_original": "takwi",
+ "headword_verified": "takwi",
+ "search_form": "takwi",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 369, baris 30; unit 361-370; kutipan mentah: takwi n takwil, keterangan, penjelas-    pentung kepalamu dng kelewang! Visual check PDF halaman 369: lema \"takwi\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تاکوي",
+ "halaman": {
+  "mulai": 369.0,
+  "selesai": 369.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "takwi n takwil, keterangan, penjelas-    pentung kepalamu dng kelewang!",
+   "confidence": "low"
+  }
+ ]
+}

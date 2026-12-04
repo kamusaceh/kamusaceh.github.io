@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B175-0171",
+ "berkas": "l/likek-likhek.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "likek, likhek",
+ "headword_verified": "likek, likhek",
+ "search_form": "likek, likhek",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 566, baris 11; kutipan mentah: likek, likhek v jengkek, lonjak               membiarkan berlalu, meninggal; J1 PDF layout verification (layout_exact_or_normalized); source page 566.",
+ "jawi": "ليکيک, ليخيک",
+ "halaman": {
+  "mulai": 566.0,
+  "selesai": 566.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "likek, likhek v jengkek, lonjak               membiarkan berlalu, meninggal;",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

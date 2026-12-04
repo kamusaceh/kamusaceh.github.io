@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B175-0063",
+ "berkas": "l/leubat.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "leubat",
+ "headword_verified": "leubat",
+ "search_form": "leubat",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 539, baris 11; kutipan mentah: leubat a lebat, rapat, tebal, keras, pe-       pd Anda malam ini? Berilah kpd J1 PDF layout verification (layout_exact_or_normalized); source page 539.",
+ "jawi": "ليوبات",
+ "halaman": {
+  "mulai": 539.0,
+  "selesai": 539.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "leubat a lebat, rapat, tebal, keras, pe-       pd Anda malam ini? Berilah kpd",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

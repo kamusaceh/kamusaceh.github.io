@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B212-0006",
+ "berkas": "s/sulaih.json",
+ "volume_id": "J2",
+ "section_id": "B212",
+ "headword_original": "sulaih",
+ "headword_verified": "sulaih",
+ "search_form": "sulaih",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 351, baris 31; unit 351-360; kutipan mentah: sulaih, a sulah botak: ureueng raya         jih, sulangkanlah nasi kepadanya; Visual check PDF halaman 351: lema \"sulaih\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سولايه",
+ "halaman": {
+  "mulai": 351.0,
+  "selesai": 351.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sulaih, a sulah botak: ureueng raya         jih, sulangkanlah nasi kepadanya;",
+   "confidence": "low"
+  }
+ ]
+}

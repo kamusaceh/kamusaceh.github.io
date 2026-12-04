@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B175-0057",
+ "berkas": "l/let-lot.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "let, lot",
+ "headword_verified": "let, lot",
+ "search_form": "let, lot",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 537, baris 26; kutipan mentah: let, lot a muat, cocok, sesuai, bersele- J1 PDF layout verification (layout_exact_or_normalized); source page 537.",
+ "jawi": "ليت, لوت",
+ "halaman": {
+  "mulai": 537.0,
+  "selesai": 537.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "let, lot a muat, cocok, sesuai, bersele-",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

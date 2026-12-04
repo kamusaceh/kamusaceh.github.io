@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B176-0018",
+ "berkas": "l/lot.json",
+ "volume_id": "J1",
+ "section_id": "B176",
+ "headword_original": "lot",
+ "headword_verified": "lot",
+ "search_form": "lot",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 577, baris 16; kutipan mentah: lot zz buah badam, tonsil. J1 PDF layout verification (layout_exact_or_normalized); source page 577.",
+ "jawi": "لوت",
+ "halaman": {
+  "mulai": 577.0,
+  "selesai": 577.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lot zz buah badam, tonsil.",
+   "confidence": "low"
+  }
+ ]
+}

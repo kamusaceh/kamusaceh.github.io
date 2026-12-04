@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B220-0006",
+ "berkas": "t/tincu.json",
+ "volume_id": "J2",
+ "section_id": "B220",
+ "headword_original": "tincu",
+ "headword_verified": "tincu",
+ "search_form": "tincu",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 432, baris 14; unit 431-440; kutipan mentah: tincu -> cincu Visual check PDF halaman 432: lema \"tincu\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تينچو",
+ "halaman": {
+  "mulai": 432.0,
+  "selesai": 432.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tincu -> cincu",
+   "confidence": "low"
+  }
+ ]
+}

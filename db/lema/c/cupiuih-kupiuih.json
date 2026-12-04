@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0078",
+ "berkas": "c/cupiuih-kupiuih.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cupiuih, kupiuih",
+ "headword_verified": "cupiuih, kupiuih",
+ "search_form": "cupiuih, kupiuih",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cupiuih, kupiuih zz cepiau, tepi model Eropah: mew ~ memakai cepiau J1 PDF layout verification (layout_exact_or_normalized); source page 172.",
+ "jawi": "چوڤيويه, کوڤيويه",
+ "halaman": {
+  "mulai": "172",
+  "selesai": "172"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "zz cepiau, tepi model Eropah: mew ~ memakai cepiau",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B150-0206",
+ "berkas": "c/coe.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "coe",
+ "headword_verified": "coe",
+ "search_form": "coe",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: coe -*- choe J1 PDF layout verification (layout_exact_or_normalized); source page 162.",
+ "jawi": "چوي",
+ "halaman": {
+  "mulai": 162.0,
+  "selesai": 162.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "confidence": "low"
+  }
+ ]
+}

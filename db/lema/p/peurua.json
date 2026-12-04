@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B192-0037",
+ "berkas": "p/peurua.json",
+ "volume_id": "J2",
+ "section_id": "B192",
+ "headword_original": "peurua",
+ "headword_verified": "peurua",
+ "search_form": "peurua",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 156, baris 35; unit 151-160; kutipan mentah: peurua v peduli: meusidroe hana           lam tabeuet Yasin, — murah rase- Visual check PDF halaman 156: lema \"peurua\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤيوروا",
+ "halaman": {
+  "mulai": 156.0,
+  "selesai": 156.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "peurua v peduli: meusidroe hana           lam tabeuet Yasin, — murah rase-",
+   "confidence": "low"
+  }
+ ]
+}

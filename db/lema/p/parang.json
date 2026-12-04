@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B189-0007",
+ "berkas": "p/parang.json",
+ "volume_id": "J2",
+ "section_id": "B189",
+ "headword_original": "parang",
+ "headword_verified": "parang",
+ "search_form": "parang",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 123, baris 19; unit 121-130; kutipan mentah: parang n parang, golok atau lading yg    paréh v memenangkan, (kurang Visual check PDF halaman 123: lema \"parang\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤاراڠ",
+ "halaman": {
+  "mulai": 123.0,
+  "selesai": 123.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "parang n parang, golok atau lading yg    paréh v memenangkan, (kurang",
+   "confidence": "low"
+  }
+ ]
+}

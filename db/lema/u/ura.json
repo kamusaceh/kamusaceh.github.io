@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B226-0012",
+ "berkas": "u/ura.json",
+ "volume_id": "J2",
+ "section_id": "B226",
+ "headword_original": "ura",
+ "headword_verified": "ura",
+ "search_form": "ura",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 493, baris 33; unit 491-500; kutipan mentah: ura n sj tumbuh-tumbuhan jalar, ba-        hagian atas paha; - buet, permu- Visual check PDF halaman 493: lema \"ura\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ورا",
+ "halaman": {
+  "mulai": 493.0,
+  "selesai": 493.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ura n sj tumbuh-tumbuhan jalar, ba-        hagian atas paha; - buet, permu-",
+   "confidence": "low"
+  }
+ ]
+}

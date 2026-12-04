@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B207-0052",
+ "berkas": "s/seuludang.json",
+ "volume_id": "J2",
+ "section_id": "B207",
+ "headword_original": "seuludang",
+ "headword_verified": "seuludang",
+ "search_form": "seuludang",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 306, baris 11; unit 301-310; kutipan mentah: seuludang, n senudang, ludang, selu- Visual check PDF halaman 306: lema \"seuludang\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيولوداڠ",
+ "halaman": {
+  "mulai": 306.0,
+  "selesai": 306.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "seuludang, n senudang, ludang, selu-",
+   "confidence": "low"
+  }
+ ]
+}

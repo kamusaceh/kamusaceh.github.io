@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0311",
+ "berkas": "d/dhoi.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "dhoi",
+ "headword_verified": "dhoi",
+ "search_form": "dhoi",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: dhoi                                                                          di\n\n  malem ngon kaya, orang yg ber-            jung jari kaki: J1 PDF layout verification (layout_exact_or_normalized); source page 193.",
+ "jawi": "ضوي",
+ "halaman": {
+  "mulai": "193",
+  "selesai": "193"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "malem ngon kaya, orang yg ber-dahi tinggi (dikatakan) bertuah, alim dan kaya; - luaih raya nabsu, yang berdahi tinggi (dikatakan) besar nafsunya",
+   "confidence": "low"
+  }
+ ]
+}

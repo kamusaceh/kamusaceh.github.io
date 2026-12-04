@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B175-0016",
+ "berkas": "l/lantak.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "lantak",
+ "headword_verified": "lantak",
+ "search_form": "lantak",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 525, baris 3; kutipan mentah: lantak v lantak, pukul ke dl atau ke        lanteueh a (hik) panjang dan kuat J1 PDF layout verification (layout_exact_or_normalized); source page 525.",
+ "jawi": "لانتاک",
+ "halaman": {
+  "mulai": 525.0,
+  "selesai": 525.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lantak v lantak, pukul ke dl atau ke        lanteueh a (hik) panjang dan kuat",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

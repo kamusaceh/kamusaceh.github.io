@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B189-0003",
+ "berkas": "p/para.json",
+ "volume_id": "J2",
+ "section_id": "B189",
+ "headword_original": "para",
+ "headword_verified": "para",
+ "search_form": "para",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 122, baris 7; unit 121-130; kutipan mentah: para n pelarikan, terbuat dr tanah Visual check PDF halaman 122: lema \"para\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤارا",
+ "halaman": {
+  "mulai": 122.0,
+  "selesai": 122.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "para n pelarikan, terbuat dr tanah",
+   "confidence": "low"
+  }
+ ]
+}

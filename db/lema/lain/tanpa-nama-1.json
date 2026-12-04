@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B175-0006",
+ "berkas": "lain/tanpa-nama-1.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "'",
+ "headword_verified": "'",
+ "search_form": "'",
+ "part_of_speech": "z",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 522, baris 4; kutipan mentah: ' z - Zz'azz soe tuban, Tak se- J1 PDF layout verification (manual_layout_review); source page 522.",
+ "jawi": "ع",
+ "halaman": {
+  "mulai": 522.0,
+  "selesai": 522.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "' z - Zz'azz soe tuban, Tak se-",
+   "label": "z",
+   "confidence": "low"
+  }
+ ]
+}

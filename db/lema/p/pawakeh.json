@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B190-0003",
+ "berkas": "p/pawakeh.json",
+ "volume_id": "J2",
+ "section_id": "B190",
+ "headword_original": "pawakeh",
+ "headword_verified": "pawakeh",
+ "search_form": "pawakeh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 131, baris 22; unit 131-140; kutipan mentah: pawakeh n judul sebuah kitab yg          duk (Bid) - ek, perut yg ber- Visual check PDF halaman 131: lema \"pawakeh\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤاواکيه",
+ "halaman": {
+  "mulai": 131.0,
+  "selesai": 131.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pawakeh n judul sebuah kitab yg          duk (Bid) - ek, perut yg ber-",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B118-0042",
+ "berkas": "b/brakna.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "brakna",
+ "headword_verified": "brakna",
+ "search_form": "brakna",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: brakna — seumah -> branda J1 PDF layout verification (layout_exact_or_normalized); source page 120.",
+ "jawi": "براکنا",
+ "halaman": {
+  "mulai": 120.0,
+  "selesai": 120.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "— seumah",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "id": "J1-E-A-0285",
+ "berkas": "a/apeulai-teuapeulai.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "apeulai, teuapeulai",
+ "headword_verified": "apeulai, teuapeulai",
+ "search_form": "apeulai",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 54.",
+ "jawi": "اڤيولاي, تيواڤيولاي",
+ "halaman": {
+  "mulai": "54",
+  "selesai": "54"
+ },
+ "makna": [
+  {
+   "definition_raw": "afdal, baik, sempuma sekali: meudeh pi sah, meunce pi wee, nyang teu — dilee pujoe keu Allah, begitu pun sah, begini pun boleh, yg paling baik adalah terlebih dahulu menuju kpd Allah. → koteubah",
+   "confidence": "medium"
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P054-008",
+   "target_text": "koteubah",
+   "relation": "see_also",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 54; target belum dicocokkan."
+  }
+ ]
+}

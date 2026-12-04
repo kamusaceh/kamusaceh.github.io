@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B195-0036",
+ "berkas": "p/prok.json",
+ "volume_id": "J2",
+ "section_id": "B195",
+ "headword_original": "prok",
+ "headword_verified": "prok",
+ "search_form": "prok",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 188, baris 9; unit 181-190; kutipan mentah: prok n bekas penyakit cacar, ber- Visual check PDF halaman 188: lema \"prok\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤروک",
+ "halaman": {
+  "mulai": 188.0,
+  "selesai": 188.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "prok n bekas penyakit cacar, ber-",
+   "confidence": "low"
+  }
+ ]
+}

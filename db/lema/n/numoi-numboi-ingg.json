@@ -1,0 +1,19 @@
+{
+ "id": "J2-RECON-N-0005",
+ "berkas": "n/numoi-numboi-ingg.json",
+ "volume_id": "J2",
+ "section_id": "N",
+ "headword_original": "numôi, numbôi (Ingg)",
+ "headword_verified": "numôi, numbôi (Ingg)",
+ "search_form": "numôi, numbôi (Ingg)",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Rekonsiliasi independen PDF J2, halaman 87; lema terbaca eksplisit pada layout PDF dan tidak ditemukan pada DB sebelum penambahan. Jawi transliterasi heuristik otomatis, bukan validasi ahli.",
+ "jawi": "نوموي, نومبوي (اڠݢ)",
+ "halaman": {
+  "mulai": "87",
+  "selesai": "87"
+ }
+}

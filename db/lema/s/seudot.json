@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B207-0009",
+ "berkas": "s/seudot.json",
+ "volume_id": "J2",
+ "section_id": "B207",
+ "headword_original": "seudot",
+ "headword_verified": "seudot",
+ "search_form": "seudot",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 301, baris 45; unit 301-310; kutipan mentah: seudot a penuh sekali, seluruhnya Visual check PDF halaman 301: lema \"seudot\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيودوت",
+ "halaman": {
+  "mulai": 301.0,
+  "selesai": 301.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "seudot a penuh sekali, seluruhnya",
+   "confidence": "low"
+  }
+ ]
+}

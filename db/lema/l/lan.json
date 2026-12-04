@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B174-0166",
+ "berkas": "l/lan.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "lan",
+ "headword_verified": "lan",
+ "search_form": "lan",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 519, baris 22; kutipan mentah: lan v sangka, tuduh: (dl hik) ZzeZc ta      berkata-kata J1 PDF layout verification (layout_exact_or_normalized); source page 519.",
+ "jawi": "لان",
+ "halaman": {
+  "mulai": 519.0,
+  "selesai": 519.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lan v sangka, tuduh: (dl hik) ZzeZc ta      berkata-kata",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

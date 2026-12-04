@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-A-0368",
+ "berkas": "a/asura1.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "asura1",
+ "headword_verified": "asura1",
+ "search_form": "asura1",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Angka 1 tampak sebagai penanda superskrip setelah asura. J1 PDF layout verification (layout_exact_or_normalized); source page 61.",
+ "jawi": "اسورا1",
+ "halaman": {
+  "mulai": "61",
+  "selesai": "61"
+ },
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P061-002",
+   "target_text": "acura",
+   "relation": "redirect",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 61; target belum dicocokkan."
+  }
+ ]
+}

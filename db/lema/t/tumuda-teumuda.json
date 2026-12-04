@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B222-0021",
+ "berkas": "t/tumuda-teumuda.json",
+ "volume_id": "J2",
+ "section_id": "B222",
+ "headword_original": "tumuda, teumuda",
+ "headword_verified": "tumuda, teumuda",
+ "search_form": "tumuda, teumuda",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 457, baris 40; unit 451-460; kutipan mentah: tumuda, teumuda n abang atau ka- Visual check PDF halaman 457: lema \"tumuda, teumuda\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تومودا, تيومودا",
+ "halaman": {
+  "mulai": 457.0,
+  "selesai": 457.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tumuda, teumuda n abang atau ka-",
+   "confidence": "low"
+  }
+ ]
+}

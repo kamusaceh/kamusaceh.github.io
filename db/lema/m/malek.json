@@ -1,0 +1,27 @@
+{
+ "id": "J2-E-B178-0045",
+ "berkas": "m/malek.json",
+ "volume_id": "J2",
+ "section_id": "B178",
+ "headword_original": "malek",
+ "headword_verified": "malek",
+ "search_form": "malek",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 16, baris 24; batch evaluasi 10 halaman; kutipan mentah: malek a malik, raja, nama laki-laki,     Anas yg meninggal pd tahun 795 Visual check PDF halaman 16: lema \"malek\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ماليک",
+ "halaman": {
+  "mulai": 16.0,
+  "selesai": 16.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "malek a malik, raja, nama laki-laki,     Anas yg meninggal pd tahun 795",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

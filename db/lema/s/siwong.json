@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B210-0041",
+ "berkas": "s/siwong.json",
+ "volume_id": "J2",
+ "section_id": "B210",
+ "headword_original": "siwong",
+ "headword_verified": "siwong",
+ "search_form": "siwong",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 337, baris 18; unit 331-340; kutipan mentah: siwong n paluh atau lubuk di di su- 2 sôk a meu - , meu - meu - , ter- Visual check PDF halaman 337: lema \"siwong\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيووڠ",
+ "halaman": {
+  "mulai": 337.0,
+  "selesai": 337.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "siwong n paluh atau lubuk di di su- 2 sôk a meu - , meu - meu - , ter-",
+   "confidence": "low"
+  }
+ ]
+}

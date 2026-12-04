@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B201-0023",
+ "berkas": "r/reusab.json",
+ "volume_id": "J2",
+ "section_id": "B201",
+ "headword_original": "reusab",
+ "headword_verified": "reusab",
+ "search_form": "reusab",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 246, baris 32; unit 241-250; kutipan mentah: reusab n sj semak-semak hutan yg            Linearis,     CLARKE): pat nyang Visual check PDF halaman 246: lema \"reusab\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ريوساب",
+ "halaman": {
+  "mulai": 246.0,
+  "selesai": 246.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "reusab n sj semak-semak hutan yg            Linearis,     CLARKE): pat nyang",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B173-0045",
+ "berkas": "k/keumureueng.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "keumureueng",
+ "headword_verified": "keumureueng",
+ "search_form": "keumureueng",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 429, baris 37; kutipan mentah: keumureueng zz arang yg melekat,         asee, Barangkali, Andalah yg me J1 PDF layout verification (layout_exact_or_normalized); source page 429.",
+ "jawi": "کيوموريويڠ",
+ "halaman": {
+  "mulai": 429.0,
+  "selesai": 429.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "keumureueng zz arang yg melekat,         asee, Barangkali, Andalah yg me",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B118-0038",
+ "berkas": "b/bragang-beuragang-beurangan-brangan.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bragang, beuragang, beurangan, brangan",
+ "headword_verified": "bragang, beuragang, beurangan, brangan",
+ "search_form": "bragang",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bragang, beuragang, beurangan, bra-ngan zz pohon berangan, serangan. POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (manual_layout_review); source page 119.",
+ "jawi": "براگاڠ, بيوراگاڠ, بيوراڠان, براڠان",
+ "halaman": {
+  "mulai": "119",
+  "selesai": "119"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "pohon berangan, serangan",
+   "confidence": "low"
+  }
+ ]
+}

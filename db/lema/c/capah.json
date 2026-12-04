@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B130-0183",
+ "berkas": "c/capah.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "capah",
+ "headword_verified": "capah",
+ "search_form": "capah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: capah zz piring besar,bulat, dan datar yg terbentuk dr kayu: mew - , me- nyerupai piring besar; mukajih meu -, mukanya bulat spt piring besar J1 PDF layout verification (layout_exact_or_normalized); source page 141.",
+ "jawi": "چاڤاه",
+ "halaman": {
+  "mulai": 141.0,
+  "selesai": 141.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "piring besar,bulat, dan datar yg terbentuk dr kayu",
+   "confidence": "low"
+  }
+ ]
+}

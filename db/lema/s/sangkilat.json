@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B205-0074",
+ "berkas": "s/sangkilat.json",
+ "volume_id": "J2",
+ "section_id": "B205",
+ "headword_original": "sangkilat",
+ "headword_verified": "sangkilat",
+ "search_form": "sangkilat",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 290, baris 33; unit 281-290; kutipan mentah: sangkilat a sengkelat, tidak dicuci, ti-      upili pinang atau daun-daunan — Visual check PDF halaman 290: lema \"sangkilat\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ساڠکيلات",
+ "halaman": {
+  "mulai": 290.0,
+  "selesai": 290.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sangkilat a sengkelat, tidak dicuci, ti-      upili pinang atau daun-daunan —",
+   "confidence": "low"
+  }
+ ]
+}

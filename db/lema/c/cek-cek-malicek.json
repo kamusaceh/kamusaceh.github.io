@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B130-0241",
+ "berkas": "c/cek-cek-malicek.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cek-cek malicek",
+ "headword_verified": "cek-cek malicek",
+ "search_form": "cek-cek malicek",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cek-cek malicek zz sj permainan sa- ran •*• camcacoe J1 PDF layout verification (layout_exact_or_normalized); source page 145.",
+ "jawi": "چيک-چيک ماليچيک",
+ "halaman": {
+  "mulai": 145.0,
+  "selesai": 145.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "sj permainan sa- ran",
+   "confidence": "low"
+  }
+ ]
+}

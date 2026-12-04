@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B227-0005",
+ "berkas": "w/wahed.json",
+ "volume_id": "J2",
+ "section_id": "B227",
+ "headword_original": "wahed",
+ "headword_verified": "wahed",
+ "search_form": "wahed",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 505, baris 11; unit 501-510; kutipan mentah: wahed n wahid, satu, satu-satunya       dsb Visual check PDF halaman 505: lema \"wahed\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "واهيد",
+ "halaman": {
+  "mulai": 505.0,
+  "selesai": 505.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "wahed n wahid, satu, satu-satunya       dsb",
+   "confidence": "low"
+  }
+ ]
+}

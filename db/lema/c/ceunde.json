@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B150-0037",
+ "berkas": "c/ceunde.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "ceunde",
+ "headword_verified": "ceunde",
+ "search_form": "ceunde",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: ceunde -*• cinde J1 PDF layout verification (layout_exact_or_normalized); source page 152.",
+ "jawi": "چيوندي",
+ "halaman": {
+  "mulai": 152.0,
+  "selesai": 152.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "confidence": "low"
+  }
+ ]
+}

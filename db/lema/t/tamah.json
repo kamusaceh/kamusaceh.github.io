@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B214-0007",
+ "berkas": "t/tamah.json",
+ "volume_id": "J2",
+ "section_id": "B214",
+ "headword_original": "tamah",
+ "headword_verified": "tamah",
+ "search_form": "tamah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 373, baris 14; unit 371-380; kutipan mentah: tamah n tanah hutan yg pernah di-         telah menamatkan Quran; meu -, Visual check PDF halaman 373: lema \"tamah\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تاماه",
+ "halaman": {
+  "mulai": 373.0,
+  "selesai": 373.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tamah n tanah hutan yg pernah di-         telah menamatkan Quran; meu -,",
+   "confidence": "low"
+  }
+ ]
+}

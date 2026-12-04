@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B175-0064",
+ "berkas": "l/leube.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "leube",
+ "headword_verified": "leube",
+ "search_form": "leube",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 539, baris 19; kutipan mentah: leube n lebai, alim (seseorang yg se-         takheun baranggapeue, gobnyan J1 PDF layout verification (layout_exact_or_normalized); source page 539.",
+ "jawi": "ليوبي",
+ "halaman": {
+  "mulai": 539.0,
+  "selesai": 539.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "leube n lebai, alim (seseorang yg se-         takheun baranggapeue, gobnyan",
+   "label": "n",
+   "confidence": "low"
+  }
+ ]
+}

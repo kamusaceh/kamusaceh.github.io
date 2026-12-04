@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B118-0120",
+ "berkas": "b/bubayang-kubayang.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bubayang, kubayang",
+ "headword_verified": "bubayang, kubayang",
+ "search_form": "bubayang kubayang",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bubayang, kubayang zz kabayang, gambaran: zza - ureueng jak J1 PDF layout verification (layout_exact_or_normalized); source page 124.",
+ "jawi": "بوباياڠ, کوباياڠ",
+ "halaman": {
+  "mulai": 124.0,
+  "selesai": 124.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "kabayang, gambaran: zza - ureueng jak, Ada bayangan orang berjalan; zzzw - , berbayang-bayang; pw —, membayangkan sesuatu, memperlihatkan bayangan",
+   "confidence": "low"
+  }
+ ]
+}

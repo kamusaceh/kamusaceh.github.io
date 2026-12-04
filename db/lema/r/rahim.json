@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B198-0001",
+ "berkas": "r/rahim.json",
+ "volume_id": "J2",
+ "section_id": "B198",
+ "headword_original": "rahim",
+ "headword_verified": "rahim",
+ "search_form": "rahim",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 211, baris 21; unit 211-220; kutipan mentah: rahim a rahim, penyayang,pengasih,           buleuen, mata uroe ka - kab, Visual check PDF halaman 211: lema \"rahim\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "راهيم",
+ "halaman": {
+  "mulai": 211.0,
+  "selesai": 211.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "rahim a rahim, penyayang,pengasih,           buleuen, mata uroe ka - kab,",
+   "confidence": "low"
+  }
+ ]
+}

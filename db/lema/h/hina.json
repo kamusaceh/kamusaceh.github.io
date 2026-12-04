@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B170-0144",
+ "berkas": "h/hina.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "hina",
+ "headword_verified": "hina",
+ "search_form": "hina",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 314, baris 36; kutipan mentah: hina a hina, rendah: owef - , perbuat-       uroe teuk, Pekerjaan ini belum la- J1 PDF layout verification (layout_exact_or_normalized); source page 314.",
+ "jawi": "هينا",
+ "halaman": {
+  "mulai": 314.0,
+  "selesai": 314.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "hina a hina, rendah: owef - , perbuat-       uroe teuk, Pekerjaan ini belum la-",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B175-0094",
+ "berkas": "l/leuki.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "leuki",
+ "headword_verified": "leuki",
+ "search_form": "leuki",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 545, baris 17; kutipan mentah: leuki zz panau, sj kacunda, sj mmput        naleueng di bkng habih ranab, J1 PDF layout verification (layout_exact_or_normalized); source page 545.",
+ "jawi": "ليوکي",
+ "halaman": {
+  "mulai": 545.0,
+  "selesai": 545.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "leuki zz panau, sj kacunda, sj mmput        naleueng di bkng habih ranab,",
+   "confidence": "low"
+  }
+ ]
+}

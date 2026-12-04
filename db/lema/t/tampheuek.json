@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B214-0020",
+ "berkas": "t/tampheuek.json",
+ "volume_id": "J2",
+ "section_id": "B214",
+ "headword_original": "tampheuek",
+ "headword_verified": "tampheuek",
+ "search_form": "tampheuek",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 377, baris 19; unit 371-380; kutipan mentah: tampheuek a tidak runcing, tumpul,     menyerupai     kelopak, patam emas Visual check PDF halaman 377: lema \"tampheuek\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تامفيويک",
+ "halaman": {
+  "mulai": 377.0,
+  "selesai": 377.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tampheuek a tidak runcing, tumpul,     menyerupai     kelopak, patam emas",
+   "confidence": "low"
+  }
+ ]
+}

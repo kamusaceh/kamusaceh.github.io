@@ -1,0 +1,35 @@
+{
+ "id": "J1-E-A-0153",
+ "berkas": "a/alee.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "alee",
+ "headword_verified": "alee",
+ "search_form": "alee",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "boundary_uncertain J1 PDF layout verification (layout_exact_or_normalized); source page 39.",
+ "jawi": "اليي",
+ "halaman": {
+  "mulai": "39",
+  "selesai": "39"
+ },
+ "makna": [
+  {
+   "definition_raw": "alu",
+   "confidence": "medium",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0077",
+     "example_raw": "- jeu ngki; - leusong; - jaroe; - ranuh; - eumpieng; - peung-; - c'ung-c'ung; tob - eumpieng; - tob blacan; meu -",
+     "translation_raw": "alu penumbuk padi pd jeungki; alu penumbuk padi dl lesung; alu tangan; alu penumbuk sirih dl kubek; alu pelepah enau; anak; alu yg ditumbuk tengah-tengah lesung secara terus-menerus; alu yg ditumbuk pd ujungnya; memperdengarkan irama; alu utk menghaluskan terasi; mempunyai alu",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "true"
+    }
+   ]
+  }
+ ]
+}

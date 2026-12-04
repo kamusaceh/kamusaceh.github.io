@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B213-0010",
+ "berkas": "t/tabsili-tapeusili.json",
+ "volume_id": "J2",
+ "section_id": "B213",
+ "headword_original": "tabsili, tapeusili",
+ "headword_verified": "tabsili, tapeusili",
+ "search_form": "tabsili, tapeusili",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 362, baris 27; unit 361-370; kutipan mentah: tabsili, tapeusili a sekecil-kecilnya,      ikutnya krn sedikit sekali ia Visual check PDF halaman 362: lema \"tabsili, tapeusili\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تابسيلي, تاڤيوسيلي",
+ "halaman": {
+  "mulai": 362.0,
+  "selesai": 362.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tabsili, tapeusili a sekecil-kecilnya,      ikutnya krn sedikit sekali ia",
+   "confidence": "low"
+  }
+ ]
+}

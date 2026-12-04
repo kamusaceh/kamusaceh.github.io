@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B198-0018",
+ "berkas": "r/raksasa-reksasa-reuksasa.json",
+ "volume_id": "J2",
+ "section_id": "B198",
+ "headword_original": "raksasa, reksasa, reuksasa",
+ "headword_verified": "raksasa, reksasa, reuksasa",
+ "search_form": "raksasa, reksasa, reuksasa",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 214, baris 47; unit 211-220; kutipan mentah: raksasa, reksasa, reuksasa n raksasa,        berwarna   hitam jika telah masak, Visual check PDF halaman 214: lema \"raksasa, reksasa, reuksasa\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "راکساسا, ريکساسا, ريوکساسا",
+ "halaman": {
+  "mulai": 214.0,
+  "selesai": 214.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "raksasa, reksasa, reuksasa n raksasa,        berwarna   hitam jika telah masak,",
+   "confidence": "low"
+  }
+ ]
+}

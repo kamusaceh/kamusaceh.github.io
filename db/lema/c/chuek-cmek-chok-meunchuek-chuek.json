@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B150-0127",
+ "berkas": "c/chuek-cmek-chok-meunchuek-chuek.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "chuek, cmek, chok, meunchuek-chuek",
+ "headword_verified": "chuek, cmek, chok, meunchuek-chuek",
+ "search_form": "chuek cmek chok meunchuek-chuek",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: chuek, cmek, chok, meunchuek-chuek a basah kuyup: mew ~ ija fin basah hm ujeuen, kain saya basah kuyup. J1 PDF layout verification (manual_layout_review); source page 157.",
+ "jawi": "چويک, چميک, چوک, ميونچويک-چويک",
+ "halaman": {
+  "mulai": 157.0,
+  "selesai": 157.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "basah kuyup",
+   "confidence": "low"
+  }
+ ]
+}

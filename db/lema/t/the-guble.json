@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B219-0004",
+ "berkas": "t/the-guble.json",
+ "volume_id": "J2",
+ "section_id": "B219",
+ "headword_original": "the-guble",
+ "headword_verified": "the-guble",
+ "search_form": "the-guble",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 422, baris 26; unit 421-430; kutipan mentah: the-guble -> te-guble Visual check PDF halaman 422: lema \"the-guble\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تي-گوبلي",
+ "halaman": {
+  "mulai": 422.0,
+  "selesai": 422.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "the-guble -> te-guble",
+   "confidence": "low"
+  }
+ ]
+}

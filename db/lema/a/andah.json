@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-A-0230",
+ "berkas": "a/andah.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "andah",
+ "headword_verified": "andah",
+ "search_form": "andah",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 49.",
+ "jawi": "انداه",
+ "halaman": {
+  "mulai": "49",
+  "selesai": "49"
+ },
+ "makna": [
+  {
+   "definition_raw": "hamzah, nama laki-laki",
+   "confidence": "high"
+  }
+ ]
+}

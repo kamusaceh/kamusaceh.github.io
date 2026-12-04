@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B174-0029",
+ "berkas": "k/kribueng.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "kribueng",
+ "headword_verified": "kribueng",
+ "search_form": "kribueng",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 478, baris 25; kutipan mentah: kribueng zz kantong atau keranjang,        krhnue zz sj lalat kecil (suka hinggap J1 PDF layout verification (layout_exact_or_normalized); source page 478.",
+ "jawi": "کريبويڠ",
+ "halaman": {
+  "mulai": 478.0,
+  "selesai": 478.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kribueng zz kantong atau keranjang,        krhnue zz sj lalat kecil (suka hinggap",
+   "confidence": "low"
+  }
+ ]
+}

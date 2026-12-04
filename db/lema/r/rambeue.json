@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B198-0028",
+ "berkas": "r/rambeue.json",
+ "volume_id": "J2",
+ "section_id": "B198",
+ "headword_original": "rambeue",
+ "headword_verified": "rambeue",
+ "search_form": "rambeue",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 216, baris 34; unit 211-220; kutipan mentah: rambeue n sj ikan laut yg dapat di-       melintasi, (j u 6 a memperlihatkan Visual check PDF halaman 216: lema \"rambeue\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "رامبيوي",
+ "halaman": {
+  "mulai": 216.0,
+  "selesai": 216.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "rambeue n sj ikan laut yg dapat di-       melintasi, (j u 6 a memperlihatkan",
+   "confidence": "low"
+  }
+ ]
+}

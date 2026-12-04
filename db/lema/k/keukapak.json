@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B173-0009",
+ "berkas": "k/keukapak.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "keukapak",
+ "headword_verified": "keukapak",
+ "search_form": "keukapak",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 422, baris 42; kutipan mentah: keukapak zz kekapah, pelana (dl hik);          tungkan, ump pd pakaian kuda, J1 PDF layout verification (layout_exact_or_normalized); source page 422.",
+ "jawi": "کيوکاڤاک",
+ "halaman": {
+  "mulai": 422.0,
+  "selesai": 422.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "keukapak zz kekapah, pelana (dl hik);          tungkan, ump pd pakaian kuda,",
+   "confidence": "low"
+  }
+ ]
+}

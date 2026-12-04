@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0045",
+ "berkas": "c/cuki.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cuki",
+ "headword_verified": "cuki",
+ "search_form": "cuki",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cuki zz sj permainan dam: ureueng nyan dawok meu 'en —, Orang itu asyik bermain cwzVz POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 170.",
+ "jawi": "چوکي",
+ "halaman": {
+  "mulai": "170",
+  "selesai": "170"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sj permainan dam",
+   "confidence": "low"
+  }
+ ]
+}

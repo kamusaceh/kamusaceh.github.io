@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B130-0229",
+ "berkas": "c/cawarat-ceewarat-seewarat.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cawarat, ceewarat, seewarat",
+ "headword_verified": "cawarat, ceewarat, seewarat",
+ "search_form": "cawarat ceewarat seewarat",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cawarat, ceewarat, seewarat n musya-\nwarah: baranggasoe tinggai — fcew-\nzzozzg hknat akhe masa, barangsi-\napa tidak mau bermusyawarah ia\nakan mendapat laknat kelak J1 PDF layout verification (layout_exact_or_normalized); source page 144.",
+ "jawi": "چاوارات, چييوارات, سييوارات",
+ "halaman": {
+  "mulai": 144.0,
+  "selesai": 144.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "musyawarah",
+   "confidence": "low"
+  }
+ ]
+}

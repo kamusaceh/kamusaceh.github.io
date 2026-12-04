@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B130-0203",
+ "berkas": "c/careueh.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "careueh",
+ "headword_verified": "careueh",
+ "search_form": "careueh",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: careueh v menggaruk tanah, menyikat tanah: sembrono, tidak rapi (tt tuhsan, pakaian, pekerjaan) J1 PDF layout verification (layout_exact_or_normalized); source page 142.",
+ "jawi": "چاريويه",
+ "halaman": {
+  "mulai": 142.0,
+  "selesai": 142.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "menggaruk tanah, menyikat tanah: sembrono, tidak rapi (tt tuhsan, pakaian, pekerjaan)",
+   "confidence": "low"
+  }
+ ]
+}

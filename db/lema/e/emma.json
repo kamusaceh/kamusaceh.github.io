@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0493",
+ "berkas": "e/emma.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "emma",
+ "headword_verified": "emma",
+ "search_form": "emma",
+ "part_of_speech": "adv",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: emma adv atau: — ... —, atau — atau, baik ... maupun; dua jakn fin bri keu droeneu, - meunoe - meudeh, Saya memberikan dua jalan kpd Anda, begini atau be-gitu J1 PDF layout verification (layout_exact_or_normalized); source page 217.",
+ "jawi": "يمما",
+ "halaman": {
+  "mulai": "217",
+  "selesai": "217"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "atau",
+   "confidence": "low"
+  }
+ ]
+}

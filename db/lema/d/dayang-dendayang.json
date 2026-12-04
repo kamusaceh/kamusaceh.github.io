@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0231",
+ "berkas": "d/dayang-dendayang.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "dayang, dendayang",
+ "headword_verified": "dayang, dendayang",
+ "search_form": "dayang",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: dayang, dendayang zz dayang-dayang,\n pelayan wanita di istana, biti\n perwara (dl hik) J1 PDF layout verification (layout_exact_or_normalized); source page 186.",
+ "jawi": "داياڠ, دينداياڠ",
+ "halaman": {
+  "mulai": "186",
+  "selesai": "186"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "dayang-dayang, pelayan wanita di istana, biti perwara (dl hik)",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B172-0050",
+ "berkas": "k/kablat-kablot.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "kablat-kablot",
+ "headword_verified": "kablat-kablot",
+ "search_form": "kablat-kablot",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 384, baris 28; kutipan mentah: kablat-kablot v berjalan ke berbagai J1 PDF layout verification (layout_exact_or_normalized); source page 384.",
+ "jawi": "کابلات-کابلوت",
+ "halaman": {
+  "mulai": 384.0,
+  "selesai": 384.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kablat-kablot v berjalan ke berbagai",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

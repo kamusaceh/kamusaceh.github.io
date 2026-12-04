@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B171-0069",
+ "berkas": "j/jaheliah.json",
+ "volume_id": "J1",
+ "section_id": "B171",
+ "headword_original": "jaheliah",
+ "headword_verified": "jaheliah",
+ "search_form": "jaheliah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 344, baris 17; kutipan mentah: jaheliah zz jahiliah: jameun —, jaman         banyak sekali orang, banyak sekah J1 PDF layout verification (layout_exact_or_normalized); source page 344.",
+ "jawi": "جاهيلياه",
+ "halaman": {
+  "mulai": 344.0,
+  "selesai": 344.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "jaheliah zz jahiliah: jameun —, jaman         banyak sekali orang, banyak sekah",
+   "confidence": "low"
+  }
+ ]
+}

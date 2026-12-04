@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B173-0060",
+ "berkas": "k/keureuboih.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "keureuboih",
+ "headword_verified": "keureuboih",
+ "search_form": "keureuboih",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 435, baris 29; kutipan mentah: keureuboih zz kantong, terbuat dr         kreukieh J1 PDF layout verification (layout_exact_or_normalized); source page 435.",
+ "jawi": "کيوريوبويه",
+ "halaman": {
+  "mulai": 435.0,
+  "selesai": 435.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "keureuboih zz kantong, terbuat dr         kreukieh",
+   "confidence": "low"
+  }
+ ]
+}

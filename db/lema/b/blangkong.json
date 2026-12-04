@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B98-0251",
+ "berkas": "b/blangkong.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "blangkong",
+ "headword_verified": "blangkong",
+ "search_form": "blangkong",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; Evidence: blangkong -*- blangku J1 PDF layout verification (layout_exact_or_normalized); source page 114.",
+ "jawi": "بلاڠکوڠ",
+ "halaman": {
+  "mulai": 114.0,
+  "selesai": 114.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "confidence": "medium"
+  }
+ ]
+}

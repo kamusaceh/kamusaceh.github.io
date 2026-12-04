@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B182-0058",
+ "berkas": "m/mu-alam.json",
+ "volume_id": "J2",
+ "section_id": "B182",
+ "headword_original": "mu'alam",
+ "headword_verified": "mu'alam",
+ "search_form": "mu'alam",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 59, baris 19; unit 51-60; kutipan mentah: mu'alam a muazam, mulia, terhor-          -, kalimah yg dimuliakan Visual check PDF halaman 59: lema \"mu'alam\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "موعالام",
+ "halaman": {
+  "mulai": 59.0,
+  "selesai": 59.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "mu'alam a muazam, mulia, terhor-          -, kalimah yg dimuliakan",
+   "confidence": "low"
+  }
+ ]
+}

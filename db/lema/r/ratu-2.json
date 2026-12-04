@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B204-0013",
+ "berkas": "r/ratu-2.json",
+ "volume_id": "J2",
+ "section_id": "B204",
+ "headword_original": "ratu",
+ "headword_verified": "ratu",
+ "search_form": "ratu",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 274, baris 11; unit 271-280; kutipan mentah: ratu n sj kendi besar atau buyung dr         Tuhan mengetahui baik yg lahir Visual check PDF halaman 274: lema \"ratu\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "راتو",
+ "halaman": {
+  "mulai": 274.0,
+  "selesai": 274.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ratu n sj kendi besar atau buyung dr         Tuhan mengetahui baik yg lahir",
+   "confidence": "low"
+  }
+ ]
+}

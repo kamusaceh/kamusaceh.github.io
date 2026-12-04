@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B223-0004",
+ "berkas": "t/tungkoi.json",
+ "volume_id": "J2",
+ "section_id": "B223",
+ "headword_original": "tungkoi",
+ "headword_verified": "tungkoi",
+ "search_form": "tungkoi",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 462, baris 10; unit 461-470; kutipan mentah: tungkoi n tungkul, tongkol, tandan,             mukul yg lebih kuat, ump sepo- Visual check PDF halaman 462: lema \"tungkoi\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "توڠکوي",
+ "halaman": {
+  "mulai": 462.0,
+  "selesai": 462.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tungkoi n tungkul, tongkol, tandan,             mukul yg lebih kuat, ump sepo-",
+   "confidence": "low"
+  }
+ ]
+}

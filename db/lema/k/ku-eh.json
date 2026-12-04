@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B174-0055",
+ "berkas": "k/ku-eh.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "ku'eh",
+ "headword_verified": "ku'eh",
+ "search_form": "ku'eh",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 485, baris 33; kutipan mentah: ku'eh a dengki, culas, jelus: - that     kue't, seupe't kue't, y seupet meu-, J1 PDF layout verification (layout_exact_or_normalized); source page 485.",
+ "jawi": "کوعيه",
+ "halaman": {
+  "mulai": 485.0,
+  "selesai": 485.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ku'eh a dengki, culas, jelus: - that     kue't, seupe't kue't, y seupet meu-,",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

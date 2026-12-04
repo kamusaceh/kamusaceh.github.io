@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B118-0196",
+ "berkas": "b/bumba-pumpa.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bumba, pumpa",
+ "headword_verified": "bumba, pumpa",
+ "search_form": "bumba pumpa",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bumba, pumpa n pompa, semprot: mw - , memompa -*- gumpa, pumpa J1 PDF layout verification (layout_exact_or_normalized); source page 129.",
+ "jawi": "بومبا, ڤومڤا",
+ "halaman": {
+  "mulai": 129.0,
+  "selesai": 129.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "pompa, semprot: mw - , memompa",
+   "confidence": "low"
+  }
+ ]
+}

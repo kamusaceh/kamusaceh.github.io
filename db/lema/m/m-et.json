@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B180-0005",
+ "berkas": "m/m-et.json",
+ "volume_id": "J2",
+ "section_id": "B180",
+ "headword_original": "m'èt",
+ "headword_verified": "m'èt",
+ "search_form": "m'èt",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 31, baris 34; unit 31-40; kutipan mentah: m'èt -> mèt. Visual check PDF halaman 31: lema \"m'èt\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "معيت",
+ "halaman": {
+  "mulai": 31.0,
+  "selesai": 31.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "m'èt -> mèt.",
+   "confidence": "low"
+  }
+ ]
+}

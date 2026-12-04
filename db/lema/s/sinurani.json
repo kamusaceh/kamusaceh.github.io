@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B210-0010",
+ "berkas": "s/sinurani.json",
+ "volume_id": "J2",
+ "section_id": "B210",
+ "headword_original": "sinurani",
+ "headword_verified": "sinurani",
+ "search_form": "sinurani",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 333, baris 10; unit 331-340; kutipan mentah: sinurani a hati yg terang, ilham              nyan kuat that seumipak, Kuda Visual check PDF halaman 333: lema \"sinurani\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سينوراني",
+ "halaman": {
+  "mulai": 333.0,
+  "selesai": 333.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sinurani a hati yg terang, ilham              nyan kuat that seumipak, Kuda",
+   "confidence": "low"
+  }
+ ]
+}

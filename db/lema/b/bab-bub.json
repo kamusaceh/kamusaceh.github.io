@@ -1,0 +1,36 @@
+{
+ "id": "J1-E-B-0004",
+ "berkas": "b/bab-bub.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bab-bub",
+ "headword_verified": "bab-bub",
+ "search_form": "bab-bub",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Headword is clear; diacritics and Acehnese sound-imitative example remain a transcription uncertainty. J1 PDF layout verification (layout_exact_or_normalized); source page 68.",
+ "jawi": "باب-بوب",
+ "halaman": {
+  "mulai": "68",
+  "selesai": "68"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "debap-debup, tiruan bunyi pekak (ump pukulan kasur atau bantal); mu — —, berdebap-debup; mu —, memperdengarkan bunyi demikian",
+   "confidence": "medium",
+   "contoh": [
+    {
+     "example_id": "J1-EX-B-0008",
+     "example_raw": "gobnyan teungoh geupeh kasô — — lam uroe tarék",
+     "translation_raw": "ia sedang memukul kasur di panas terik dengan memperdengarkan bunyi bab-bug",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "true"
+    }
+   ]
+  }
+ ]
+}

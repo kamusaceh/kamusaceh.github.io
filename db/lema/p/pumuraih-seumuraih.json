@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B173-0044",
+ "berkas": "p/pumuraih-seumuraih.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "pumuraih, seumuraih",
+ "headword_verified": "pumuraih, seumuraih",
+ "search_form": "pumuraih, seumuraih",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 429, baris 22; kutipan mentah: pumuraih, seumuraih zz kemuras,      rotahukan, keuneunai (=keunakn) J1 PDF layout verification (layout_exact_or_normalized); source page 429.",
+ "jawi": "ڤومورايه, سيومورايه",
+ "halaman": {
+  "mulai": 429.0,
+  "selesai": 429.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pumuraih, seumuraih zz kemuras,      rotahukan, keuneunai (=keunakn)",
+   "confidence": "low"
+  }
+ ]
+}

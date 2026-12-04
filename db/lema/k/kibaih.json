@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B173-0126",
+ "berkas": "k/kibaih.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "kibaih",
+ "headword_verified": "kibaih",
+ "search_form": "kibaih",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 452, baris 15; kutipan mentah: kibaih zz kibas, biri-biri Arab               pikiran itu keliru: fewzzg - , mem- J1 PDF layout verification (layout_exact_or_normalized); source page 452.",
+ "jawi": "کيبايه",
+ "halaman": {
+  "mulai": 452.0,
+  "selesai": 452.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kibaih zz kibas, biri-biri Arab               pikiran itu keliru: fewzzg - , mem-",
+   "confidence": "low"
+  }
+ ]
+}

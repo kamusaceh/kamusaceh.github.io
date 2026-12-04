@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B185-0029",
+ "berkas": "n/nu.json",
+ "volume_id": "J2",
+ "section_id": "B185",
+ "headword_original": "nu",
+ "headword_verified": "nu",
+ "search_form": "nu",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 87, baris 3; unit 81-90; kutipan mentah: nu n nur, cahaya, nama laki-laki: Visual check PDF halaman 87: lema \"nu\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "نو",
+ "halaman": {
+  "mulai": 87.0,
+  "selesai": 87.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "nu n nur, cahaya, nama laki-laki:",
+   "confidence": "low"
+  }
+ ]
+}

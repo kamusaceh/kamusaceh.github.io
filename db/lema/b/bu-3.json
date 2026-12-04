@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B118-0109",
+ "berkas": "b/bu-3.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bu",
+ "headword_verified": "bu",
+ "search_form": "bu",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: ^bu bentuk tidak bertekanan dr bah dan bak utk huruf-huruf bibir J1 PDF layout verification (layout_exact_or_normalized); source page 124.",
+ "jawi": "بو",
+ "halaman": {
+  "mulai": 124.0,
+  "selesai": 124.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "bentuk tidak bertekanan dr bah dan bak utk huruf-huruf bibir",
+   "confidence": "low"
+  }
+ ]
+}

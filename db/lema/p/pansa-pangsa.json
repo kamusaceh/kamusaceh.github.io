@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B188-0030",
+ "berkas": "p/pansa-pangsa.json",
+ "volume_id": "J2",
+ "section_id": "B188",
+ "headword_original": "pansa, pangsa",
+ "headword_verified": "pansa, pangsa",
+ "search_form": "pansa, pangsa",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 118, baris 34; unit 111-120; kutipan mentah: pansa, pangsa n pangsa, juring, ruang,     orang    berjalan, peunansie,  sindiran Visual check PDF halaman 118: lema \"pansa, pangsa\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤانسا, ڤاڠسا",
+ "halaman": {
+  "mulai": 118.0,
+  "selesai": 118.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pansa, pangsa n pangsa, juring, ruang,     orang    berjalan, peunansie,  sindiran",
+   "confidence": "low"
+  }
+ ]
+}

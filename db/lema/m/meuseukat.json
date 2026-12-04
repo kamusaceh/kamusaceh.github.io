@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B181-0037",
+ "berkas": "m/meuseukat.json",
+ "volume_id": "J2",
+ "section_id": "B181",
+ "headword_original": "meuseukat",
+ "headword_verified": "meuseukat",
+ "search_form": "meuseukat",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 48, baris 9; unit 41-50; kutipan mentah: meuseukat n kota Maskat yg terle-           manek-, kalung yg bermanik-ma- Visual check PDF halaman 48: lema \"meuseukat\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ميوسيوکات",
+ "halaman": {
+  "mulai": 48.0,
+  "selesai": 48.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "meuseukat n kota Maskat yg terle-           manek-, kalung yg bermanik-ma-",
+   "confidence": "low"
+  }
+ ]
+}

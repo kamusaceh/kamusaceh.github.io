@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B206-0067",
+ "berkas": "s/seuba-2.json",
+ "volume_id": "J2",
+ "section_id": "B206",
+ "headword_original": "seuba",
+ "headword_verified": "seuba",
+ "search_form": "seuba",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 299, baris 7; unit 291-300; kutipan mentah: seuba v memajuh, menyengam, ma-               that, Ia bekerja giat sekali, pakri Visual check PDF halaman 299: lema \"seuba\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيوبا",
+ "halaman": {
+  "mulai": 299.0,
+  "selesai": 299.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "seuba v memajuh, menyengam, ma-               that, Ia bekerja giat sekali, pakri",
+   "confidence": "low"
+  }
+ ]
+}

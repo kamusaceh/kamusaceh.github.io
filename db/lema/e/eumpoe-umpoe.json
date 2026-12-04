@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B169-0015",
+ "berkas": "e/eumpoe-umpoe.json",
+ "volume_id": "J1",
+ "section_id": "B169",
+ "headword_original": "'eumpoe, umpoe",
+ "headword_verified": "'eumpoe, umpoe",
+ "search_form": "'eumpoe, umpoe",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 222, baris 43; kutipan mentah: 'eumpoe, umpoe v merumput dng sj             rilah) kita bertiga berkebun dng J1 PDF layout verification (layout_exact_or_normalized); source page 222.",
+ "jawi": "عيومڤوي, ومڤوي",
+ "halaman": {
+  "mulai": 222.0,
+  "selesai": 222.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "'eumpoe, umpoe v merumput dng sj             rilah) kita bertiga berkebun dng",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "id": "J1-E-A-0240",
+ "berkas": "a/angan-angan-angan.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "angan, angan-angan",
+ "headword_verified": "angan, angan-angan",
+ "search_form": "angan",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Definition continues onto PDF 51; boundary_uncertain. J1 PDF layout verification (layout_exact_or_normalized); source page 50.",
+ "jawi": "اڠان, اڠان-اڠان",
+ "halaman": {
+  "mulai": "50",
+  "selesai": "50"
+ },
+ "makna": [
+  {
+   "definition_raw": "angan-angan, keinginan, keinginan, pengharapan kapadum treh ji — hkoe, hana jiwoe, sudah berapa lama ia merindukan suaminya, tetapi ia tidak pulang. ka padum buleuen lon — lon keumeung jak u Banda Aceh, hana ek leupah, sudah berapa bulan saya merencanakan hendek pergi ke Banda Aceh, belum juga terlaksana. meunyoe panyang tfiat hana get, jika terlalu banyak berkhayal, tidak baik; meu-, (meu -), berangan-angan, merundukan, berdoa; lon meu - keu gata, beujroh bak tajak ngon beujroh bak tawoe, saya berdoa agar Anda selamat pergi dan selamat kembali. teu - -, merindukan dsb.; lon sabe teu - - keu wareh kawom, saya selalu merindukan keluarga",
+   "confidence": "medium",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0114",
+     "example_raw": "lon meu - keu gata, beujroh bak tajak ngon beujroh bak tawoe",
+     "translation_raw": "saya berdoa agar Anda selamat pergi dan selamat kembali",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "true"
+    }
+   ]
+  }
+ ],
+ "varian": [
+  {
+   "variant_id": "J1-VAR-A-0031",
+   "variant_original": "angan-angan",
+   "variant_type": "orthographic_variant",
+   "confidence": "medium"
+  }
+ ]
+}

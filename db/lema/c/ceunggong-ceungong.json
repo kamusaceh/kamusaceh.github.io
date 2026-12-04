@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B150-0048",
+ "berkas": "c/ceunggong-ceungong.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "ceunggong, ceungong",
+ "headword_verified": "ceunggong, ceungong",
+ "search_form": "ceunggong",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: ceunggong, ceungong a terbelalak, terbuka lebar-lebar serta tak bergerak-gerak (tt mata), tercengang; 'oh jingieng ateueh gob, — mata-matajih, jika ia melihat kpd orang terbelalak matanya; mew — = ceunggong; peu —, membelalak-kan mata J1 PDF layout verification (layout_exact_or_normalized); source page 152.",
+ "jawi": "چيوڠگوڠ, چيوڠوڠ",
+ "halaman": {
+  "mulai": 152.0,
+  "selesai": 152.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "terbelalak, terbuka lebar-lebar serta tak bergerak-gerak (tt mata), tercengang",
+   "confidence": "low"
+  }
+ ]
+}

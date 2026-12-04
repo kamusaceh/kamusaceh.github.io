@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B179-0024",
+ "berkas": "m/masli.json",
+ "volume_id": "J2",
+ "section_id": "B179",
+ "headword_original": "masli",
+ "headword_verified": "masli",
+ "search_form": "masli",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 25, baris 12; unit 21-30; kutipan mentah: masli v masuk: ka ji - lam kawan             berjabatan tangan; ta jak mu -ja- Visual check PDF halaman 25: lema \"masli\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ماسلي",
+ "halaman": {
+  "mulai": 25.0,
+  "selesai": 25.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "masli v masuk: ka ji - lam kawan             berjabatan tangan; ta jak mu -ja-",
+   "confidence": "low"
+  }
+ ]
+}

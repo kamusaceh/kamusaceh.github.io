@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B206-0026",
+ "berkas": "s/sarahkata.json",
+ "volume_id": "J2",
+ "section_id": "B206",
+ "headword_original": "sarahkata",
+ "headword_verified": "sarahkata",
+ "search_form": "sarahkata",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 293, baris 15; unit 291-300; kutipan mentah: sarahkata —> sarakata Visual check PDF halaman 293: lema \"sarahkata\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ساراهکاتا",
+ "halaman": {
+  "mulai": 293.0,
+  "selesai": 293.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sarahkata —> sarakata",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B204-0041",
+ "berkas": "s/sah.json",
+ "volume_id": "J2",
+ "section_id": "B204",
+ "headword_original": "sah",
+ "headword_verified": "sah",
+ "search_form": "sah",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 279, baris 10; unit 271-280; kutipan mentah: sah v sah, sudah dilakukan menurut         sahneut —» saneub Visual check PDF halaman 279: lema \"sah\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ساه",
+ "halaman": {
+  "mulai": 279.0,
+  "selesai": 279.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sah v sah, sudah dilakukan menurut         sahneut —» saneub",
+   "confidence": "low"
+  }
+ ]
+}

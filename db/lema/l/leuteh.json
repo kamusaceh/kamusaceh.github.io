@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B175-0144",
+ "berkas": "l/leuteh.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "leuteh",
+ "headword_verified": "leuteh",
+ "search_form": "leuteh",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 556, baris 12; kutipan mentah: leuteh a letih, penat, lelah, tidak ber-   kerja sekali. J1 PDF layout verification (layout_exact_or_normalized); source page 556.",
+ "jawi": "ليوتيه",
+ "halaman": {
+  "mulai": 556.0,
+  "selesai": 556.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "leuteh a letih, penat, lelah, tidak ber-   kerja sekali.",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

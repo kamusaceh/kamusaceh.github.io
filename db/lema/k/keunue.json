@@ -1,0 +1,17 @@
+{
+ "id": "J1-STG-G-W062",
+ "berkas": "k/keunue.json",
+ "volume_id": "J1",
+ "section_id": "G",
+ "headword_original": "keunue",
+ "headword_verified": "keunue",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat kata/varian terpetik dari halaman PDF 255; belum dipastikan sebagai lema mandiri dan tidak boleh diperlakukan sebagai transkripsi final. J1 PDF layout verification (layout_global_match); source page 232.",
+ "jawi": "کيونوي",
+ "halaman": {
+  "mulai": "232",
+  "selesai": "232"
+ }
+}

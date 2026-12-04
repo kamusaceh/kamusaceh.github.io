@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-A-0210",
+ "berkas": "a/amilan-2.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "amilan",
+ "headword_verified": "amilan",
+ "search_form": "amilan",
+ "homonym_no": "2",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 46.",
+ "jawi": "اميلان",
+ "halaman": {
+  "mulai": "46",
+  "selesai": "46"
+ },
+ "makna": [
+  {
+   "definition_raw": "(biasanya dl hik) tujuan, maksud, tipu daya, cara mencapai suatu maksud; ami — —, maksud sesamanya; peue — gata bak buet nyan? apakah maksud Anda dl hal itu? gaseh jinoe ami —, kasih sayang sekarang dibarengi dng maksud",
+   "confidence": "medium"
+  }
+ ]
+}

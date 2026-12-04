@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0487",
+ "berkas": "e/eklidai.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "'eklidai",
+ "headword_verified": "'eklidai",
+ "search_form": "'eklidai",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: 'eklidai zz iktidal, sikap berdiri sete- lah rukuk dl sembahyang: ta- beudoih nibak ruk'uek hnja ta -, Sesudah berdhi dr rukuk terns Anda beriktidal J1 PDF layout verification (layout_exact_or_normalized); source page 217.",
+ "jawi": "عيکليداي",
+ "halaman": {
+  "mulai": "217",
+  "selesai": "217"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "iktidal, sikap berdiri setelah rukuk dl sembahyang",
+   "confidence": "low"
+  }
+ ]
+}

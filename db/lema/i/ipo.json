@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B194-0035",
+ "berkas": "i/ipo.json",
+ "volume_id": "J2",
+ "section_id": "B194",
+ "headword_original": "Ipo",
+ "headword_verified": "Ipo",
+ "search_form": "ipo",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 178, baris 5; unit 171-180; kutipan mentah: Ipo n tuan, pemilik, ketuanan,               sesuatu, jipajoh ranub sigapu sa-, Visual check PDF halaman 178: lema \"Ipo\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "يڤو",
+ "halaman": {
+  "mulai": 178.0,
+  "selesai": 178.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "Ipo n tuan, pemilik, ketuanan,               sesuatu, jipajoh ranub sigapu sa-,",
+   "confidence": "low"
+  }
+ ]
+}

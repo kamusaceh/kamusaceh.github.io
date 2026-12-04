@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-A-0265",
+ "berkas": "a/anogreuha-nogreuha-nograh.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "anogreuha, nogreuha, nograh",
+ "headword_verified": "anogreuha, nogreuha, nograh",
+ "search_form": "anogreuha",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 52.",
+ "jawi": "انوگريوها, نوگريوها, نوگراه",
+ "halaman": {
+  "mulai": "52",
+  "selesai": "52"
+ },
+ "makna": [
+  {
+   "definition_raw": "anugerah, hadiah: ngon~ Alhh, dng anugerah Allah",
+   "confidence": "medium"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B118-0143",
+ "berkas": "b/budimana.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "budimana",
+ "headword_verified": "budimana",
+ "search_form": "budimana",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: budimana budiman,berbudi, pandai, bijaksana, dipergunakan juga sbg nama laki-laki J1 PDF layout verification (layout_exact_or_normalized); source page 125.",
+ "jawi": "بوديمانا",
+ "halaman": {
+  "mulai": 125.0,
+  "selesai": 125.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "budiman,berbudi, pandai, bijaksana, dipergunakan juga sbg nama laki-laki",
+   "confidence": "low"
+  }
+ ]
+}

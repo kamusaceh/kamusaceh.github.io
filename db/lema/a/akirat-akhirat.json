@@ -1,0 +1,43 @@
+{
+ "id": "J1-E-A-0128",
+ "berkas": "a/akirat-akhirat.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "akirat, akhirat",
+ "headword_verified": "akirat, akhirat",
+ "search_form": "akirat",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "boundary_uncertain: keterangan kelanjutan terpotong di bawah halaman J1 PDF layout verification (layout_exact_or_normalized); source page 37.",
+ "jawi": "اکيرات, اخيرات",
+ "halaman": {
+  "mulai": "37",
+  "selesai": "37"
+ },
+ "makna": [
+  {
+   "definition_raw": "akhirat, penghidupan di hari kemudian",
+   "confidence": "medium",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0058",
+     "example_raw": "donya - du-nia dan akhirat; ka geupeulikbt donya geupeukeue -; meu -; buet si nyan hana meung bacut meu ~, bandun meu donya",
+     "translation_raw": "dunia dan akhirat; Ia telah membelakangi dunia dan menghadapi akhirat = Ia telah meninggal dunia; berkenan dgn akhirat; perbuatan orang itu tidak sedikit pun berkenan dng hari akhirat karena semuanya menuju kpd urusan duniawi",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "true"
+    }
+   ]
+  }
+ ],
+ "varian": [
+  {
+   "variant_id": "J1-VAR-A-0015",
+   "variant_original": "akhirat",
+   "variant_type": "orthographic_variant",
+   "confidence": "medium"
+  }
+ ]
+}

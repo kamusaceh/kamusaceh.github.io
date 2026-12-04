@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0490",
+ "berkas": "e/eleuham.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "eleuham",
+ "headword_verified": "eleuham",
+ "search_form": "eleuham",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: eleuham zz ilham: ka neulhom - le Poteu Alhh, sudah memberikan ilham kpdnya J1 PDF layout verification (layout_exact_or_normalized); source page 217.",
+ "jawi": "يليوهام",
+ "halaman": {
+  "mulai": "217",
+  "selesai": "217"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "ilham",
+   "confidence": "low"
+  }
+ ]
+}

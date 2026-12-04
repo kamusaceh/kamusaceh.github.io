@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B180-0017",
+ "berkas": "m/meuh-a-meuh-ai.json",
+ "volume_id": "J2",
+ "section_id": "B180",
+ "headword_original": "meuh'a, meuh'ai",
+ "headword_verified": "meuh'a, meuh'ai",
+ "search_form": "meuh'a, meuh'ai",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 36, baris 9; unit 31-40; kutipan mentah: meuh'a, meuh'ai n mahar, mas ka-         meminta diri; - rahmat bak Poteu Visual check PDF halaman 36: lema \"meuh'a, meuh'ai\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ميوهعا, ميوهعاي",
+ "halaman": {
+  "mulai": 36.0,
+  "selesai": 36.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "meuh'a, meuh'ai n mahar, mas ka-         meminta diri; - rahmat bak Poteu",
+   "confidence": "low"
+  }
+ ]
+}

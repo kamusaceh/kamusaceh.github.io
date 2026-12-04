@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B171-0128",
+ "berkas": "j/jeulaih-jlaih-glaih.json",
+ "volume_id": "J1",
+ "section_id": "B171",
+ "headword_original": "jeulaih, jlaih, glaih",
+ "headword_verified": "jeulaih, jlaih, glaih",
+ "search_form": "jeulaih, jlaih, glaih",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 361, baris 20; kutipan mentah: jeulaih, jlaih, glaih a tidak kusut (utk jeulantangjlatangzzjelatang: -gajah J1 PDF layout verification (layout_exact_or_normalized); source page 361.",
+ "jawi": "جيولايه, جلايه, گلايه",
+ "halaman": {
+  "mulai": 361.0,
+  "selesai": 361.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "jeulaih, jlaih, glaih a tidak kusut (utk jeulantangjlatangzzjelatang: -gajah",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "id": "J1-E-A-0395",
+ "berkas": "a/awoih-bawoih.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "awoih, bawoih",
+ "headword_verified": "awoih, bawoih",
+ "search_form": "awoih",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Continuation across page boundary; definition partly uncertain at ‘tr'eb’ and ‘kums’. J1 PDF layout verification (layout_exact_or_normalized); source page 65.",
+ "jawi": "اوويه, باوويه",
+ "halaman": {
+  "mulai": "65",
+  "selesai": "65"
+ },
+ "makna": [
+  {
+   "definition_raw": "aus, mengurus, menderita, berkurang: badanjih ho tr'eb ho — le, badannya semakin lama semakin kums atau menderita; ie lam mon jeueb-jeueb uroe makin ~, air di dl sumur makin hari makin berkurang. saket ~, penyakit batuk kering; pew ~, membuat jadi menderita dsb: nyang peu — badan lon ate lon sosah, Badan saya menjadi kurus km menderita kesusahan. —• bawoih, pijuet.",
+   "confidence": "medium",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0154",
+     "example_raw": "badanjih ho tr'eb ho — le; ie lam mon jeueb-jeueb uroe makin ~; saket ~; nyang peu — badan lon ate lon sosah",
+     "translation_raw": "badannya semakin lama semakin kums atau menderita; air di dl sumur makin hari makin berkurang; penyakit batuk kering; Badan saya menjadi kurus km menderita kesusahan.",
+     "example_type": "dictionary_example",
+     "confidence": "medium",
+     "needs_visual_check": "true"
+    }
+   ]
+  }
+ ],
+ "varian": [
+  {
+   "variant_id": "J1-VAR-A-0041",
+   "variant_original": "bawoih",
+   "variant_type": "orthographic_variant",
+   "confidence": "medium"
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-P065-004",
+   "target_text": "bawoih",
+   "relation": "see_also",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 65; target belum dicocokkan."
+  },
+  {
+   "reference_id": "J1-REF-P065-005",
+   "target_text": "pijuet",
+   "relation": "see_also",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan dicatat dari transkripsi staging PDF 65; target belum dicocokkan."
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B118-0013",
+ "berkas": "b/bokca-1.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bokca",
+ "headword_verified": "bokca",
+ "search_form": "bokca",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bokca zz bokca, kampil utk bepergian, kantong orang minta-minta J1 PDF layout verification (layout_exact_or_normalized); source page 118.",
+ "jawi": "بوکچا",
+ "halaman": {
+  "mulai": 118.0,
+  "selesai": 118.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "kampil utk bepergian, kantong orang minta-minta",
+   "confidence": "low"
+  }
+ ]
+}

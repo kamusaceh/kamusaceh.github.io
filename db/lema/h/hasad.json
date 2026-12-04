@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B170-0122",
+ "berkas": "h/hasad.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "hasad",
+ "headword_verified": "hasad",
+ "search_form": "hasad",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 308, baris 18; kutipan mentah: hasad zz hasad, dengki (dl hik): bik       uleebakng geubayeue at wangku- J1 PDF layout verification (layout_exact_or_normalized); source page 308.",
+ "jawi": "هاساد",
+ "halaman": {
+  "mulai": 308.0,
+  "selesai": 308.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "hasad zz hasad, dengki (dl hik): bik       uleebakng geubayeue at wangku-",
+   "confidence": "low"
+  }
+ ]
+}

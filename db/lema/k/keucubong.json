@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B172-0161",
+ "berkas": "k/keucubong.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "keucubong",
+ "headword_verified": "keucubong",
+ "search_form": "keucubong",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 417, baris 15; kutipan mentah: keucubong zz sj tupai -y tupe J1 PDF layout verification (layout_exact_or_normalized); source page 417.",
+ "jawi": "کيوچوبوڠ",
+ "halaman": {
+  "mulai": 417.0,
+  "selesai": 417.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "keucubong zz sj tupai -y tupe",
+   "confidence": "low"
+  }
+ ]
+}

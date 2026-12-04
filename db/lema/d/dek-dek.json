@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B168-0250",
+ "berkas": "d/dek-dek.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "dek-dek",
+ "headword_verified": "dek-dek",
+ "search_form": "dek-dek",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: dek-dek -v dhek-dhek J1 PDF layout verification (layout_exact_or_normalized); source page 187.",
+ "jawi": "ديک-ديک",
+ "halaman": {
+  "mulai": "187",
+  "selesai": "187"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "confidence": "low"
+  }
+ ]
+}

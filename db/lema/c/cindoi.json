@@ -1,0 +1,24 @@
+{
+ "id": "J1-E-B150-0166",
+ "berkas": "c/cindoi.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cindoi",
+ "headword_verified": "cindoi",
+ "search_form": "cindoi",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; Evidence: cindoi -*- ceundoi J1 PDF layout verification (layout_exact_or_normalized); source page 160.",
+ "jawi": "چيندوي",
+ "halaman": {
+  "mulai": 160.0,
+  "selesai": 160.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "confidence": "medium"
+  }
+ ]
+}

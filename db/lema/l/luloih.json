@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B176-0036",
+ "berkas": "l/luloih.json",
+ "volume_id": "J1",
+ "section_id": "B176",
+ "headword_original": "luloih",
+ "headword_verified": "luloih",
+ "search_form": "luloih",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 581, baris 4; kutipan mentah: luloih a lulus, tembus, masuk, ter-     tepung (ump keadaan kuht): ja- J1 PDF layout verification (layout_exact_or_normalized); source page 581.",
+ "jawi": "لولويه",
+ "halaman": {
+  "mulai": 581.0,
+  "selesai": 581.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "luloih a lulus, tembus, masuk, ter-     tepung (ump keadaan kuht): ja-",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B192-0004",
+ "berkas": "p/peunyunang-peunyundang.json",
+ "volume_id": "J2",
+ "section_id": "B192",
+ "headword_original": "peunyunang, peunyundang",
+ "headword_verified": "peunyunang, peunyundang",
+ "search_form": "peunyunang, peunyundang",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 151, baris 12; unit 151-160; kutipan mentah: peunyunang, peunyundang n pe-              padi) atau padé muda (padi Visual check PDF halaman 151: lema \"peunyunang, peunyundang\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤيوڽوناڠ, ڤيوڽونداڠ",
+ "halaman": {
+  "mulai": 151.0,
+  "selesai": 151.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "peunyunang, peunyundang n pe-              padi) atau padé muda (padi",
+   "confidence": "low"
+  }
+ ]
+}

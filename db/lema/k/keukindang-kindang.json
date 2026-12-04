@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B173-0012",
+ "berkas": "k/keukindang-kindang.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "'keukindang, kindang",
+ "headword_verified": "'keukindang, kindang",
+ "search_form": "'keukindang, kindang",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 422, baris 51; kutipan mentah: 'keukindang, kindang zz papan me-             dazzdz, mwrz, seureudam,-, nyang J1 PDF layout verification (layout_exact_or_normalized); source page 422.",
+ "jawi": "عکيوکينداڠ, کينداڠ",
+ "halaman": {
+  "mulai": 422.0,
+  "selesai": 422.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "'keukindang, kindang zz papan me-             dazzdz, mwrz, seureudam,-, nyang",
+   "confidence": "low"
+  }
+ ]
+}

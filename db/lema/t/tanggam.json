@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B215-0003",
+ "berkas": "t/tanggam.json",
+ "volume_id": "J2",
+ "section_id": "B215",
+ "headword_original": "tanggam",
+ "headword_verified": "tanggam",
+ "search_form": "tanggam",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 381, baris 23; unit 381-390; kutipan mentah: tanggam n takik, garis-garis ukuran       ka   - u nanggroe A, Kapal sudah Visual check PDF halaman 381: lema \"tanggam\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تاڠگام",
+ "halaman": {
+  "mulai": 381.0,
+  "selesai": 381.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tanggam n takik, garis-garis ukuran       ka   - u nanggroe A, Kapal sudah",
+   "confidence": "low"
+  }
+ ]
+}

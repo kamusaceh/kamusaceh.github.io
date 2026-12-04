@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B118-0058",
+ "berkas": "b/brat.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "brat",
+ "headword_verified": "brat",
+ "search_form": "brat",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: brat a berat, tertekan, hamil; kehamilan: h'an ek lon me, - that, saya tidak dapat membawanya karena berat sekah; teungoh hm —, ia dl keadaan hamil. mu-, memberatkan; pw-, memberatkan; beuneurat, keberatan,beban ->- bunteng J1 PDF layout verification (layout_exact_or_normalized); source page 120.",
+ "jawi": "برات",
+ "halaman": {
+  "mulai": 120.0,
+  "selesai": 120.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "berat, tertekan, hamil; kehamilan: h'an ek lon me, - that, saya tidak dapat membawanya karena berat sekah; teungoh hm —, ia dl keadaan hamil. mu-, memberatkan; pw-, memberatkan; beuneurat, keberatan,beban",
+   "confidence": "low"
+  }
+ ]
+}

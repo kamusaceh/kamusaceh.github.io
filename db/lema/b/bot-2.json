@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B118-0025",
+ "berkas": "b/bot-2.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bot",
+ "headword_verified": "bot",
+ "search_form": "bot",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bot v membengkokkan, melengkung-kan, merenggangkan (tt badan): ta- bacut, bungkukkan badan sedikit J1 PDF layout verification (layout_exact_or_normalized); source page 119.",
+ "jawi": "بوت",
+ "halaman": {
+  "mulai": 119.0,
+  "selesai": 119.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "membengkokkan, melengkung-kan, merenggangkan (tt badan)",
+   "confidence": "low"
+  }
+ ]
+}

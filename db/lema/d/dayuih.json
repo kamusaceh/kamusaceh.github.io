@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0234",
+ "berkas": "d/dayuih.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "dayuih",
+ "headword_verified": "dayuih",
+ "search_form": "dayuih",
+ "part_of_speech": "adv",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: dayuih adv dayus, tidak mau meng-\n hiraukan atau mengambil pusing J1 PDF layout verification (layout_exact_or_normalized); source page 186.",
+ "jawi": "دايويه",
+ "halaman": {
+  "mulai": "186",
+  "selesai": "186"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "dayus, tidak mau meng- hiraukan atau mengambil pusing akan sesuatu, tidak mau menjaga kehormatan keluarganya: ... apakah arti dayuih? seorang laki- laki yg tidak menghiraukan kehormatan ahli-familinya; ... menyebut seseorang sbg dayus, mendayuskan seseorang; menghina seseorang atas perbuatannya yg tidak senonoh",
+   "confidence": "low"
+  }
+ ]
+}

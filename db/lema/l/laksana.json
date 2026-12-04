@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B174-0141",
+ "berkas": "l/laksana.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "laksana",
+ "headword_verified": "laksana",
+ "search_form": "laksana",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 512, baris 36; kutipan mentah: laksana zz tanda, sifat wanita utama, J1 PDF layout verification (layout_exact_or_normalized); source page 512.",
+ "jawi": "لاکسانا",
+ "halaman": {
+  "mulai": 512.0,
+  "selesai": 512.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "laksana zz tanda, sifat wanita utama,",
+   "confidence": "low"
+  }
+ ]
+}

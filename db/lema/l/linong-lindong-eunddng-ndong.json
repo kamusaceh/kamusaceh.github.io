@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B176-0004",
+ "berkas": "l/linong-lindong-eunddng-ndong.json",
+ "volume_id": "J1",
+ "section_id": "B176",
+ "headword_original": "linong, lindong, eunddng, ndong",
+ "headword_verified": "linong, lindong, eunddng, ndong",
+ "search_form": "linong, lindong, eunddng, ndong",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 571, baris 26; kutipan mentah: linong, lindong, eunddng, ndong zz J1 PDF layout verification (layout_exact_or_normalized); source page 571.",
+ "jawi": "لينوڠ, ليندوڠ, يونددڠ, ندوڠ",
+ "halaman": {
+  "mulai": 571.0,
+  "selesai": 571.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "linong, lindong, eunddng, ndong zz",
+   "confidence": "low"
+  }
+ ]
+}

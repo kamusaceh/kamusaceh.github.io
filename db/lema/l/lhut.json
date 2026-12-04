@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B175-0160",
+ "berkas": "l/lhut.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "lhut",
+ "headword_verified": "lhut",
+ "search_form": "lhut",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 563, baris 21; kutipan mentah: lhut v membuang, mencabut, mengo-            membecekkan jalan. J1 PDF layout verification (layout_exact_or_normalized); source page 563.",
+ "jawi": "لهوت",
+ "halaman": {
+  "mulai": 563.0,
+  "selesai": 563.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lhut v membuang, mencabut, mengo-            membecekkan jalan.",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

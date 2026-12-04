@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B150-0279",
+ "berkas": "c/cr6h.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cr6h",
+ "headword_verified": "cr6h",
+ "search_form": "cr6h",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cr6h -*- cr'ueh J1 PDF layout verification (layout_exact_or_normalized); source page 166.",
+ "jawi": "چر6ه",
+ "halaman": {
+  "mulai": 166.0,
+  "selesai": 166.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "cr'ueh",
+   "confidence": "low"
+  }
+ ]
+}

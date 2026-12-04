@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B203-0028",
+ "berkas": "r/rami.json",
+ "volume_id": "J2",
+ "section_id": "B203",
+ "headword_original": "rami",
+ "headword_verified": "rami",
+ "search_form": "rami",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 268, baris 30; unit 261-270; kutipan mentah: rami —> rumbi Visual check PDF halaman 268: lema \"rami\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "رامي",
+ "halaman": {
+  "mulai": 268.0,
+  "selesai": 268.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "rami —> rumbi",
+   "confidence": "low"
+  }
+ ]
+}

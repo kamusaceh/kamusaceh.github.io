@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B210-0035",
+ "berkas": "s/siti.json",
+ "volume_id": "J2",
+ "section_id": "B210",
+ "headword_original": "siti",
+ "headword_verified": "siti",
+ "search_form": "siti",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 336, baris 22; unit 331-340; kutipan mentah: siti n nama orang perempuan, ter- Visual check PDF halaman 336: lema \"siti\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سيتي",
+ "halaman": {
+  "mulai": 336.0,
+  "selesai": 336.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "siti n nama orang perempuan, ter-",
+   "confidence": "low"
+  }
+ ]
+}

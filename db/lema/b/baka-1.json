@@ -1,0 +1,53 @@
+{
+ "id": "J1-E-B-0070",
+ "berkas": "b/baka-1.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "1baka",
+ "headword_verified": "1baka",
+ "search_form": "baka",
+ "homonym_no": "1",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Printed definition “baka, kekal, abadi”. Three examples follow; ends before bold 2baka. Transcribed from PDF74 printed page51 upper-left column. Staging. J1 PDF layout verification (manual_layout_review); source page 74.",
+ "jawi": "1باکا",
+ "halaman": {
+  "mulai": "74",
+  "selesai": "74"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "baka, kekal, abadi",
+   "confidence": "high",
+   "contoh": [
+    {
+     "example_id": "J1-EX-B-0191",
+     "example_raw": "ka geuwoe u nanggroe —",
+     "translation_raw": "ia sudah berpulang ke alam baka",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0192",
+     "example_raw": "mu —",
+     "translation_raw": "berketurunan mulia",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    },
+    {
+     "example_id": "J1-EX-B-0193",
+     "example_raw": "bèk tapeuduek lam meuligoe, kon inong biek mu —",
+     "translation_raw": "jangan Anda menempatkan dl mahligai, wanita ini bukan keturunan mulia",
+     "example_type": "dictionary_example",
+     "confidence": "high",
+     "needs_visual_check": "false"
+    }
+   ]
+  }
+ ]
+}

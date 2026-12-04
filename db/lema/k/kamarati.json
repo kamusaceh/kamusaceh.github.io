@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B172-0089",
+ "berkas": "k/kamarati.json",
+ "volume_id": "J1",
+ "section_id": "B172",
+ "headword_original": "kamarati",
+ "headword_verified": "kamarati",
+ "search_form": "kamarati",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 393, baris 35; kutipan mentah: kamarati zz sj senapang api bemkuran        ikat; raja eungkong ka meu -, Ra- J1 PDF layout verification (layout_exact_or_normalized); source page 393.",
+ "jawi": "کاماراتي",
+ "halaman": {
+  "mulai": 393.0,
+  "selesai": 393.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kamarati zz sj senapang api bemkuran        ikat; raja eungkong ka meu -, Ra-",
+   "confidence": "low"
+  }
+ ]
+}

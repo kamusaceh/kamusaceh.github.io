@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B197-0005",
+ "berkas": "p/puruan.json",
+ "volume_id": "J2",
+ "section_id": "B197",
+ "headword_original": "puruan",
+ "headword_verified": "puruan",
+ "search_form": "puruan",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 202, baris 5; unit 201-210; kutipan mentah: puruan n peruan, andang-andang ka-       sudah    jatuh,   tinggal sisa tali pusat- Visual check PDF halaman 202: lema \"puruan\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤوروان",
+ "halaman": {
+  "mulai": 202.0,
+  "selesai": 202.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "puruan n peruan, andang-andang ka-       sudah    jatuh,   tinggal sisa tali pusat-",
+   "confidence": "low"
+  }
+ ]
+}

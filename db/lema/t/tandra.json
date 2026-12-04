@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B214-0030",
+ "berkas": "t/tandra.json",
+ "volume_id": "J2",
+ "section_id": "B214",
+ "headword_original": "tandra",
+ "headword_verified": "tandra",
+ "search_form": "tandra",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 380, baris 29; unit 371-380; kutipan mentah: tandra -> tantra Visual check PDF halaman 380: lema \"tandra\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تاندرا",
+ "halaman": {
+  "mulai": 380.0,
+  "selesai": 380.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tandra -> tantra",
+   "confidence": "low"
+  }
+ ]
+}

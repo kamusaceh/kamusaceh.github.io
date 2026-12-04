@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B174-0165",
+ "berkas": "l/lampoe.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "lampoe",
+ "headword_verified": "lampoe",
+ "search_form": "lampoe",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 518, baris 37; kutipan mentah: lampoe a lampoi, sangat panjang,             ke dl hidung kerbau atau anjing J1 PDF layout verification (layout_exact_or_normalized); source page 518.",
+ "jawi": "لامڤوي",
+ "halaman": {
+  "mulai": 518.0,
+  "selesai": 518.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lampoe a lampoi, sangat panjang,             ke dl hidung kerbau atau anjing",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-A-0166",
+ "berkas": "a/aleukisah.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "aleukisah",
+ "headword_verified": "aleukisah",
+ "search_form": "aleukisah",
+ "part_of_speech": "adv",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 41.",
+ "jawi": "اليوکيساه",
+ "halaman": {
+  "mulai": "41",
+  "selesai": "41"
+ },
+ "makna": [
+  {
+   "definition_raw": "alkisah, cerita akan dimulai, diceritakan (dl hik)",
+   "confidence": "high"
+  }
+ ]
+}

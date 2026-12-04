@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B175-0113",
+ "berkas": "l/leunde.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "leunde",
+ "headword_verified": "leunde",
+ "search_form": "leunde",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 549, baris 6; kutipan mentah: leunde zz lendir; mew        , berlendh-       dan ke bawah (ump dahan kayu), J1 PDF layout verification (layout_exact_or_normalized); source page 549.",
+ "jawi": "ليوندي",
+ "halaman": {
+  "mulai": 549.0,
+  "selesai": 549.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "leunde zz lendir; mew        , berlendh-       dan ke bawah (ump dahan kayu),",
+   "confidence": "low"
+  }
+ ]
+}

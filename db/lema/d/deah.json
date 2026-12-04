@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B168-0236",
+ "berkas": "d/deah.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "deah",
+ "headword_verified": "deah",
+ "search_form": "deah",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: deah,   deah, deeh, doyah n tempat\n bersembahyang         yg tidak dipergu- J1 PDF layout verification (layout_exact_or_normalized); source page 186.",
+ "jawi": "دياه",
+ "halaman": {
+  "mulai": "186",
+  "selesai": "186"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "tempat bersembahyang yg tidak dipergunakan utk bersembahyang Jum'at, berlantai batu tinggi dan berdinding papan, kadang4cadang berm ihrab yg disemen ke dl dinding serta dipagari tembok yg rendah",
+   "confidence": "low"
+  }
+ ]
+}

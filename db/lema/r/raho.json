@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B198-0005",
+ "berkas": "r/raho.json",
+ "volume_id": "J2",
+ "section_id": "B198",
+ "headword_original": "raho",
+ "headword_verified": "raho",
+ "search_form": "raho",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 211, baris 36; unit 211-220; kutipan mentah: raho n sj bisul besar, bengkak, bin-        kerahkan utk melakukan pekerja- Visual check PDF halaman 211: lema \"raho\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "راهو",
+ "halaman": {
+  "mulai": 211.0,
+  "selesai": 211.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "raho n sj bisul besar, bengkak, bin-        kerahkan utk melakukan pekerja-",
+   "confidence": "low"
+  }
+ ]
+}

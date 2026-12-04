@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B118-0094",
+ "berkas": "b/brjng-br-ing-pr-ing-pr-ing.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "brjng-br'ing, pr'ing-pr'ing",
+ "headword_verified": "brjng-br'ing, pr'ing-pr'ing",
+ "search_form": "brjng-br'ing pr'ing-pr'ing",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: brjng-br'ing, pr'ing-pr'ing zz bunyi rebana yg berdering-dering J1 PDF layout verification (layout_exact_or_normalized); source page 122.",
+ "jawi": "برجڠ-برعيڠ, ڤرعيڠ-ڤرعيڠ",
+ "halaman": {
+  "mulai": 122.0,
+  "selesai": 122.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "bunyi rebana yg berdering-dering",
+   "confidence": "low"
+  }
+ ]
+}

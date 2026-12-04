@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B174-0022",
+ "berkas": "k/kreh-kreh.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "kreh-kreh",
+ "headword_verified": "kreh-kreh",
+ "search_form": "kreh-kreh",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 475, baris 23; kutipan mentah: kreh-kreh zz desir, suara angin yg        atau gemt (ketika memotong bu- J1 PDF layout verification (layout_exact_or_normalized); source page 475.",
+ "jawi": "کريه-کريه",
+ "halaman": {
+  "mulai": 475.0,
+  "selesai": 475.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kreh-kreh zz desir, suara angin yg        atau gemt (ketika memotong bu-",
+   "confidence": "low"
+  }
+ ]
+}

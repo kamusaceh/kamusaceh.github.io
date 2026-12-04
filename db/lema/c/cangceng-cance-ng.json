@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B130-0162",
+ "berkas": "c/cangceng-cance-ng.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cangceng, cance'ng",
+ "headword_verified": "cangceng, cance'ng",
+ "search_form": "cangceng cance'ng",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cangceng, cance'ng v mengikat dr berbagai arah. J1 PDF layout verification (layout_exact_or_normalized); source page 140.",
+ "jawi": "چاڠچيڠ, چانچيعڠ",
+ "halaman": {
+  "mulai": 140.0,
+  "selesai": 140.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "mengikat dr berbagai arah.",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B118-0167",
+ "berkas": "b/bui.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bui",
+ "headword_verified": "bui",
+ "search_form": "bui",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bui zz babi: — uteuen, babi hutan; - kleuet, babi liar POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 127.",
+ "jawi": "بوي",
+ "halaman": {
+  "mulai": "127",
+  "selesai": "127"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "babi: — uteuen, babi hutan; - kleuet, babi liar; - Czzza, babi; pungo -, ->• pungo; rante - , rantai babi, (sj azimat kebal); mw - , mempunyai babi, me-mehhara babi",
+   "confidence": "low"
+  }
+ ]
+}

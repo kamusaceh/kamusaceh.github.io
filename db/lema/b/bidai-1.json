@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B-0272",
+ "berkas": "b/bidai-1.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bidai",
+ "headword_verified": "bidai",
+ "search_form": "bidai",
+ "confidence": "low",
+ "status": "duplicate",
+ "needs_visual_check": "TRUE",
+ "notes": "Duplikat insert batch RUN-B-20261203-002; kanonik: J1-E-B98-0117/0118; operator Manus-lonaliakbar.",
+ "jawi": "بيداي",
+ "halaman": {
+  "mulai": "105",
+  "selesai": "105"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "bidal, ia sarung jari: meung hana ngon — h’an jeuet lon ceumeucob di lon, jika tidak memakai bidal, saya tak dapat menjahit.",
+   "definition_verified": "bidal, ia sarung jari: meung hana ngon — h’an jeuet lon ceumeucob di lon, jika tidak memakai bidal, saya tak dapat menjahit.",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B176-0059",
+ "berkas": "l/lutong.json",
+ "volume_id": "J1",
+ "section_id": "B176",
+ "headword_original": "lutong",
+ "headword_verified": "lutong",
+ "search_form": "lutong",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 585, baris 29; kutipan mentah: lutong zz lutung, sj kera berbulu J1 PDF layout verification (layout_exact_or_normalized); source page 585.",
+ "jawi": "لوتوڠ",
+ "halaman": {
+  "mulai": 585.0,
+  "selesai": 585.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lutong zz lutung, sj kera berbulu",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B211-0003",
+ "berkas": "s/srampak.json",
+ "volume_id": "J2",
+ "section_id": "B211",
+ "headword_original": "srampak",
+ "headword_verified": "srampak",
+ "search_form": "srampak",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 341, baris 19; unit 341-350; kutipan mentah: srampak, n seurampak tempat kelu-              hiraukan apa-apa, biarlah saya Visual check PDF halaman 341: lema \"srampak\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سرامڤاک",
+ "halaman": {
+  "mulai": 341.0,
+  "selesai": 341.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "srampak, n seurampak tempat kelu-              hiraukan apa-apa, biarlah saya",
+   "confidence": "low"
+  }
+ ]
+}

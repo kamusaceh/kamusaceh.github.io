@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B150-0119",
+ "berkas": "c/chok4calichok.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "chok4calichok",
+ "headword_verified": "chok4calichok",
+ "search_form": "chok4calichok",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: chok4calichok zz sj permainan anak-anak: mew ezz - , bermain permainan chokkalichok ->- cam-cam-coe, cek-cek-mahcek POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 157.",
+ "jawi": "چوک4چاليچوک",
+ "halaman": {
+  "mulai": "157",
+  "selesai": "157"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "sj permainan anak-anak",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B184-0006",
+ "berkas": "n/nadi.json",
+ "volume_id": "J2",
+ "section_id": "B184",
+ "headword_original": "nadi",
+ "headword_verified": "nadi",
+ "search_form": "nadi",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 71, baris 48; unit 71-80; kutipan mentah: nadi n nadi, urat nadi; ->mik, urat   hasa Arab: èleumèe - le beu- Visual check PDF halaman 71: lema \"nadi\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "نادي",
+ "halaman": {
+  "mulai": 71.0,
+  "selesai": 71.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "nadi n nadi, urat nadi; ->mik, urat   hasa Arab: èleumèe - le beu-",
+   "confidence": "low"
+  }
+ ]
+}

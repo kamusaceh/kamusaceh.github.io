@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B186-0034",
+ "berkas": "p/padam.json",
+ "volume_id": "J2",
+ "section_id": "B186",
+ "headword_original": "padam",
+ "headword_verified": "padam",
+ "search_form": "padam",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 100, baris 14; unit 91-100; kutipan mentah: padam v dipadamkan, dimatikan             tidak ditumbuhi pohon-pohonan) Visual check PDF halaman 100: lema \"padam\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤادام",
+ "halaman": {
+  "mulai": 100.0,
+  "selesai": 100.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "padam v dipadamkan, dimatikan             tidak ditumbuhi pohon-pohonan)",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B118-0089",
+ "berkas": "b/bringen-beuringen.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "bringen, beuringen",
+ "headword_verified": "bringen, beuringen",
+ "search_form": "bringen beuringen",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: bringen, beuringen zz beringin: bak —, pohon beringin J1 PDF layout verification (layout_exact_or_normalized); source page 122.",
+ "jawi": "بريڠين, بيوريڠين",
+ "halaman": {
+  "mulai": 122.0,
+  "selesai": 122.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "beringin",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B182-0030",
+ "berkas": "m/momken.json",
+ "volume_id": "J2",
+ "section_id": "B182",
+ "headword_original": "momkén",
+ "headword_verified": "momkén",
+ "search_form": "momkén",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 56, baris 29; unit 51-60; kutipan mentah: momkén -> mongkén. Visual check PDF halaman 56: lema \"momkén\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "مومکين",
+ "halaman": {
+  "mulai": 56.0,
+  "selesai": 56.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "momkén -> mongkén.",
+   "confidence": "low"
+  }
+ ]
+}

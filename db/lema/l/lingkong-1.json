@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B175-0190",
+ "berkas": "l/lingkong-1.json",
+ "volume_id": "J1",
+ "section_id": "B175",
+ "headword_original": "lingkong",
+ "headword_verified": "lingkong",
+ "search_form": "lingkong",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 570, baris 26; kutipan mentah: lingkong -> lingkdk. J1 PDF layout verification (layout_exact_or_normalized); source page 570.",
+ "jawi": "ليڠکوڠ",
+ "halaman": {
+  "mulai": 570.0,
+  "selesai": 570.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "lingkong -> lingkdk.",
+   "confidence": "low"
+  }
+ ]
+}

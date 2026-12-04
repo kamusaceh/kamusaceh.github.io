@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B206-0015",
+ "berkas": "s/sapa.json",
+ "volume_id": "J2",
+ "section_id": "B206",
+ "headword_original": "sapa",
+ "headword_verified": "sapa",
+ "search_form": "sapa",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 292, baris 31; unit 291-300; kutipan mentah: sapa n sapra, sapara, perjalanan, pe- Visual check PDF halaman 292: lema \"sapa\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ساڤا",
+ "halaman": {
+  "mulai": 292.0,
+  "selesai": 292.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sapa n sapra, sapara, perjalanan, pe-",
+   "confidence": "low"
+  }
+ ]
+}

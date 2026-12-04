@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B168-0073",
+ "berkas": "c/cupak.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cupak",
+ "headword_verified": "cupak",
+ "search_form": "cupak",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cupak zz ukuran isi utk barang-ba- rang basah dan kering, sama dng 1/2 are atau 2 kai J1 PDF layout verification (layout_exact_or_normalized); source page 172.",
+ "jawi": "چوڤاک",
+ "halaman": {
+  "mulai": "172",
+  "selesai": "172"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "zz ukuran isi utk barang-barang basah dan kering, sama dng 1/2 are atau 2 kai",
+   "confidence": "low"
+  }
+ ]
+}

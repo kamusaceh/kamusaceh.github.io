@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B170-0126",
+ "berkas": "h/hayut.json",
+ "volume_id": "J1",
+ "section_id": "B170",
+ "headword_original": "hayut",
+ "headword_verified": "hayut",
+ "search_form": "hayut",
+ "part_of_speech": "a",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 309, baris 15; kutipan mentah: hayut a pening, perasaan pitam dan J1 PDF layout verification (layout_exact_or_normalized); source page 309.",
+ "jawi": "هايوت",
+ "halaman": {
+  "mulai": 309.0,
+  "selesai": 309.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "hayut a pening, perasaan pitam dan",
+   "label": "a",
+   "confidence": "low"
+  }
+ ]
+}

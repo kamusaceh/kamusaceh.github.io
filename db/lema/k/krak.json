@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B174-0007",
+ "berkas": "k/krak.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "1krak",
+ "headword_verified": "1krak",
+ "search_form": "1krak",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 472, baris 13; kutipan mentah: 1krak zz kerak, yg menjadi keras dan          nyi krak-kruk; y keureupak4ce- J1 PDF layout verification (layout_exact_or_normalized); source page 472.",
+ "jawi": "1کراک",
+ "halaman": {
+  "mulai": 472.0,
+  "selesai": 472.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "1krak zz kerak, yg menjadi keras dan          nyi krak-kruk; y keureupak4ce-",
+   "confidence": "low"
+  }
+ ]
+}

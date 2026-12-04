@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B174-0099",
+ "berkas": "k/kurumee-kramee.json",
+ "volume_id": "J1",
+ "section_id": "B174",
+ "headword_original": "kurumee, kramee",
+ "headword_verified": "kurumee, kramee",
+ "search_form": "kurumee, kramee",
+ "part_of_speech": "v",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 498, baris 36; kutipan mentah: kurumee, kramee v berdatangan dr            nya. cuba tak - bak abih, Coba, J1 PDF layout verification (layout_exact_or_normalized); source page 498.",
+ "jawi": "کوروميي, کراميي",
+ "halaman": {
+  "mulai": 498.0,
+  "selesai": 498.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "kurumee, kramee v berdatangan dr            nya. cuba tak - bak abih, Coba,",
+   "label": "v",
+   "confidence": "low"
+  }
+ ]
+}

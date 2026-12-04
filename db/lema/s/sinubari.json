@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B210-0009",
+ "berkas": "s/sinubari.json",
+ "volume_id": "J2",
+ "section_id": "B210",
+ "headword_original": "sinubari",
+ "headword_verified": "sinubari",
+ "search_form": "sinubari",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 333, baris 3; unit 331-340; kutipan mentah: sinubari, n sanubari sanubari, hati       siô —* seulio Visual check PDF halaman 333: lema \"sinubari\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سينوباري",
+ "halaman": {
+  "mulai": 333.0,
+  "selesai": 333.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sinubari, n sanubari sanubari, hati       siô —* seulio",
+   "confidence": "low"
+  }
+ ]
+}

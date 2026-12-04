@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B217-0010",
+ "berkas": "t/teugom.json",
+ "volume_id": "J2",
+ "section_id": "B217",
+ "headword_original": "teugom",
+ "headword_verified": "teugom",
+ "search_form": "teugom",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 404, baris 8; unit 401-410; kutipan mentah: teugom v menerkam sambil mem- Visual check PDF halaman 404: lema \"teugom\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "تيوگوم",
+ "halaman": {
+  "mulai": 404.0,
+  "selesai": 404.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "teugom v menerkam sambil mem-",
+   "confidence": "low"
+  }
+ ]
+}

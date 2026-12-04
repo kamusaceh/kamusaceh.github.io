@@ -1,0 +1,36 @@
+{
+ "id": "J1-E-B-0085",
+ "berkas": "b/bala-2.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "2bala",
+ "headword_verified": "2bala",
+ "search_form": "bala",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Bentuk homonim bernomor 2 dipertahankan. J1 PDF layout verification (layout_exact_or_normalized); source page 75.",
+ "jawi": "2بالا",
+ "halaman": {
+  "mulai": "75",
+  "selesai": "75"
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "bala, tentara, rakyat biasa; ureueng —, rakyat biasa; — tantra, bala tentara → tantra",
+   "definition_verified": "bala, tentara, rakyat biasa; ureueng —, rakyat biasa; — tantra, bala tentara → tantra",
+   "confidence": "high"
+  }
+ ],
+ "rujukan": [
+  {
+   "reference_id": "J1-REF-B15-002",
+   "target_text": "tantra",
+   "relation": "see",
+   "resolution_status": "unresolved_target",
+   "notes": "Rujukan tercetak; target belum dicocokkan."
+  }
+ ]
+}

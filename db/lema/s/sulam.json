@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B212-0007",
+ "berkas": "s/sulam.json",
+ "volume_id": "J2",
+ "section_id": "B212",
+ "headword_original": "sulam",
+ "headword_verified": "sulam",
+ "search_form": "sulam",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 351, baris 36; unit 351-360; kutipan mentah: sulam v menyulam, membordir: te-              asap: - apui, cerobong sumpit- Visual check PDF halaman 351: lema \"sulam\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "سولام",
+ "halaman": {
+  "mulai": 351.0,
+  "selesai": 351.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "sulam v menyulam, membordir: te-              asap: - apui, cerobong sumpit-",
+   "confidence": "low"
+  }
+ ]
+}

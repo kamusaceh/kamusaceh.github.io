@@ -1,0 +1,27 @@
+{
+ "id": "J1-E-B171-0102",
+ "berkas": "j/jap-keujap-sikeujap.json",
+ "volume_id": "J1",
+ "section_id": "B171",
+ "headword_original": "jap, keujap, sikeujap",
+ "headword_verified": "jap, keujap, sikeujap",
+ "search_form": "jap, keujap, sikeujap",
+ "part_of_speech": "adv",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 354, baris 24; kutipan mentah: jap, keujap, sikeujap adv sekejap, se-       puk-cepuk air, mengacaukan kea- J1 PDF layout verification (layout_exact_or_normalized); source page 354.",
+ "jawi": "جاڤ, کيوجاڤ, سيکيوجاڤ",
+ "halaman": {
+  "mulai": 354.0,
+  "selesai": 354.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "jap, keujap, sikeujap adv sekejap, se-       puk-cepuk air, mengacaukan kea-",
+   "label": "adv",
+   "confidence": "low"
+  }
+ ]
+}

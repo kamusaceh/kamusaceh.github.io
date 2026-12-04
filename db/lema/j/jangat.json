@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B171-0093",
+ "berkas": "j/jangat.json",
+ "volume_id": "J1",
+ "section_id": "B171",
+ "headword_original": "jangat",
+ "headword_verified": "jangat",
+ "search_form": "jangat",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 352, baris 6; kutipan mentah: jangat -> jangak J1 PDF layout verification (layout_exact_or_normalized); source page 352.",
+ "jawi": "جاڠات",
+ "halaman": {
+  "mulai": 352.0,
+  "selesai": 352.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "jangat -> jangak",
+   "confidence": "low"
+  }
+ ]
+}

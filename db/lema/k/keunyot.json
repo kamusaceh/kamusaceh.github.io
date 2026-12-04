@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B173-0048",
+ "berkas": "k/keunyot.json",
+ "volume_id": "J1",
+ "section_id": "B173",
+ "headword_original": "keunyot",
+ "headword_verified": "keunyot",
+ "search_form": "keunyot",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat dari OCR layout halaman 432, baris 38; kutipan mentah: keunyot ->- keunyet. J1 PDF layout verification (layout_exact_or_normalized); source page 432.",
+ "jawi": "کيوڽوت",
+ "halaman": {
+  "mulai": 432.0,
+  "selesai": 432.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "keunyot ->- keunyet.",
+   "confidence": "low"
+  }
+ ]
+}

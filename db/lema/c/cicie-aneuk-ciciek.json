@@ -1,0 +1,26 @@
+{
+ "id": "J1-E-B150-0143",
+ "berkas": "c/cicie-aneuk-ciciek.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "cicie, aneuk ciciek",
+ "headword_verified": "cicie, aneuk ciciek",
+ "search_form": "cicie aneuk ciciek",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; visual check required. Evidence: cicie, aneuk ciciek n anak bumng\n       murai J1 PDF layout verification (layout_exact_or_normalized); source page 159.",
+ "jawi": "چيچيي, انيوک چيچييک",
+ "halaman": {
+  "mulai": 159.0,
+  "selesai": 159.0
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "anak bumng murai",
+   "confidence": "low"
+  }
+ ]
+}

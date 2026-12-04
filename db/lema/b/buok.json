@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-B130-0025",
+ "berkas": "b/buok.json",
+ "volume_id": "J1",
+ "section_id": "B",
+ "headword_original": "buok",
+ "headword_verified": "buok",
+ "search_form": "buok",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "OCR candidate; Evidence: buok zz rambut kepala -*• ok POS artifact removed: original part_of_speech=zz retained here; true POS requires source/visual verification. J1 PDF layout verification (layout_exact_or_normalized); source page 131.",
+ "jawi": "بووک",
+ "halaman": {
+  "mulai": "131",
+  "selesai": "131"
+ },
+ "makna": [
+  {
+   "sense_no": 1,
+   "definition_raw": "rambut kepala",
+   "confidence": "medium"
+  }
+ ]
+}

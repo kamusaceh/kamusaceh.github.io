@@ -1,0 +1,25 @@
+{
+ "id": "J2-E-B190-0020",
+ "berkas": "p/pet-2.json",
+ "volume_id": "J2",
+ "section_id": "B190",
+ "headword_original": "pét",
+ "headword_verified": "pét",
+ "search_form": "pét",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "Kandidat OCR layout halaman 136, baris 21; unit 131-140; kutipan mentah: pét v memejamkan, menutup (mata),              peuneupet, neu-, cara atau hasil Visual check PDF halaman 136: lema \"pét\" cocok dengan teks layout sumber; batas entri dan data yang terbaca dikonfirmasi.",
+ "jawi": "ڤيت",
+ "halaman": {
+  "mulai": 136.0,
+  "selesai": 136.0
+ },
+ "makna": [
+  {
+   "sense_no": "1",
+   "definition_raw": "pét v memejamkan, menutup (mata),              peuneupet, neu-, cara atau hasil",
+   "confidence": "low"
+  }
+ ]
+}

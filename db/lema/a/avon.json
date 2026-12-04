@@ -1,0 +1,35 @@
+{
+ "id": "J1-E-A-0411",
+ "berkas": "a/avon.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "avon",
+ "headword_verified": "avon",
+ "search_form": "avon",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "J1 PDF layout verification (layout_exact_or_normalized); source page 67.",
+ "jawi": "اۏون",
+ "halaman": {
+  "mulai": "67",
+  "selesai": "67"
+ },
+ "makna": [
+  {
+   "definition_raw": "buaian, ayunan: — awé, ayunan rotan; - meugisa, ayunan Turki; ka - adekkeuh mangat teungeut, ayunkan adikmu spy tertidur; mew —, berayun: - nyan meu — keudroejih, Ayunan itu terayun sendiri; pew -, mengayunkan; aneuk nyan teungoh jipeu — adoehjih km ayon, anak itu sedang mengayunkan adiknya dl ayunan",
+   "confidence": "low",
+   "contoh": [
+    {
+     "example_id": "J1-EX-A-0166",
+     "example_raw": "ka - adekkeuh mangat teungeut; - nyan meu — keudroejih; aneuk nyan teungoh jipeu — adoehjih km ayon",
+     "translation_raw": "ayunkan adikmu spy tertidur; Ayunan itu terayun sendiri; anak itu sedang mengayunkan adiknya dl ayunan",
+     "example_type": "dictionary_example",
+     "confidence": "low",
+     "needs_visual_check": "true"
+    }
+   ]
+  }
+ ]
+}

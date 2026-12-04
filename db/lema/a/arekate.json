@@ -1,0 +1,25 @@
+{
+ "id": "J1-E-A-0331",
+ "berkas": "a/arekate.json",
+ "volume_id": "J1",
+ "section_id": "A",
+ "headword_original": "arekate",
+ "headword_verified": "arekate",
+ "search_form": "arekate",
+ "part_of_speech": "n",
+ "confidence": "high",
+ "status": "verified",
+ "needs_visual_check": "false",
+ "notes": "boundary_uncertain: definisi berlanjut pada halaman berikutnya. J1 PDF layout verification (layout_exact_or_normalized); source page 57.",
+ "jawi": "اريکاتي",
+ "halaman": {
+  "mulai": "57",
+  "selesai": "57"
+ },
+ "makna": [
+  {
+   "definition_raw": "sj tanaman indah, buahnya sangat gatal jika tersentuh kulit",
+   "confidence": "medium"
+  }
+ ]
+}
