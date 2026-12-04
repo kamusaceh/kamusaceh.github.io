@@ -251,7 +251,7 @@ function editRequestedRange_(book, q) {
 function doGet(e) {
   try {
     var action = param_(e, ['aksi', 'action'], 'data').toLowerCase();
-    if (action === 'ping') return json_({ ok: true, mode: 'read-only', waktu: now_() });
+    if (action === 'ping') return json_({ ok: true, mode: 'read-write', waktu: now_() });
     var book = openSpreadsheet_(e);
     if (action === 'data') {
       var requested = param_(e, ['cell', 'range', 'a1'], '');
