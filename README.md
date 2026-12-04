@@ -35,6 +35,10 @@ Proyek ini dipublikasikan melalui GitHub Pages dan dirancang sebagai situs stati
 - JavaScript
 - GitHub Pages untuk hosting
 
+## Versi web terbaru
+
+Halaman web terbaru diimpor dari folder Google Drive proyek Kamus Aceh pada 4 Desember 2026. `index.html` adalah salinan `home.html`, sementara halaman pendukung seperti `jelajah.html`, `kata.html`, `kontributor.html`, dan halaman kontribusi tersedia di root repository. Versi ini masih berupa demo tampilan dan belum terhubung ke data produksi.
+
 ## Menjalankan secara lokal
 
 Karena proyek ini adalah situs statis, Anda dapat membukanya langsung di browser dari folder proyek, atau menjalankannya dengan server statis sederhana seperti:
