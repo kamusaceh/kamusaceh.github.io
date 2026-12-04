@@ -15,18 +15,11 @@ Proyek ini dipublikasikan melalui GitHub Pages dan dirancang sebagai situs stati
 
 ## Struktur proyek
 
-- `index.html` — halaman beranda kamus
-- `entri/index.html` — halaman detail satu kata
-- `kontributor/index.html` — halaman komunitas kontributor
-- `huruf/index.html` — halaman daftar kata per huruf (`/huruf/a` sampai `/huruf/z`, dan `/huruf/` untuk semua); alamat per huruf dilayani lewat `404.html`
-- `config.js` — konfigurasi aplikasi, termasuk URL data dan endpoint API
-- `favicon.svg` — ikon situs
-- `og.png` — gambar pratinjau sosial
-- `robots.txt` dan `sitemap.xml` — metadata SEO
-- `docs/` — dokumen pendukung
-- `db/` dan `backup/` — data pendukung dan cadangan
-- `alat/`, `pdf/`, `profil/`, `riwayat/` — modul pendukung proyek
-- `proyek-lain/` — prototipe atau proyek yang tidak menjadi bagian inti kamus
+- `index.html` — halaman utama versi web yang diimpor dari Google Drive
+- `home.html` dan halaman HTML lain di root — halaman pendukung versi Drive
+- `konsep.md` — konsep produk dari folder Drive
+- `proyek-lain/` — proyek lain dan materi yang tidak berasal dari folder Drive
+- `proyek-lain/kamus-aceh-lama/` — data, aset, konfigurasi, dan kode lama yang dipertahankan sebagai arsip
 
 ## Teknologi
 
@@ -55,7 +48,7 @@ http://localhost:8000
 
 ## Konfigurasi data
 
-File `config.js` digunakan untuk mengatur sumber data aplikasi. Jika Anda ingin menghubungkan ke API atau spreadsheet, sesuaikan URL di file tersebut sesuai kebutuhan proyek.
+Versi web dari Drive saat ini merupakan demo tampilan dan belum terhubung ke data produksi. Konfigurasi serta data dari versi lama disimpan di `proyek-lain/kamus-aceh-lama/` sebagai arsip.
 
 ## Kontribusi
 
@@ -69,4 +62,3 @@ Hak cipta proyek dilindungi sesuai ketentuan yang berlaku. Silakan cek detail li
 
 - Website: https://kamusaceh.github.io/
 - Repository: https://github.com/kamusaceh/kamusaceh.github.io
-
