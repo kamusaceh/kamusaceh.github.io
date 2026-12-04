@@ -10,15 +10,19 @@
 <meta name="robots" content="noindex,follow">
 <link rel="canonical" href="https://kamusaceh.github.io/">
 <meta name="theme-color" content="#0A6B58">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <meta property="og:site_name" content="Kamus Aceh">
 <meta property="og:locale" content="id_ID">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Halaman tidak ditemukan">
 <meta property="og:description" content="Halaman ini tidak ada.">
 <meta property="og:url" content="https://kamusaceh.github.io/">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://kamusaceh.github.io/og.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Halaman tidak ditemukan">
 <meta name="twitter:description" content="Halaman ini tidak ada.">
+<meta name="twitter:image" content="https://kamusaceh.github.io/og.png">
 <!--/seo-->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -29,48 +33,15 @@
 :root[data-theme="dark"]{--bg:#0B1916;--surface:#12251F;--ink:#E6F1ED;--muted:#93ABA3;--line:#23403A;--accent:#5FD3B5;--accent-ink:#06201A;--mark:#E9B93F;color-scheme:dark}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.55 var(--text);padding:0 16px 48px;overflow-x:hidden}.wrap{max-width:1120px;margin:auto;min-height:calc(100vh - 48px);display:flex;flex-direction:column}a{color:inherit}:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}main{flex:1;display:flex;flex-direction:column;justify-content:center}.top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 0;flex-wrap:wrap}.brand{display:flex;align-items:center;gap:10px;font:800 1.35rem var(--display);text-decoration:none}.brand-mark{width:34px;height:34px;border-radius:10px;background:var(--accent);color:var(--accent-ink);display:grid;place-items:center;transform:rotate(-6deg)}.hb{font:700 .9rem var(--display);padding:8px 16px;border:2px solid var(--ink);border-radius:999px;background:var(--surface);color:var(--ink);cursor:pointer}.theme-btn{width:40px;height:40px;padding:8px}.hero{padding:40px 0 56px}.eyebrow{font: .8rem var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}h1{font:800 clamp(3rem,12vw,8rem)/1 var(--display);margin:0}.lead{max-width:34em;color:var(--muted);font-size:1.2rem}.act{display:flex;gap:12px;flex-wrap:wrap}.btn{display:inline-flex;padding:10px 16px;border:2px solid var(--ink);border-radius:12px;background:var(--accent);color:var(--accent-ink);font:700 1rem var(--display);text-decoration:none}.btn.alt{background:var(--surface);color:var(--ink)}.card{margin-top:24px;padding:24px;background:var(--surface);border:1px solid var(--line);border-radius:24px}.card-head{display:flex;justify-content:space-between;color:var(--muted);font: .8rem var(--mono)}.w{font:800 3rem var(--display);margin:10px 0}.def{font-size:1.4rem}footer.site{margin-top:40px;padding:24px;background:var(--ink);color:var(--bg);border-radius:24px}footer.site a{color:inherit}
 </style>
+<script src="/config.js"></script>
 <script>
-(function(){
-  /* GitHub Pages tidak membaca .htaccess; gunakan 404 sebagai fallback rute cantik. */
-  var p=location.pathname.replace(/\/+$/,"")||"/";
-  var routes={
-    "/home":"/home.html",
-    "/jelajah":"/jelajah.html",
-    "/kata":"/kata.html",
-    "/cari":"/cari.html",
-    "/tentang":"/tentang.html",
-    "/cara-kerja":"/cara-kerja.html",
-    "/kontributor":"/kontributor.html",
-    "/kontribusi":"/kontribusi.html",
-    "/daftar":"/daftar.html",
-    "/peringkat":"/peringkat.html",
-    "/riwayat":"/riwayat.html",
-    "/profil":"/profil.html",
-    "/masuk":"/masuk.html",
-    "/dashboard":"/dashboard.html",
-    "/pengaturan":"/pengaturan.html",
-    "/audit":"/audit.html",
-    "/periksa":"/periksa.html",
-    "/review":"/review.html",
-    "/perubahan":"/perubahan.html",
-    "/usulan":"/usulan.html",
-    "/edit":"/edit.html"
-  };
-  if(routes[p]){location.replace(routes[p]+location.search+location.hash);return}
-  var nested=p.match(/^\/(kata|cari)\/(.+)$/);
-  if(nested){
-    var slug=decodeURIComponent(nested[2]);
-    if(nested[1]==="kata") location.replace("/kata.html?word="+encodeURIComponent(slug)+location.hash);
-    else location.replace("/cari.html?q="+encodeURIComponent(slug)+location.search.replace(/^\?/,'&')+location.hash);
-    return;
-  }
-})();
+(function(){var p=location.pathname,m=p.match(/^\/(entri|profil|riwayat|huruf)\/[^\/]+\/?$/);if(m){fetch("/"+m[1]+"/").then(function(r){if(!r.ok)throw 0;return r.text()}).then(function(h){document.open();document.write(h);document.close()}).catch(function(){});return}var old=p.match(/^\/(entri|profil|kontributor)\.html$/);if(old){var k=decodeURIComponent((location.hash||"").slice(1));location.replace(old[1]==="kontributor"?"/kontributor/":"/"+old[1]+"/"+(k?encodeURIComponent(k):""))}})();
 </script>
 </head>
 <body>
 <div class="wrap">
 <header class="top"><a class="brand" href="/"><span class="brand-mark" aria-hidden="true">K</span>KAMUS ACEH</a><button class="hb theme-btn" id="themeBtn" type="button" aria-label="Ganti tema">◐</button></header>
-<main><div class="hero"><p class="eyebrow">Halaman tidak ditemukan</p><h1>404</h1><p class="lead">Halaman yang kamu cari tidak ada atau sudah dipindahkan. Cari kata di kamus atau kembali ke beranda.</p><div class="act"><a class="btn" href="/">Kembali ke beranda</a><a class="btn alt" href="/kontributor.html">Lihat kontributor</a></div><aside class="card"><div class="card-head"><span>Kata yang dicari</span><span>404</span></div><p class="w">hana</p><p class="def">tidak ada</p></aside></div></main>
+<main><div class="hero"><p class="eyebrow">Halaman tidak ditemukan</p><h1>404</h1><p class="lead">Halaman yang kamu cari tidak ada atau sudah dipindahkan. Cari kata di kamus atau kembali ke beranda.</p><div class="act"><a class="btn" href="/">Kembali ke beranda</a><a class="btn alt" href="/kontributor">Lihat kontributor</a></div><aside class="card"><div class="card-head"><span>Kata yang dicari</span><span>404</span></div><p class="w">hana</p><p class="def">tidak ada</p></aside></div></main>
 <footer class="site">
 <div class="ft-grid">
 <div class="ft-brand">
@@ -81,7 +52,7 @@
 <h3>Jelajahi</h3>
 <ul>
 
-<li><a href="/kontributor.html">Kontributor</a></li>
+<li><a href="/kontributor">Kontributor</a></li>
 </ul>
 </nav>
 
