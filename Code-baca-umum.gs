@@ -1,7 +1,8 @@
 /**
- * KAMUS ACEH — API BACA UMUM / READ-ONLY
+ * KAMUS ACEH — API BACA DAN EDIT UMUM
  *
- * Skrip ini tidak memakai SpreadsheetApp.getActive() dan tidak menulis apa pun.
+ * Skrip ini tidak memakai SpreadsheetApp.getActive(). Data dibaca dan diedit
+ * hanya pada cell/range yang dikirim melalui permintaan.
  * Spreadsheet dan sheet ditentukan dari URL permintaan.
  *
  * TERAPKAN
@@ -17,6 +18,8 @@
  *   .../exec?aksi=data&id=ID_SPREADSHEET&cell=Entri!A1:Z1000
  *   .../exec?aksi=data&id=ID_SPREADSHEET&range=Entri!A1:Z1000
  *   .../exec?aksi=data&id=ID_SPREADSHEET&sheet=Entri&cell=all
+ *   POST JSON {"aksi":"edit","id":"ID_SPREADSHEET","cell":"Sheet1!B2","value":"teks baru"}
+ *   POST JSON {"aksi":"edit","id":"ID_SPREADSHEET","cell":"Sheet1!B2:C3","values":[["a","b"],["c","d"]]}
  *   .../exec?aksi=kontributor&spreadsheetId=ID_SPREADSHEET&sheet=Entri&riwayatSheet=Riwayat
  *
  * Parameter:
@@ -29,7 +32,9 @@
  * Format respons data kompatibel dengan situs Kamus Aceh:
  *   {ok:true, entri:[{id,w,H,j,c,d,x,r,v,h,p,k,q}], riwayat:{id:[...]}}
  *
- * API ini sengaja hanya menyediakan GET baca. Semua POST ditolak.
+ * Aksi edit hanya tersedia lewat POST JSON. Jangan membuka endpoint edit
+ * untuk publik tanpa perlindungan tambahan karena siapa pun yang mengetahui URL
+ * dapat mengubah cell yang diminta.
  */
 
 var MAX_ROWS = 50000;
@@ -46,7 +51,7 @@ function now_() {
 }
 
 function param_(e, names, fallback) {
-  var p = (e && e.parameter) || {};
+  var p = (e && e.parameter) || e || {};
   for (var i = 0; i < names.length; i++) {
     if (p[names[i]] !== undefined && String(p[names[i]]).trim() !== '') return String(p[names[i]]).trim();
   }
@@ -213,6 +218,36 @@ function readContributors_(book, e) {
   });
 }
 
+function parseA1_(book, e) {
+  var a1 = param_(e, ['cell', 'range', 'a1'], '');
+  if (!a1 || a1.toLowerCase() === 'all') throw new Error('Parameter cell/range wajib untuk edit.');
+  var sheetName = param_(e, ['sheet', 'sheetName'], '');
+  var bang = a1.indexOf('!');
+  if (bang > 0) {
+    sheetName = a1.slice(0, bang).replace(/^'(.*)'$/, '$1').replace(/''/g, "'");
+    a1 = a1.slice(bang + 1);
+  }
+  if (!sheetName) throw new Error('Nama sheet wajib, misalnya Sheet1!A1.');
+  if (!/^[A-Za-z]+[0-9]+(?::[A-Za-z]+[0-9]+)?$/.test(a1)) throw new Error('Parameter cell/range harus berupa A1, contoh: Sheet1!B2:C3.');
+  var sh = getSheet_(book, sheetName, false);
+  return { sheet: sh, name: sheetName, a1: a1 };
+}
+
+function editRequestedRange_(book, q) {
+  var target = parseA1_(book, q);
+  var values = q.values;
+  if (values === undefined) {
+    if (q.value === undefined) throw new Error('Isi value atau values untuk edit.');
+    target.sheet.getRange(target.a1).setValue(q.value);
+  } else {
+    if (!Array.isArray(values) || !values.length || !Array.isArray(values[0])) throw new Error('values harus berupa array dua dimensi.');
+    var range = target.sheet.getRange(target.a1);
+    if (range.getNumRows() !== values.length || range.getNumColumns() !== values[0].length) throw new Error('Ukuran values tidak sama dengan ukuran cell/range.');
+    range.setValues(values);
+  }
+  return { ok: true, sheet: target.name, cell: target.a1, values: target.sheet.getRange(target.a1).getDisplayValues() };
+}
+
 function doGet(e) {
   try {
     var action = param_(e, ['aksi', 'action'], 'data').toLowerCase();
@@ -234,6 +269,14 @@ function doGet(e) {
   }
 }
 
-function doPost() {
-  return json_({ ok: false, pesan: 'API ini hanya baca umum. Gunakan GET; tidak ada operasi tulis.' });
+function doPost(e) {
+  try {
+    var q = JSON.parse((e && e.postData && e.postData.contents) || '{}');
+    var action = param_(q, ['aksi', 'action'], '').toLowerCase();
+    if (action !== 'edit' && action !== 'tulis' && action !== 'update') return json_({ ok: false, pesan: 'Gunakan aksi=edit.' });
+    var book = openSpreadsheet_(q);
+    return json_(editRequestedRange_(book, q));
+  } catch (err) {
+    return json_({ ok: false, pesan: clean_(err.message || err) });
+  }
 }

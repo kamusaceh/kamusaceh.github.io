@@ -1,6 +1,6 @@
 # Google Apps Script baca umum
 
-File [`Code-baca-umum.gs`](../Code-baca-umum.gs) adalah API publik **baca saja**. Skrip tidak memakai `SpreadsheetApp.getActive()` dan tidak mengubah isi spreadsheet.
+File [`Code-baca-umum.gs`](../Code-baca-umum.gs) adalah API **baca dan edit** berbasis cell/range. Skrip tidak memakai `SpreadsheetApp.getActive()`; skrip hanya membaca atau mengedit range yang dikirim dalam permintaan.
 
 ## Pemasangan
 
@@ -52,4 +52,28 @@ Respons `aksi=data` kompatibel dengan situs Kamus Aceh:
 }
 ```
 
-API ini sengaja menolak `POST`; tidak ada login, tambah kata, edit, hapus, atau operasi tulis. Karena endpoint bersifat publik, jangan gunakan untuk spreadsheet yang berisi data rahasia.
+## Edit cell
+
+Edit dilakukan memakai `POST` JSON, bukan membuka URL GET:
+
+```json
+{
+  "aksi": "edit",
+  "id": "ID_SPREADSHEET",
+  "cell": "Sheet1!B2",
+  "value": "teks baru"
+}
+```
+
+Untuk mengedit beberapa cell sekaligus:
+
+```json
+{
+  "aksi": "edit",
+  "id": "ID_SPREADSHEET",
+  "cell": "Sheet1!B2:C3",
+  "values": [["a", "b"], ["c", "d"]]
+}
+```
+
+Tidak ada login bawaan pada skrip ini. Karena itu, endpoint yang mengizinkan edit harus dianggap sensitif: siapa pun yang mengetahui URL deployment dan ID spreadsheet dapat mengubah range yang dikirim. Gunakan deployment terpisah untuk edit atau tambahkan autentikasi Anda sendiri sebelum dipakai produksi. Skrip tidak menyediakan operasi hapus sheet/baris atau penghapusan spreadsheet.
