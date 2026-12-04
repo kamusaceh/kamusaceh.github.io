@@ -6,7 +6,8 @@ Dokumentasi ini mencatat lokasi resmi proyek dan cara menyamakan salinan GitHub 
 
 - Website: https://kamusaceh.github.io/
 - Repository GitHub: https://github.com/kamusaceh/kamusaceh.github.io
-- Folder Google Drive: https://drive.google.com/drive/folders/1MmKI_jrX0jpezf9XUuVmTJxfTuaWCviz
+- Folder Google Drive induk: https://drive.google.com/drive/folders/1InNzNS6LdcfpqH8d_bjAnJixYGxdfzow
+- Folder Google Drive proyek/sinkronisasi: https://drive.google.com/drive/folders/1MmKI_jrX0jpezf9XUuVmTJxfTuaWCviz
 
 ## Salinan yang disinkronkan
 
