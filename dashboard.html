@@ -2,87 +2,12 @@
 <html lang="id">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#1b5c56">
-  <meta name="description" content="Dashboard simulasi untuk memantau kontribusi, antrean tinjauan, dan aktivitas Kamus Aceh–Indonesia.">
-  <title>Dashboard Kontributor — Kamus Aceh–Indonesia</title>
-  <style>
-    :root{--ink:#182d2b;--teal:#1b5c56;--teal-2:#2e766b;--orange:#e76135;--cream:#f7f3ec;--paper:#fffdfa;--muted:#70807c;--line:#d9e1db;--green:#397350;--amber:#9a6815;--serif:Georgia,serif;--sans:Arial,sans-serif;--mono:monospace}
-    *{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--sans)}a{color:inherit;text-decoration:none}a:focus-visible,button:focus-visible{outline:3px solid var(--orange);outline-offset:3px;border-radius:4px}
-    .demo{position:sticky;top:0;z-index:5;background:#efaa76;color:#182d2b;text-align:center;padding:8px 12px;font:700 10px var(--mono);letter-spacing:.1em}.wrap{width:min(1180px,calc(100% - 40px));margin:auto}
-    .top{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #e5ded3}.brand{display:flex;gap:10px;align-items:center;font-size:14px;font-weight:700}.mark{background:var(--teal);color:#fff;padding:9px;border-radius:8px}.nav{display:flex;gap:20px;font-size:12px;color:#58706b}.nav a:hover,.nav a.active{color:var(--teal);font-weight:700}
-    .crumb{padding:18px 0;font:10px var(--mono);color:#82918d;letter-spacing:.08em}.crumb a{color:var(--teal)}.welcome{display:flex;align-items:center;justify-content:space-between;gap:24px;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:28px 32px}.eyebrow{font:10px var(--mono);letter-spacing:.12em;color:var(--orange);text-transform:uppercase}.welcome h1{font:700 clamp(28px,4vw,40px) var(--serif);letter-spacing:-.04em;color:var(--teal);margin:10px 0 7px}.welcome p{color:var(--muted);font-size:13px;line-height:1.6;margin:0}.identity{display:flex;align-items:center;gap:12px;min-width:210px}.avatar{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:#fce5d6;color:#a94629;font:700 17px var(--serif)}.identity strong{display:block;font:700 14px var(--serif)}.identity span{display:block;margin-top:4px;color:var(--muted);font:10px var(--mono)}
-    .section-title{display:flex;align-items:end;justify-content:space-between;gap:16px;margin:28px 0 13px}.section-title h2{margin:0;font:700 21px var(--serif);letter-spacing:-.02em}.section-title p{margin:0;color:var(--muted);font-size:11px}.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.metric{background:var(--paper);border:1px solid var(--line);border-radius:9px;padding:17px 18px}.metric-head{display:flex;justify-content:space-between;align-items:center;color:var(--muted);font-size:11px}.metric-icon{width:28px;height:28px;border-radius:7px;display:grid;place-items:center;background:#eaf1ec;color:var(--teal);font-size:14px}.metric b{display:block;margin-top:10px;color:var(--teal);font:700 27px var(--serif)}.metric small{display:block;margin-top:4px;color:var(--muted);font-size:10px}.metric .positive{color:var(--green)}
-    .layout{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(270px,.85fr);gap:16px;margin-top:18px;align-items:start}.panel{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:20px}.panel-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:16px}.panel-head h2{font:700 19px var(--serif);margin:0}.panel-head a,.text-link{color:var(--orange);font-size:11px;font-weight:700}.period{font:10px var(--mono);color:var(--muted);border:1px solid var(--line);border-radius:5px;padding:6px 8px;background:#fff}
-    .chart{height:160px;display:flex;align-items:end;gap:10px;padding:14px 2px 0;border-bottom:1px solid var(--line);background:repeating-linear-gradient(to bottom,transparent 0,transparent 39px,#edf0eb 40px)}.bar-col{height:100%;flex:1;display:flex;flex-direction:column;justify-content:end;align-items:center;gap:7px}.bar{width:min(34px,74%);height:var(--h);min-height:5px;border-radius:5px 5px 0 0;background:linear-gradient(180deg,#4e9588,var(--teal));position:relative}.bar:hover{background:var(--orange)}.bar-col span{font:9px var(--mono);color:var(--muted);padding-bottom:8px}.chart-legend{display:flex;justify-content:space-between;gap:12px;margin-top:11px;color:var(--muted);font-size:10px}.chart-legend strong{color:var(--teal)}
-    .activity-list{display:grid}.activity{display:grid;grid-template-columns:36px minmax(0,1fr) auto;gap:11px;align-items:center;padding:13px 0;border-top:1px solid #e8e9e2}.activity:first-child{border-top:0;padding-top:0}.word-icon{width:34px;height:34px;border-radius:8px;background:#eaf1ec;color:var(--teal);display:grid;place-items:center;font:700 13px var(--serif)}.activity strong{display:block;font:700 14px var(--serif);color:var(--teal)}.activity p{margin:4px 0 0;color:var(--muted);font-size:11px;line-height:1.45}.date{color:var(--muted);font:9px var(--mono);text-align:right;white-space:nowrap}.status{display:inline-flex;align-items:center;gap:5px;border-radius:99px;padding:5px 8px;font:9px var(--mono);white-space:nowrap}.status:before{content:'';width:6px;height:6px;border-radius:50%;background:currentColor}.approved{background:#e7f1e8;color:var(--green)}.review{background:#fff1db;color:var(--amber)}.draft{background:#edf0ef;color:#677773}
-    .queue{display:grid;gap:10px}.queue-item{border:1px solid var(--line);border-radius:8px;padding:12px}.queue-top{display:flex;justify-content:space-between;gap:8px;align-items:center}.queue-item strong{font:700 13px var(--serif);color:var(--teal)}.queue-item p{margin:6px 0 0;color:var(--muted);font-size:10px;line-height:1.5}.queue-item .status{margin-top:9px}.progress-label{display:flex;justify-content:space-between;color:var(--muted);font-size:10px;margin:18px 0 7px}.progress-label strong{color:var(--teal)}.progress{height:7px;background:#e8ece7;border-radius:99px;overflow:hidden}.progress span{display:block;width:72%;height:100%;background:var(--teal);border-radius:99px}.callout{margin-top:14px;padding:13px;background:#f5f7f2;border:1px solid #e3e9e2;border-radius:8px;color:#5b6d68;font-size:10px;line-height:1.6}.callout strong{color:var(--teal)}
-    .shortcuts{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:12px}.shortcut{display:flex;align-items:center;gap:8px;border:1px solid var(--line);background:#fff;border-radius:7px;padding:10px;color:var(--teal);font-size:10px;font-weight:700}.shortcut:hover{border-color:#9bbbae;background:#f8fbf8}.shortcut i{font-style:normal;font-size:15px}
-    .footer{border-top:1px solid var(--line);padding:22px 0 30px;margin-top:34px;display:flex;justify-content:space-between;gap:15px;color:var(--muted);font-size:11px}.footer-note{font:9px var(--mono)}
-    @media(max-width:850px){.metrics{grid-template-columns:repeat(2,1fr)}.layout{grid-template-columns:1fr}.welcome{align-items:flex-start;flex-direction:column}.identity{min-width:0}.nav{gap:12px}}
-    @media(max-width:560px){.wrap{width:calc(100% - 28px)}.top{height:auto;padding:15px 0;align-items:flex-start}.nav{gap:10px;font-size:10px;flex-wrap:wrap;justify-content:flex-end}.nav a:nth-child(2){display:none}.welcome{padding:22px}.metrics{gap:8px}.metric{padding:13px}.metric b{font-size:23px}.metric-head{font-size:10px}.section-title{align-items:flex-start;flex-direction:column}.panel{padding:16px}.chart{gap:4px}.activity{grid-template-columns:32px minmax(0,1fr)}.date{grid-column:2;text-align:left}.status{grid-column:2;justify-self:start}.footer{flex-wrap:wrap}.footer-note{width:100%}}
-  </style>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#126657">
+  <meta name="description" content="Kamus Aceh–Indonesia berbasis data DB dengan status lema, makna, dan contoh ditampilkan secara terpisah.">
+  <title>Dashboard — Kamus Aceh–Indonesia</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <script src="/assets/kamus-db-app.js" defer></script>
 </head>
-<body>
-  <div class="demo">DEMO · NAMA, ANGKA, ANTREAN, DAN AKTIVITAS DI HALAMAN INI ADALAH SIMULASI</div>
-  <header class="top wrap">
-    <a class="brand" href="home.html"><span class="mark">K</span><span>Kamus Aceh<br><small>— Indonesia</small></span></a>
-    <nav class="nav" aria-label="Navigasi utama"><a href="home.html">Beranda</a><a href="jelajah.html">Jelajah</a><a href="kontributor.html">Kontributor</a><a href="peringkat.html">Peringkat</a></nav>
-  </header>
-  <main class="wrap" id="detail">
-    <div class="crumb"><a href="home.html">BERANDA</a> / KOMUNITAS / DASHBOARD</div>
-    <section class="welcome" aria-labelledby="welcome-title">
-      <div><div class="eyebrow">Ruang kerja kontributor · ringkasan pribadi</div><h1 id="welcome-title">Selamat datang kembali, Aulia.</h1><p>Pantau usulan, tindak lanjuti masukan penelaah, dan lihat perkembangan kontribusimu.</p></div>
-      <a class="identity" href="profil.html?user=aulia-rahma" aria-label="Buka profil Aulia Rahma"><span class="avatar">AR</span><span><strong>Aulia Rahma</strong><span>@aulia-r · penyunting</span></span></a>
-    </section>
-
-    <div class="section-title"><h2>Ringkasan kontribusi</h2><p>Periode: seluruh aktivitas demo</p></div>
-    <section class="metrics" aria-label="Statistik kontribusi simulasi">
-      <article class="metric"><div class="metric-head"><span>Lema ditambahkan</span><span class="metric-icon" aria-hidden="true">＋</span></div><b>86</b><small class="positive">+8 dalam 30 hari terakhir</small></article>
-      <article class="metric"><div class="metric-head"><span>Suntingan tercatat</span><span class="metric-icon" aria-hidden="true">↗</span></div><b>142</b><small>Termasuk pembetulan dan contoh</small></article>
-      <article class="metric"><div class="metric-head"><span>Entri diverifikasi</span><span class="metric-icon" aria-hidden="true">✓</span></div><b>39</b><small>Ditinjau oleh penyunting</small></article>
-      <article class="metric"><div class="metric-head"><span>Menunggu tinjauan</span><span class="metric-icon" aria-hidden="true">◷</span></div><b>3</b><small>2 usulan · 1 suntingan</small></article>
-    </section>
-
-    <div class="layout">
-      <div>
-        <section class="panel" aria-labelledby="chart-title">
-          <div class="panel-head"><h2 id="chart-title">Aktivitas minggu ini</h2><span class="period">7 hari terakhir</span></div>
-          <div class="chart" role="img" aria-label="Grafik simulasi kontribusi harian: Senin 3, Selasa 5, Rabu 2, Kamis 6, Jumat 4, Sabtu 1, Minggu 3">
-            <div class="bar-col"><div class="bar" style="--h:42%" title="Senin: 3 aktivitas"></div><span>Sen</span></div><div class="bar-col"><div class="bar" style="--h:70%" title="Selasa: 5 aktivitas"></div><span>Sel</span></div><div class="bar-col"><div class="bar" style="--h:28%" title="Rabu: 2 aktivitas"></div><span>Rab</span></div><div class="bar-col"><div class="bar" style="--h:88%" title="Kamis: 6 aktivitas"></div><span>Kam</span></div><div class="bar-col"><div class="bar" style="--h:56%" title="Jumat: 4 aktivitas"></div><span>Jum</span></div><div class="bar-col"><div class="bar" style="--h:16%" title="Sabtu: 1 aktivitas"></div><span>Sab</span></div><div class="bar-col"><div class="bar" style="--h:42%" title="Minggu: 3 aktivitas"></div><span>Min</span></div>
-          </div>
-          <div class="chart-legend"><span><strong>24 aktivitas</strong> minggu ini</span><span>dibanding 19 minggu lalu</span></div>
-        </section>
-
-        <section class="panel" style="margin-top:14px" aria-labelledby="activity-title">
-          <div class="panel-head"><h2 id="activity-title">Aktivitas terbaru</h2><a href="riwayat.html">Lihat riwayat →</a></div>
-          <div class="activity-list">
-            <article class="activity"><span class="word-icon" aria-hidden="true">م</span><div><strong>meurunô</strong><p>Menambahkan catatan ejaan dan rujukan sumber</p></div><span class="status approved">Diverifikasi</span></article>
-            <article class="activity"><span class="word-icon" aria-hidden="true">پ</span><div><strong>peumulia</strong><p>Melengkapi contoh pemakaian · masukan penelaah sudah diterapkan</p></div><span class="status review">Ditinjau ulang</span></article>
-            <article class="activity"><span class="word-icon" aria-hidden="true">ب</span><div><strong>bakoh</strong><p>Merapikan padanan makna dan catatan konteks</p></div><span class="status approved">Diverifikasi</span></article>
-            <article class="activity"><span class="word-icon" aria-hidden="true">گ</span><div><strong>gampông</strong><p>Mengusulkan varian ejaan · menunggu pemeriksaan</p></div><span class="status review">Menunggu</span></article>
-          </div>
-        </section>
-      </div>
-
-      <aside>
-        <section class="panel" aria-labelledby="queue-title">
-          <div class="panel-head"><h2 id="queue-title">Perlu ditindaklanjuti</h2><a href="usulan.html">Semua →</a></div>
-          <div class="queue">
-            <article class="queue-item"><div class="queue-top"><strong>Usulan lema baru</strong><span class="status review">Menunggu</span></div><p>2 usulan menanti giliran penelaah. Periksa apakah definisi dan sumber sudah lengkap.</p></article>
-            <article class="queue-item"><div class="queue-top"><strong>Masukan penelaah</strong><span class="status draft">1 catatan</span></div><p>Lengkapi contoh penggunaan pada <em>peumulia</em> sebelum mengirim versi revisi.</p></article>
-          </div>
-          <div class="progress-label"><span>Kelengkapan profil</span><strong>72%</strong></div><div class="progress" role="progressbar" aria-label="Kelengkapan profil" aria-valuemin="0" aria-valuemax="100" aria-valuenow="72"><span></span></div>
-          <div class="callout"><strong>Saran berikutnya</strong><br>Tambahkan sumber rujukan pada usulan yang masih tertunda agar proses tinjauan lebih lancar.</div>
-        </section>
-        <section class="panel" style="margin-top:14px" aria-labelledby="shortcut-title">
-          <div class="panel-head"><h2 id="shortcut-title">Pintasan kerja</h2></div>
-          <div class="shortcuts"><a class="shortcut" href="usulan.html"><i aria-hidden="true">＋</i>Ajukan lema</a><a class="shortcut" href="kontribusi.html"><i aria-hidden="true">✎</i>Kontribusi</a><a class="shortcut" href="riwayat.html"><i aria-hidden="true">◷</i>Riwayat</a><a class="shortcut" href="cara-kerja.html"><i aria-hidden="true">?</i>Panduan</a></div>
-        </section>
-      </aside>
-    </div>
-    <p class="callout" style="margin-top:16px"><strong>Catatan demo.</strong> Seluruh identitas, statistik, notifikasi, dan aktivitas di dashboard ini adalah data simulasi. Dashboard belum membaca data akun atau basis data produksi.</p>
-  </main>
-  <footer class="footer wrap"><span>Untuk bahasa yang terus bertumbuh.</span><span class="footer-note">Dashboard demo · Kamus Aceh–Indonesia</span></footer>
-</body>
+<body><div id="app" aria-live="polite"><main><p>Memuat data kamus…</p></main></div></body>
 </html>

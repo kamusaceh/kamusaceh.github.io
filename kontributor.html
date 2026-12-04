@@ -2,40 +2,12 @@
 <html lang="id">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#1b5c56">
-  <meta name="description" content="Demo direktori kontributor Kamus Aceh dengan profil dan statistik simulasi.">
-  <title>Kontributor — Kamus Aceh–Indonesia</title>
-  <style>
-    :root{--ink:#182d2b;--teal:#1b5c56;--orange:#e76135;--cream:#f7f3ec;--paper:#fffdfa;--muted:#70807c;--line:#d9e1db;--serif:'Georgia',serif;--sans:Arial,sans-serif;--mono:monospace}
-    *{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--sans)}a{color:inherit;text-decoration:none}.wrap{width:min(1100px,calc(100% - 40px));margin:auto}
-    .demo{position:sticky;top:0;z-index:5;background:#efaa76;color:#182d2b;text-align:center;padding:8px 12px;font:700 10px var(--mono);letter-spacing:.1em}.top{height:78px;display:flex;align-items:center;justify-content:space-between}.brand{display:flex;gap:10px;align-items:center;font-size:14px;font-weight:700}.mark{background:var(--teal);color:white;padding:9px;border-radius:8px}.nav{display:flex;gap:20px;font-size:12px;color:#58706b}.nav a:hover,.nav a[aria-current=page]{color:var(--ink);text-decoration:underline;text-decoration-color:var(--orange);text-underline-offset:5px}
-    .crumb{border-top:1px solid #e5ded3;padding:18px 0;font:10px var(--mono);color:#82918d;letter-spacing:.08em}.hero{background:var(--paper);border:1px solid #e2e9e2;border-radius:12px;padding:42px 48px}.kicker{font:10px var(--mono);letter-spacing:.13em;color:var(--orange)}h1,h2,h3{font-family:var(--serif);letter-spacing:-.035em}h1{font-size:clamp(36px,5vw,54px);margin:13px 0 10px;color:var(--teal)}.lead{color:var(--muted);max-width:680px;line-height:1.7;font-size:15px;margin:0}.content{padding:30px 0 76px}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:26px}.stat,.panel,.person{background:var(--paper);border:1px solid var(--line);border-radius:10px}.stat{padding:18px}.stat b{display:block;font:700 26px var(--serif);color:var(--teal)}.stat span{display:block;margin-top:5px;font:10px var(--mono);letter-spacing:.05em;color:var(--muted);text-transform:uppercase}.toolbar{display:flex;gap:12px;align-items:center;justify-content:space-between;margin:20px 0 14px}.toolbar h2{font-size:25px;margin:0}.search{width:min(330px,100%);border:1px solid #b9cbc3;background:#fff;border-radius:7px;padding:12px 14px;font:14px var(--sans);color:var(--ink)}.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.person{padding:18px;display:grid;grid-template-columns:48px 1fr auto;gap:13px;align-items:start;transition:.18s}.person:hover{border-color:#94b3a8;transform:translateY(-2px)}.avatar{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:#dcebe4;color:var(--teal);font:700 16px var(--serif)}.avatar.orange{background:#fce5d6;color:#b94b2b}.person h3{font-size:18px;margin:1px 0 4px}.handle{font:11px var(--mono);color:var(--muted)}.role{font-size:12px;color:#58706b;margin:8px 0}.badges{display:flex;flex-wrap:wrap;gap:6px}.badge{background:#eaf1ec;color:var(--teal);border-radius:4px;padding:5px 7px;font:10px var(--mono)}.person-stats{text-align:right;font-size:11px;color:var(--muted);line-height:1.75;white-space:nowrap}.person-stats b{color:var(--ink)}.link{display:inline-block;margin-top:12px;color:var(--orange);font-size:12px;font-weight:700}.empty{grid-column:1/-1;background:#fff;border:1px dashed #b9cbc3;padding:24px;border-radius:9px;color:var(--muted)}.note{margin-top:20px;padding:18px 20px;border-left:3px solid var(--orange);background:#fff8ef;color:#6d6254;font-size:12px;line-height:1.65}.footer{border-top:1px solid var(--line);padding:22px 0 30px;display:flex;justify-content:space-between;gap:15px;color:var(--muted);font-size:11px}
-    @media(max-width:700px){.wrap{width:min(100% - 30px,560px)}.top{height:auto;padding:17px 0;align-items:flex-start}.nav{gap:11px;font-size:11px}.nav a:nth-child(2){display:none}.hero{padding:30px 24px}.content{padding-top:23px}.stats{grid-template-columns:repeat(2,1fr)}.toolbar{align-items:stretch;flex-direction:column}.search{width:100%}.grid{grid-template-columns:1fr}.footer{flex-wrap:wrap}}
-  </style>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#126657">
+  <meta name="description" content="Kamus Aceh–Indonesia berbasis data DB dengan status lema, makna, dan contoh ditampilkan secara terpisah.">
+  <title>Komunitas — Kamus Aceh–Indonesia</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <script src="/assets/kamus-db-app.js" defer></script>
 </head>
-<body>
-  <div class="demo">DEMO · SEMUA NAMA, ANGKA, DAN AKTIVITAS DI HALAMAN INI ADALAH SIMULASI</div>
-  <header class="top wrap"><a class="brand" href="home.html"><span class="mark">K</span><span>Kamus Aceh<br><small>— Indonesia</small></span></a><nav class="nav" aria-label="Navigasi utama"><a href="home.html">Beranda</a><a href="jelajah.html">Jelajah</a><a href="kontributor.html" aria-current="page">Kontributor</a><a href="peringkat.html">Peringkat</a></nav></header>
-  <main class="wrap"><div class="crumb">BERANDA / KOMUNITAS / KONTRIBUTOR</div><section class="hero"><div class="kicker">KAMUS ACEH–INDONESIA · KOMUNITAS</div><h1>Orang di balik setiap entri.</h1><p class="lead">Relawan bahasa membantu menambah lema, membetulkan hasil alih aksara, menambahkan contoh, dan memeriksa kembali sumber. Profil berikut adalah contoh bagaimana kontribusi dapat ditampilkan.</p></section>
-    <section class="content" aria-label="Direktori kontributor"><div class="stats"><div class="stat"><b>18</b><span>kontributor aktif</span></div><div class="stat"><b>1.284</b><span>lema ditambahkan</span></div><div class="stat"><b>3.462</b><span>suntingan tercatat</span></div><div class="stat"><b>614</b><span>entri diverifikasi</span></div></div>
-      <div class="toolbar"><h2>Kenali kontributornya</h2><input class="search" id="search" type="search" placeholder="Cari nama, fokus, atau lencana…" aria-label="Cari kontributor"></div>
-      <div class="grid" id="people"></div>
-      <div class="note"><strong>Catatan demo.</strong> Statistik agregat dan profil di halaman ini dibuat untuk menguji tampilan serta alur. Ganti dengan data yang sudah disetujui sebelum memakai halaman sebagai informasi produksi.</div>
-    </section>
-  </main><footer class="footer wrap"><span>Untuk bahasa yang terus bertumbuh.</span><span>Demo direktori · Kamus Aceh</span></footer>
-  <script>
-    const people=[
-	      {slug:'aulia-rahma',name:'Aulia Rahma',handle:'@aulia-r',initial:'AR',role:'Penyunting · fokus ejaan dan diakritik',badges:['Penjaga Diakritik','100 lema ditinjau','Teliti Sumber'],add:86,edit:142,verify:39,last:'aktif hari ini'},
-	      {slug:'m-zulfikar',name:'M. Zulfikar',handle:'@zulfikar-m',initial:'MZ',role:'Kontributor · fokus contoh pemakaian',badges:['Peracik Contoh','Konsisten 30 hari','Contoh Terverifikasi'],add:73,edit:58,verify:21,last:'aktif kemarin'},
-	      {slug:'farah-nabila',name:'Farah Nabila',handle:'@farah-n',initial:'FN',role:'Penelaah · fokus padanan makna',badges:['Pemeriksa Makna','50 verifikasi','Penjaga Konteks'],add:31,edit:91,verify:64,last:'aktif 2 hari lalu'},
-	      {slug:'rizal-akbar',name:'Rizal Akbar',handle:'@rizal-a',initial:'RA',role:'Kontributor · fokus kosakata sehari-hari',badges:['Pengumpul Lema','Contoh Kontekstual','Kosakata Harian'],add:52,edit:37,verify:12,last:'aktif 4 hari lalu'},
-	      {slug:'cut-nabila',name:'Cut Nabila',handle:'@cut-n',initial:'CN',role:'Penyunting · fokus konsistensi sumber',badges:['Teliti Sumber','Konsisten 7 hari','Sumber Terlacak'],add:24,edit:69,verify:28,last:'aktif minggu ini'},
-	      {slug:'fajar-maulana',name:'Fajar Maulana',handle:'@fajar-m',initial:'FM',role:'Kontributor · fokus contoh kalimat',badges:['Peracik Contoh','Kontributor Aktif','Kalimat Pertama'],add:39,edit:25,verify:8,last:'aktif minggu ini'}
-    ];
-    const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-    function render(){const q=document.getElementById('search').value.trim().toLowerCase();const list=people.filter(p=>(p.name+' '+p.handle+' '+p.role+' '+p.badges.join(' ')).toLowerCase().includes(q));document.getElementById('people').innerHTML=list.length?list.map((p,i)=>`<article class="person"><div class="avatar ${i%2?'orange':''}" aria-hidden="true">${p.initial}</div><div><h3>${esc(p.name)}</h3><div class="handle">${esc(p.handle)} · ${p.last}</div><p class="role">${esc(p.role)}</p><div class="badges">${p.badges.map(b=>`<span class="badge">${esc(b)}</span>`).join('')}</div><a class="link" href="profil.html?user=${encodeURIComponent(p.slug)}">Lihat profil dan riwayat →</a></div><div class="person-stats"><div><b>${p.add}</b> lema</div><div><b>${p.edit}</b> suntingan</div><div><b>${p.verify}</b> verifikasi</div></div></article>`).join(''):'<div class="empty">Tidak ada nama atau keahlian yang cocok. Coba kata pencarian lain.</div>';}
-    document.getElementById('search').addEventListener('input',render);render();
-  </script>
-</body>
+<body><div id="app" aria-live="polite"><main><p>Memuat data kamus…</p></main></div></body>
 </html>
