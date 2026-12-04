@@ -16,6 +16,7 @@
  * CONTOH PERMINTAAN
  *   .../exec?aksi=ping
  *   .../exec?aksi=data&id=ID_SPREADSHEET&cell=Entri!A1:Z1000
+ *   .../exec?aksi=data&folderId=ID_FOLDER_INDUK&fileName=Nama%20DB&cell=Entri!A1:Z1000
  *   .../exec?aksi=data&id=ID_SPREADSHEET&range=Entri!A1:Z1000
  *   .../exec?aksi=data&id=ID_SPREADSHEET&sheet=Entri&cell=all
  *   POST JSON {"aksi":"edit","id":"ID_SPREADSHEET","cell":"Sheet1!B2","value":"teks baru"}
@@ -23,7 +24,9 @@
  *   .../exec?aksi=kontributor&spreadsheetId=ID_SPREADSHEET&sheet=Entri&riwayatSheet=Riwayat
  *
  * Parameter:
- *   spreadsheetId / id : ID Google Spreadsheet sumber (wajib untuk data)
+ *   spreadsheetId / id : ID Google Spreadsheet sumber (opsional jika folderId dipakai)
+ *   folderId            : ID folder Drive induk (alternatif untuk mencari file)
+ *   fileName / namaFile : nama file Google Spreadsheet di folder (wajib bila ada lebih dari satu)
  *   cell / range       : A1 range, misalnya Entri!A1:Z1000; cell=all membaca semua isi sheet
  *   sheet / entriSheet : nama sheet bila cell=all atau bila memakai format kamus (default: Entri)
  *   riwayatSheet       : nama sheet riwayat (default: Riwayat; boleh dikosongkan)
@@ -75,10 +78,24 @@ function limit_(e) {
 }
 
 function openSpreadsheet_(e) {
-  var id = param_(e, ['spreadsheetId', 'spreadsheetID', 'ssId', 'id'], '');
-  if (!id) throw new Error('Parameter spreadsheetId wajib diisi.');
-  if (!/^[a-zA-Z0-9_-]{20,}$/.test(id)) throw new Error('Spreadsheet ID tidak valid.');
-  return SpreadsheetApp.openById(id);
+  var id = param_(e, ['spreadsheetId', 'spreadsheetID', 'ssId', 'fileId', 'id'], '');
+  if (id) {
+    if (!/^[a-zA-Z0-9_-]{20,}$/.test(id)) throw new Error('Spreadsheet ID tidak valid.');
+    return SpreadsheetApp.openById(id);
+  }
+  var folderId = param_(e, ['folderId', 'folderID', 'driveFolderId', 'folder'], '');
+  if (!folderId) throw new Error('Isi spreadsheetId atau folderId pada permintaan.');
+  if (!/^[a-zA-Z0-9_-]{10,}$/.test(folderId)) throw new Error('Folder ID tidak valid.');
+  var folder = DriveApp.getFolderById(folderId);
+  var wanted = param_(e, ['fileName', 'namaFile', 'spreadsheetName', 'namaSpreadsheet'], '');
+  var files = folder.getFilesByType(MimeType.GOOGLE_SHEETS), found = [];
+  while (files.hasNext()) {
+    var file = files.next();
+    if (!wanted || file.getName() === wanted) found.push(file);
+  }
+  if (!found.length) throw new Error(wanted ? 'Spreadsheet "' + wanted + '" tidak ditemukan di folder.' : 'Tidak ada Google Spreadsheet di folder.');
+  if (found.length > 1 && !wanted) throw new Error('Ada beberapa Spreadsheet di folder. Isi fileName agar tepat.');
+  return SpreadsheetApp.openById(found[0].getId());
 }
 
 function getSheet_(book, name, optional) {

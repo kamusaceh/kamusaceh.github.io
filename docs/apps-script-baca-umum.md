@@ -21,7 +21,9 @@ URL_APPS_SCRIPT/exec?aksi=data&id=ID_SPREADSHEET&cell=Sheet1!B2:F20&format=raw
 
 Parameter yang tersedia:
 
-- `spreadsheetId` atau `id`: ID spreadsheet, wajib untuk membaca data.
+- `spreadsheetId` atau `id`: ID spreadsheet, opsional jika memakai folder.
+- `folderId`: ID folder Drive induk tempat file DB berada.
+- `fileName` atau `namaFile`: nama file Google Spreadsheet di dalam folder. Wajib bila folder berisi lebih dari satu Spreadsheet.
 - `cell` atau `range`: referensi A1 dari permintaan, misalnya `Entri!A1:Z1000`. Jika parameter ini dipakai, respons langsung berisi `values` mentah sehingga cocok untuk spreadsheet dengan struktur apa pun.
 - `sheet` atau `entriSheet`: nama sheet entri, default `Entri`; dipakai saat `cell=all` atau mode kompatibel kamus.
 - `riwayatSheet`: nama sheet riwayat, default `Riwayat`. Isi `none` bila tidak ada riwayat.
@@ -34,7 +36,7 @@ Contoh jika URL deployment adalah `https://script.google.com/macros/s/DEPLOYMENT
 https://script.google.com/macros/s/DEPLOYMENT_ID/exec?aksi=data&spreadsheetId=1abcDEFghiJKLmnopQRStuvWxyz1234567890&sheet=Entri&riwayatSheet=Riwayat
 ```
 
-Jika nama spreadsheet atau sheet mengandung spasi, URL-encode nilainya, misalnya `Kamus%20Aceh`.
+Jika nama spreadsheet atau sheet mengandung spasi, URL-encode nilainya, misalnya `Kamus%20Aceh`. Folder harus berisi Google Spreadsheet, bukan file `.xlsx` biasa; buka/konversi file Excel menjadi Google Sheets terlebih dahulu.
 
 ## Format kolom
 
