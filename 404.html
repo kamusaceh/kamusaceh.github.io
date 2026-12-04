@@ -58,7 +58,12 @@
   };
   if(routes[p]){location.replace(routes[p]+location.search+location.hash);return}
   var nested=p.match(/^\/(kata|cari)\/(.+)$/);
-  if(nested){location.replace("/"+nested[1]+".html"+location.search+location.hash);return}
+  if(nested){
+    var slug=decodeURIComponent(nested[2]);
+    if(nested[1]==="kata") location.replace("/kata.html?word="+encodeURIComponent(slug)+location.hash);
+    else location.replace("/cari.html?q="+encodeURIComponent(slug)+location.search.replace(/^\?/,'&')+location.hash);
+    return;
+  }
 })();
 </script>
 </head>
