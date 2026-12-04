@@ -25,5 +25,28 @@
   </main>
   <footer class="footer"><div class="footer-brand"><span class="brand-mark">⌘</span><span><strong>Kamus Aceh</strong><em>— Indonesia</em></span></div><p>Untuk bahasa yang terus bertumbuh.</p><span class="footer-note">Dibuat dengan teliti · 2026</span></footer>
   <script>document.getElementById('cari').addEventListener('submit',function(e){e.preventDefault();const q=document.getElementById('wordInput').value.trim();if(q)alert('Pencarian untuk “'+q+'” siap dihubungkan ke database kamus.');});</script>
-</body>
+<script>
+(function(){
+  const entries={
+    'blèk':{pos:'a',kind:'adjektiva',pron:'/ blɛk /',meaning:'kali, masa',description:'Digunakan untuk menyatakan hitungan atau suatu waktu/masa tertentu.',example:'si- nyoe — kali ini',id:'J1-E-B98-0239'},
+    'bakoh':{pos:'a',kind:'adjektiva',pron:'/ bakoh /',meaning:'kuat, tangguh; keras hati',description:'Menunjukkan keadaan yang kuat, tangguh, atau tidak mudah menyerah.',example:'uroe nyan geutanyoe bakoh — hari itu kami kuat',id:'DEMO-B-0001'},
+    'beurujuek':{pos:'v',kind:'verba',pron:'/ beurujuek /',meaning:'berkunjung, mendatangi',description:'Datang ke suatu tempat atau rumah untuk berkunjung.',example:'geutanyoe beurujuek ke rumoh — kita berkunjung ke rumah',id:'DEMO-B-0002'},
+    'tutok':{pos:'v',kind:'verba',pron:'/ tutok /',meaning:'memukul; mengetuk',description:'Memukul atau mengetuk sesuatu dengan tangan atau alat.',example:'tutok pintô — ketuk pintu',id:'DEMO-T-0001'}
+  };
+  const params=new URLSearchParams(location.search), requested=(params.get('word')||'').trim().toLowerCase();
+  const key=Object.keys(entries).find(k=>k.toLowerCase()===requested)||'blèk', entry=entries[key];
+  if(key!=='blèk'){
+    document.title=key+' — Kamus Aceh–Indonesia';
+    const head=document.querySelector('.headword'); if(head) head.textContent=key;
+    const meta=document.querySelector('.meta-line'); if(meta) meta.innerHTML='<span class="pos">'+entry.pos+'</span><span>'+entry.kind+'</span><span class="pron">'+entry.pron+'</span>';
+    const label=document.querySelector('.entry-label'); if(label) label.textContent='LEMA ACEH · ENTRI DEMO · VERIFIKASI VISUAL';
+    const tabs=document.querySelector('.homonym-tabs'); if(tabs) tabs.style.display='none';
+    const panels=document.querySelectorAll('.homonym-panel');
+    if(panels[0]) panels[0].innerHTML='<h2><span class="sense-no">01 ·</span>'+key+' — '+entry.meaning+'</h2><p class="sense-text">'+entry.description+'</p><div class="usage"><small>CONTOH PEMAKAIAN</small><strong>'+entry.example.split(' — ')[0]+'</strong> — '+(entry.example.split(' — ')[1]||'contoh penggunaan')+'</div><p class="panel-meta">ID <strong>'+entry.id+'</strong> · entri demo</p>';
+    if(panels[1]) panels[1].style.display='none';
+    const crumb=document.querySelector('.crumbs'); if(crumb) crumb.innerHTML='<a href="home.html">BERANDA</a>&nbsp;&nbsp; / &nbsp;&nbsp;<a href="jelajah.html">JELAJAH</a>&nbsp;&nbsp; / &nbsp;&nbsp;'+key.toUpperCase();
+  }
+  const form=document.getElementById('cari'); if(form) form.addEventListener('submit',function(e){e.preventDefault();const q=document.getElementById('wordInput').value.trim();if(q) location.href='kata.html?word='+encodeURIComponent(q);});
+})();
+</script></body>
 </html>
