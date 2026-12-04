@@ -462,13 +462,15 @@ footer.site li a:hover{opacity:1;border-color:currentColor}
   $("btn-edit").onclick=function(){if(window.KAMUS_UI)window.KAMUS_UI.edit(DATA[curKey()])};
   $("btn-del").onclick=function(){window.KAMUS_CRUD.remove(curKey())};
   window.addEventListener("load",function(){
-    var u=(window.KAMUS_CONFIG||{}).dataUrl;if(!u){kamusGalat("Server belum disambungkan. Isi KAMUS_API di config.js dengan URL aplikasi web Apps Script.");return}
-    fetch(u).then(function(r){return r.json()}).then(function(d){
-      if(!d||!d.ok)throw 0;
+    var u=(window.KAMUS_CONFIG||{}).dataUrl;
+    if(!u){kamusGalat("Server belum disambungkan. Isi KAMUS_API di config.js dengan URL aplikasi web Apps Script.");return}
+    var ambil=window.kamusAmbilDataDB?window.kamusAmbilDataDB():fetch(u).then(function(r){return r.json()});
+    ambil.then(function(d){
+      if(!d||!d.ok)throw new Error((d&&d.pesan)||"Data tidak valid");
       Object.keys(DATA).forEach(function(k){delete DATA[k]});Object.keys(HIST).forEach(function(k){delete HIST[k]});
-      d.entri.forEach(function(e){DATA[e.id]=e});Object.keys(d.riwayat||{}).forEach(function(k){HIST[k]=d.riwayat[k]});
+      (d.entri||[]).forEach(function(e){DATA[e.id]=e});Object.keys(d.riwayat||{}).forEach(function(k){HIST[k]=d.riwayat[k]});
       OPS=[];try{localStorage.removeItem("kamus-crud")}catch(x){}render();
-    }).catch(function(){kamusGalat(u?"":"Server belum disambungkan. Isi KAMUS_API di config.js.")});
+    }).catch(function(err){kamusGalat(err&&err.message?err.message:"Data spreadsheet tidak dapat dimuat.")});
   });
   /* ===== pencarian dengan saran ===== */
   (function(){

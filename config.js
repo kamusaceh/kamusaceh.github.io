@@ -2,10 +2,12 @@
    KONFIGURASI SERVER (satu-satunya yang perlu Anda isi)
    Tempel URL aplikasi web Google Apps Script, yang berakhiran /exec
    ============================================================== */
-var KAMUS_API = "https://script.google.com/macros/s/AKfycbwS7Cb_xc2Ml57XZyW3tgaAllsAWYXSHIczISmzSGZiWfuaSyWp331ffErFfYLb33Nj/exec";
+var KAMUS_API = "https://script.google.com/macros/s/AKfycbwcvOqOgNumh7nFFU3-NUlwz5X8fS7sqmX0OURRUvxCjnmnWXPRRQOVmrcPaLLk4Lpi/exec";
+var KAMUS_SPREADSHEET_ID = "1PXB5AlycbRM9THsgnNKFURAAwOgwUb7d3NxGkjeJbHU";
+var KAMUS_SHEETS = { entries: "entries", senses: "senses", examples: "examples" };
 /* googleClientId: isi dengan OAuth Client ID (berakhiran .apps.googleusercontent.com) agar tombol "Masuk dengan Google" muncul.
    Kosong = tombol disembunyikan. Nilai yang sama harus diisi di CFG.GOOGLE_CLIENT_ID pada Code.gs. */
-var KAMUS_CONFIG = { loginUrl: KAMUS_API, addWordUrl: KAMUS_API, dataUrl: KAMUS_API, googleClientId: "" };
+var KAMUS_CONFIG = { loginUrl: "", addWordUrl: "", dataUrl: KAMUS_API, googleClientId: "" };
 
 function kamusGalat(pesan) {
   var el = document.getElementById("kamus-galat");
@@ -24,6 +26,38 @@ function kamusAmbil(aksi) {
     return Promise.reject(new Error("KAMUS_API kosong"));
   }
   return fetch(KAMUS_API + (KAMUS_API.indexOf("?") < 0 ? "?" : "&") + "aksi=" + aksi + "&_=" + Date.now(), { cache: "no-store" }).then(function (r) { return r.json(); });
+}
+
+function kamusBacaSheet(nama) {
+  var u = KAMUS_API + "?aksi=data&id=" + encodeURIComponent(KAMUS_SPREADSHEET_ID) +
+    "&sheet=" + encodeURIComponent(nama) + "&cell=all&format=raw&_=" + Date.now();
+  return fetch(u, { cache: "no-store" }).then(function (r) { return r.json(); }).then(function (d) {
+    if (!d || !d.ok) throw new Error((d && d.pesan) || "Data spreadsheet tidak dapat dibaca.");
+    return d.values || [];
+  });
+}
+function kamusBaris(rows) {
+  if (!rows || !rows.length) return [];
+  var h = rows[0].map(function (x) { return String(x || "").trim(); });
+  return rows.slice(1).map(function (r) { var o = {}; h.forEach(function (k, i) { if (k) o[k] = r[i] == null ? "" : String(r[i]); }); return o; });
+}
+function kamusAmbilDataDB() {
+  return Promise.all([kamusBacaSheet(KAMUS_SHEETS.entries), kamusBacaSheet(KAMUS_SHEETS.senses), kamusBacaSheet(KAMUS_SHEETS.examples)]).then(function (all) {
+    var entries = kamusBaris(all[0]), senses = kamusBaris(all[1]), examples = kamusBaris(all[2]), bySense = {}, byExample = {};
+    senses.forEach(function (x) {
+      var id = x.entry_id; if (!id) return;
+      (bySense[id] = bySense[id] || []).push(x.definition_verified || x.definition_raw || "");
+    });
+    examples.forEach(function (x) {
+      var id = x.entry_id; if (!id) return;
+      (byExample[id] = byExample[id] || []).push({ e: x.example_verified || x.example_raw || "", t: x.translation_verified || x.translation_raw || "" });
+    });
+    var out = entries.filter(function (x) { return x.entry_id && (x.headword_verified || x.headword_original); }).map(function (x) {
+      var w = x.headword_verified || x.headword_original || "", alpha = (w.match(/[A-Za-zÀ-ÿ]/) || [""])[0].toUpperCase();
+      return { id: x.entry_id, w: w, H: alpha, j: "kata", c: x.part_of_speech || "", d: (bySense[x.entry_id] || []).filter(Boolean).filter(function (v, i, a) { return a.indexOf(v) === i; }).join("; "), x: byExample[x.entry_id] || [], r: "", v: "", h: x.homonym_no || "", p: x.page_start || "", k: x.search_form || w.toLowerCase(), q: x.status || "" };
+    });
+    return { ok: true, entri: out, riwayat: {} };
+  });
 }
 
 function kamusOrang(x) {
